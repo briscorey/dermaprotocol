@@ -10,19 +10,21 @@
   <div class="container--narrow">
     <div class="alert alert--info" style="margin-bottom:var(--sp-8)">
       <div class="alert__title">Educational tool only</div>
-      This checker provides general educational guidance. It does not account for your specific skin type, health conditions, or product formulations. Consult a professional for personalised advice.
+      This checker uses simple general rules. It does not account for your skin type, health conditions or product formulations, and it does <strong>not</strong> check interactions with prescription medicines. If you are pregnant or breastfeeding, taking isotretinoin, antibiotics, blood thinners or other medicines, or under 18, check with a doctor or pharmacist before combining actives or supplements. What you type stays in your browser.
     </div>
 
     <div class="checker-input" id="checkerInput">
       <div id="checkerTags"></div>
+      <label for="checkerField" class="sr-only">Add an ingredient or supplement</label>
       <input type="text" class="checker-text-input" id="checkerField" placeholder="Type an ingredient and press Enter..." autocomplete="off">
     </div>
-    <p class="body--sm" style="margin-top:var(--sp-2);color:var(--text-muted)">Try: retinol, vitamin c, niacinamide, benzoyl peroxide, glycolic acid, sunscreen, collagen peptides, omega-3, vitamin d, nicotinamide, astaxanthin, magnesium</p>
+    <p class="body--sm" style="margin-top:var(--sp-2);color:var(--text-muted)">Try: retinol, vitamin c, niacinamide, benzoyl peroxide, glycolic acid, sunscreen, collagen peptides, omega-3, vitamin d, nicotinamide, magnesium. You can also add medicines or situations it checks: isotretinoin, doxycycline, warfarin, levothyroxine, pregnant.</p>
 
     <div style="display:flex;gap:var(--sp-3);flex-wrap:wrap;margin-top:var(--sp-4)">
-      <span class="badge badge--neutral" style="font-size:0.75rem">50+ topical ingredients</span>
-      <span class="badge badge--neutral" style="font-size:0.75rem;background:rgba(101,163,13,0.12);color:var(--green);border-color:var(--green)">15+ oral supplements</span>
-      <span class="badge badge--neutral" style="font-size:0.75rem">Oral + topical synergy detection</span>
+      <span class="badge badge--neutral" style="font-size:0.75rem">40+ topical ingredient names</span>
+      <span class="badge badge--neutral" style="font-size:0.75rem;background:rgba(101,163,13,0.12);color:var(--green);border-color:var(--green)">25 supplement names</span>
+      <span class="badge badge--neutral" style="font-size:0.75rem">Oral + topical pairing tips</span>
+      <span class="badge badge--neutral" style="font-size:0.75rem">Key medicine and pregnancy warnings</span>
     </div>
 
     <div id="checkerResults" style="margin-top:var(--sp-8)"></div>

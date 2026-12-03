@@ -4,8 +4,8 @@ title: "Niacinamide"
 seo_title: "Niacinamide for Skin: Benefits, Evidence & How to Use It"
 description: "A versatile, well-tolerated active used for oil control, barrier support, and pigmentation."
 category: "Topical Active"
-summary: "A form of vitamin B3 often used for oil control, pore appearance, barrier support, and mild pigmentation improvement. Well-tolerated by most skin types."
-evidence_strength: "strong"
+summary: "A form of vitamin B3 with moderate evidence for blotchiness, dark spots and signs of ageing, and more limited evidence for oil control and acne. Well tolerated by most skin types."
+evidence_strength: "moderate"
 tags: ["topical", "beginner-friendly"]
 what_it_does: |
   Niacinamide (vitamin B3) supports the skin barrier by boosting ceramide production, may help regulate sebum output, and has mild anti-inflammatory properties. At concentrations of 4-5%, it may also help improve the appearance of enlarged pores and mild pigmentation over time.
@@ -27,6 +27,24 @@ combines_well:
   - "Sunscreen"
 combines_poorly:
   - "Vitamin C at very low pH (older concern, generally fine in modern formulations)"
-timeline: "Visible improvements in oil control and texture may appear within 4-8 weeks. Pigmentation changes are typically slower, often 8-12+ weeks."
+timeline: "Visible improvements in texture (and, for some people, oiliness) may appear within 4–8 weeks. Pigmentation changes are typically slower, often 8-12+ weeks."
 disclaimer: "This is educational content. Results vary between individuals. Consult a dermatologist for personalised advice."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Signs of ageing (fine lines, blotchiness, texture)"
+    grade: moderate
+    refs: [bissett2005]
+  - outcome: "Dark spots"
+    grade: moderate
+    refs: [hakozaki2002]
+  - outcome: "Acne"
+    grade: limited
+    note: "Low-certainty evidence; not one of the treatments recommended in acne guidelines."
+    refs: [liu2020cochrane, reynolds2024]
+  - outcome: "Oil control"
+    grade: limited
+    refs: [bissett2005]
+references: [bissett2005, hakozaki2002, liu2020cochrane, reynolds2024]
+safety:
+  pregnancy: "Topical niacinamide is considered low risk in pregnancy and breastfeeding."
 ---

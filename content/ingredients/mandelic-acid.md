@@ -5,7 +5,7 @@ seo_title: "Mandelic Acid: The Gentlest AHA for Sensitive Skin"
 description: "The gentlest AHA. Ideal for sensitive skin, darker skin tones, and those prone to post-inflammatory hyperpigmentation."
 category: "Alpha Hydroxy Acid"
 summary: "Mandelic acid is the largest common AHA (molecular weight 152 Da), giving it the slowest penetration and lowest irritation potential. It has evidence for acne, pigmentation, and texture with reduced risk of post-inflammatory hyperpigmentation — making it particularly valuable for Fitzpatrick skin types IV–VI."
-evidence_strength: "moderate"
+evidence_strength: "limited"
 tags: ["topical", "exfoliant", "pigmentation", "beginner-friendly"]
 what_it_does: |
   Mandelic acid is derived from bitter almonds and has the largest molecular size of the commonly used AHAs. Its slower penetration rate means it distributes more evenly across the skin surface and is less likely to cause the localised irritation hotspots that smaller AHAs (glycolic, lactic) can produce.
@@ -35,4 +35,16 @@ combines_poorly:
   - "High-strength vitamin C in the same step (pH and irritation stacking)"
 timeline: "Texture improvement within 3–6 weeks. Pigmentation improvement typically 8–16 weeks. Acne improvement at 6–8 weeks. Results are more gradual than glycolic acid but with significantly less irritation risk."
 disclaimer: "Even gentle exfoliants increase UV sensitivity. Use sunscreen daily. Discontinue if you experience persistent irritation."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Acne (as a peel)"
+    grade: limited
+    note: "Chemical peels including mandelic acid ranked well in a large analysis, but the evidence for peels was rated very uncertain."
+    refs: [mavranezouli2022]
+  - outcome: "Dark spots and uneven tone"
+    grade: limited
+    refs: [tang2018]
+references: [mavranezouli2022, tang2018]
+safety:
+  pregnancy: "Low-strength products are generally considered low risk, but there is little specific data. Ask your doctor or midwife."
 ---

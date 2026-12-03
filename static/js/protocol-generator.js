@@ -45,39 +45,39 @@ function gen(){
   var ls=a.lifestyle||[];
   // AM
   var am=[{s:"Cleanser",p:hi?"Gentle cream cleanser (fragrance-free)":"Gentle cleanser",n:a.skin_type==='oily'?"Cleanse AM and PM":"Water rinse AM is fine if not oily",e:null}];
-  if(cs.indexOf('pigmentation')>=0&&!hi)am.push({s:"Vitamin C Serum",p:hi?"Ascorbyl glucoside 10%":"L-Ascorbic acid 10–15%",n:"Apply to dry skin. Antioxidant + brightening.",e:"Strong"});
-  else if(cs.indexOf('ageing')>=0&&!hi)am.push({s:"Vitamin C Serum",p:"L-Ascorbic acid 10–15% + vit E + ferulic acid",n:"Gold standard AM antioxidant. Boosts sunscreen protection.",e:"Strong"});
-  else if(!hi&&!beg)am.push({s:"Niacinamide 4–5%",p:"Niacinamide serum",n:"Oil control, barrier support, mild brightening.",e:"Strong"});
-  if(c==='rosacea'||(hi&&beg))am.push({s:"Calming serum",p:"Centella asiatica / madecassoside",n:"Anti-inflammatory, barrier support. Very well tolerated.",e:"Moderate"});
+  if(cs.indexOf('pigmentation')>=0&&!hi)am.push({s:"Vitamin C Serum",p:hi?"Ascorbyl glucoside 10%":"L-Ascorbic acid 10–15%",n:"Apply to dry skin. Antioxidant + brightening.",e:"Moderate"});
+  else if(cs.indexOf('ageing')>=0&&!hi)am.push({s:"Vitamin C Serum",p:"L-Ascorbic acid 10–15% + vit E + ferulic acid",n:"Best-studied topical antioxidant. Use under sunscreen.",e:"Moderate"});
+  else if(!hi&&!beg)am.push({s:"Niacinamide 4–5%",p:"Niacinamide serum",n:"Blotchiness and mild brightening; gentle and well tolerated.",e:"Moderate"});
+  if(c==='rosacea'||(hi&&beg))am.push({s:"Calming serum",p:"Centella asiatica / madecassoside",n:"Calming and very well tolerated.",e:"Limited"});
   am.push({s:"Moisturiser",p:a.skin_type==='oily'?"Lightweight gel moisturiser":"Ceramide-rich moisturiser",n:"Look for ceramides, cholesterol, fatty acids",e:null});
   var spf=a.sun==='high'?'SPF 50+':'SPF 30+';
   am.push({s:"Sunscreen",p:(c==='rosacea'||hi?'Mineral sunscreen ':'Broad-spectrum sunscreen ')+spf,n:"Non-negotiable. Highest-impact single step.",e:"Strong"});
   // PM
   var pm=[{s:"Cleanser",p:"Gentle cleanser",n:a.sun==='high'?"Double cleanse to remove sunscreen":"Single cleanse is sufficient",e:null}];
-  if(c==='acne')pm.push({s:"Azelaic acid "+(hi?"10%":"10–15%"),p:"Azelaic acid",n:"Anti-bacterial + anti-inflammatory + pigmentation support.",e:"Strong"});
-  else if(c==='ageing')pm.push({s:beg||hi?"Retinol 0.25%":"Retinol 0.5% or Tretinoin 0.025%",p:"Retinoid",n:beg?"Start 2 nights/week on DRY skin. Increase gradually.":"Step up if tolerating lower strength well.",e:"Strong"});
-  else if(c==='pigmentation')pm.push({s:"Azelaic acid 10–15%",p:"Azelaic acid",n:"Tyrosinase inhibitor. Can combine with tranexamic acid.",e:"Strong"});
-  else if(c==='rosacea')pm.push({s:"Niacinamide 4–5%",p:"Niacinamide serum",n:"Barrier support, anti-inflammatory. Most rosacea skin tolerates this.",e:"Strong"});
+  if(c==='acne'){am.splice(1,0,{s:"Benzoyl peroxide 2.5–5% wash",p:"Short-contact wash",n:"Leave on 1–2 minutes then rinse. Bleaches fabric. Strongly recommended in acne guidelines.",e:"Strong"});pm.push(hi?{s:"Azelaic acid 15–20%",p:"Azelaic acid",n:"Gentler option for sensitive skin. Also suitable in pregnancy (check with your doctor).",e:"Moderate"}:{s:"Adapalene 0.1% (from week 3)",p:"Topical retinoid",n:"Pea-sized amount on dry skin, every other night at first. Not for use in pregnancy.",e:"Strong"});}
+  else if(c==='ageing')pm.push({s:beg||hi?"Retinol 0.25%":"Retinol 0.5% or Tretinoin 0.025%",p:"Retinoid",n:(beg?"Start 2 nights/week on DRY skin. Increase gradually.":"Step up if tolerating lower strength well. Tretinoin needs a prescription.")+" Not for use in pregnancy.",e:beg||hi?"Moderate":"Strong"});
+  else if(c==='pigmentation')pm.push({s:"Azelaic acid 10–15%",p:"Azelaic acid",n:"Fades dark marks and melasma. Generally suitable in pregnancy (check with your doctor).",e:"Moderate"});
+  else if(c==='rosacea')pm.push({s:"Niacinamide 4–5%",p:"Niacinamide serum",n:"Most rosacea skin tolerates this. For bumps and pustules, azelaic acid has stronger evidence: ask a pharmacist or doctor.",e:"Limited"});
   else if(c==='barrier')pm.push({s:"No actives",p:"Skip all actives during repair",n:"Stop everything until skin no longer stings with basic products.",e:null});
-  else pm.push({s:"Niacinamide 4–5%",p:"Niacinamide serum",n:"Most versatile well-tolerated active.",e:"Strong"});
+  else pm.push({s:"Niacinamide 4–5%",p:"Niacinamide serum",n:"Versatile and well tolerated.",e:"Moderate"});
   if(!beg&&!hi&&c!=='barrier'){
-    if(cs.indexOf('ageing')>=0&&c!=='ageing')pm.push({s:"Retinol 0.25% (alternate nights)",p:"Low-strength retinol",n:"Alternate with primary PM active.",e:"Strong"});
-    if(cs.indexOf('texture')>=0)pm.push({s:"Glycolic acid 5–8% (2x/week)",p:"AHA exfoliant",n:"Use on nights without retinol.",e:"Strong"});
+    if(cs.indexOf('ageing')>=0&&c!=='ageing')pm.push({s:"Retinol 0.25% (alternate nights)",p:"Low-strength retinol",n:"Alternate with primary PM active. Not for use in pregnancy.",e:"Moderate"});
+    if(cs.indexOf('texture')>=0)pm.push({s:"Glycolic acid 5–8% (2x/week)",p:"AHA exfoliant",n:"Use on nights without retinol.",e:"Moderate"});
   }
   pm.push({s:"Moisturiser",p:a.skin_type==='dry'||c==='barrier'?"Rich ceramide moisturiser":"Ceramide moisturiser",n:c==='barrier'?"Apply generously. Add occlusive on top.":"Seals in actives, supports barrier.",e:null});
   if(c==='barrier'||a.skin_type==='dry')pm.push({s:"Occlusive (optional)",p:"Petrolatum, squalane, or sleeping mask",n:"Seals moisture overnight.",e:null});
 
   // Supplements
   var su=[];
-  if(a.sun!=='high')su.push({name:"Vitamin D3",dose:"1,000–2,000 IU daily",timing:"With largest meal",why:"Daily sunscreen blocks 95%+ of skin vitamin D synthesis.",ev:"Moderate",pri:"High"});
-  if(a.diet!=='varied'||cs.indexOf('acne')>=0||cs.indexOf('rosacea')>=0||a.skin_type==='dry')su.push({name:"Omega-3 (EPA+DHA)",dose:"1–2g combined",timing:"With a fat-containing meal",why:c==='acne'?"Reduces systemic inflammation for acne.":"Supports barrier lipids and anti-inflammatory pathways.",ev:"Moderate",pri:"High"});
-  if(cs.indexOf('acne')>=0)su.push({name:"Zinc (picolinate)",dose:"30mg elemental daily",timing:"With food. Not with iron/calcium.",why:"Meta-analyses: acne patients have lower zinc. 30mg reduces lesions.",ev:"Moderate",pri:"High"});
+  if(a.sun!=='high')su.push({name:"Vitamin D3",dose:"1,000–2,000 IU daily",timing:"With largest meal",why:"Worth it if you get little sun, have darker skin or it's winter. Real-life sunscreen use hasn't been shown to cause deficiency.",ev:"Limited",pri:"Medium"});
+  if(a.diet!=='varied'||cs.indexOf('acne')>=0||cs.indexOf('rosacea')>=0||a.skin_type==='dry')su.push({name:"Omega-3 (EPA+DHA)",dose:"1–2g combined",timing:"With a fat-containing meal",why:c==='acne'?"Small trials suggest it may reduce acne lesions. Check first if you take blood thinners.":"Optional; skin evidence is limited. Check first if you take blood thinners.",ev:"Limited",pri:"Low"});
+  if(cs.indexOf('acne')>=0)su.push({name:"Zinc (picolinate)",dose:"30mg elemental daily",timing:"With food. Not with iron/calcium.",why:"Modest benefit for inflamed spots (less than antibiotics). Take doxycycline or other tetracyclines at least 2 hours before zinc.",ev:"Limited",pri:"Low"});
   if(cs.indexOf('ageing')>=0&&(a.age==='35-44'||a.age==='45-54'||a.age==='55+'))su.push({name:"Collagen peptides",dose:"5–10g daily",timing:"Any time",why:"Moderate RCT evidence for hydration and elasticity at 8–12 weeks.",ev:"Moderate",pri:"Medium"});
-  if(a.sun==='high'||(cs.indexOf('ageing')>=0&&(a.age==='45-54'||a.age==='55+')))su.push({name:"Nicotinamide (B3)",dose:"500mg twice daily",timing:"Morning and evening",why:"ONTRAC trial: 23% reduction in skin cancers. Boosts NAD+ for DNA repair.",ev:"Strong",pri:a.sun==='high'?"High":"Medium"});
-  if(ls.indexOf('stress')>=0||ls.indexOf('sleep_poor')>=0)su.push({name:"Magnesium glycinate",dose:"200–400mg",timing:"Before bed",why:ls.indexOf('sleep_poor')>=0?"Improves sleep. Poor sleep impairs barrier recovery.":"Supports stress management. Chronic cortisol breaks down collagen.",ev:"Moderate",pri:"Medium"});
-  if(ls.indexOf('smoker')>=0||a.diet==='high_processed')su.push({name:"Vitamin C",dose:"200–500mg daily",timing:"Any time",why:ls.indexOf('smoker')>=0?"Smokers need 35mg/day more. Essential for collagen.":"Low produce = likely suboptimal vitamin C.",ev:"Strong",pri:"Medium"});
+  if(a.sun==='high'||(cs.indexOf('ageing')>=0&&(a.age==='45-54'||a.age==='55+')))su.push({name:"Nicotinamide (B3)",dose:"500mg twice daily",timing:"Morning and evening",why:"Cut new skin cancers by 23% in people who had already had several. Discuss with your doctor if you've had skin cancer; not tested in others.",ev:"Moderate",pri:"Low"});
+  if(ls.indexOf('stress')>=0||ls.indexOf('sleep_poor')>=0)su.push({name:"Magnesium glycinate",dose:"200–400mg",timing:"Before bed",why:ls.indexOf('sleep_poor')>=0?"May help sleep a little (low-quality trials). No direct skin evidence. Avoid with kidney disease.":"No direct skin evidence. Avoid with kidney disease.",ev:"Emerging",pri:"Low"});
+  if(ls.indexOf('smoker')>=0||a.diet==='high_processed')su.push({name:"Vitamin C",dose:"200–500mg daily",timing:"Any time",why:ls.indexOf('smoker')>=0?"Smokers need 35mg/day more. Essential for collagen.":"Low produce = likely suboptimal vitamin C. More fruit and veg is the better fix.",ev:"Strong",pri:"Medium"});
   if(a.diet==='plant'){
-    if(!su.find(function(x){return x.name.indexOf('Zinc')>=0}))su.push({name:"Zinc (picolinate)",dose:"15–25mg daily",timing:"With food",why:"Plant-based diets have lower zinc bioavailability due to phytates.",ev:"Moderate",pri:"Medium"});
+    if(!su.find(function(x){return x.name.indexOf('Zinc')>=0}))su.push({name:"Zinc (picolinate)",dose:"15–25mg daily",timing:"With food",why:"Plant-based diets have lower zinc bioavailability due to phytates.",ev:"Limited",pri:"Low"});
     if(!su.find(function(x){return x.name.indexOf('Omega')>=0}))su.push({name:"Algae-derived Omega-3",dose:"500mg–1g EPA+DHA",timing:"With a meal",why:"Flaxseed ALA converts to EPA/DHA at under 5%. Algae provides preformed.",ev:"Moderate",pri:"High"});
   }
 
@@ -119,7 +119,7 @@ function renderResult(){
   // Supplements
   if(p.su.length>0){
     h+='<div style="background:var(--bg-card);border:1.5px solid var(--border-light);border-radius:16px;overflow:hidden;margin-bottom:12px">';
-    h+='<div style="padding:12px 20px;background:var(--bg-warm);border-bottom:1px solid var(--border-light);font-size:13px;font-weight:600">💊 Supplement Stack</div><div style="padding:16px 20px">';
+    h+='<div style="padding:12px 20px;background:var(--bg-warm);border-bottom:1px solid var(--border-light);font-size:13px;font-weight:600">💊 Optional Supplements</div><div style="padding:10px 20px 0;font-size:11px;color:var(--text-muted)">Topical care does most of the work. These are extras with weaker evidence.</div><div style="padding:16px 20px">';
     p.su.forEach(function(s,i){
       h+='<div style="padding:12px 0;border-bottom:'+(i<p.su.length-1?'1px solid var(--bg-warm)':'none')+'">';
       h+='<div style="display:flex;align-items:center;gap:8px;margin-bottom:3px"><span style="font-size:13px;font-weight:600;color:var(--text)">'+s.name+'</span>'+ev(s.ev);
@@ -138,6 +138,12 @@ function renderResult(){
     h+='<div style="font-size:11px;color:var(--text-muted);line-height:1.5">'+n.d+'</div></div>';
   });
   h+='</div></div>';
+  // Safety
+  h+='<div role="note" style="padding:20px;background:var(--caution-wash);border:1.5px solid var(--caution-border);border-radius:16px;margin-bottom:12px"><h3 style="font-size:13px;font-weight:600;color:var(--caution);margin-bottom:8px">Safety first</h3>';
+  h+='<p style="font-size:12px;color:var(--text-secondary);line-height:1.6;margin-bottom:6px">• <strong>Pregnant, trying to conceive or breastfeeding?</strong> Don\'t use retinoids (retinol, adapalene, tretinoin) or vitamin A supplements, and check everything else with your doctor or midwife.</p>';
+  h+='<p style="font-size:12px;color:var(--text-secondary);line-height:1.6;margin-bottom:6px">• <strong>Taking medicines?</strong> Supplements can interact with antibiotics, blood thinners, thyroid medicine and more. Ask a pharmacist before starting any.</p>';
+  h+='<p style="font-size:12px;color:var(--text-secondary);line-height:1.6;margin-bottom:6px">• <strong>Under 18?</strong> Go through this with a parent or carer and a healthcare professional.</p>';
+  h+='<p style="font-size:12px;color:var(--text-secondary);line-height:1.6;margin-bottom:0">• Introduce one new product at a time and patch test first. See a doctor for painful, scarring or worsening skin. This is general guidance, not a personal treatment plan.</p></div>';
   // Notes
   h+='<div style="padding:20px;background:var(--accent-wash);border:1.5px solid var(--tip-border);border-radius:16px;margin-bottom:16px"><h3 style="font-size:13px;font-weight:600;color:var(--accent);margin-bottom:8px">Important Notes</h3>';
   p.notes.forEach(function(n){h+='<p style="font-size:12px;color:var(--text-secondary);line-height:1.6;margin-bottom:6px">• '+n+'</p>'});

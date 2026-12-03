@@ -4,6 +4,7 @@ description: "52% of men now use skincare. Most are overwhelmed by marketing. He
 date: 2026-03-16
 tags: ["routine", "guide", "men"]
 read_time: 9
+references: [hughes2013, kafi2007, neale2019]
 ---
 
 The men's skincare market has shifted dramatically. Over half of men in the US now use facial skincare products — a 68% increase from just two years ago. But most men entering skincare face the same problem: an industry optimised for selling 12-step routines, not for explaining what actually works.
@@ -50,7 +51,7 @@ Check any combination in the [Stack Checker](/stack-checker/) before adding it t
 
 This is where DermaProtocol differs from every other skincare site. We believe skin health is not just topical — what you take internally matters too.
 
-**[Vitamin D3 1,000–2,000 IU](/supplements/vitamin-d/)** — If you wear daily sunscreen (which you should), you are blocking 95%+ of your skin's ability to produce vitamin D. Supplementing resolves this without compromising sun protection. Take with a fat-containing meal.
+**[Vitamin D3](/supplements/vitamin-d/)** — Only needed if you get little sun, have darker skin, live far from the equator or have tested low. Real-world studies mostly find daily sunscreen does not cause deficiency, so you don't need to choose. [More on sunscreen and vitamin D](/blog/sunscreen-vitamin-d-paradox/).
 
 **[Omega-3 (1–2g EPA+DHA)](/supplements/omega-3/)** — Supports barrier lipid composition from the inside and reduces systemic inflammation. Particularly useful if you have inflammatory skin issues or dry skin. Take with food.
 

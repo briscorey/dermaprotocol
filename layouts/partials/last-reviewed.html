@@ -1,13 +1,6 @@
-{{/* Last reviewed date — YMYL trust signal */}}
-{{ $reviewDate := "" }}
-{{ if not .Lastmod.IsZero }}
-  {{ $reviewDate = .Lastmod.Format "January 2006" }}
-{{ else if not .Date.IsZero }}
-  {{ $reviewDate = .Date.Format "January 2006" }}
-{{ else }}
-  {{ $reviewDate = "March 2026" }}
-{{ end }}
-<div style="margin-top:var(--sp-3);display:flex;align-items:center;gap:var(--sp-2)">
-  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--text-muted)"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-  <span style="font-size:var(--fs-xs);color:var(--text-muted)">Last reviewed: {{ $reviewDate }} · <a href="/methodology/" style="color:var(--accent)">Our methodology</a></span>
+{{/* Byline + last-reviewed date. Uses front matter `reviewed:` when set, otherwise the last git change. */}}
+{{ $reviewed := .Lastmod }}{{ with .Params.reviewed }}{{ $reviewed = time . }}{{ end }}
+<div class="byline" style="margin-top:var(--sp-3);display:flex;align-items:center;gap:var(--sp-2);flex-wrap:wrap">
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+  <span>Written by <a href="/about/#who-writes-this">{{ site.Params.author_name }}</a> · {{ if .Params.reviewed }}Evidence last reviewed{{ else }}Last updated{{ end }} <time datetime="{{ $reviewed.Format "2006-01-02" }}">{{ $reviewed.Format "2 January 2006" }}</time> · Not medically reviewed · <a href="/methodology/">How we grade evidence</a></span>
 </div>

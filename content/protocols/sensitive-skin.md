@@ -4,6 +4,11 @@ title: "Sensitive Skin Protocol"
 seo_title: "Sensitive Skin Protocol: Low-Irritation Routine & Ingredients"
 description: "A minimal, low-irritation approach for reactive skin. Fewer products, gentler actives, and patience."
 goal: "Calm & Protect"
+references: [rajkumar2023, draelos2018, mah2021, neale2019]
+safety:
+  pregnancy: "This gentle routine is suitable in pregnancy. Check with your doctor or midwife before adding supplements."
+  medications: "Supplements can interact with medicines: omega-3 with blood thinners, vitamin D with some heart and water tablets, magnesium and zinc with some antibiotics and thyroid medicine. Check with a pharmacist."
+  see_a_doctor: "you have a rash, itching, scaling or weeping skin, or stinging that doesn't settle within 4 weeks of simplifying your routine. Sensitive skin can be a sign of eczema, rosacea or contact allergy, which need diagnosis."
 ---
 
 <div class="detail-section">
@@ -86,9 +91,9 @@ Fewer ingredients per product. Fewer products per routine. Fewer changes per mon
 <h2 class="detail-section__title">Supplement Support</h2>
 <div class="detail-section__body">
 <ul>
-<li><strong><a href="/supplements/omega-3/">Omega-3 (1–2g EPA+DHA daily)</a></strong> — Supports skin barrier lipid composition from the inside. Addresses systemic inflammation that contributes to reactivity.</li>
-<li><strong><a href="/supplements/vitamin-d/">Vitamin D (1,000–2,000 IU daily)</a></strong> — Supports keratinocyte differentiation and barrier formation. Particularly important if you wear daily sunscreen.</li>
-<li><strong><a href="/supplements/magnesium/">Magnesium glycinate (200–400mg before bed)</a></strong> — Sleep quality directly affects barrier recovery. Stress reduction is a meaningful skin intervention for sensitive types.</li>
+<li><strong><a href="/supplements/omega-3/">Omega-3 (1–2g EPA+DHA daily)</a></strong> — Limited evidence for skin, and not tested in sensitive skin specifically. Optional.</li>
+<li><strong><a href="/supplements/vitamin-d/">Vitamin D (1,000–2,000 IU daily)</a></strong> — Only needed if your levels are low or you get little sun. Daily sunscreen hasn't been shown to cause deficiency in real life.<sup class="cite"><a href="#ref-4">4</a></sup></li>
+<li><strong><a href="/supplements/magnesium/">Magnesium glycinate (200–400mg before bed)</a></strong> — Some people find it helps them sleep, though trials are small and low quality.<sup class="cite"><a href="#ref-3">3</a></sup> There is no direct evidence it helps skin. Avoid with kidney disease.</li>
 </ul>
 </div>
 </div>

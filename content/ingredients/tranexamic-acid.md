@@ -35,4 +35,18 @@ combines_poorly:
   - "No known significant topical incompatibilities — TXA is notable for its compatibility"
 timeline: "Some studies show improvement at 4–8 weeks. Meaningful melasma improvement typically requires 12–24 weeks of consistent use. As with all pigmentation treatments, results are maintenance-dependent — stopping treatment often leads to gradual return of pigmentation, especially without rigorous sun protection."
 disclaimer: "Topical tranexamic acid is available OTC in many skincare products. Oral tranexamic acid for melasma is a medical treatment that requires prescription and monitoring. Consult a dermatologist for melasma management, especially if considering oral formulations."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Melasma (oral, prescription)"
+    grade: moderate
+    note: "Several randomised trials and meta-analyses, mostly short and from a few countries."
+    refs: [kim2017txa, wang2023txa]
+  - outcome: "Melasma (topical)"
+    grade: limited
+    refs: [konisky2023, mckesey2020]
+references: [kim2017txa, wang2023txa, konisky2023, mckesey2020]
+safety:
+  pregnancy: "Do not take oral tranexamic acid for melasma in pregnancy. There is little data on topical use; ask your doctor or midwife."
+  medications: "Oral tranexamic acid is not suitable with hormonal contraception or hormone therapy, or if you have had a blood clot, stroke or clotting disorder. It must be prescribed."
+  see_a_doctor: "you think you have melasma, or pigmentation is new, changing or patchy. A dermatologist can confirm the diagnosis."
 ---

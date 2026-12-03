@@ -5,7 +5,7 @@ seo_title: "Vitamin A (Oral) for Skin: Benefits, Dosing & Safety"
 description: "Essential for skin cell differentiation and immune function. Deficiency devastates skin, but supplementation in adequate individuals is risky."
 category: "Fat-Soluble Vitamin"
 summary: "Vitamin A (retinol, retinyl palmitate, or beta-carotene) is essential for keratinocyte differentiation, immune function, and vision. Deficiency causes severe skin problems, but oral vitamin A supplementation carries real toxicity risk and is rarely needed when diet is adequate."
-evidence_strength: "strong"
+evidence_strength: "limited"
 tags: ["skin differentiation", "immune support", "caution required"]
 what_it_does: |
   Vitamin A is a fat-soluble vitamin that binds to nuclear retinoid receptors (RAR, RXR) to regulate gene expression involved in cell differentiation, proliferation, and apoptosis. In skin, vitamin A is essential for normal keratinocyte maturation and desquamation, sebaceous gland function, and immune cell activity.
@@ -52,10 +52,24 @@ common_mistakes:
   - "Ignoring the pregnancy contraindication"
   - "Choosing preformed vitamin A supplements instead of eating vitamin A-rich foods"
 key_studies: |
-  **Melhus et al. (1998):** Swedish cohort study showing chronic vitamin A intake above 1,500mcg RAE daily was associated with reduced bone mineral density and increased fracture risk. Established the long-term skeletal toxicity risk. (*Annals of Internal Medicine*)
+  **Rothman et al. (1995):** Study of over 22,000 pregnancies: women taking more than 10,000 IU of preformed vitamin A a day from supplements had a higher rate of birth defects. (*New England Journal of Medicine*)
 
-  **ATBC Study Group (1994):** Beta-carotene supplementation (20mg daily) increased lung cancer incidence by 18% in male smokers. Established that provitamin A supplements are not safe in all populations. (*New England Journal of Medicine*)
+  **Melhus et al. (1998):** Swedish study linking high dietary vitamin A intake with lower bone density and more hip fractures. (*Annals of Internal Medicine*)
 
-  **WHO Global Database:** Vitamin A deficiency remains a public health problem in many developing countries, affecting an estimated 190 million preschool children. In these contexts, supplementation is life-saving. In developed countries with adequate diets, it is almost never necessary. (*WHO Global Health Observatory*)
+  **ATBC Study Group (1994):** In over 29,000 male smokers, 20mg beta-carotene daily increased lung cancer, rather than preventing it. (*New England Journal of Medicine*)
 timeline: "Correcting a deficiency shows improvements in skin health within 2–4 weeks. In adequate individuals, supplementation provides no additional skin benefit at any timeframe. Topical retinoids are the appropriate route for dermatological skin improvements."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Improving skin in people who already get enough"
+    grade: emerging
+    note: "No good trials. Topical retinoids or prescription isotretinoin are used for skin instead."
+  - outcome: "Harm from high doses (birth defects, bone loss)"
+    grade: strong
+    note: "This grade is for the risk, not a benefit."
+    refs: [rothman1995, melhus1998]
+references: [rothman1995, melhus1998, atbc1994]
+safety:
+  pregnancy: "Do not take vitamin A supplements (or cod liver oil, or eat liver regularly) if you are pregnant or trying to conceive, unless your doctor advises it. High intakes cause birth defects."
+  medications: "Never combine with isotretinoin, acitretin or other oral retinoids. Smokers should avoid high-dose beta-carotene supplements."
+  conditions: "Liver disease, osteoporosis, or heavy alcohol use."
 ---

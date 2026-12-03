@@ -1,0 +1,3 @@
+{{/* Superscript citation numbers. Usage: partial "cite.html" (dict "page" $page "keys" .refs) */}}
+{{ $all := .page.Params.references | default slice }}
+{{- with .keys -}}<span class="cite">[{{ range $i, $k := . }}{{ if $i }},{{ end }}{{ $n := 0 }}{{ range $j, $r := $all }}{{ if eq $r $k }}{{ $n = add $j 1 }}{{ end }}{{ end }}{{ if $n }}<a href="#ref-{{ $n }}">{{ $n }}</a>{{ else }}{{ errorf "Reference %q is cited on %s but not listed in its references" $k $.page.File.Path }}{{ end }}{{ end }}]</span>{{- end -}}

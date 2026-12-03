@@ -8,6 +8,7 @@ faq:
     a: "Both inhibit melanin production through different pathways and are effective for hyperpigmentation. Azelaic acid is generally better tolerated, works at a wider pH range, and is safe during pregnancy. Vitamin C provides additional antioxidant benefits but is less stable."
   - q: "Can I use vitamin C and azelaic acid together?"
     a: "Yes, they work synergistically for pigmentation because they target melanin production through different mechanisms. Apply vitamin C first (lower pH), then azelaic acid. Using both provides stronger brightening than either alone."
+references: [correia2023, humbert2003, liu2006, mckesey2020]
 ---
 
 <div class="detail-section">
@@ -23,7 +24,7 @@ faq:
 </thead>
 <tbody>
 <tr><td>Best for</td><td>Brightening, antioxidant protection, sun damage</td><td>Acne + pigmentation combo, melasma, rosacea</td></tr>
-<tr><td>Evidence</td><td><span class="badge badge--evidence-strong">Strong</span></td><td><span class="badge badge--evidence-strong">Strong</span></td></tr>
+<tr><td>Evidence</td><td><span class="badge badge--evidence-moderate">Moderate</span> for photoageing; Limited for dark spots</td><td><span class="badge badge--evidence-strong">Strong</span> for rosacea; Moderate for acne and melasma</td></tr>
 <tr><td>Speed of results</td><td>4-8 weeks for brightness; slower for pigmentation</td><td>4-6 weeks for acne; 8-16 weeks for pigmentation</td></tr>
 <tr><td>Irritation risk</td><td>Moderate (low pH can sting sensitive skin)</td><td>Low (mild tingling that typically subsides)</td></tr>
 <tr><td>Ease of use</td><td>Moderate (storage matters; oxidises easily)</td><td>Easy (stable, simple to incorporate)</td></tr>

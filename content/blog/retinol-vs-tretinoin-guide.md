@@ -1,9 +1,10 @@
 ---
 title: "Retinol vs Tretinoin: Everything You Need to Know Before Choosing"
-description: "The OTC retinoid vs the prescription gold standard. When is retinol enough? When do you need tretinoin? A practical decision framework."
+description: "The OTC retinoid vs the best-studied prescription retinoid. When is retinol enough? When do you need tretinoin? A practical decision framework."
 date: 2026-03-17
 tags: ["retinoids", "anti-ageing", "guide"]
 read_time: 8
+references: [weiss1988, kafi2007, milosheska2022, rau2024]
 ---
 
 The retinol vs tretinoin question is one of the most common in skincare. Both are vitamin A derivatives. Both promote cell turnover and collagen production. But they differ significantly in potency, irritation profile, accessibility, and evidence base. Here is a practical framework for deciding which is right for you.

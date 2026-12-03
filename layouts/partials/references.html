@@ -1,0 +1,17 @@
+{{/* Numbered reference list from front matter `references:` keys -> data/references.yaml */}}
+{{ $page := . }}
+{{ with .Params.references }}
+<div class="detail-section reveal" id="references">
+  <h2 class="detail-section__title">References</h2>
+  <ol class="refs">
+  {{ range $i, $k := . }}
+    {{ $r := index site.Data.references $k }}
+    {{ if not $r }}{{ errorf "Unknown reference key %q on %s" $k $page.File.Path }}{{ end }}
+    <li id="ref-{{ add $i 1 }}">{{ $r.authors }} ({{ $r.year }}). {{ $r.title }}. <em>{{ $r.journal }}</em>.
+      {{ with $r.doi }}<a href="https://doi.org/{{ . }}" rel="noopener" target="_blank">doi:{{ . }}</a>{{ end }}
+      {{ with $r.pmid }}· <a href="https://pubmed.ncbi.nlm.nih.gov/{{ . }}/" rel="noopener" target="_blank">PubMed {{ . }}</a>{{ end }}
+      {{ with $r.type }}<span class="refs__type">{{ . }}</span>{{ end }}</li>
+  {{ end }}
+  </ol>
+</div>
+{{ end }}

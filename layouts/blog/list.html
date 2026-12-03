@@ -11,7 +11,7 @@
     {{ range .Pages.ByDate.Reverse }}
     <a href="{{ .RelPermalink }}" class="card card--interactive reveal" style="margin-bottom:var(--sp-6);display:block">
       <div style="display:flex;gap:var(--sp-3);align-items:center;margin-bottom:var(--sp-2)">
-        {{ range .Params.tags }}<span class="badge badge--neutral" style="font-size:0.7rem">{{ . }}</span>{{ end }}
+        {{ range .Params.tags }}<span class="badge badge--neutral" style="font-size:0.7rem">{{ . }}</span> {{ end }}
         <span class="body--sm" style="color:var(--text-muted)">{{ .Date.Format "2 Jan 2006" }}</span>
       </div>
       <h3 class="heading--md" style="margin-bottom:var(--sp-2)">{{ .Title }}</h3>

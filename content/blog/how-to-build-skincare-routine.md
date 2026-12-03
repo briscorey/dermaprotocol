@@ -4,6 +4,7 @@ description: "Most routine guides overcomplicate things. Here is how to build a 
 date: 2026-03-15
 tags: ["routine building", "beginners", "guide"]
 read_time: 10
+references: [hughes2013, reynolds2024, rajkumar2023, neale2019]
 ---
 
 ## The problem with most skincare advice
@@ -50,7 +51,7 @@ Start with [niacinamide 4–5%](/ingredients/niacinamide/) — the gentlest effe
 
 This is where DermaProtocol differs from every other skincare site. Your skin is an organ, and like all organs, it functions best when systemic nutrition is adequate. Two supplements have broad enough evidence to be worth considering alongside any skincare routine:
 
-**[Vitamin D (1,000–2,000 IU daily)](/supplements/vitamin-d/)** — If you wear daily sunscreen (which you should), you are likely reducing your skin's vitamin D synthesis by over 95%. Supplementation resolves this paradox without compromising sun protection. ([Read the full article on the sunscreen-vitamin D paradox.](/blog/sunscreen-vitamin-d-paradox/))
+**[Vitamin D](/supplements/vitamin-d/)** — Only needed if you get little sun, have darker skin, live far from the equator or have tested low. Real-world studies mostly find daily sunscreen does not cause deficiency, so you don't need to choose. [More on sunscreen and vitamin D](/blog/sunscreen-vitamin-d-paradox/).
 
 **[Omega-3 (1–2g EPA+DHA daily)](/supplements/omega-3/)** — Supports skin barrier lipid composition from the inside and reduces systemic inflammation. Particularly relevant for inflammatory conditions (acne, rosacea) and dry/barrier-compromised skin.
 

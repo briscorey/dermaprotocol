@@ -4,6 +4,10 @@ title: "Pigmentation Protocol"
 seo_title: "Pigmentation Protocol: How to Treat Dark Spots and Uneven Tone"
 description: "A structured approach to addressing dark spots, uneven tone, and post-inflammatory hyperpigmentation."
 goal: "Even Tone"
+references: [mckesey2020, correia2023, liu2006, kim2017txa, hakozaki2002, hughes2013]
+safety:
+  pregnancy: "Melasma often starts or worsens in pregnancy. Sunscreen and azelaic acid are generally considered suitable; avoid retinoids, hydroquinone and oral tranexamic acid. Check with your doctor or midwife."
+  see_a_doctor: "a dark spot is new, changing, raised, itchy, bleeding or has an irregular edge or several colours. It must be checked before you treat it as pigmentation. A dermatologist can also confirm melasma and offer prescription options."
 ---
 
 <div class="detail-section">

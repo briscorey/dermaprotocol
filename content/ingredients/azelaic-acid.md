@@ -4,7 +4,7 @@ title: "Azelaic Acid"
 seo_title: "Azelaic Acid for Skin: Acne, Pigmentation & Rosacea Guide"
 description: "An underrated multi-tasker for acne, pigmentation, and rosacea with a favourable safety profile."
 category: "Topical Active"
-summary: "A dicarboxylic acid with anti-inflammatory, antibacterial, and pigmentation-reducing properties. Often underused despite solid evidence, especially for acne and melasma."
+summary: "A dicarboxylic acid with anti-inflammatory, antibacterial, and pigmentation-reducing properties. Often underused despite solid evidence, especially for rosacea, with useful evidence for acne and melasma."
 evidence_strength: "strong"
 tags: ["topical", "acne", "pigmentation"]
 what_it_does: |
@@ -28,4 +28,21 @@ combines_poorly:
   - "Rarely conflicts with other actives, making it a versatile addition"
 timeline: "Acne improvement may begin within 4-6 weeks. Pigmentation changes are slower, typically 8-16+ weeks. Consistency matters more than concentration."
 disclaimer: "For persistent acne or melasma, professional guidance is recommended. OTC formulations (10%) may be less effective than prescription strength (15-20%)."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Rosacea (bumps and pustules)"
+    grade: strong
+    refs: [liu2006, vanzuuren2011, thiboutot2020, schaller2020]
+  - outcome: "Acne"
+    grade: moderate
+    note: "Recommended in acne guidelines, but less strongly than retinoids and benzoyl peroxide."
+    refs: [reynolds2024, liu2020cochrane]
+  - outcome: "Melasma and dark marks"
+    grade: moderate
+    refs: [mckesey2020]
+references: [liu2006, vanzuuren2011, thiboutot2020, schaller2020, reynolds2024, liu2020cochrane, mckesey2020, ly2023]
+safety:
+  pregnancy: "Often considered one of the more pregnancy-compatible options for acne and rosacea, because little is absorbed. Still check with your doctor or midwife first."
+  conditions: "People with very sensitive or broken skin may sting at first. Avoid the eyes and lips."
+  see_a_doctor: "rosacea affects your eyes (gritty, red or sore eyes), your skin is thickening around the nose, or acne or rosacea is not improving after 12 weeks."
 ---

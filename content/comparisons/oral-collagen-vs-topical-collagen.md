@@ -8,6 +8,7 @@ faq:
     a: "Moderate evidence from randomised controlled trials shows that hydrolysed collagen peptides at 5 to 10 grams daily can improve skin hydration and elasticity after 8 to 12 weeks. The peptides are absorbed and reach the dermis, where they may stimulate fibroblast activity."
   - q: "Is topical collagen effective?"
     a: "Topical collagen molecules are generally too large to penetrate the skin barrier effectively. They can provide surface-level hydration but do not contribute to dermal collagen levels. Oral collagen peptides have better evidence for reaching the skin structurally."
+references: [demiranda2021, proksch2014]
 ---
 
 <div class="detail-section">

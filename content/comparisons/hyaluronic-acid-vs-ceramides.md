@@ -8,6 +8,7 @@ faq:
     a: "They serve different functions and work best together. Hyaluronic acid is a humectant that draws water into the skin. Ceramides are barrier lipids that prevent water from escaping. Apply hyaluronic acid to damp skin first, then a ceramide moisturiser on top to lock it in."
   - q: "Can hyaluronic acid dry out your skin?"
     a: "In very dry or low-humidity environments, hyaluronic acid can draw moisture from deeper skin layers instead of the air, potentially making dryness worse. Sealing it with a ceramide moisturiser or occlusive prevents this."
+references: [pavicic2011, draelos2018, rajkumar2023]
 ---
 
 <div class="detail-section">
@@ -23,7 +24,7 @@ faq:
 </thead>
 <tbody>
 <tr><td>Function</td><td>Humectant — attracts and holds water</td><td>Barrier lipid — prevents transepidermal water loss</td></tr>
-<tr><td>Evidence</td><td><span class="badge badge--evidence-strong">Strong</span></td><td><span class="badge badge--evidence-strong">Strong</span></td></tr>
+<tr><td>Evidence</td><td><span class="badge badge--evidence-moderate">Moderate</span> for hydration</td><td><span class="badge badge--evidence-strong">Strong</span> for dryness, as part of a moisturiser</td></tr>
 <tr><td>How it works</td><td>Binds up to 1,000x its weight in water</td><td>Restores intercellular lipid matrix in stratum corneum</td></tr>
 <tr><td>Where it works</td><td>Epidermis (draws moisture from dermis and environment)</td><td>Stratum corneum (the outermost barrier layer)</td></tr>
 <tr><td>Best for</td><td>Dehydrated skin, plumping, fine line appearance</td><td>Barrier repair, dry skin, sensitive skin, eczema-prone skin</td></tr>

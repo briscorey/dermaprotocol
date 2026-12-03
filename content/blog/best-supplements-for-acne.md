@@ -2,66 +2,57 @@
 title: "The Best Supplements for Acne: What the Evidence Actually Says"
 description: "Zinc, omega-3, nicotinamide, vitamin D, probiotics — which supplements actually help acne? We review the RCTs and separate signal from hype."
 date: 2026-03-18
+reviewed: 2026-12-03
+references: [reynolds2024, shields2023, yee2020, dreno2001, penttila1975, jung2014, khayef2012, chen2015, wang2021vitd, lim2016, neale2019, ross2011, boby2024, li2017, rothman1995]
 tags: ["acne", "supplements", "evidence review"]
 read_time: 10
 ---
 
-If you search for "supplements for acne," you will find lists of 15–20 supplements, each claimed to be transformative. The reality is more nuanced. Most supplements marketed for acne have limited or no human evidence. A few have genuine research support — but even the best ones are complementary to topical treatment, not replacements for it.
+If you search for "supplements for acne", you'll find lists of 15–20 supplements, each claimed to be transformative. The reality is more modest. Acne treatment guidelines don't recommend any supplement,<sup class="cite"><a href="#ref-1">1</a></sup> and a 2023 review of 42 randomised trials found possible benefits for a few, but mostly in small studies.<sup class="cite"><a href="#ref-2">2</a></sup> Even the best-studied supplements are add-ons to topical treatment, not replacements for it.
 
-Here is what the evidence actually shows, ranked by strength of research.
+Here's what the evidence shows, starting with the best-studied. Every supplement below is graded **Limited** on our [evidence scale](/methodology/#our-evidence-grading-system).
 
-## Zinc: The strongest evidence for a supplement-acne connection
+<div class="alert alert--caution" style="margin:var(--sp-6) 0">
+<div class="alert__title">Before you start any supplement</div>
+Check with a doctor or pharmacist if you're pregnant or breastfeeding, under 18, or take any medicines. In particular: <strong>zinc</strong> blocks absorption of tetracycline antibiotics (doxycycline, minocycline, lymecycline), which are commonly prescribed for acne; <strong>omega-3</strong> may increase bleeding risk with blood thinners; and <strong>vitamin A</strong> supplements must never be combined with isotretinoin or taken in pregnancy.
+</div>
 
-Zinc is the most studied supplement for acne, and the evidence is genuinely encouraging. A [meta-analysis of 10 studies](/supplements/zinc/) found that acne patients tend to have significantly lower serum zinc levels than matched controls, and that supplementation at 30–50mg elemental zinc daily for 8–12 weeks reduces inflammatory lesion count.
+## Zinc: the most studied, but modest
 
-The mechanism is multi-pronged: zinc has direct antibacterial activity against *C. acnes*, reduces inflammatory cytokine production, and may modestly inhibit sebum production through 5-alpha reductase inhibition.
+Zinc is the most studied supplement for acne. A 2020 meta-analysis found that people with acne tend to have lower blood zinc levels, and that zinc treatment reduced inflamed spots.<sup class="cite"><a href="#ref-3">3</a></sup> But in a head-to-head trial of 332 people, 30mg of zinc worked less well than the antibiotic minocycline: 31% treatment success versus 63%.<sup class="cite"><a href="#ref-4">4</a></sup>
 
-**Practical note:** The form matters. Zinc picolinate and zinc bisglycinate are better absorbed than zinc oxide. Take with food to avoid nausea. If supplementing above 30mg daily for more than 8 weeks, add 1–2mg copper to prevent depletion. See our [full zinc profile](/supplements/zinc/) for dosing details.
+**Practical notes:** Studies typically used about 30mg of elemental zinc a day with food. Long-term use above 40mg a day can cause copper deficiency. If you take a tetracycline antibiotic, take it at least 2 hours before zinc, because zinc sharply reduces how much antibiotic you absorb.<sup class="cite"><a href="#ref-5">5</a></sup> See the [zinc profile](/supplements/zinc/).
 
-**How it combines with topicals:** Oral zinc works systemically while topical [benzoyl peroxide](/ingredients/benzoyl-peroxide/) and [azelaic acid](/ingredients/azelaic-acid/) target acne locally. This inside-out approach addresses different pathways simultaneously. Check your combination in the [Stack Checker](/stack-checker/).
+## Omega-3 fatty acids: small trials, mixed results
 
-## Omega-3 fatty acids: Anti-inflammatory support
+In a randomised trial of 45 people, 2,000mg of EPA+DHA a day for 10 weeks reduced acne lesions compared with no supplement.<sup class="cite"><a href="#ref-6">6</a></sup> A smaller uncontrolled study of 13 people found no overall change: some improved and some got worse.<sup class="cite"><a href="#ref-7">7</a></sup>
 
-[Omega-3s (EPA + DHA)](/supplements/omega-3/) reduce systemic inflammation by shifting eicosanoid production away from pro-inflammatory mediators. A 2012 study found that 12 weeks of omega-3 supplementation reduced inflammatory acne lesion count, and a 2018 meta-analysis of 13 RCTs supported modest benefits for inflammatory skin conditions including acne.
+**Practical notes:** 1–2g of EPA+DHA a day with a meal. Check with a pharmacist if you take blood thinners. Eating oily fish twice a week is a reasonable alternative. See the [omega-3 profile](/supplements/omega-3/).
 
-The effect is not dramatic — omega-3s will not clear acne on their own. But for inflammatory acne where redness, swelling, and pustules are the dominant feature, reducing systemic inflammation is a logical complementary strategy.
+## Vitamin D: worth checking, not a treatment
 
-**Practical note:** Use triglyceride-form fish oil at 1–2g combined EPA+DHA. Higher EPA formulations may be more effective for inflammatory conditions. Take with a fat-containing meal.
+People with acne tend to have lower vitamin D levels, and small trials of supplements in people with low levels are encouraging.<sup class="cite"><a href="#ref-9">9</a>,<a href="#ref-10">10</a></sup> There's little evidence it helps if your levels are already normal.
 
-## Nicotinamide (Vitamin B3): The DNA repair angle
+Daily sunscreen is not a reason to take vitamin D: although sunscreen blocks vitamin D production in the lab, real-world studies mostly find that sunscreen users don't have lower levels.<sup class="cite"><a href="#ref-11">11</a></sup> If you get little sun, have darker skin or have tested low, 1,000–2,000 IU a day is a common choice. Don't exceed 4,000 IU a day without medical advice.<sup class="cite"><a href="#ref-12">12</a></sup> See the [vitamin D profile](/supplements/vitamin-d/).
 
-[Oral nicotinamide](/supplements/nicotinamide/) at 500mg twice daily is best known for reducing non-melanoma skin cancers (the ONTRAC trial showed a 23% reduction), but its NAD+-boosting mechanism also provides systemic anti-inflammatory effects that may benefit acne. The evidence for acne specifically is less direct than for zinc, but the biological plausibility is strong, and the safety profile is excellent.
+## Probiotics: promising but early
 
-**Note:** Oral nicotinamide and topical [niacinamide](/ingredients/niacinamide/) serve different functions. Topical niacinamide at 4–5% targets local oil control and barrier support. Oral nicotinamide supports DNA repair and systemic inflammation. [Using both is complementary](/supplements/nicotinamide/), not redundant.
+A handful of small trials, each using different bacterial strains, report improvements in acne.<sup class="cite"><a href="#ref-13">13</a></sup> Because the strains, doses and study quality vary so much, it isn't possible to recommend a particular product yet. People who are seriously ill or immunocompromised shouldn't take probiotics without medical advice. See the [probiotics profile](/supplements/probiotics/).
 
-## Vitamin D: Correcting deficiency may help
+## Oral nicotinamide: not an acne supplement
 
-[Vitamin D deficiency](/supplements/vitamin-d/) is associated with increased acne severity in observational studies. A meta-analysis of 14 studies found significantly lower serum levels in acne patients. Correcting deficiency (below 30 ng/mL) with 1,000–2,000 IU vitamin D3 daily is a reasonable step, particularly if you wear daily sunscreen (which reduces cutaneous vitamin D synthesis by over 95%).
+[Oral nicotinamide](/supplements/nicotinamide/) (500mg twice daily) reduced new non-melanoma skin cancers by 23% in people who'd already had several, in the ONTRAC trial.<sup class="cite"><a href="#ref-8">8</a></sup> That dose comes from skin-cancer research, not acne research. There's no good trial evidence that it helps acne, so we don't recommend it for that purpose.
 
-However, there is less evidence that vitamin D supplementation improves acne in people who are already sufficient. Test your levels first if possible.
+## What probably doesn't help
 
-## Probiotics: Promising but premature
+**Biotin:** There's no good evidence that biotin improves acne. More importantly, high-dose biotin (often 5,000–10,000mcg in hair and skin products) can give falsely high or low results on some blood tests, including thyroid tests and troponin, a test used to diagnose heart attacks.<sup class="cite"><a href="#ref-14">14</a></sup> Tell your doctor if you take it, and stop it a few days before blood tests if they advise.
 
-[Probiotics](/supplements/probiotics/) — particularly *Lactobacillus* and *Bifidobacterium* strains — have emerging evidence for acne through gut-skin axis modulation and systemic immune regulation. Several small studies show positive trends, but the field is hampered by inconsistent strain selection, dosing, and study quality.
+**Collagen peptides:** [Collagen](/supplements/collagen-peptides/) has moderate evidence for skin hydration and elasticity, but none for acne.
 
-If gut health is visibly affecting your skin (acne worsening with dietary changes, digestive symptoms), a quality probiotic may be worth trialling. But the evidence is not yet strong enough for a general recommendation.
+**Vitamin A (oral, high-dose):** Prescription isotretinoin is a vitamin A derivative and is very effective for severe acne, but ordinary vitamin A supplements are not a substitute. High-dose vitamin A is toxic and causes birth defects.<sup class="cite"><a href="#ref-15">15</a></sup> Never combine it with isotretinoin, and don't self-prescribe it for acne.
 
-## What probably does not help
+## The bottom line
 
-**Biotin:** Despite its popularity, there is no meaningful evidence that biotin supplementation improves acne. In fact, high-dose biotin (5,000–10,000mcg) may *worsen* acne by interfering with B5 absorption. Unless you have a diagnosed biotin deficiency, supplementation is unnecessary.
-
-**Collagen peptides:** [Collagen peptides](/supplements/collagen-peptides/) have moderate evidence for skin hydration and elasticity, but no evidence for acne. Acne is an inflammatory and microbial condition, not a collagen deficit.
-
-**Vitamin A (oral, high-dose):** While prescription isotretinoin (a vitamin A derivative) is extremely effective for severe acne, over-the-counter vitamin A supplements at normal doses do not have comparable effects. High-dose vitamin A is toxic. Do not attempt to self-prescribe high-dose vitamin A for acne.
-
-## The practical protocol
-
-For someone with mild-to-moderate inflammatory acne who wants to add supplements to their topical routine:
-
-1. **Zinc** (30mg elemental, as picolinate or bisglycinate) — take with food
-2. **Omega-3** (1–2g EPA+DHA) — take with a fat-containing meal
-3. **Vitamin D3** (1,000–2,000 IU) — especially if wearing daily sunscreen
-
-Combine with a topical routine built around [azelaic acid](/ingredients/azelaic-acid/) and [niacinamide](/ingredients/niacinamide/) (see our [Acne Protocol](/protocols/acne/)). Use the [Stack Checker](/stack-checker/) to verify your complete stack has no conflicts.
-
-And remember: supplements are complementary. If your acne is moderate-to-severe, consult a dermatologist. Prescription options like [tretinoin](/ingredients/tretinoin/), [adapalene](/ingredients/adapalene/), or isotretinoin address acne through mechanisms that no supplement can match.
+1. **Start with topical treatment.** [Benzoyl peroxide](/ingredients/benzoyl-peroxide/) and [adapalene](/ingredients/adapalene/) are strongly recommended in acne guidelines.<sup class="cite"><a href="#ref-1">1</a></sup> See our [Acne Protocol](/protocols/acne/).
+2. **If you want to try a supplement**, zinc (about 30mg) or omega-3 (1–2g EPA+DHA) are the most reasonable, with modest expectations. Give it 12 weeks, and check for interactions in the [Stack Checker](/stack-checker/) and with a pharmacist.
+3. **See a GP or dermatologist** if your acne is painful, deep, scarring, affecting your mood or not improving after 12 weeks. Prescription treatments work far better than any supplement.

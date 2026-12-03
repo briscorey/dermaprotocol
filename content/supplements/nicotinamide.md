@@ -4,15 +4,15 @@ title: "Nicotinamide (Vitamin B3 Oral)"
 seo_title: "Nicotinamide (Vitamin B3) for Skin Cancer Prevention and Barrier"
 description: "Oral niacinamide for UV damage prevention, skin cancer risk reduction, and systemic anti-inflammatory support."
 category: "Water-Soluble Vitamin"
-summary: "Oral nicotinamide (vitamin B3, 500mg twice daily) has strong evidence for reducing non-melanoma skin cancers and actinic keratoses in high-risk individuals. It supports cellular energy production and DNA repair after UV exposure."
-evidence_strength: "strong"
+summary: "Oral nicotinamide (vitamin B3, 500mg twice daily) has good evidence from one large trial for reducing new non-melanoma skin cancers and actinic keratoses in people at high risk. It supports cellular energy production and DNA repair after UV exposure."
+evidence_strength: "moderate"
 tags: ["UV protection", "DNA repair", "skin cancer prevention"]
 what_it_does: |
   Oral nicotinamide (the amide form of vitamin B3, also called niacinamide when referring to both oral and topical use) boosts cellular NAD+ levels. NAD+ is a critical coenzyme for ATP production and is required for PARP-mediated DNA repair following UV damage. UV radiation depletes cellular NAD+, impairing the cell's ability to repair DNA damage — this is a key mechanism in skin cancer development.
 
   By replenishing NAD+ levels, oral nicotinamide enhances the skin's capacity to repair UV-induced DNA damage, reduces immunosuppression caused by UV exposure, and supports cellular energy metabolism. These mechanisms are distinct from topical niacinamide's primary effects (barrier support, oil control, pigmentation).
 skin_benefits:
-  - "Reduced incidence of non-melanoma skin cancers by ~23% in high-risk patients (strong evidence)"
+  - "Reduced incidence of non-melanoma skin cancers by ~23% in high-risk patients (moderate evidence: one large trial)"
   - "Reduced rate of actinic keratoses (precancerous lesions)"
   - "Enhanced DNA repair capacity after UV exposure"
   - "Reduced UV-induced immunosuppression"
@@ -52,10 +52,28 @@ common_mistakes:
   - "Stopping supplementation and expecting continued protection — benefits are not permanent"
   - "Thinking topical and oral niacinamide do the same thing"
 key_studies: |
-  **Chen et al. (ONTRAC trial, 2015):** 386 high-risk patients, 500mg nicotinamide twice daily for 12 months. Non-melanoma skin cancer rate reduced by 23%, actinic keratoses reduced by 11% compared to placebo. Landmark phase III RCT. (*New England Journal of Medicine*)
+  **Chen et al. (ONTRAC trial, 2015):** Phase 3 randomised trial in 386 people who had had at least two non-melanoma skin cancers. 500mg nicotinamide twice daily for 12 months lowered the rate of new non-melanoma skin cancers by 23% and actinic keratoses by 11–20% compared with placebo. There was no benefit in the 6 months after stopping. Government funded. (*New England Journal of Medicine*)
 
-  **Surjana et al. (2012):** Phase II study showing oral nicotinamide (500mg twice daily) reduced actinic keratoses by 35% and new non-melanoma skin cancers by 50% at 4 months in high-risk patients. (*Journal of Investigative Dermatology*)
+  **Surjana et al. (2012):** Phase 2 randomised trials showing oral nicotinamide reduced actinic keratoses in people with sun-damaged skin. (*Journal of Investigative Dermatology*)
 
-  **Thompson et al. (2021):** Follow-up analysis confirming ONTRAC results and noting that benefits ceased within 6 months of discontinuation, supporting the need for ongoing supplementation. (*Journal of the American Academy of Dermatology*)
+  **Thompson et al. (2021):** Review of the evidence for common dermatology supplements (zinc, biotin, vitamin D, nicotinamide and Polypodium). Concluded that evidence for most is limited, with very few large trials. (*Journal of the American Academy of Dermatology*)
 timeline: "NAD+ level increases occur within days of starting supplementation. Protective effects on skin cancer and actinic keratoses are measured over 3–12 months in clinical trials. DNA repair enhancement is ongoing with continued use."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Fewer new non-melanoma skin cancers (people at high risk)"
+    grade: moderate
+    note: "One large, well-run phase 3 trial in people who had already had at least two skin cancers. Benefit stopped when the tablets were stopped."
+    refs: [chen2015]
+  - outcome: "Fewer actinic keratoses (sun-damage patches)"
+    grade: moderate
+    refs: [chen2015, surjana2012]
+  - outcome: "Skin cancer prevention in the general population"
+    grade: emerging
+    note: "Not tested in people without a history of skin cancer."
+    refs: [thompson2021]
+references: [chen2015, surjana2012, thompson2021]
+safety:
+  pregnancy: "Ask your doctor, midwife or pharmacist before taking any supplement in pregnancy or while breastfeeding."
+  medications: "High doses may interact with some medicines, including those affecting the liver or blood sugar. Tell your doctor or pharmacist, especially if you have had an organ transplant."
+  see_a_doctor: "you have had skin cancer or many sun-damage patches. Nicotinamide is an add-on to regular skin checks with your doctor, not a replacement."
 ---

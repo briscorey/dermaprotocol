@@ -4,6 +4,7 @@ description: "The real rules about ingredient combinations — which conflicts a
 date: 2026-03-18
 tags: ["ingredients", "routine building", "safety"]
 read_time: 8
+references: [reynolds2024, tang2018, dreno2022]
 ---
 
 If you have ever searched for skincare ingredient combinations, you have encountered contradictory advice. One source says niacinamide and vitamin C cannot be combined; another says they are fine together. One says retinol and AHA should never touch; another says alternate nights are acceptable.

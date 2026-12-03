@@ -1,0 +1,17 @@
+{{/* Safety box. Front matter `safety:` map with optional keys pregnancy, medications, conditions, stop_if, see_a_doctor. */}}
+{{ $s := .Params.safety }}
+{{ $section := .Section }}
+<div class="detail-section reveal">
+  <h2 class="detail-section__title">Safety: Read Before You Start</h2>
+  <div class="safety-box">
+    <ul>
+      <li><strong>Pregnancy and breastfeeding:</strong> {{ with $s.pregnancy }}{{ . | markdownify }}{{ else }}Check with your doctor, midwife or pharmacist before starting any new active ingredient or supplement.{{ end }}</li>
+      {{ with $s.medications }}<li><strong>Medicines and interactions:</strong> {{ . | markdownify }}</li>{{ else }}{{ if eq $section "supplements" }}<li><strong>Medicines and interactions:</strong> Supplements can interact with prescription medicines. Tell your doctor or pharmacist what you take, especially before surgery or blood tests.</li>{{ end }}{{ end }}
+      {{ with $s.conditions }}<li><strong>Who should take extra care:</strong> {{ . | markdownify }}</li>{{ end }}
+      <li><strong>Stop and get advice if:</strong> {{ with $s.stop_if }}{{ . | markdownify }}{{ else }}you notice swelling, hives, blistering, burning that doesn't settle, or any sign of an allergic reaction.{{ end }}</li>
+      <li><strong>See a doctor or dermatologist if:</strong> {{ with $s.see_a_doctor }}{{ . | markdownify }}{{ else }}things get worse, don't improve after about 12 weeks, or you're unsure whether this is right for you.{{ end }}</li>
+      {{ if ne $section "supplements" }}<li><strong>Patch test first:</strong> apply a small amount behind the ear or on the inner arm for 2–3 days before using it on your face. Avoid broken, sunburned or eczema-affected skin.</li>{{ end }}
+      <li><strong>Under 18?</strong> Talk to a parent or carer and a healthcare professional before starting actives or supplements.</li>
+    </ul>
+  </div>
+</div>

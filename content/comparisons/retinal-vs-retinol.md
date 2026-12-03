@@ -8,6 +8,7 @@ faq:
     a: "Retinal (retinaldehyde) is one conversion step closer to the active form retinoic acid compared to retinol, which is two steps away. This means retinal may produce faster results, though it is generally considered gentler than tretinoin."
   - q: "Can I use retinal if retinol irritates my skin?"
     a: "Retinal is not necessarily gentler than retinol. It can be better tolerated by some people because it converts more efficiently, but individual responses vary. Start with a low concentration every other night regardless of which form you choose."
+references: [milosheska2022, kafi2007]
 ---
 
 <div class="detail-section">
@@ -23,7 +24,7 @@ faq:
 </thead>
 <tbody>
 <tr><td>Best for</td><td>Anti-ageing, texture; those who want a step up from retinol</td><td>Anti-ageing, texture, mild acne; the classic OTC retinoid</td></tr>
-<tr><td>Evidence</td><td><span class="badge badge--evidence-moderate">Moderate</span> (less studied independently)</td><td><span class="badge badge--evidence-strong">Strong</span> (extensively studied)</td></tr>
+<tr><td>Evidence</td><td><span class="badge badge--evidence-limited">Limited</span> (fewer independent trials)</td><td><span class="badge badge--evidence-moderate">Moderate</span> (less than tretinoin)</td></tr>
 <tr><td>Speed of results</td><td>Potentially faster due to fewer conversion steps</td><td>Gradual; 8-12+ weeks for visible changes</td></tr>
 <tr><td>Irritation risk</td><td>Moderate (similar or slightly less than retinol in some studies)</td><td>Moderate-high during retinisation period</td></tr>
 <tr><td>Availability</td><td>Fewer product options; often pricier</td><td>Widely available at many price points</td></tr>

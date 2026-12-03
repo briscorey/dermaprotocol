@@ -1,5 +1,5 @@
 baseURL = "https://dermaprotocol.org"
-languageCode = "en-us"
+languageCode = "en-gb"
 title = "DermaProtocol"
 
 [pagination]
@@ -19,7 +19,9 @@ enableGitInfo = true
   description = "Practical decision support for skincare, supplements, and nutrition. Build smarter routines without the hype."
   tagline = "Skincare and supplement decisions, simplified."
   author = "DermaProtocol"
-  ogimage = "/images/og-default.png"
+  author_name = "Corey Zocchi"
+  contact_email = "corrections@dermaprotocol.org"
+  home_title = "Evidence-Graded Skincare, Supplements and Nutrition"
 
 [taxonomies]
   tag = "tags"

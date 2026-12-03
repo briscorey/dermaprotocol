@@ -2,17 +2,17 @@
 date: 2026-03-18
 title: "Omega-3 Fatty Acids"
 seo_title: "Omega-3 for Skin: Anti-Inflammatory Benefits & Evidence"
-description: "EPA and DHA for systemic inflammation, skin barrier function, and UV-related skin damage. Strong general evidence with moderate skin-specific data."
+description: "EPA and DHA for systemic inflammation, skin barrier function, and UV-related skin damage. Skin-specific evidence is limited."
 category: "Essential Fatty Acid"
-summary: "Omega-3s (EPA and DHA from fish oil or algae) have strong evidence for anti-inflammatory effects and moderate evidence for specific skin outcomes including UV protection support, barrier function, and acne-related inflammation."
-evidence_strength: "moderate"
+summary: "Omega-3s (EPA and DHA from fish oil or algae) have limited evidence for skin outcomes, mainly from small trials in acne and studies of UV damage markers."
+evidence_strength: "limited"
 tags: ["anti-inflammatory", "barrier support", "UV protection"]
 what_it_does: |
   EPA (eicosapentaenoic acid) and DHA (docosahexaenoic acid) are long-chain omega-3 fatty acids that modulate inflammatory pathways by competing with omega-6 arachidonic acid for cyclooxygenase and lipoxygenase enzymes. This shifts eicosanoid production toward less inflammatory mediators (resolvins, protectins, maresins).
 
   For skin specifically, omega-3s may reduce UV-induced inflammation (sunburn threshold), support the lipid component of the skin barrier, modulate sebaceous gland activity (relevant to acne), and reduce systemic markers of inflammation that contribute to chronic skin conditions.
 skin_benefits:
-  - "Reduced UV-induced inflammation and erythema (moderate evidence)"
+  - "Reduced UV-induced inflammation and sunburn sensitivity (limited evidence)"
   - "Support for skin barrier lipid composition"
   - "Anti-inflammatory effects relevant to acne, rosacea, and psoriasis"
   - "Improved skin hydration via barrier support (some evidence)"
@@ -50,10 +50,26 @@ common_mistakes:
   - "Not checking for third-party testing — rancid or contaminated fish oil is common"
   - "Expecting omega-3s to replace sunscreen for UV protection"
 key_studies: |
-  **Rhodes et al. (2003):** 42 subjects supplemented with 4g EPA daily for 3 months showed significantly increased sunburn threshold and reduced UV-induced DNA damage markers in skin biopsies. (*Journal of Investigative Dermatology*)
+  **Jung et al. (2014):** Randomised controlled trial in 45 people with mild to moderate acne. 2,000mg EPA+DHA daily for 10 weeks reduced inflammatory and non-inflammatory lesions compared with control. (*Acta Dermato-Venereologica*)
 
-  **Khayef et al. (2012):** Omega-3 supplementation (EPA+DHA) for 12 weeks in acne patients showed reduced inflammatory lesion count compared to controls. Small study but directionally positive. (*Lipids in Health and Disease*)
+  **Khayef et al. (2012):** Uncontrolled study of 13 people with inflammatory acne taking 3g fish oil (930mg EPA) daily for 12 weeks. There was no significant change overall: acne improved in 8 people, worsened in 4 and was unchanged in 1. (*Lipids in Health and Disease*)
 
-  **Huang et al. (2018):** Meta-analysis of 13 RCTs found omega-3 supplementation improved symptoms of psoriasis, atopic dermatitis, and acne, with moderate overall effect sizes. (*Journal of the European Academy of Dermatology and Venereology*)
+  **Rhodes et al. (2003):** Randomised trial in 42 healthy volunteers. 4g of EPA daily for 3 months raised the amount of UV needed to cause sunburn and reduced a marker of UV-induced DNA damage (p53) in the skin. (*Carcinogenesis*)
+
+  **Shields et al. (2023):** Systematic review of 42 randomised trials of supplements for acne. Omega-3 was among the supplements with possible benefit, but most studies were small. (*JAMA Dermatology*)
 timeline: "Systemic anti-inflammatory effects begin building within 2–4 weeks as membrane fatty acid composition shifts. Skin-specific improvements (barrier, inflammation reduction) typically become noticeable at 6–12 weeks of consistent supplementation."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Acne"
+    grade: limited
+    note: "Small trials, including one randomised trial of 45 people over 10 weeks."
+    refs: [jung2014, khayef2012, shields2023]
+  - outcome: "Protection against UV damage"
+    grade: limited
+    refs: [rhodes2003]
+references: [jung2014, khayef2012, shields2023, rhodes2003, javaid2024]
+safety:
+  pregnancy: "Omega-3 from food is encouraged in pregnancy. For supplements, choose a pregnancy-appropriate product and avoid cod liver oil (high in vitamin A). Ask your midwife or pharmacist."
+  medications: "Higher doses may slightly increase bleeding risk, especially with blood thinners (warfarin, apixaban, aspirin, clopidogrel). Tell your doctor or dentist before surgery."
+  conditions: "Fish or shellfish allergy (choose algae-based)."
 ---
