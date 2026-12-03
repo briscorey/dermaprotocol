@@ -4,15 +4,15 @@ title: "Zinc"
 seo_title: "Zinc for Acne and Skin: Evidence, Dosing & Best Forms"
 description: "An essential mineral for wound healing, immune function, and acne management. Often deficient in acne patients."
 category: "Essential Mineral"
-summary: "Zinc plays a critical role in skin cell turnover, wound healing, and immune regulation. Oral zinc supplementation has moderate evidence for reducing acne severity, particularly in people with low baseline zinc status."
-evidence_strength: "moderate"
+summary: "Zinc plays a critical role in skin cell turnover, wound healing, and immune regulation. Oral zinc has limited evidence for reducing inflamed acne: it helps somewhat, but less than standard antibiotic treatment."
+evidence_strength: "limited"
 tags: ["acne", "wound healing", "immune support"]
 what_it_does: |
   Zinc is a cofactor for over 300 enzymes involved in cell division, protein synthesis, immune function, and wound healing. In skin specifically, zinc supports keratinocyte proliferation, modulates inflammatory pathways, has direct antibacterial properties against *Cutibacterium acnes*, and may reduce sebum production through mild anti-androgen activity (5-alpha reductase inhibition).
 
   Zinc deficiency is associated with impaired wound healing, dermatitis, and increased susceptibility to skin infections. Several studies have found that acne patients tend to have lower serum zinc levels than age-matched controls, suggesting a possible relationship between zinc status and acne severity.
 skin_benefits:
-  - "Reduction in inflammatory acne lesions (moderate evidence)"
+  - "Reduction in inflammatory acne lesions (limited evidence)"
   - "Faster wound healing and tissue repair"
   - "Anti-inflammatory effects relevant to acne and dermatitis"
   - "Mild antibacterial activity against acne-causing bacteria"
@@ -52,10 +52,23 @@ common_mistakes:
   - "Long-term high-dose supplementation without monitoring copper"
   - "Expecting zinc to work as fast as topical treatments — systemic effects take weeks"
 key_studies: |
-  **Yee et al. (2020):** Meta-analysis of 10 studies found serum zinc levels were significantly lower in acne patients compared to controls. Zinc supplementation was associated with clinical improvement, particularly in inflammatory acne. (*Dermatologic Therapy*)
+  **Yee et al. (2020):** Systematic review and meta-analysis. People with acne had lower blood zinc levels than controls, and zinc treatment reduced inflamed spots. (*Dermatologic Therapy*)
 
-  **Dreno et al. (2001):** 332 patients with inflammatory acne, 30mg zinc gluconate daily vs placebo for 3 months. Zinc group showed significant reduction in inflammatory lesion count (31.2% improvement vs placebo). (*Acta Dermato-Venereologica*)
+  **Dreno et al. (2001):** Randomised double-blind trial in 332 people with inflammatory acne comparing 30mg zinc (as gluconate) with the antibiotic minocycline for 3 months. Treatment success was 31% with zinc vs 63% with minocycline: zinc helped, but less than the antibiotic. (*Dermatology*)
 
-  **Brandt (2013):** Review of zinc's role in skin biology — wound healing, immune function, UV protection, and anti-inflammatory effects. Concluded that zinc deficiency is underdiagnosed and may contribute to various dermatological conditions. (*Journal of Drugs in Dermatology*)
+  **Brandt (2013):** Systematic review of oral and topical zinc for acne, concluding that the quality of evidence is limited. (*Journal of Drugs in Dermatology*)
+
+  **Penttilä et al. (1975):** Showed that zinc taken at the same time markedly reduces absorption of tetracycline and doxycycline. (*European Journal of Clinical Pharmacology*)
 timeline: "Initial effects on inflammation may begin at 4–6 weeks. Acne studies typically show meaningful improvement at 8–12 weeks. Wound healing support is more immediate if deficiency is corrected."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Inflamed acne"
+    grade: limited
+    note: "Helps somewhat, but less than standard antibiotics in a head-to-head trial; not recommended in major acne guidelines."
+    refs: [yee2020, dreno2001, brandt2013, reynolds2024]
+references: [yee2020, dreno2001, brandt2013, reynolds2024, penttila1975]
+safety:
+  pregnancy: "Pregnancy multivitamins usually contain zinc; don't take extra unless advised."
+  medications: "Zinc reduces absorption of tetracycline antibiotics (doxycycline, minocycline, often prescribed for acne) and quinolones. Take them at least 2 hours before or 4–6 hours after zinc. Zinc can also reduce absorption of penicillamine."
+  conditions: "Long-term use above 40mg a day can cause copper deficiency (anaemia, numbness, tingling)."
 ---

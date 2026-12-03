@@ -8,6 +8,7 @@ faq:
     a: "Yes, they are complementary rather than redundant. Topical vitamin C reaches 20 to 40 times higher concentrations in the skin than oral supplementation can achieve. Oral vitamin C provides the systemic cofactor needed for collagen synthesis throughout the body."
   - q: "Can oral vitamin C replace a vitamin C serum?"
     a: "No. Oral vitamin C cannot achieve the skin concentrations needed for direct antioxidant photoprotection and tyrosinase inhibition. A vitamin C serum applied topically is necessary for these benefits. Oral vitamin C supports collagen synthesis from the inside."
+references: [humbert2003, correia2023, pullar2017, levine1996]
 ---
 
 <div class="detail-section">
@@ -25,7 +26,7 @@ faq:
 <tr><td>Primary role for skin</td><td>Localised antioxidant, photoprotection booster, brightening, mild collagen support</td><td>Systemic cofactor for collagen synthesis, general antioxidant status</td></tr>
 <tr><td>Skin concentration achieved</td><td>Very high — direct delivery to epidermis at 10–20% concentration</td><td>Low — limited by plasma saturation and dermal transport (~0.5–1.5 mM)</td></tr>
 <tr><td>Reaches the dermis?</td><td>Upper dermis at best (concentration-dependent, pH-dependent)</td><td>Yes — via systemic circulation, but at much lower concentrations</td></tr>
-<tr><td>Evidence for skin</td><td><span class="badge badge--evidence-strong">Strong</span> (photoprotection, brightening, collagen)</td><td><span class="badge badge--evidence-strong">Strong</span> for deficiency correction; <span class="badge badge--evidence-limited">Limited</span> for additional skin benefits in healthy people</td></tr>
+<tr><td>Evidence for skin</td><td><span class="badge badge--evidence-moderate">Moderate</span> for photoageing; Limited for brightening</td><td><span class="badge badge--evidence-strong">Strong</span> for preventing deficiency; <span class="badge badge--evidence-limited">Limited</span> for extra skin benefit in healthy people</td></tr>
 <tr><td>Collagen synthesis</td><td>Stimulates local collagen production in the dermis</td><td>Essential cofactor — without it, collagen cannot be properly stabilised</td></tr>
 <tr><td>Photoprotection</td><td>Significant — neutralises UV-generated free radicals locally</td><td>Minimal additional UV protection beyond adequate status</td></tr>
 <tr><td>Brightening</td><td>Yes — inhibits tyrosinase (melanin production) locally</td><td>No meaningful brightening effect from oral supplementation</td></tr>

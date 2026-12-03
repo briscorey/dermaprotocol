@@ -4,8 +4,8 @@ title: "Peptides"
 seo_title: "Peptides for Skin: Do They Work? Evidence & Types Explained"
 description: "Short chains of amino acids used as signalling molecules for collagen stimulation, barrier repair, and anti-ageing. Marketing often exceeds the evidence."
 category: "Signal Peptide"
-summary: "Peptides are short amino acid chains that act as cell-signalling molecules. In skincare, they are used to stimulate collagen production, support barrier repair, and reduce fine line appearance. Evidence is moderate for specific peptides but marketing often overstates their effects."
-evidence_strength: "moderate"
+summary: "Peptides are short amino acid chains that act as cell-signalling molecules. In skincare, they are used to stimulate collagen production, support barrier repair, and reduce fine line appearance. Evidence is limited: mostly small, short, manufacturer-funded trials, and marketing often overstates the effects."
+evidence_strength: "limited"
 tags: ["topical", "anti-ageing", "barrier support"]
 what_it_does: |
   Peptides work primarily as signalling molecules. When applied topically, specific peptide sequences can communicate with skin cells to modulate their behaviour. The three main categories used in skincare are:
@@ -41,4 +41,13 @@ combines_poorly:
   - "Benzoyl peroxide (may degrade some peptide structures)"
 timeline: "Effects are subtle and gradual. Texture and hydration improvements may be noticeable within 4–8 weeks. Meaningful wrinkle reduction (if any) typically requires 3–6+ months of consistent use. Expectations should be modest."
 disclaimer: "Peptide research is promising but still developing. Many marketed peptide claims are based on in vitro studies that may not translate to real-world topical results. Retinoids remain the gold standard for evidence-based anti-ageing."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Fine lines and wrinkles"
+    grade: limited
+    note: "Mostly small, short trials, many funded by the companies that make the peptides."
+    refs: [imhof2021]
+references: [imhof2021]
+safety:
+  pregnancy: "Topical peptides are generally considered low risk, but there is little specific data. Ask if unsure."
 ---

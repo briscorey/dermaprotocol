@@ -4,7 +4,7 @@ title: "Collagen Peptides"
 seo_title: "Collagen Supplements for Skin: Do They Work? Evidence Review"
 description: "Hydrolysed collagen for skin hydration, elasticity, and wrinkle depth. The evidence is more promising than most supplements — but expectations matter."
 category: "Protein / Peptide"
-summary: "Hydrolysed collagen peptides (typically 2.5–15g daily) have moderate evidence for improving skin hydration and elasticity, with some data supporting reduced wrinkle depth after 8–12 weeks."
+summary: "Hydrolysed collagen peptides (typically 2.5–10g daily in trials) have moderate evidence for improving skin hydration and elasticity, with some data supporting reduced wrinkle depth after 8–12 weeks."
 evidence_strength: "moderate"
 tags: ["anti-ageing", "hydration", "elasticity"]
 what_it_does: |
@@ -15,9 +15,8 @@ skin_benefits:
   - "Improved skin hydration (the most consistently supported outcome)"
   - "Increased skin elasticity"
   - "Modest reduction in wrinkle depth (typically shallow wrinkles)"
-  - "Possible support for wound healing and nail strength"
 dosing: |
-  **Effective range:** 2.5–15g daily of hydrolysed collagen peptides. Most positive studies use 2.5–10g.
+  **Studied range:** 2.5–10g daily of hydrolysed collagen peptides. There is no good evidence that more than 10g adds anything for skin.
 
   **Timing:** No strong evidence for a specific time of day. Some people take it with morning coffee or a meal for consistency and to reduce GI discomfort.
 
@@ -31,9 +30,9 @@ forms: |
 
   **Type I collagen** is the most relevant for skin, as it constitutes approximately 80% of dermal collagen.
 topical_interaction: |
-  **Does oral collagen replace topical collagen?** No. Topical collagen has large molecular weight and does not penetrate the epidermis to reach the dermis. It functions only as a surface moisturiser. Oral collagen peptides work through a completely different mechanism — systemic absorption and fibroblast stimulation.
+  **Does oral collagen replace topical collagen?** No. Intact collagen molecules are too large to pass through the outer skin into the dermis. It functions only as a surface moisturiser. Oral collagen peptides work through a completely different mechanism — systemic absorption and fibroblast stimulation.
 
-  **Combining with topical retinoids:** This is a sensible combination. Retinoids (tretinoin, retinol) stimulate collagen production from the outside; oral collagen peptides may support it from the inside. No known negative interactions. Some dermatologists recommend this pairing for anti-ageing protocols.
+  **Combining with topical retinoids:** This is a sensible combination. Retinoids (tretinoin, retinol) stimulate collagen production from the outside; oral collagen peptides may support it from the inside. No negative interactions are known, although the combination itself has not been studied.
 
   **Combining with topical vitamin C:** Also complementary. Vitamin C is a cofactor in collagen synthesis. Using a topical vitamin C serum (for localised antioxidant protection) alongside oral collagen peptides addresses collagen support from two different angles.
 
@@ -47,11 +46,28 @@ common_mistakes:
   - "Relying on collagen alone without addressing topical routine and sun protection"
   - "Using collagen drinks with high sugar content — the added sugar may offset skin benefits"
 key_studies: |
-  **Systematic review (2021):** A meta-analysis of 19 RCTs (n=1,125) found hydrolysed collagen supplementation significantly improved skin hydration, elasticity, and wrinkles compared to placebo. Effect sizes were moderate. Most studies were 8–12 weeks. (*Journal of Drugs in Dermatology*)
+  **de Miranda et al. (2021):** Systematic review and meta-analysis of 19 randomised trials (about 1,100 people). Hydrolysed collagen improved skin hydration and elasticity, with some benefit for wrinkles. Most trials lasted 8–12 weeks. (*International Journal of Dermatology*)
 
-  **Proksch et al. (2014):** 69 women aged 35–55, 2.5g or 5g collagen peptides daily for 8 weeks. Both doses significantly improved skin elasticity versus placebo. Effect was most pronounced in women over 50. (*Skin Pharmacology and Physiology*)
+  **Proksch et al. (2014):** Randomised placebo-controlled trial in 69 women aged 35–55 taking 2.5g or 5g of collagen peptides daily for 8 weeks. Both doses improved skin elasticity compared with placebo. Funded by the collagen manufacturer. (*Skin Pharmacology and Physiology*)
 
-  **Limitation:** Most collagen studies are funded by collagen manufacturers. Independently funded, large-scale RCTs are lacking. Publication bias is a concern — negative results may be underreported.
+  **Limitation:** Most collagen studies are funded by collagen manufacturers. Independently funded, large-scale trials are lacking, and negative results may go unpublished.
 timeline: "Hydration improvements may be noticeable within 4–6 weeks. Elasticity and wrinkle depth changes typically require 8–12 weeks of consistent daily use. Benefits may diminish after discontinuation."
 disclaimer: "Collagen supplements are not a substitute for sun protection, a balanced diet, or professional dermatological care. Evidence is moderate and primarily from industry-funded studies. Individual results vary."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Skin hydration"
+    grade: moderate
+    note: "Many small trials, most funded by collagen manufacturers."
+    refs: [demiranda2021, proksch2014]
+  - outcome: "Skin elasticity"
+    grade: moderate
+    refs: [demiranda2021, proksch2014]
+  - outcome: "Wrinkles"
+    grade: limited
+    refs: [demiranda2021]
+references: [demiranda2021, proksch2014]
+safety:
+  pregnancy: "Ask your doctor, midwife or pharmacist before taking any supplement in pregnancy or while breastfeeding."
+  medications: "Collagen is a protein. If you have kidney disease or have been told to limit protein, check with your doctor first."
+  conditions: "Fish or shellfish allergy (marine collagen), beef allergy or dietary restrictions (bovine collagen)."
 ---

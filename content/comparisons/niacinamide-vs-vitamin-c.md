@@ -8,6 +8,7 @@ faq:
     a: "Yes. The old claim that they cannot be combined has been debunked. Modern formulations are pH-stable and the two ingredients complement each other. Vitamin C provides antioxidant protection while niacinamide supports barrier function and oil control."
   - q: "Which is better for brightening skin?"
     a: "Vitamin C (L-ascorbic acid) is more potent for brightening because it directly inhibits tyrosinase and scavenges free radicals. Niacinamide provides milder brightening through a different mechanism. Using both delivers the strongest results."
+references: [bissett2005, hakozaki2002, humbert2003, correia2023]
 ---
 
 <div class="detail-section">
@@ -23,7 +24,7 @@ faq:
 </thead>
 <tbody>
 <tr><td>Primary function</td><td>Barrier support, oil control, anti-inflammatory</td><td>Antioxidant protection, brightening, collagen support</td></tr>
-<tr><td>Evidence</td><td><span class="badge badge--evidence-strong">Strong</span></td><td><span class="badge badge--evidence-strong">Strong</span></td></tr>
+<tr><td>Evidence</td><td><span class="badge badge--evidence-moderate">Moderate</span> for blotchiness and dark spots</td><td><span class="badge badge--evidence-moderate">Moderate</span> for photoageing</td></tr>
 <tr><td>Best for</td><td>Oily skin, large pores, mild pigmentation, barrier health</td><td>Brightening, UV protection, anti-ageing, collagen synthesis</td></tr>
 <tr><td>Irritation risk</td><td>Very low</td><td>Moderate (low pH can sting sensitive skin)</td></tr>
 <tr><td>Stability</td><td>Very stable — easy to formulate</td><td>Unstable — oxidises quickly with light, air, heat</td></tr>

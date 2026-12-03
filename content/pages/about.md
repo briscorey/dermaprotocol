@@ -1,5 +1,6 @@
 ---
 title: "About DermaProtocol"
+seo_title: "About"
 description: "Practical, conservative, evidence-aware decision support for skincare, supplements, and nutrition."
 url: /about/
 ---
@@ -10,17 +11,31 @@ DermaProtocol is a decision-support tool. It helps you understand your options, 
 
 Every page is structured around practical action: what works, what is safe, what fits your goal, and what to skip.
 
+<div id="who-writes-this"></div>
+
+## Who Writes This
+
+DermaProtocol is written and maintained by **Corey Zocchi**, a science and mathematics educator. Corey researches each page from the published literature (clinical guidelines, systematic reviews and randomised trials) using the process set out in [our methodology](/methodology/).
+
+Corey is not a dermatologist, doctor or pharmacist, and the content is **not medically reviewed**. That is exactly why every page grades its evidence per outcome and lists its sources, so you can check them yourself or take them to a professional.
+
+## Independence
+
+DermaProtocol does not sell products, accept payment from brands, or use affiliate links. If that ever changes, it will be clearly disclosed on every affected page.
+
+## Contact and Corrections
+
+Found an error, or a study we've misread? Email [corrections@dermaprotocol.org](mailto:corrections@dermaprotocol.org) or see the [contact page](/contact/).
+
 ## What This Site Is Not
 
 DermaProtocol is not a medical resource, a diagnostic tool, or a replacement for professional advice. It does not claim to treat, cure, or prevent any condition.
-
-We do not sell products directly. Where product recommendations appear in the future, they will be clearly labelled and structured around usefulness, not sales pressure.
 
 ## How Recommendations Are Framed
 
 We use conservative, evidence-aware language throughout. You will see phrases like "may help," "evidence is stronger here," and "results vary" rather than miracle claims or guaranteed outcomes.
 
-Evidence strength is labelled on every ingredient page: **strong**, **moderate**, **limited**, or **emerging**. This helps you make informed decisions rather than relying on hype.
+Evidence strength is graded for each outcome on every ingredient and supplement page: **strong**, **moderate**, **limited** or **emerging**, with numbered references underneath. This helps you make informed decisions rather than relying on hype.
 
 ## Why Simplicity Matters
 
@@ -35,3 +50,14 @@ Start simple. Add slowly. Stop when something is not working.
 All content on DermaProtocol is for educational and informational purposes only. It is not intended as medical advice, diagnosis, or treatment. Always seek the advice of a qualified healthcare provider with any questions regarding a medical condition or treatment. Never disregard professional medical advice or delay seeking it because of something you have read on this website.
 
 Individual results vary significantly. What works for one person may not work for another. Introduce any new product or supplement slowly, and discontinue use if you experience adverse reactions.
+
+**Take particular care, and speak to a healthcare professional first, if you:**
+
+- are pregnant, trying to conceive or breastfeeding (some ingredients on this site, including retinoids and high-dose vitamin A, are not recommended in pregnancy)
+- are under 18
+- take prescription medicines, including antibiotics, blood thinners, isotretinoin or hormonal treatments
+- have a diagnosed skin condition such as eczema, rosacea or psoriasis, or a kidney, liver or bleeding disorder
+
+**Get medical help promptly** for severe, painful or scarring acne, a mole or spot that is changing, bleeding or not healing, or any sign of a serious allergic reaction (swelling of the face, lips or throat, or difficulty breathing).
+
+The interactive tools on this site use simple, general rules. They cannot account for your health history, medicines or the exact formulation of your products. See our [terms of use](/terms/).

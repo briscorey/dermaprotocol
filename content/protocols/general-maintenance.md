@@ -4,6 +4,10 @@ title: "General Maintenance Protocol"
 seo_title: "Skin Maintenance Protocol: A Simple Evidence-Based Routine"
 description: "A simple, well-rounded baseline for healthy skin. If you do not have a specific concern, start here."
 goal: "Healthy Baseline"
+references: [hughes2013, green2011, neale2019, ross2011, pullar2017, oyetakinwhite2015, meixiong2022]
+safety:
+  pregnancy: "This basic routine (cleanser, moisturiser, sunscreen) is suitable in pregnancy. Check with your doctor or midwife before adding actives or supplements."
+  medications: "Supplements can interact with medicines: omega-3 with blood thinners, vitamin D with some heart and water tablets, magnesium and zinc with some antibiotics and thyroid medicine. Check with a pharmacist."
 ---
 
 <div class="detail-section">
@@ -77,13 +81,13 @@ Three things account for roughly 80% of your skin health outcomes: sunscreen, a 
 
 <div class="alert alert--info" style="margin-bottom:var(--sp-4)">
 <div class="alert__title">The inside-out approach</div>
-A few targeted supplements can meaningfully support what your topical routine does on the outside.
+Supplements are optional. Most people get more from daily sunscreen, sleep and a balanced diet. If you do take something, these are the most reasonable choices, but the evidence that they improve skin is limited.
 </div>
 
 <ul>
-<li><strong><a href="/supplements/vitamin-d/">Vitamin D3 (1,000–2,000 IU daily)</a></strong> — If you wear daily sunscreen (as you should), you are almost certainly not making enough vitamin D through sun exposure. This is the most universally relevant skin supplement.</li>
-<li><strong><a href="/supplements/omega-3/">Omega-3 (1–2g EPA+DHA daily)</a></strong> — Systemic anti-inflammatory support and barrier lipid composition. Take with a fatty meal for absorption.</li>
-<li><strong><a href="/supplements/vitamin-c-oral/">Vitamin C (200–500mg daily, or dietary sources)</a></strong> — Collagen synthesis cofactor. Most people get enough from diet, but supplementation ensures adequacy, especially if you are also taking <a href="/supplements/collagen-peptides/">collagen peptides</a>.</li>
+<li><strong><a href="/supplements/vitamin-d/">Vitamin D3 (1,000–2,000 IU daily)</a></strong> — Sensible if you get little sun, have darker skin, live far from the equator or have tested low. Real-world studies mostly find daily sunscreen does not cause deficiency.<sup class="cite"><a href="#ref-3">3</a></sup> Don't exceed 4,000 IU a day without medical advice.<sup class="cite"><a href="#ref-4">4</a></sup></li>
+<li><strong><a href="/supplements/omega-3/">Omega-3 (1–2g EPA+DHA daily)</a></strong> — Limited evidence for skin. Oily fish twice a week is a good alternative. Check first if you take blood thinners.</li>
+<li><strong><a href="/supplements/vitamin-c-oral/">Vitamin C (200–500mg daily, or dietary sources)</a></strong> — Needed to make collagen. Most people get enough from diet; extra has limited evidence for skin,<sup class="cite"><a href="#ref-5">5</a></sup> especially if you are also taking <a href="/supplements/collagen-peptides/">collagen peptides</a>.</li>
 </ul>
 </div>
 </div>

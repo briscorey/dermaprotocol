@@ -8,6 +8,7 @@ faq:
     a: "Both are effective first-line acne treatments. Benzoyl peroxide is stronger at killing acne-causing bacteria and works faster, but causes more dryness and bleaches fabrics. Azelaic acid is gentler, also helps with pigmentation, and is safe during pregnancy."
   - q: "Can I use azelaic acid and benzoyl peroxide together?"
     a: "They can be used in the same routine but combining them in the same application increases irritation and dryness. Using benzoyl peroxide in the morning and azelaic acid at night, or alternating days, is a safer approach."
+references: [reynolds2024, liu2020cochrane, liu2006, mavranezouli2022]
 ---
 
 <div class="detail-section">
@@ -23,7 +24,7 @@ faq:
 </thead>
 <tbody>
 <tr><td>Best for</td><td>Mild-moderate acne + pigmentation, rosacea papules</td><td>Moderate-severe inflammatory acne, bacterial reduction</td></tr>
-<tr><td>Evidence</td><td><span class="badge badge--evidence-strong">Strong</span></td><td><span class="badge badge--evidence-strong">Strong</span></td></tr>
+<tr><td>Evidence</td><td><span class="badge badge--evidence-moderate">Moderate</span> for acne; Strong for rosacea</td><td><span class="badge badge--evidence-strong">Strong</span> for acne</td></tr>
 <tr><td>How it works</td><td>Antibacterial + anti-inflammatory + tyrosinase inhibition</td><td>Generates free radicals that kill C. acnes on contact</td></tr>
 <tr><td>Irritation risk</td><td>Low (mild tingling that typically subsides)</td><td>Moderate-high (dryness, peeling, redness common)</td></tr>
 <tr><td>Antibiotic resistance</td><td>No resistance concern</td><td>No resistance concern (a key advantage over topical antibiotics)</td></tr>

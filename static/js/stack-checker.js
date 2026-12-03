@@ -13,7 +13,23 @@
     'nicotinamide riboside':{group:'supp-nad',irritation:0,category:'supplement'},'nr':{group:'supp-nad',irritation:0,category:'supplement'},'nmn':{group:'supp-nad',irritation:0,category:'supplement'},'astaxanthin':{group:'supp-astax',irritation:0,category:'supplement'},'magnesium':{group:'supp-mag',irritation:0,category:'supplement'},'biotin':{group:'supp-biotin',irritation:0,category:'supplement'},'vitamin k2':{group:'supp-k2',irritation:0,category:'supplement'},'probiotics':{group:'supp-probiotics',irritation:0,category:'supplement'},'iron':{group:'supp-iron',irritation:0,category:'supplement'},'calcium':{group:'supp-calcium',irritation:0,category:'supplement'},'selenium':{group:'supp-selenium',irritation:0,category:'supplement'},'creatine':{group:'supp-creatine',irritation:0,category:'supplement'}
   };
 
+  /* Medicines and situations (added Dec 2026): flagged with safety warnings, never 'all clear' */
+  var meds = {'isotretinoin':'isotretinoin','roaccutane':'isotretinoin','accutane':'isotretinoin','doxycycline':'tetracycline','minocycline':'tetracycline','lymecycline':'tetracycline','tetracycline':'tetracycline','warfarin':'anticoagulant','apixaban':'anticoagulant','rivaroxaban':'anticoagulant','clopidogrel':'anticoagulant','aspirin':'anticoagulant','pregnant':'pregnancy','pregnancy':'pregnancy','breastfeeding':'pregnancy','levothyroxine':'thyroid'};
+  ['zinc','zinc gluconate','zinc picolinate'].forEach(function(k){if(!known[k])known[k]={group:'supp-zinc',irritation:0,category:'supplement'}});
+  known['vitamin a']={group:'supp-vita',irritation:0,category:'supplement'};known['vitamin a (oral)']={group:'supp-vita',irritation:0,category:'supplement'};known['cod liver oil']={group:'supp-vita',irritation:0,category:'supplement'};
+  Object.keys(meds).forEach(function(k){known[k]={group:'med-'+meds[k],irritation:0,category:'medicine'}});
+  function has(i,g){return i.some(function(x){return known[x]&&known[x].group===g})}
+  function hasAny(i,gs){return gs.some(function(g){return has(i,g)})}
+
   var rules = [
+    {test:function(i){return has(i,'med-isotretinoin')&&hasAny(i,['supp-vita','retinoid'])},type:'warning',msg:'Isotretinoin with vitamin A or another retinoid: do not combine. Isotretinoin is a vitamin A derivative; extra vitamin A raises the risk of toxicity, and topical retinoids are usually stopped during treatment unless your dermatologist says otherwise.'},
+    {test:function(i){return has(i,'med-isotretinoin')},type:'warning',msg:'Isotretinoin needs medical supervision, strict pregnancy prevention and monitoring for mood changes. Check every product and supplement with your prescriber.'},
+    {test:function(i){return has(i,'med-tetracycline')&&hasAny(i,['supp-zinc','supp-mag','supp-calcium','supp-iron'])},type:'warning',msg:'Tetracycline antibiotic (doxycycline, minocycline, lymecycline) with zinc, magnesium, calcium or iron: these minerals can stop the antibiotic being absorbed. Take the antibiotic at least 2 hours before them, and check timing with your pharmacist.'},
+    {test:function(i){return has(i,'med-tetracycline')&&!has(i,'peroxide')},type:'tip',msg:'Acne guidelines recommend always using benzoyl peroxide alongside antibiotics, to reduce antibiotic resistance. Ask your prescriber.'},
+    {test:function(i){return has(i,'med-anticoagulant')&&hasAny(i,['supp-omega3'])},type:'warning',msg:'Blood thinner with omega-3: higher doses of omega-3 may slightly increase bleeding risk. Check with your doctor or pharmacist before starting.'},
+    {test:function(i){return has(i,'med-pregnancy')&&hasAny(i,['retinoid','supp-vita'])},type:'warning',msg:'Pregnancy or breastfeeding: retinoids (retinol, retinal, adapalene, tretinoin) and vitamin A supplements are not recommended. Speak to your doctor or midwife.'},
+    {test:function(i){return has(i,'med-pregnancy')},type:'warning',msg:'Pregnancy or breastfeeding: check every active ingredient and supplement with your doctor, midwife or pharmacist. This tool cannot confirm safety in pregnancy.'},
+    {test:function(i){return has(i,'med-thyroid')&&hasAny(i,['supp-mag','supp-calcium','supp-iron','supp-zinc'])},type:'warning',msg:'Levothyroxine with minerals (magnesium, calcium, iron, zinc): these can reduce absorption. Take levothyroxine on its own, usually at least 4 hours apart. Check with your pharmacist.'},
     {test:function(i){return i.filter(function(x){return known[x]&&known[x].group==='retinoid'}).length>1},type:'redundancy',msg:'You have multiple retinoids. Using more than one retinoid at a time increases irritation without proportional benefit. Choose one and use it consistently.'},
     {test:function(i){var r=i.some(function(x){return known[x]&&known[x].group==='retinoid'});return r&&i.indexOf('benzoyl peroxide')>=0},type:'irritation',msg:'Retinoid + benzoyl peroxide: BP may degrade some retinoids on contact. Apply at different times of day (BP in AM, retinoid in PM) or on alternate nights.'},
     {test:function(i){var r=i.some(function(x){return known[x]&&known[x].group==='retinoid'});var a=i.some(function(x){return known[x]&&(known[x].group==='aha'||known[x].group==='bha')});return r&&a},type:'irritation',msg:'Retinoid + exfoliating acid (AHA/BHA): using both in the same step increases irritation significantly. Alternate nights rather than layering.'},
@@ -29,7 +45,6 @@
     /* Supplement-supplement */
     {test:function(i){var z=i.some(function(x){return known[x]&&known[x].group==='supp-zinc'});var ir=i.some(function(x){return known[x]&&known[x].group==='supp-iron'});return z&&ir},type:'overlap',msg:'Zinc + iron taken together compete for absorption. Separate doses by at least 2 hours.'},
     {test:function(i){var z=i.some(function(x){return known[x]&&known[x].group==='supp-zinc'});var c=i.some(function(x){return known[x]&&known[x].group==='supp-calcium'});return z&&c},type:'overlap',msg:'Zinc + calcium compete for absorption. Take at different times of day.'},
-    {test:function(i){var d=i.some(function(x){return known[x]&&known[x].group==='supp-vitd'});var k=i.some(function(x){return known[x]&&known[x].group==='supp-k2'});return d&&!k},type:'tip',msg:'Vitamin D without vitamin K2. Vitamin D increases calcium absorption; K2 (MK-7, 100-200mcg) directs calcium to bones rather than soft tissues. Consider adding K2 especially at doses above 2,000 IU.'},
     {test:function(i){return i.filter(function(x){return known[x]&&(known[x].group==='supp-nad'||known[x].group==='supp-b3')}).length>1},type:'redundancy',msg:'Multiple NAD+ precursors (nicotinamide, NR, NMN). These raise NAD+ through overlapping pathways. Plain nicotinamide has the strongest direct skin evidence and is cheapest. Choose one.'},
     {test:function(i){var z=i.some(function(x){return known[x]&&known[x].group==='supp-zinc'});var m=i.some(function(x){return known[x]&&known[x].group==='supp-mag'});return z&&m},type:'tip',msg:'Zinc + magnesium compete for absorption. Take at different times — e.g. zinc with lunch, magnesium before bed.'},
     /* Oral-topical integration (DermaProtocol differentiator) */
@@ -37,8 +52,7 @@
     {test:function(i){var col=i.some(function(x){return known[x]&&known[x].group==='supp-collagen'});var ret=i.some(function(x){return known[x]&&known[x].group==='retinoid'});return col&&ret},type:'synergy',msg:'Oral collagen + topical retinoid: Complementary anti-ageing approach. Retinoids stimulate collagen from outside; oral peptides may support it from inside. Ensure adequate vitamin C for collagen crosslinking.'},
     {test:function(i){var col=i.some(function(x){return known[x]&&known[x].group==='supp-collagen'});var vc=!i.some(function(x){return known[x]&&(known[x].group==='supp-vitc'||known[x].group==='antioxidant')});return col&&vc},type:'tip',msg:'Collagen without vitamin C. Vitamin C is required for collagen crosslinking — without it, collagen supplementation may be less effective. Ensure dietary or supplemental vitamin C.'},
     {test:function(i){var om=i.some(function(x){return known[x]&&known[x].group==='supp-omega3'});var cer=i.some(function(x){return known[x]&&known[x].group==='barrier'});return om&&cer},type:'synergy',msg:'Omega-3 + topical ceramides: Inside-out barrier support. Omega-3s improve barrier lipids systemically; ceramides restore them locally. Effective combination for dry or barrier-compromised skin.'},
-    {test:function(i){var nb=i.some(function(x){return known[x]&&known[x].group==='supp-b3'});var nt=i.indexOf('niacinamide')>=0;return nb&&nt},type:'synergy',msg:'Oral nicotinamide + topical niacinamide: Different mechanisms. Oral (500mg 2x/day) boosts NAD+ for DNA repair and photoprotection. Topical (4-5%) supports barrier and controls oil locally. Complementary, not redundant.'},
-    {test:function(i){var spf=i.some(function(x){return known[x]&&known[x].group==='spf'});var vd=i.some(function(x){return known[x]&&known[x].group==='supp-vitd'});return spf&&!vd},type:'tip',msg:'Sunscreen without vitamin D supplementation. Daily SPF 30+ reduces skin vitamin D synthesis by over 95%. Consider 1,000-2,000 IU vitamin D3 daily.'},
+    {test:function(i){var nb=i.some(function(x){return known[x]&&known[x].group==='supp-b3'});var nt=i.indexOf('niacinamide')>=0;return nb&&nt},type:'tip',msg:'Oral nicotinamide + topical niacinamide: these are the same vitamin used in different ways. Oral nicotinamide (500mg twice daily) is studied for skin-cancer prevention in high-risk people; topical niacinamide for blotchiness and dark spots. No study has tested whether using both adds anything.'},
     {test:function(i){var ax=i.some(function(x){return known[x]&&known[x].group==='supp-astax'});var vc=i.some(function(x){return known[x]&&known[x].group==='antioxidant'});var spf=i.some(function(x){return known[x]&&known[x].group==='spf'});return ax&&vc&&spf},type:'synergy',msg:'Astaxanthin + topical vitamin C + sunscreen: Triple-layer photoprotection. Sunscreen blocks UV; topical vitamin C neutralises free radicals; oral astaxanthin provides systemic antioxidant defence.'}
   ];
 
@@ -46,6 +60,7 @@
   var suggestions=document.createElement('div');suggestions.className='checker-suggestions';suggestions.style.display='none';field.parentNode.appendChild(suggestions);
 
   function normalize(s){return s.toLowerCase().trim()}
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 
   function showSuggestions(val){
     if(!val||val.length<2){suggestions.style.display='none';return}
@@ -54,7 +69,7 @@
     suggestions.innerHTML='';
     matches.forEach(function(m){
       var div=document.createElement('div');div.className='checker-suggestion';
-      var cat=known[m].category==='supplement'?'<span class="checker-suggestion__cat checker-suggestion__cat--supp">supplement</span>':'<span class="checker-suggestion__cat">topical</span>';
+      var cat=known[m].category==='supplement'?'<span class="checker-suggestion__cat checker-suggestion__cat--supp">supplement</span>':(known[m].category==='medicine'?'<span class="checker-suggestion__cat">medicine / situation</span>':'<span class="checker-suggestion__cat">topical</span>');
       div.innerHTML=m+' '+cat;
       div.addEventListener('click',function(){if(tags.indexOf(m)===-1){tags.push(m);renderTags();runCheck()}field.value='';suggestions.style.display='none'});
       suggestions.appendChild(div);
@@ -70,26 +85,29 @@
     tags.forEach(function(t,i){
       var el=document.createElement('span');var isSupp=known[t]&&known[t].category==='supplement';
       el.className='checker-tag'+(isSupp?' checker-tag--supp':'');
-      el.innerHTML=t+' <button class="checker-tag__remove" data-idx="'+i+'">&times;</button>';
+      el.innerHTML=esc(t)+' <button class="checker-tag__remove" data-idx="'+i+'" aria-label="Remove '+esc(t)+'">&times;</button>';
       tagsEl.appendChild(el);
     });
     tagsEl.querySelectorAll('.checker-tag__remove').forEach(function(btn){btn.addEventListener('click',function(){tags.splice(parseInt(btn.dataset.idx),1);renderTags();runCheck()})});
   }
 
   function runCheck(){
-    if(tags.length<2){results.innerHTML='';return}
+    if(tags.length<1||(tags.length<2&&!tags.some(function(t){return known[normalize(t)]&&known[normalize(t)].category==='medicine'}))){results.innerHTML='';return}
     var normed=tags.map(normalize);var hits=[];
     rules.forEach(function(rule){if(rule.test(normed))hits.push(rule)});
-    if(!hits.length){results.innerHTML='<div class="checker-result checker-result--tip"><div class="checker-result__type">All clear</div><div class="checker-result__text">No obvious issues detected. This does not guarantee safety — individual responses vary.</div></div>';return}
-    var groups={synergy:[],irritation:[],overlap:[],redundancy:[],tip:[]};
+    var unknown=normed.filter(function(x){return !known[x]});
+    var unk=unknown.length?'<div class="checker-result checker-result--tip"><div class="checker-result__type">Not recognised</div><div class="checker-result__text">We don\'t have rules for: '+unknown.map(esc).join(', ')+'. They were not checked.</div></div>':'';
+    if(!hits.length){results.innerHTML='<div class="checker-result checker-result--tip"><div class="checker-result__type">No known issues</div><div class="checker-result__text">None of our general rules flagged a problem. This does not guarantee safety: it doesn\'t check prescription medicines it doesn\'t recognise, your health conditions or product strengths.</div></div>'+unk;return}
+    var groups={warning:[],synergy:[],irritation:[],overlap:[],redundancy:[],tip:[]};
     hits.forEach(function(h){if(groups[h.type])groups[h.type].push(h)});
     var h='';
-    if(groups.synergy.length){h+='<h3 style="margin:0 0 var(--sp-3);font-family:var(--font-display);font-size:1rem;color:var(--green)">Synergies</h3>';groups.synergy.forEach(function(hit){h+='<div class="checker-result checker-result--synergy"><div class="checker-result__type">synergy</div><div class="checker-result__text">'+hit.msg+'</div></div>'})}
+    if(groups.warning.length){h+='<h3 style="margin:0 0 var(--sp-3);font-family:var(--font-display);font-size:1rem;color:var(--caution)">Check with a professional</h3>';groups.warning.forEach(function(hit){h+='<div class="checker-result checker-result--irritation" role="alert"><div class="checker-result__type">safety</div><div class="checker-result__text">'+hit.msg+'</div></div>'})}
+    if(groups.synergy.length){h+='<h3 style="margin:0 0 var(--sp-3);font-family:var(--font-display);font-size:1rem;color:var(--green)">Complementary pairs (not necessarily tested together)</h3>';groups.synergy.forEach(function(hit){h+='<div class="checker-result checker-result--synergy"><div class="checker-result__type">synergy</div><div class="checker-result__text">'+hit.msg+'</div></div>'})}
     var warns=groups.irritation.concat(groups.overlap,groups.redundancy);
     if(warns.length){h+='<h3 style="margin:var(--sp-6) 0 var(--sp-3);font-family:var(--font-display);font-size:1rem;color:var(--amber)">Potential issues</h3>';warns.forEach(function(hit){var cls='checker-result--'+hit.type;h+='<div class="checker-result '+cls+'"><div class="checker-result__type">'+hit.type+'</div><div class="checker-result__text">'+hit.msg+'</div></div>'})}
     if(groups.tip.length){h+='<h3 style="margin:var(--sp-6) 0 var(--sp-3);font-family:var(--font-display);font-size:1rem;color:var(--text-muted)">Tips</h3>';groups.tip.forEach(function(hit){h+='<div class="checker-result checker-result--tip"><div class="checker-result__type">tip</div><div class="checker-result__text">'+hit.msg+'</div></div>'})}
-    results.innerHTML=h;
+    results.innerHTML=h+unk;
   }
 
-  field.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===','){e.preventDefault();var val=field.value.trim().replace(/,$/,'');if(val&&tags.indexOf(val)===-1){tags.push(val);renderTags();runCheck()}field.value='';suggestions.style.display='none'}});
+  field.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===','){e.preventDefault();var val=field.value.trim().replace(/,$/,'');val=normalize(val);if(val&&tags.indexOf(val)===-1){tags.push(val);renderTags();runCheck()}field.value='';suggestions.style.display='none'}});
 })();

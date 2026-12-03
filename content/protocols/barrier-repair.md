@@ -4,6 +4,10 @@ title: "Barrier Repair Protocol"
 seo_title: "Barrier Repair Protocol: How to Fix Damaged Skin"
 description: "Rebuild a compromised skin barrier with a minimal, gentle approach focused on ceramides and simplicity."
 goal: "Barrier Health"
+references: [rajkumar2023, draelos2018, vansmeden2016]
+safety:
+  pregnancy: "This routine (gentle cleanser, ceramide moisturiser, sunscreen) is suitable in pregnancy."
+  see_a_doctor: "skin is cracked, weeping, crusting or very itchy, or doesn't improve after 4 weeks of a gentle routine. These can be signs of eczema, infection or contact allergy."
 ---
 
 <div class="detail-section">

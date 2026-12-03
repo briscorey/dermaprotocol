@@ -4,8 +4,8 @@ title: "Alpha Arbutin"
 seo_title: "Alpha Arbutin for Skin: Benefits, Evidence & How It Works"
 description: "A gentle, stable tyrosinase inhibitor for pigmentation. A strong alternative for those who cannot tolerate hydroquinone or vitamin C."
 category: "Brightening Agent"
-summary: "Alpha arbutin is a glycosylated form of hydroquinone that inhibits tyrosinase (the key enzyme in melanin production) without the irritation or safety concerns of hydroquinone. It has moderate evidence for reducing pigmentation and is well tolerated by sensitive skin."
-evidence_strength: "moderate"
+summary: "Alpha arbutin is a glycosylated form of hydroquinone that inhibits tyrosinase (the key enzyme in melanin production) without the irritation or safety concerns of hydroquinone. It has limited human evidence for reducing pigmentation (mostly small trials) and is well tolerated by sensitive skin."
+evidence_strength: "limited"
 tags: ["topical", "pigmentation", "brightening"]
 what_it_does: |
   Alpha arbutin works by slowly releasing hydroquinone at the site of melanin synthesis, where it inhibits tyrosinase activity. Because the hydroquinone is bound to a glucose molecule, it is released gradually and at lower concentrations than topical hydroquinone — providing melanin inhibition with significantly less irritation and cytotoxicity risk.
@@ -34,4 +34,15 @@ combines_poorly:
   - "Avoid combining with high-concentration hydroquinone (redundant mechanism, additive irritation risk)"
 timeline: "Subtle improvements in skin tone may be noticeable at 6–8 weeks. Meaningful pigmentation reduction typically requires 12–16+ weeks of consistent use. Sunscreen adherence is the single biggest factor in seeing results."
 disclaimer: "Alpha arbutin is a cosmetic ingredient, not a medication. For persistent or deep pigmentation (particularly melasma), consult a dermatologist for a comprehensive treatment plan."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Dark spots and uneven tone"
+    grade: limited
+    note: "Mostly laboratory studies and small, short human trials, often of products containing several brighteners."
+    refs: [boo2021, mckesey2020]
+references: [boo2021, mckesey2020]
+safety:
+  pregnancy: "There is little safety data in pregnancy or breastfeeding. Ask your doctor or pharmacist before using it."
+  conditions: "Arbutin is related to hydroquinone. European safety regulators consider alpha-arbutin safe at up to 2% in face creams; avoid stronger or unlabelled products."
+  see_a_doctor: "a dark patch is new, changing, raised, itchy or bleeding (it should be checked before you treat it as pigmentation), or if you think you have melasma."
 ---

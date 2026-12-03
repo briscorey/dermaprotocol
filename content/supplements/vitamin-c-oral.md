@@ -50,10 +50,23 @@ common_mistakes:
   - "Neglecting dietary vitamin C sources, which are typically sufficient for most people"
   - "Not considering vitamin C status when supplementing oral collagen"
 key_studies: |
-  **Pullar et al. (2017):** Comprehensive review of vitamin C's role in skin health. Concluded that vitamin C is essential for collagen synthesis and provides antioxidant protection, but that supplementation beyond adequacy shows diminishing returns for skin outcomes in healthy individuals. (*Nutrients*)
+  **Pullar et al. (2017):** Review of vitamin C's role in skin health. Vitamin C is essential for collagen synthesis and antioxidant protection; benefits of supplementing beyond an adequate intake are less clear. (*Nutrients*)
 
-  **Levine et al. (2001):** Landmark pharmacokinetics study showing plasma vitamin C saturates at approximately 200–400mg daily oral intake, with doses above this having progressively lower bioavailability due to reduced absorption and increased renal excretion. (*Annals of Internal Medicine*)
+  **Levine et al. (1996):** Pharmacokinetics study in healthy volunteers. Blood levels approach saturation at around 200–400mg a day, and absorption falls as doses rise. (*Proceedings of the National Academy of Sciences*)
 
-  **Telang (2013):** Review noting that while oral vitamin C is essential for collagen synthesis, topical vitamin C achieves 20–40 times higher skin concentrations than oral supplementation at any dose. Recommends combined oral and topical approach. (*Indian Dermatology Online Journal*)
+  **Telang (2013):** Review of vitamin C in dermatology, noting that it is hard to deliver into the skin and that topical forms are being developed for that reason. (*Indian Dermatology Online Journal*)
 timeline: "Correcting deficiency shows skin improvements within 1–4 weeks. For those with adequate status, additional supplementation effects on skin are minimal and gradual. Collagen synthesis support is ongoing with consistent intake."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Preventing deficiency-related skin problems (poor healing, easy bruising)"
+    grade: strong
+    refs: [pullar2017]
+  - outcome: "Extra skin benefit when you already get enough"
+    grade: limited
+    refs: [pullar2017, telang2013]
+references: [pullar2017, levine1996, telang2013]
+safety:
+  pregnancy: "Getting enough from food is fine in pregnancy. Avoid high-dose supplements unless advised."
+  medications: "High doses can affect some blood tests (including blood sugar readings on some meters) and may interact with some chemotherapy. Tell your doctor or pharmacist."
+  conditions: "Kidney stones, kidney disease, or haemochromatosis (iron overload)."
 ---

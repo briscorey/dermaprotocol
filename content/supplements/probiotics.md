@@ -4,7 +4,7 @@ title: "Probiotics"
 seo_title: "Probiotics for Skin: Gut-Skin Axis, Acne & Evidence"
 description: "The gut-skin axis is real, but the evidence for specific probiotic strains improving specific skin conditions is still developing."
 category: "Gut-Skin Axis"
-summary: "Probiotics (live beneficial microorganisms) have emerging evidence for improving acne, atopic dermatitis, and rosacea through the gut-skin axis. Strain specificity matters enormously — not all probiotics help skin, and the research is still catching up to the marketing."
+summary: "Probiotics (live beneficial microorganisms) have limited evidence for acne, and a Cochrane review found they make little or no difference to eczema. Strain specificity matters enormously — not all probiotics help skin, and the research is still catching up to the marketing."
 evidence_strength: "limited"
 tags: ["gut-skin axis", "acne", "anti-inflammatory"]
 what_it_does: |
@@ -13,9 +13,9 @@ what_it_does: |
   Specific probiotic strains may improve skin outcomes by restoring microbial diversity, reducing pro-inflammatory cytokine production (IL-6, TNF-α, IL-1β), strengthening intestinal barrier integrity, and modulating T-helper cell balance (Th1/Th2/Th17). However, the critical limitation is **strain specificity** — benefits demonstrated for *Lactobacillus rhamnosus GG* do not automatically apply to *Lactobacillus acidophilus* or any generic "probiotic blend."
 skin_benefits:
   - "Reduced acne severity in some studies (specific strains only)"
-  - "Improved atopic dermatitis/eczema symptoms in children and adults"
+  - "Eczema: a Cochrane review found little or no benefit from current probiotics"
   - "Possible reduction in rosacea flares (emerging evidence)"
-  - "Systemic inflammation reduction through gut barrier improvement"
+  - "Gut-skin axis effects (theoretical; not proven in people)"
   - "Potential improvement in skin hydration and barrier function (limited data)"
 dosing: |
   **There is no universal probiotic dose for skin.** Effective doses in studies vary enormously by strain and condition:
@@ -55,12 +55,26 @@ common_mistakes:
   - "Stopping too early — gut microbiome changes take 8–12+ weeks"
   - "Ignoring strain specificity — the most common and most important mistake"
 key_studies: |
-  **Fabbrocini et al. (2016):** 20 patients with acne, *Lactobacillus rhamnosus SP1* (3×10⁹ CFU daily) for 12 weeks. Significant reduction in adult acne lesion count and improved skin quality markers versus placebo. Small but well-designed RCT. (*Beneficial Microbes*)
+  **Fabbrocini et al. (2016):** Pilot randomised trial in 20 adults with acne. *Lactobacillus rhamnosus* SP1 for 12 weeks improved acne and changed skin markers of insulin signalling. Very small study. (*Beneficial Microbes*)
 
-  **Kim et al. (2010):** *Lactobacillus plantarum* supplementation for 12 weeks reduced acne lesion count and sebum output in a Korean RCT. Directionally positive but small sample. (*Journal of Microbiology*)
+  **Boby et al. (2024):** Systematic review of probiotics for acne. Found a small number of trials using different strains, with promising but inconsistent results. (*Archives of Dermatological Research*)
 
-  **Rather et al. (2016):** Systematic review of probiotics and skin health. Found moderate evidence for atopic dermatitis in children, limited evidence for acne, and preliminary evidence for other skin conditions. Highlighted strain specificity as the key variable. (*Nutrients*)
+  **Makrgeorgou et al. (2018):** Cochrane systematic review of 39 trials. Currently available probiotics make little or no difference to eczema symptoms. (*Cochrane Database of Systematic Reviews*)
 
-  **Bowe & Logan (2011):** Proposed the "gut-brain-skin axis" framework linking gut dysbiosis to skin inflammation through systemic immune mechanisms. Influential theoretical paper that has guided subsequent research. (*Gut Pathogens*)
+  **Bowe & Logan (2011):** Influential theory paper proposing the "gut-brain-skin axis". It is a hypothesis, not evidence that probiotics treat acne. (*Gut Pathogens*)
 timeline: "Gut microbiome composition begins shifting within 1–2 weeks. Measurable changes in inflammatory markers may take 4–8 weeks. Skin-specific improvements, if they occur, are typically noticeable at 8–12 weeks. Benefits may not persist after discontinuation."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Acne"
+    grade: limited
+    note: "A handful of small trials using different strains."
+    refs: [boby2024, shields2023, fabbrocini2016]
+  - outcome: "Treating eczema (atopic dermatitis)"
+    grade: against
+    note: "A Cochrane review found probiotics make little or no difference to eczema symptoms."
+    refs: [makrgeorgou2018]
+references: [boby2024, shields2023, fabbrocini2016, makrgeorgou2018, bowe2011]
+safety:
+  pregnancy: "Ask your doctor, midwife or pharmacist before taking any supplement in pregnancy or while breastfeeding."
+  conditions: "Do not take probiotics if you are seriously ill, immunocompromised (for example on chemotherapy or after a transplant), or have a central line, unless your doctor advises it."
 ---

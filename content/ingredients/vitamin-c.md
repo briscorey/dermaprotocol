@@ -4,8 +4,8 @@ title: "Vitamin C (L-Ascorbic Acid)"
 seo_title: "Vitamin C Serum for Skin: Forms, Evidence & How to Choose"
 description: "A potent antioxidant for brightening, photoprotection support, and collagen synthesis."
 category: "Antioxidant"
-summary: "L-ascorbic acid is the most studied form of topical vitamin C. It may support collagen synthesis, brighten skin tone, and provide additional photoprotection when used under sunscreen."
-evidence_strength: "strong"
+summary: "L-ascorbic acid is the most studied form of topical vitamin C. It has moderate evidence for improving signs of photoageing, and more limited evidence for brightening and extra protection under sunscreen."
+evidence_strength: "moderate"
 tags: ["topical", "antioxidant", "brightening"]
 what_it_does: |
   Topical vitamin C (particularly L-ascorbic acid at 10-20%, pH below 3.5) acts as an antioxidant, neutralising free radicals from UV exposure and pollution. It may support collagen production and inhibit melanin synthesis, leading to a brighter, more even skin tone over time.
@@ -30,4 +30,19 @@ combines_poorly:
   - "Benzoyl peroxide (may oxidise vitamin C on contact)"
 timeline: "Brightening effects may be noticeable within 4-8 weeks. Full antioxidant and collagen benefits develop over 3-6+ months of consistent AM use."
 disclaimer: "Vitamin C is not a sunscreen replacement. Always use broad-spectrum SPF alongside vitamin C for photoprotection."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Photoageing (fine lines, roughness)"
+    grade: moderate
+    note: "Small trials (139 people across seven trials in one review), but fairly consistent."
+    refs: [humbert2003, correia2023]
+  - outcome: "Dark spots and melasma"
+    grade: limited
+    refs: [correia2023]
+  - outcome: "Extra protection from UV damage under sunscreen"
+    grade: limited
+    refs: [pullar2017]
+references: [humbert2003, correia2023, pullar2017]
+safety:
+  pregnancy: "Topical vitamin C is considered low risk in pregnancy and breastfeeding."
 ---

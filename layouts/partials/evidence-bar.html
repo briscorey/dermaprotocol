@@ -1,43 +1,14 @@
-{{/* Evidence strength visual bar
-     Usage: {{ partial "evidence-bar.html" (dict "strength" .Params.evidence_strength "label" true) }}
-     Strengths: strong (8/10), moderate (6/10), limited (3/10), emerging (1/10)
-*/}}
+{{/* Evidence strength visual bar. Shows the grade for the best-supported outcome.
+     Usage: partial "evidence-bar.html" (dict "strength" "strong" "outcome" "acne") */}}
 {{ $strength := .strength | default "emerging" }}
-{{ $showLabel := .label | default true }}
-
-{{ $filled := 1 }}
-{{ $class := "evidence-bar--emerging" }}
-{{ $labelText := "Emerging" }}
-
-{{ if eq $strength "strong" }}
-  {{ $filled = 8 }}
-  {{ $class = "evidence-bar--strong" }}
-  {{ $labelText = "Strong Evidence" }}
-{{ else if eq $strength "moderate" }}
-  {{ $filled = 6 }}
-  {{ $class = "evidence-bar--moderate" }}
-  {{ $labelText = "Moderate Evidence" }}
-{{ else if eq $strength "limited" }}
-  {{ $filled = 3 }}
-  {{ $class = "evidence-bar--limited" }}
-  {{ $labelText = "Limited Evidence" }}
-{{ else }}
-  {{ $filled = 1 }}
-  {{ $class = "evidence-bar--emerging" }}
-  {{ $labelText = "Emerging" }}
-{{ end }}
-
-<div class="evidence-bar {{ $class }}">
-  <div class="evidence-bar__blocks">
-    {{ range seq 10 }}
-      {{ if le . $filled }}
-        <span class="evidence-bar__block evidence-bar__block--filled"></span>
-      {{ else }}
-        <span class="evidence-bar__block"></span>
-      {{ end }}
-    {{ end }}
+{{ $filled := 1 }}{{ $labelText := "Emerging evidence" }}
+{{ if eq $strength "strong" }}{{ $filled = 8 }}{{ $labelText = "Strong evidence" }}
+{{ else if eq $strength "moderate" }}{{ $filled = 6 }}{{ $labelText = "Moderate evidence" }}
+{{ else if eq $strength "limited" }}{{ $filled = 3 }}{{ $labelText = "Limited evidence" }}{{ end }}
+<div class="evidence-bar evidence-bar--{{ $strength }}" role="img" aria-label="{{ $labelText }}{{ with .outcome }} for {{ . }}{{ end }}">
+  <div class="evidence-bar__blocks" aria-hidden="true">
+    {{ range seq 10 }}<span class="evidence-bar__block{{ if le . $filled }} evidence-bar__block--filled{{ end }}"></span>{{ end }}
   </div>
-  {{ if $showLabel }}
-  <span class="evidence-bar__label">{{ $labelText }}</span>
-  {{ end }}
+  <span class="evidence-bar__label">{{ $labelText }}{{ with .outcome }} for {{ . }}{{ end }}</span>
 </div>
+{{ if .outcome }}<p class="byline" style="margin-top:var(--sp-1)">Best-supported outcome shown. <a href="#evidence-by-outcome">See every outcome</a>.</p>{{ end }}

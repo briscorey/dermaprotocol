@@ -5,7 +5,7 @@ seo_title: "Vitamin E for Skin: Antioxidant Benefits & Evidence"
 description: "A fat-soluble antioxidant that protects cell membranes and works synergistically with vitamin C. Primarily a supporting player rather than a standalone active."
 category: "Antioxidant"
 summary: "Topical vitamin E (tocopherol) is a fat-soluble antioxidant that protects cell membrane lipids from oxidative damage. Its most valuable role is as a synergist — it significantly enhances the photoprotective efficacy of vitamin C and helps stabilise formulations."
-evidence_strength: "moderate"
+evidence_strength: "limited"
 tags: ["topical", "antioxidant", "barrier support"]
 what_it_does: |
   Vitamin E sits within cell membranes where it neutralises lipid peroxyl radicals, protecting polyunsaturated fatty acids from oxidative chain reactions. This is particularly relevant for UV-induced damage, as UV radiation generates free radicals that attack cell membrane lipids.
@@ -17,14 +17,14 @@ best_use_cases:
   - "Post-inflammatory skin recovery"
   - "Scar maturation support (mixed evidence)"
 who_benefits: "Virtually everyone — vitamin E is a beneficial supporting ingredient in most routines. Particularly valuable for those using a vitamin C + E + ferulic acid serum for maximum antioxidant photoprotection."
-caution_profile: "Generally well tolerated. Pure tocopherol at high concentrations can cause contact dermatitis in a small subset of people (estimated 1–3% of patch-tested patients). Tocopheryl acetate (a common derivative) has occasionally been associated with irritation in some formulations. If vitamin E products consistently cause breakouts, you may be in this minority."
+caution_profile: "Generally well tolerated. Pure tocopherol at high concentrations can cause contact dermatitis in a small subset of people (a small minority of people). Tocopheryl acetate (a common derivative) has occasionally been associated with irritation in some formulations. If vitamin E products consistently cause breakouts, you may be in this minority."
 common_mistakes:
   - "Using vitamin E oil directly on fresh wounds or surgical scars (evidence does not support this, and may worsen outcomes)"
   - "Applying pure vitamin E oil as a standalone facial treatment (too heavy for most skin types, not well-absorbed at high concentrations)"
   - "Not recognising that vitamin E's primary skincare value is as a partner to vitamin C, not a standalone active"
   - "Confusing different forms — tocopherol (most studied), tocopheryl acetate (less active but more stable), tocotrienols (less studied)"
 combines_well:
-  - "Vitamin C (synergistic antioxidant regeneration — the gold standard combination)"
+  - "Vitamin C (the two antioxidants support each other; this pairing is the best studied)"
   - "Ferulic acid (stabilises and enhances both vitamin C and E)"
   - "Sunscreen (additional antioxidant layer under UV protection)"
 combines_poorly:
@@ -32,4 +32,16 @@ combines_poorly:
   - "Pure vitamin E oil may cause breakouts in comedogenic-prone individuals"
 timeline: "Antioxidant protection is immediate when applied. Vitamin E does not produce visible 'results' like a retinoid or brightening agent — its value is in protecting skin from damage over time. Think of it as insurance rather than treatment."
 disclaimer: "Vitamin E is a supporting antioxidant ingredient. It does not treat specific skin conditions. For optimal photoprotection, combine with vitamin C and sunscreen."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Antioxidant protection, combined with vitamin C"
+    grade: limited
+    refs: [keen2016]
+  - outcome: "Improving scars"
+    grade: against
+    note: "Trials have not shown a benefit, and vitamin E can cause contact dermatitis."
+    refs: [keen2016]
+references: [keen2016]
+safety:
+  pregnancy: "Topical vitamin E is considered low risk in pregnancy."
 ---

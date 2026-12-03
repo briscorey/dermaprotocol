@@ -10,6 +10,7 @@ faq:
     a: "Yes, many people start with retinol to build tolerance and then transition to tretinoin for stronger results. Start with the lowest tretinoin concentration (0.025%) and expect a second retinisation phase as the skin adjusts to the more potent form."
   - q: "Do retinol and tretinoin cause the same side effects?"
     a: "Both cause dryness, peeling, and sensitivity during the retinisation phase, but tretinoin typically causes more intense initial irritation because it does not need to be converted before acting on skin cells. Both require daily sunscreen use."
+references: [kafi2007, weiss1988, milosheska2022, reynolds2024]
 ---
 
 <div class="detail-section">
@@ -28,7 +29,7 @@ faq:
 <tr><td>Status</td><td>Available over the counter</td><td>Prescription required</td></tr>
 <tr><td>Active form</td><td>Requires 2 conversion steps to retinoic acid</td><td>IS retinoic acid — no conversion needed</td></tr>
 <tr><td>Potency</td><td>Approximately 10–20x less potent than equivalent tretinoin</td><td>The most potent topical retinoid available</td></tr>
-<tr><td>Evidence</td><td><span class="badge badge--evidence-strong">Strong</span></td><td><span class="badge badge--evidence-strong">Strong</span> (the most studied topical in dermatology)</td></tr>
+<tr><td>Evidence</td><td><span class="badge badge--evidence-moderate">Moderate</span></td><td><span class="badge badge--evidence-strong">Strong</span> (the most studied topical for photoageing)</td></tr>
 <tr><td>Speed of results</td><td>Gradual; 8–12+ weeks for visible changes</td><td>Faster; may see texture changes at 4–8 weeks</td></tr>
 <tr><td>Irritation</td><td>Moderate (manageable for most people)</td><td>High during retinisation (dryness, peeling, redness for 4–12 weeks)</td></tr>
 <tr><td>Anti-ageing evidence</td><td>Strong for fine lines, texture, mild pigmentation</td><td>Strong for wrinkles, deep texture, photoageing reversal</td></tr>

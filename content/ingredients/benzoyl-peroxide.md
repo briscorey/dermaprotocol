@@ -38,4 +38,22 @@ combines_poorly:
   - "AHA/BHA exfoliants in the same step (irritation stacking)"
 timeline: "Bacterial reduction begins within days. Visible improvement in inflammatory lesions typically at 2–4 weeks. Optimal results at 6–8 weeks. Continued use is recommended for maintenance."
 disclaimer: "This is educational content. For moderate-to-severe acne or if OTC treatment is insufficient after 8–12 weeks, consult a dermatologist."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Acne (inflamed spots)"
+    grade: strong
+    refs: [reynolds2024, mavranezouli2022]
+  - outcome: "Acne, combined with a topical retinoid"
+    grade: strong
+    refs: [reynolds2024, dreno2022]
+  - outcome: "Reducing antibiotic resistance when used with antibiotics"
+    grade: strong
+    note: "Guidelines advise always pairing topical or oral antibiotics for acne with benzoyl peroxide."
+    refs: [reynolds2024]
+references: [reynolds2024, mavranezouli2022, dreno2022, ly2023]
+safety:
+  pregnancy: "Often considered acceptable in pregnancy and breastfeeding because very little is absorbed, but check with your doctor or midwife first."
+  conditions: "Very dry, eczema-prone or sensitive skin. It bleaches hair, towels, pillowcases and clothes."
+  stop_if: "you develop swelling, intense itching, hives or blistering, which can signal an allergy."
+  see_a_doctor: "you have painful deep lumps, scarring, or no improvement after 8–12 weeks."
 ---

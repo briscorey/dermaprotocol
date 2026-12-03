@@ -10,6 +10,7 @@ faq:
     a: "Using both in the same routine increases irritation risk significantly. If you want to use both, alternate them on different nights or use salicylic acid as a cleanser and glycolic acid as a leave-on treatment on separate days."
   - q: "Which acid is better for sensitive skin?"
     a: "Neither is ideal for very sensitive skin. If you must choose, salicylic acid at low concentrations (0.5 to 1 percent) tends to be less irritating than glycolic acid because it has anti-inflammatory properties. Mandelic acid is the gentlest AHA alternative."
+references: [tang2018, reynolds2024, liu2020cochrane, arif2015]
 ---
 
 <div class="detail-section">
@@ -25,7 +26,7 @@ faq:
 </thead>
 <tbody>
 <tr><td>Best for</td><td>Texture, fine lines, pigmentation, dullness</td><td>Blackheads, oily skin, pore congestion, acne</td></tr>
-<tr><td>Evidence</td><td><span class="badge badge--evidence-strong">Strong</span></td><td><span class="badge badge--evidence-strong">Strong</span></td></tr>
+<tr><td>Evidence</td><td><span class="badge badge--evidence-moderate">Moderate</span> for texture; Limited for acne</td><td><span class="badge badge--evidence-moderate">Moderate</span> for blackheads; Limited for inflamed acne</td></tr>
 <tr><td>How it works</td><td>Dissolves bonds between dead surface cells (water-soluble)</td><td>Penetrates into pores and dissolves sebum plugs (oil-soluble)</td></tr>
 <tr><td>Irritation risk</td><td>Moderate-high (increases with concentration)</td><td>Low-moderate (generally better tolerated)</td></tr>
 <tr><td>Photosensitivity</td><td>Yes — increases UV sensitivity. SPF essential.</td><td>Minimal — does not significantly increase photosensitivity</td></tr>

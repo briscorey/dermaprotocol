@@ -5,11 +5,12 @@
     <h1 class="display display--lg">{{ .Title }}</h1>
     <p class="body body--lg" style="margin-top:var(--sp-3)">{{ .Params.summary }}</p>
     <div style="margin-top:var(--sp-4);display:flex;gap:var(--sp-2);flex-wrap:wrap;align-items:center">
-      {{ range .Params.tags }}<span class="badge badge--neutral">{{ . }}</span>{{ end }}
+      {{ range .Params.tags }}<span class="badge badge--neutral">{{ . }}</span> {{ end }}
     </div>
     {{ with .Params.evidence_strength }}
     <div style="margin-top:var(--sp-4)">
-      {{ partial "evidence-bar.html" (dict "strength" . "label" true) }}
+      {{ $best := "" }}{{ range $.Params.evidence }}{{ if and (not $best) (eq .grade $.Params.evidence_strength) }}{{ $best = .outcome | lower }}{{ end }}{{ end }}
+      {{ partial "evidence-bar.html" (dict "strength" . "outcome" $best) }}
     </div>
     {{ end }}
     {{ partial "last-reviewed.html" . }}
@@ -23,6 +24,8 @@
       <div class="detail-section__body">{{ . | markdownify }}</div>
     </div>
     {{ end }}
+
+    {{ partial "evidence-table.html" . }}
 
     {{ with .Params.best_use_cases }}
     <div class="detail-section reveal">
@@ -73,32 +76,36 @@
     </div>
     {{ end }}
 
+    {{ partial "safety.html" . }}
+
     <div class="disclaimer reveal" style="margin-top:var(--sp-12)">
       <div class="disclaimer__title">Disclaimer</div>
       <p class="disclaimer__text">{{ with .Params.disclaimer }}{{ . }}{{ else }}This information is educational and not a substitute for professional medical advice. Results vary. Consult a qualified healthcare provider before starting any new skincare or supplement routine.{{ end }}</p>
     </div>
 
+    {{ partial "references.html" . }}
+
     {{/* Related content cross-links */}}
     {{ $currentTags := .Params.tags }}
     {{ $currentPage := . }}
-    {{ $related := where (where .Site.RegularPages "Section" "ingredients") ".Title" "!=" .Title }}
+    {{ $related := where (.Site.RegularPages.Related .) "Section" "ingredients" }}
     {{ $comparisons := where .Site.RegularPages "Section" "comparisons" }}
     {{ $supplements := where .Site.RegularPages "Section" "supplements" }}
-    {{ $protocols := where .Site.RegularPages "Section" "protocols" }}
+    {{ $protocols := where (.Site.RegularPages.Related .) "Section" "protocols" }}{{ if not $protocols }}{{ $protocols = where .Site.RegularPages "Section" "protocols" }}{{ end }}
 
     <div class="detail-section reveal" style="margin-top:var(--sp-12)">
       <h2 class="detail-section__title">Explore More</h2>
       <div class="detail-section__body">
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-4)">
           <div>
-            <h4 style="font-size:var(--fs-sm);color:var(--text-muted);margin-bottom:var(--sp-3)">Related Ingredients</h4>
+            <h3 style="font-size:var(--fs-sm);color:var(--text-muted);margin-bottom:var(--sp-3)">Related Ingredients</h3>
             {{ range first 4 $related }}
             <a href="{{ .RelPermalink }}" style="display:block;margin-bottom:var(--sp-2);font-size:var(--fs-sm);color:var(--accent)">{{ .Title }}</a>
             {{ end }}
             <a href="/ingredients/" style="display:block;margin-top:var(--sp-2);font-size:var(--fs-xs);color:var(--text-muted)">All Ingredients &rarr;</a>
           </div>
           <div>
-            <h4 style="font-size:var(--fs-sm);color:var(--text-muted);margin-bottom:var(--sp-3)">Tools &amp; Protocols</h4>
+            <h3 style="font-size:var(--fs-sm);color:var(--text-muted);margin-bottom:var(--sp-3)">Tools &amp; Protocols</h3>
             <a href="/stack-checker/" style="display:block;margin-bottom:var(--sp-2);font-size:var(--fs-sm);color:var(--accent)">Check this in your stack</a>
             <a href="/routine-builder/" style="display:block;margin-bottom:var(--sp-2);font-size:var(--fs-sm);color:var(--accent)">Build a routine</a>
             {{ range first 2 $protocols }}

@@ -4,6 +4,7 @@ description: "Retinol is the most effective OTC anti-ageing ingredient. It is al
 date: 2026-03-10
 tags: ["retinoids", "anti-ageing", "beginners", "guide"]
 read_time: 9
+references: [kafi2007, milosheska2022, neale2019, rau2024]
 ---
 
 ## Why retinol works (and why people struggle with it)
@@ -76,7 +77,7 @@ Retinisation is the adjustment period where your skin acclimates to retinol. It 
 
 Two supplements are particularly relevant for retinol users:
 
-**[Vitamin D (1,000–2,000 IU)](/supplements/vitamin-d/):** Since you are now wearing daily sunscreen (mandatory with retinol), oral vitamin D ensures you maintain adequate status despite reduced cutaneous synthesis.
+**[Vitamin D](/supplements/vitamin-d/):** Only needed if you get little sun, have darker skin, live far from the equator or have tested low. Real-world studies mostly find daily sunscreen does not cause deficiency, so you don't need to choose. [More on sunscreen and vitamin D](/blog/sunscreen-vitamin-d-paradox/).
 
 **[Oral collagen peptides (2.5–10g daily)](/supplements/collagen-peptides/):** Retinol stimulates collagen production from the outside; oral collagen peptides may support it from the inside. This combination addresses collagen support from both directions. Our [Stack Checker](/stack-checker/) identifies this as a synergy.
 

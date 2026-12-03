@@ -13,8 +13,8 @@ what_it_does: |
   The critical nuance with selenium is the U-shaped dose-response curve: both deficiency and excess are harmful. Selenium has a narrow therapeutic window, and supplementation is only beneficial when baseline status is inadequate. Unlike some minerals where more is simply excreted, selenium toxicity (selenosis) is a real concern at chronic intakes above 400mcg daily.
 skin_benefits:
   - "Antioxidant defence through glutathione peroxidase support"
-  - "UV damage protection (when combined with other antioxidants)"
-  - "May reduce skin cancer risk in deficient populations"
+  - "UV damage protection (laboratory evidence only)"
+  - "Does NOT prevent skin cancer, and raised squamous cell carcinoma risk in one major trial"
   - "Immune function support relevant to skin infection resistance"
   - "Possible improvement in inflammatory skin conditions when deficiency is corrected"
 dosing: |
@@ -48,10 +48,26 @@ common_mistakes:
   - "Eating large quantities of Brazil nuts daily (easy to exceed safe limits — 2 per day is sufficient)"
   - "Assuming more antioxidant supplementation is always better — selenium has a clear toxicity threshold"
 key_studies: |
-  **Clark et al. (1996):** The Nutritional Prevention of Cancer (NPC) trial found 200mcg selenium daily reduced non-melanoma skin cancer risk by 25% and overall cancer mortality by 50% — but subsequent analysis revealed benefits were limited to those with LOW baseline selenium. Selenium-adequate participants showed no benefit and possible harm. (*JAMA*)
+  **Clark et al. (1996):** The Nutritional Prevention of Cancer trial gave 200mcg selenium daily to 1,312 people with a history of skin cancer. Selenium did **not** reduce skin cancer, the trial's main goal, although it was linked to fewer of some other cancers. (*JAMA*)
 
-  **Lippman et al. (SELECT, 2009):** Large trial (35,000+ men) found 200mcg selenium daily did NOT reduce prostate or skin cancer risk in selenium-adequate populations. Established that selenium supplementation is only beneficial when correcting deficiency. (*JAMA*)
+  **Duffield-Lillico et al. (2003):** Full follow-up of the same trial: selenium did not prevent basal cell carcinoma and **increased** the risk of squamous cell carcinoma by about 25%. (*Journal of the National Cancer Institute*)
 
-  **Rayman (2012):** Comprehensive review of selenium and health, establishing the U-shaped dose-response relationship and emphasising that supplementation should target the narrow window of adequacy (85–120mcg daily intake), not maximise intake. (*The Lancet*)
+  **Lippman et al. (SELECT, 2009):** Trial of over 35,000 men: 200mcg selenium daily did not prevent prostate or other cancers. (*JAMA*)
+
+  **Rayman (2012):** Review of selenium and health, describing a U-shaped relationship: both too little and too much can be harmful. (*The Lancet*)
 timeline: "Selenium status improves within 2–4 weeks of supplementation. Skin-specific effects from correcting deficiency are gradual, building over 4–8 weeks. If baseline status is adequate, no additional skin benefit should be expected from supplementation."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Correcting deficiency"
+    grade: limited
+    refs: [rayman2012]
+  - outcome: "Preventing skin cancer"
+    grade: against
+    note: "In the largest trial, selenium did not prevent skin cancer and increased the risk of squamous cell carcinoma."
+    refs: [clark1996, duffieldlillico2003, lippman2009]
+references: [rayman2012, clark1996, duffieldlillico2003, lippman2009]
+safety:
+  pregnancy: "Ask your doctor, midwife or pharmacist before taking any supplement in pregnancy or while breastfeeding. Selenium is in most pregnancy multivitamins; avoid doubling up."
+  medications: "Check with your doctor if you take blood thinners or have a thyroid condition."
+  conditions: "Anyone with a history of skin cancer: one major trial found selenium supplements increased squamous cell carcinoma risk."
 ---

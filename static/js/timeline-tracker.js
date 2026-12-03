@@ -14,7 +14,7 @@ tretinoin:{name:"Tretinoin (Rx)",cat:"Retinoid",phases:[
 {w:4,e:8,l:"Adaptation",d:"Irritation subsides. Skin adjusts to new turnover rate.",c:"#B86420",i:"🔄"},
 {w:8,e:16,l:"Texture + tone",d:"Smoother skin, reduced fine lines, improved pigmentation.",c:"#A68A30",i:"✨"},
 {w:16,e:52,l:"Full remodelling",d:"Progressive collagen rebuilding. Peak results at 6-12 months.",c:"#3D7A52",i:"💎"}
-],ev:"Strong — gold standard",tip:"Tretinoin improves skin for up to 2 years of consistent use. Long-term investment."},
+],ev:"Strong",tip:"Tretinoin improves skin for up to 2 years of consistent use. Long-term investment."},
 
 vitamin_c:{name:"Vitamin C Serum (L-AA)",cat:"Antioxidant",phases:[
 {w:0,e:2,l:"Antioxidant protection",d:"UV free radical scavenging is immediate. Photoprotection from day one.",c:"#3D7A52",i:"🛡️"},

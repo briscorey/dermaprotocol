@@ -4,8 +4,8 @@ title: "Centella Asiatica (Cica)"
 seo_title: "Centella Asiatica (Cica) for Skin: Benefits & Evidence"
 description: "A traditional wound-healing botanical with modern evidence for barrier repair, calming irritation, and supporting collagen."
 category: "Botanical / Calming"
-summary: "Centella asiatica extract and its active compounds (madecassoside, asiaticoside, asiatic acid, madecassic acid) have moderate evidence for wound healing, barrier repair, and anti-inflammatory effects. It is one of the best-tolerated calming ingredients available."
-evidence_strength: "moderate"
+summary: "Centella asiatica extract and its active compounds (madecassoside, asiaticoside, asiatic acid, madecassic acid) have limited but encouraging human evidence (mostly small studies) for wound healing, barrier repair and calming effects. It is one of the best-tolerated calming ingredients available."
+evidence_strength: "limited"
 tags: ["topical", "barrier support", "calming", "wound healing"]
 what_it_does: |
   Centella asiatica contains four key active triterpenoid compounds: madecassoside, asiaticoside, asiatic acid, and madecassic acid. These compounds stimulate collagen I and III synthesis, promote fibroblast proliferation, reduce inflammatory cytokine production (IL-1β, TNF-α), and enhance wound healing by accelerating re-epithelialisation.
@@ -34,4 +34,17 @@ combines_poorly:
   - "Rarely conflicts with anything — this is one of its key advantages"
 timeline: "Calming effects are often immediate or within days. Barrier repair support becomes apparent over 1–4 weeks. Collagen-stimulating effects (from asiaticoside) are slower and more subtle, building over months."
 disclaimer: "Centella asiatica is a cosmetic ingredient. While it has wound-healing properties, it is not a substitute for medical wound care. For persistent skin conditions, consult a dermatologist."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Wound healing and scars"
+    grade: limited
+    note: "Small human studies, often of medical-grade extracts rather than cosmetic 'cica' products."
+    refs: [bylka2013]
+  - outcome: "Calming irritation and supporting the barrier"
+    grade: limited
+    refs: [bylka2013]
+references: [bylka2013]
+safety:
+  pregnancy: "Topical use is generally considered low risk, but there is little specific safety data. Ask if unsure."
+  conditions: "People with allergies to plants in the carrot/celery family (Apiaceae) should patch test first."
 ---

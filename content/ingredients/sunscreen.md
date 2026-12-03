@@ -39,6 +39,27 @@ combines_well:
   - "Every active ingredient (sunscreen protects their work)"
 combines_poorly:
   - "Nothing — sunscreen is universally compatible. Apply as the LAST step of skincare, before makeup"
-timeline: "Protection is immediate upon application. Photoageing prevention is cumulative — consistent daily use for years produces dramatically less ageing than inconsistent use. One Australian twin study found that the twin who used sunscreen regularly appeared up to 10 years younger."
+timeline: "Protection is immediate upon application. Photoageing prevention is cumulative — consistent daily use for years produces dramatically less ageing than inconsistent use. In a randomised trial in Australia, adults who applied sunscreen daily for four and a half years showed no detectable increase in skin ageing, unlike those who used it only when they chose to."
 disclaimer: "Sunscreen reduces but does not eliminate UV exposure. Seek shade during peak UV hours (10am–4pm). Wear protective clothing when possible. No sunscreen provides 100% protection. Examine unusual moles or skin changes with a dermatologist."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Preventing photoageing"
+    grade: strong
+    refs: [hughes2013]
+  - outcome: "Preventing squamous cell skin cancer"
+    grade: strong
+    refs: [green2011]
+  - outcome: "Preventing melanoma"
+    grade: moderate
+    note: "Daily use halved melanoma in a long-term trial, though the result was borderline for melanoma overall."
+    refs: [green2011]
+  - outcome: "Causing vitamin D deficiency in real-life use"
+    grade: against
+    note: "Real-world studies mostly find no effect on vitamin D levels."
+    refs: [neale2019]
+references: [hughes2013, green2011, neale2019]
+safety:
+  pregnancy: "Sunscreen is safe and recommended in pregnancy, when pigmentation (melasma) is more likely. Mineral filters suit sensitive skin."
+  conditions: "Babies under 6 months should be kept out of direct sun rather than relying on sunscreen."
+  see_a_doctor: "a mole or spot is new, changing in size, shape or colour, bleeding, itching or not healing."
 ---

@@ -139,7 +139,7 @@ function score(){
   }
   if(gaps.length>0){
     h+='<div style="padding:20px;background:var(--bg-card);border:1.5px solid var(--border-light);border-radius:16px;margin-bottom:16px"><h3 style="font-size:13px;font-weight:600;margin-bottom:8px">Supplement Considerations</h3><p style="font-size:12px;color:var(--text-secondary);margin-bottom:10px">When diet alone doesn\'t cover these gaps:</p>';
-    if(gaps.indexOf('vitD')>=0)h+='<p style="font-size:12px;color:var(--text-secondary);margin-bottom:6px">• <strong>Vitamin D3</strong> (1,000–2,000 IU) — especially if wearing daily sunscreen</p>';
+    if(gaps.indexOf('vitD')>=0)h+='<p style="font-size:12px;color:var(--text-secondary);margin-bottom:6px">• <strong>Vitamin D3</strong> (1,000–2,000 IU) — if you get little sun, have darker skin or it is winter</p>';
     if(gaps.indexOf('omega3')>=0)h+='<p style="font-size:12px;color:var(--text-secondary);margin-bottom:6px">• <strong>Omega-3</strong> (1–2g EPA+DHA) — take with a fat-containing meal</p>';
     if(gaps.indexOf('zinc')>=0)h+='<p style="font-size:12px;color:var(--text-secondary);margin-bottom:6px">• <strong>Zinc</strong> (15–30mg) — picolinate or bisglycinate for absorption</p>';
     if(gaps.indexOf('selenium')>=0)h+='<p style="font-size:12px;color:var(--text-secondary);margin-bottom:6px">• <strong>Selenium</strong> — 1–2 Brazil nuts daily covers your requirement</p>';

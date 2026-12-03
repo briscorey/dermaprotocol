@@ -4,8 +4,8 @@ title: "Hyaluronic Acid"
 seo_title: "Hyaluronic Acid for Skin: Benefits, How It Works & Tips"
 description: "A powerful humectant that draws water into the skin. Universally tolerated, but the source of hydration matters."
 category: "Humectant"
-summary: "Hyaluronic acid (HA) is a glycosaminoglycan naturally present in skin that can hold up to 1,000 times its weight in water. Topical HA draws moisture into the epidermis, improving hydration, plumpness, and fine line appearance — but it needs to be sealed in with an occlusive or moisturiser."
-evidence_strength: "strong"
+summary: "Hyaluronic acid (HA) is a glycosaminoglycan naturally present in skin that can bind many times its own weight in water. Topical HA draws moisture into the epidermis, improving hydration, plumpness, and fine line appearance — but it needs to be sealed in with an occlusive or moisturiser."
+evidence_strength: "moderate"
 tags: ["topical", "hydration", "beginner-friendly"]
 what_it_does: |
   Hyaluronic acid is a naturally occurring polysaccharide found throughout the body, with approximately 50% residing in skin tissue. It functions as a humectant — drawing water from the environment and from deeper skin layers into the epidermis, improving surface hydration, plumpness, and the appearance of fine dehydration lines.
@@ -40,4 +40,16 @@ combines_poorly:
   - "Nothing — HA has no known negative interactions. The only concern is application method (apply to damp skin, seal with moisturiser)"
 timeline: "Immediate hydration improvement (within hours). Cumulative hydration benefit over 2–4 weeks of consistent use. Fine line improvement from hydration is visible quickly but temporary — it depends on continued use."
 disclaimer: "Hyaluronic acid is a cosmetic hydrating ingredient. It does not treat skin conditions. Results are temporary and hydration-dependent."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Skin hydration"
+    grade: moderate
+    refs: [pavicic2011, draelos2018]
+  - outcome: "Fine lines (temporary, from hydration)"
+    grade: limited
+    note: "One small manufacturer-linked trial; effects fade when you stop."
+    refs: [pavicic2011]
+references: [pavicic2011, draelos2018]
+safety:
+  pregnancy: "Topical hyaluronic acid is considered safe in pregnancy and breastfeeding."
 ---

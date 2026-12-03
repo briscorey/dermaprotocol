@@ -5,7 +5,7 @@ seo_title: "Squalane for Skin: Benefits, How to Use & Who It Is For"
 description: "A lightweight, stable emollient that mimics skin's natural lipids. Excellent for barrier repair and sealing in moisture without heaviness."
 category: "Emollient / Lipid"
 summary: "Squalane is the hydrogenated (stable) form of squalene, a lipid naturally produced by skin. It is an excellent lightweight emollient that reinforces the skin barrier, reduces transepidermal water loss, and is non-comedogenic despite being an oil. Well tolerated by virtually all skin types."
-evidence_strength: "moderate"
+evidence_strength: "limited"
 tags: ["topical", "barrier support", "hydration", "beginner-friendly"]
 what_it_does: |
   Squalane works as an emollient — it fills the spaces between skin cells, smoothing the surface and reducing transepidermal water loss (TEWL). Because squalane is bioidentical to squalene (which constitutes 10–12% of skin surface lipids), it integrates seamlessly into the skin's existing lipid structure without disrupting barrier function.
@@ -35,4 +35,13 @@ combines_poorly:
   - "Silicone-heavy products (may pill when layered)"
 timeline: "Barrier support and moisture retention improvements are often noticeable within days. Squalane is not an active — it does not 'treat' anything. Its value is in maintaining the conditions that allow active ingredients to work and keeping the barrier healthy."
 disclaimer: "Squalane is a cosmetic emollient, not an active treatment. It supports skin barrier function but does not treat specific skin conditions. It is a vehicle and protector, not a cure."
+reviewed: 2026-12-03
+evidence:
+  - outcome: "Moisturising and softening skin"
+    grade: limited
+    note: "Well-established as a cosmetic emollient, but there are few clinical trials of squalane on its own."
+    refs: [kim2012squalane]
+references: [kim2012squalane]
+safety:
+  pregnancy: "Considered safe in pregnancy and breastfeeding."
 ---

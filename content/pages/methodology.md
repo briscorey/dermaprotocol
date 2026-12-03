@@ -6,9 +6,9 @@ url: /methodology/
 
 ## How We Evaluate Evidence
 
-DermaProtocol exists to help people make better decisions about skincare, supplements, and nutrition for skin health. Every claim on this site is grounded in published research, and we are transparent about how strong — or weak — that evidence is.
+DermaProtocol exists to help people make better decisions about skincare, supplements, and nutrition for skin health. Every evidence grade on this site is backed by published research, listed as numbered references (with DOI or PubMed links) at the bottom of the page, and we are transparent about how strong — or weak — that evidence is.
 
-We do not chase trends, amplify marketing claims, or recommend products based on popularity. We read the studies, assess their quality, and present what the evidence actually supports.
+We do not amplify marketing claims or recommend products based on popularity. We do cover popular ingredients even when the evidence is thin, because people are already using them, and in those cases we label the gap clearly rather than leaving the ingredient out. We read the studies, assess their quality, and present what the evidence actually supports.
 
 ## Our Evidence Grading System
 
@@ -24,7 +24,7 @@ Every ingredient and recommendation on DermaProtocol carries an evidence grade. 
     <span class="evidence-bar__label">Strong Evidence</span>
   </div>
 </div>
-Multiple randomised controlled trials (RCTs) in humans with consistent, meaningful effects. The evidence is robust enough to inform confident recommendations. Example: tretinoin for wrinkle reduction.
+At least two adequately sized randomised controlled trials (RCTs) in humans, or a systematic review or meta-analysis of RCTs, showing consistent effects that are large enough to notice in real life (not just statistically significant). Clinical guidelines from bodies such as the American Academy of Dermatology usually agree. Examples: tretinoin for photoageing; topical retinoids and benzoyl peroxide for acne; daily sunscreen for preventing photoageing.
 </div>
 
 <div class="alert alert--info" style="margin-bottom:var(--sp-4)">
@@ -34,7 +34,7 @@ Multiple randomised controlled trials (RCTs) in humans with consistent, meaningf
     <span class="evidence-bar__label">Moderate Evidence</span>
   </div>
 </div>
-Some RCTs with generally positive results, but limitations exist — small sample sizes, short durations, or inconsistent findings across studies. Useful evidence, but with caveats. Example: oral collagen peptides for skin hydration.
+Some RCTs with generally positive results, but with clear limitations: small samples (often under 100 people), short durations (under 6 months), heavy reliance on manufacturer-funded trials, or results that don't always agree. Useful evidence, but with caveats. Example: oral collagen peptides for skin hydration and elasticity.
 </div>
 
 <div class="alert" style="margin-bottom:var(--sp-4);border-left:3px solid var(--text-muted);padding:var(--sp-4) var(--sp-5)">
@@ -44,7 +44,7 @@ Some RCTs with generally positive results, but limitations exist — small sampl
     <span class="evidence-bar__label">Limited Evidence</span>
   </div>
 </div>
-Few human studies, primarily observational data, or only pilot/preliminary trials. Promising but not yet reliable enough for confident recommendations. We note what exists and what is missing.
+Few human studies, mainly observational data, or only small pilot trials with mixed results. Promising but not yet reliable enough for confident recommendations. We note what exists and what is missing. Examples: oral zinc for acne; probiotics for acne; topical peptides for wrinkles.
 </div>
 
 <div class="alert" style="border-left:3px solid var(--text-muted);padding:var(--sp-4) var(--sp-5)">
@@ -54,7 +54,7 @@ Few human studies, primarily observational data, or only pilot/preliminary trial
     <span class="evidence-bar__label">Emerging</span>
   </div>
 </div>
-Primarily in vitro (cell culture) or animal studies. May have theoretical basis but lacks meaningful human evidence. We include these ingredients only when they are widely discussed and consumer interest is high, with clear labelling of the evidence gap.
+Mainly cell-culture or animal studies, with a plausible mechanism but little or no meaningful human evidence for the outcome in question. We include these only when people are widely using or asking about them, with clear labelling of the evidence gap. Example: oral magnesium for skin health (the evidence is for sleep, not skin).
 </div>
 
 </div>
@@ -74,7 +74,9 @@ Our process for evaluating ingredients follows a consistent methodology:
 
 **5. Practical translation.** We convert findings into actionable guidance: effective concentration ranges, timing, combination compatibility, realistic timelines, and common mistakes.
 
-**6. Ongoing review.** Published content is reviewed and updated as new significant research emerges. Every page carries a "last reviewed" indicator.
+**6. Citations.** Every evidence grade links to numbered references at the bottom of the page. Each reference has a DOI or PubMed link so you can check the source yourself.
+
+**7. Ongoing review.** Every page is re-checked at least once every 12 months, and sooner when a major guideline or trial is published. Each page shows the date of its last review, and the review date only changes when someone has actually re-checked the content.
 
 ## What We Do Not Do
 
@@ -100,10 +102,10 @@ Our primary sources include:
 
 - **PubMed / MEDLINE** — The standard biomedical literature database maintained by the U.S. National Library of Medicine
 - **Cochrane Library** — Systematic reviews considered the highest standard of evidence-based healthcare evidence
-- **Google Scholar** — For broader coverage including dermatology journals, nutrition research, and cosmetic science publications
+- **Google Scholar** — Used only as a search tool to find studies the databases above may miss (for example cosmetic-science journals). We always cite the published paper itself, never a Scholar listing
 - **Regulatory databases** — FDA, EMA, and TGA databases for safety and approved claims data
 
-We cite specific studies inline where they directly support a claim. General background knowledge is synthesised from multiple sources without individual citation.
+Every page lists its key sources as numbered references. Where a whole outcome rests on one or two small or manufacturer-funded studies, we say so next to the grade.
 
 ## Editorial Independence
 
@@ -115,12 +117,12 @@ If we introduce affiliate links or partnerships in the future, they will be clea
 
 We are transparent about what this site cannot do:
 
-- We are not dermatologists, and this content does not replace professional medical advice
+- DermaProtocol is written by Corey Zocchi, a science educator, not a dermatologist or doctor. Content is researched from the published literature but is **not medically reviewed**, and it does not replace professional medical advice
 - Evidence grades reflect published research, which has its own biases (publication bias, funding bias, geographic bias)
-- Skincare research is often funded by ingredient manufacturers, which we note where relevant
+- Skincare and supplement research is often funded by ingredient manufacturers. When a grade depends mainly on manufacturer-funded trials, we say so in the note beside that grade
 - Individual responses to ingredients vary significantly based on genetics, skin type, environment, and overall health
 - Our coverage is selective — we cannot review every ingredient or product on the market
 
 ## Contact and Corrections
 
-If you believe any content on DermaProtocol contains an error, misrepresents a study, or needs updating based on new evidence, we want to know. Accuracy is our primary obligation. Contact us at <strong>corrections@dermaprotocol.org</strong>.
+If you believe any content on DermaProtocol contains an error, misrepresents a study, or needs updating based on new evidence, we want to know. Accuracy is our primary obligation. Email <a href="mailto:corrections@dermaprotocol.org">corrections@dermaprotocol.org</a> or see the <a href="/contact/">contact page</a>. Significant corrections are noted on the page that changed.

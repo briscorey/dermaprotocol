@@ -4,6 +4,11 @@ title: "Rosacea Protocol"
 seo_title: "Rosacea Protocol: Gentle Routine, Triggers & Supplements"
 description: "A careful, minimal approach to managing rosacea-prone skin — protecting the barrier, reducing triggers, and using the few evidence-backed actives that are tolerated."
 goal: "Calm & Control"
+references: [vanzuuren2011, liu2006, thiboutot2020, schaller2020, chen2015]
+safety:
+  pregnancy: "Azelaic acid is generally considered one of the more suitable rosacea treatments in pregnancy, but check with your doctor or midwife first."
+  medications: "Supplements can interact with medicines: omega-3 with blood thinners, vitamin D with some heart and water tablets, magnesium and zinc with some antibiotics and thyroid medicine. Check with a pharmacist."
+  see_a_doctor: "your eyes are affected (gritty, sore, red or light-sensitive eyes need prompt review), skin is thickening on the nose, flushing is severe, or symptoms aren't improving after 12 weeks. Prescription treatments work well for rosacea."
 ---
 
 <div class="detail-section">
@@ -82,9 +87,9 @@ This is where DermaProtocol's approach is different. We consider what you take i
 </div>
 
 <ul>
-<li><strong>Omega-3 (1–2g EPA+DHA daily)</strong> — <a href="/supplements/omega-3/">Moderate evidence</a> for reducing systemic inflammation. May help reduce baseline redness and inflammatory flare severity.</li>
-<li><strong>Vitamin D (1,000–2,000 IU daily)</strong> — <a href="/supplements/vitamin-d/">Rosacea patients</a> often have lower vitamin D levels. Correcting deficiency may support immune regulation.</li>
-<li><strong>Nicotinamide (500mg twice daily)</strong> — <a href="/supplements/nicotinamide/">Strong evidence</a> for skin DNA repair. May provide additional anti-inflammatory support.</li>
+<li><strong>Omega-3 (1–2g EPA+DHA daily)</strong> — <a href="/supplements/omega-3/">Limited evidence</a> for skin, and not tested specifically in rosacea. Check first if you take blood thinners.</li>
+<li><strong>Vitamin D (1,000–2,000 IU daily)</strong> — <a href="/supplements/vitamin-d/">Only worth taking</a> if your levels are low or you get little sun. There is no good evidence it treats rosacea.</li>
+<li><strong>Nicotinamide (500mg twice daily)</strong> — <a href="/supplements/nicotinamide/">Studied for skin cancer prevention</a> in high-risk people, not for rosacea. Any benefit for redness is unproven.</li>
 </ul>
 <p>Probiotics (particularly <em>Lactobacillus</em> strains) have emerging but inconclusive evidence for rosacea. If gut health is a concern, this is worth discussing with a gastroenterologist.</p>
 </div>
