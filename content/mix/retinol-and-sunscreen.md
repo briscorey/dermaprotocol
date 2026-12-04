@@ -1,6 +1,6 @@
 ---
 title: Can You Use Retinol and Sunscreen Together?
-seo_title: Can You Mix Retinol and Sunscreen? Use together
+seo_title: Can You Mix Retinol and Sunscreen?
 description: Yes, and you should. Retinol makes skin more sensitive to the sun, so use SPF 30+ every morning while you use it.
 date: '2026-12-04'
 a: retinol

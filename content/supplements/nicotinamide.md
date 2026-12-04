@@ -1,7 +1,7 @@
 ---
 date: 2026-03-18
 title: "Nicotinamide (Vitamin B3 Oral)"
-seo_title: "Nicotinamide (Vitamin B3) for Skin Cancer Prevention and Barrier"
+seo_title: "Nicotinamide (Oral Vitamin B3): Uses, Dose and Evidence"
 description: "Oral niacinamide for UV damage prevention, skin cancer risk reduction, and systemic anti-inflammatory support."
 category: "Water-Soluble Vitamin"
 summary: "Oral nicotinamide (vitamin B3, 500mg twice daily) has good evidence from one large trial for reducing new non-melanoma skin cancers and actinic keratoses in people at high risk. It supports cellular energy production and DNA repair after UV exposure."
@@ -76,4 +76,9 @@ safety:
   pregnancy: "Ask your doctor, midwife or pharmacist before taking any supplement in pregnancy or while breastfeeding."
   medications: "High doses may interact with some medicines, including those affecting the liver or blood sugar. Tell your doctor or pharmacist, especially if you have had an organ transplant."
   see_a_doctor: "you have had skin cancer or many sun-damage patches. Nicotinamide is an add-on to regular skin checks with your doctor, not a replacement."
+faq:
+  - q: What is nicotinamide used for?
+    a: Mainly for lowering the risk of new non-melanoma skin cancers and sun-damage spots (actinic keratoses) in people at high risk, at 500 mg twice a day, based on a large trial. Benefits stopped when people stopped taking it.
+  - q: Is nicotinamide the same as niacin?
+    a: No. Both are forms of vitamin B3, but niacin (nicotinic acid) causes flushing and has not shown the same skin-cancer benefit. Check the label says nicotinamide or niacinamide.
 ---

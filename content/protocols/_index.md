@@ -1,4 +1,4 @@
 ---
 title: "Protocols"
-description: "Structured, goal-based protocols for common skin concerns."
+description: "Step-by-step skincare routines for acne, pigmentation, ageing, rosacea and sensitive skin, built from the evidence."
 ---

@@ -1,6 +1,6 @@
 ---
 title: Can You Use Retinol and Vitamin C Together?
-seo_title: Can You Mix Retinol and Vitamin C? Use at different times
+seo_title: Can You Mix Retinol and Vitamin C?
 description: 'Yes, but at different times of day: vitamin C in the morning under sunscreen, retinol at night. Layering them in one step is more likely to irritate.'
 date: '2026-12-04'
 a: retinol

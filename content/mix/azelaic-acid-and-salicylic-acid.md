@@ -1,6 +1,6 @@
 ---
 title: Can You Use Azelaic acid and Salicylic acid Together?
-seo_title: Can You Mix Azelaic acid and Salicylic acid? Use together
+seo_title: Can You Mix Azelaic acid and Salicylic acid?
 description: Yes, with care. Azelaic acid is gentle; add salicylic acid a few times a week if you need help with blackheads.
 date: '2026-12-04'
 a: azelaic-acid

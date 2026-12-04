@@ -1,6 +1,6 @@
 ---
 title: Can You Take Omega-3 and Blood thinners Together?
-seo_title: Can You Mix Omega-3 and Blood thinners? Check with a pharmacist first
+seo_title: Can You Mix Omega-3 and Blood thinners?
 description: Check with your doctor or pharmacist first. Normal doses don't seem to raise bleeding risk much, but high doses of EPA may, and blood thinners are a medicine where small changes matter.
 date: '2026-12-04'
 a: omega-3

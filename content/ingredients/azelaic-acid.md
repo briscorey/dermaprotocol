@@ -45,4 +45,9 @@ safety:
   pregnancy: "Often considered one of the more pregnancy-compatible options for acne and rosacea, because little is absorbed. Still check with your doctor or midwife first."
   conditions: "People with very sensitive or broken skin may sting at first. Avoid the eyes and lips."
   see_a_doctor: "rosacea affects your eyes (gritty, red or sore eyes), your skin is thickening around the nose, or acne or rosacea is not improving after 12 weeks."
+faq:
+  - q: Is azelaic acid good for rosacea?
+    a: Yes. It has strong evidence for the bumps and pustules of rosacea and is a recommended treatment, usually at 15% by prescription.
+  - q: Can I use azelaic acid in pregnancy?
+    a: It is often considered one of the more suitable options because little is absorbed, but check with your doctor or midwife first.
 ---

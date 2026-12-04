@@ -1,6 +1,6 @@
 ---
 title: Can You Use Niacinamide and Tranexamic acid Together?
-seo_title: Can You Mix Niacinamide and Tranexamic acid? Use together
+seo_title: Can You Mix Niacinamide and Tranexamic acid?
 description: Yes. Both are gentle options for dark spots and melasma, and they are often combined.
 date: '2026-12-04'
 a: niacinamide

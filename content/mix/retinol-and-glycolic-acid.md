@@ -1,6 +1,6 @@
 ---
 title: Can You Use Retinol and Glycolic acid Together?
-seo_title: Can You Mix Retinol and Glycolic acid? Use at different times
+seo_title: Can You Mix Retinol and Glycolic acid?
 description: Yes, but not on the same night. Alternate them, for example retinol on Monday, glycolic acid on Wednesday, and rest nights in between.
 date: '2026-12-04'
 a: retinol

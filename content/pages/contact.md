@@ -1,4 +1,5 @@
 ---
+seo_title: "Contact DermaProtocol and Report a Correction"
 title: "Contact"
 description: "How to contact DermaProtocol, report an error or suggest a correction."
 url: /contact/

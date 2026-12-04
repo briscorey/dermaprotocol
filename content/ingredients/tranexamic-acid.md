@@ -1,7 +1,7 @@
 ---
 date: 2026-03-18
 title: "Tranexamic Acid"
-seo_title: "Tranexamic Acid for Pigmentation and Melasma: Evidence Guide"
+seo_title: "Tranexamic Acid for Melasma: Creams vs Tablets, and the Evidence"
 description: "A rising evidence base for melasma and pigmentation. Originally a blood-clotting agent, now one of the most promising topical brightening ingredients."
 category: "Brightening Agent"
 summary: "Tranexamic acid inhibits melanin production by blocking the plasminogen-to-plasmin conversion that activates melanocytes. It has growing RCT evidence for melasma treatment (both oral and topical) and is well tolerated with minimal irritation."
@@ -49,4 +49,11 @@ safety:
   pregnancy: "Do not take oral tranexamic acid for melasma in pregnancy. There is little data on topical use; ask your doctor or midwife."
   medications: "Oral tranexamic acid is not suitable with hormonal contraception or hormone therapy, or if you have had a blood clot, stroke or clotting disorder. It must be prescribed."
   see_a_doctor: "you think you have melasma, or pigmentation is new, changing or patchy. A dermatologist can confirm the diagnosis."
+faq:
+  - q: Does tranexamic acid work for melasma?
+    a: Tablets (prescription only) have moderate evidence for melasma. Creams and serums have more limited evidence. Either way, daily sunscreen matters most.
+  - q: Is tranexamic acid cream as good as tablets?
+    a: Probably not. Reviews find tablets work better than topical forms, but tablets carry medical risks and need a doctor.
+  - q: Can I use tranexamic acid with vitamin C or niacinamide?
+    a: Yes. They work in different ways and are often combined. See our mixing pages for how to layer them.
 ---

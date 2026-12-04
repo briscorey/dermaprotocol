@@ -1,6 +1,6 @@
 ---
 title: Can You Use Vitamin C and Salicylic acid Together?
-seo_title: Can You Mix Vitamin C and Salicylic acid? Use at different times
+seo_title: Can You Mix Vitamin C and Salicylic acid?
 description: Better at different times. Both are acidic and can irritate together. Use vitamin C in the morning and salicylic acid at night or as a wash-off cleanser.
 date: '2026-12-04'
 a: vitamin-c

@@ -1,7 +1,7 @@
 ---
 date: 2026-03-18
 title: "Retinol vs Tretinoin"
-seo_title: "Retinol vs Tretinoin: Which Retinoid Is Right for You?"
+seo_title: "Tretinoin vs Retinol: Differences, Strength and Which to Use"
 description: "OTC versus prescription retinoid. When to start with retinol and when to step up to tretinoin."
 short_answer: "Start with retinol if you've never used a retinoid. Move to prescription tretinoin, with a doctor, if retinol isn't enough after about 12 weeks or if your acne is more than mild. Tretinoin is stronger and better studied but more irritating."
 faq:

@@ -1,6 +1,6 @@
 ---
 title: Can You Use Niacinamide and Azelaic acid Together?
-seo_title: Can You Mix Niacinamide and Azelaic acid? Use together
+seo_title: Can You Mix Niacinamide and Azelaic acid?
 description: Yes. Both are gentle and suit acne-prone, red or uneven skin.
 date: '2026-12-04'
 a: niacinamide

@@ -21,11 +21,10 @@ enableGitInfo = true
   author = "DermaProtocol"
   author_name = "Corey Zocchi"
   contact_email = "corrections@dermaprotocol.org"
-  home_title = "Evidence-Graded Skincare, Supplements and Nutrition"
+  home_title = "Evidence-Graded Skincare and Supplements"
 
 [taxonomies]
   tag = "tags"
-  category = "categories"
 
 [menu]
   [[menu.main]]
@@ -74,7 +73,7 @@ enableGitInfo = true
     notAlternative = true
 
 [outputs]
-  home = ["HTML", "RSS"]
+  home = ["HTML", "RSS", "robots"]
   section = ["HTML", "RSS"]
   taxonomy = ["HTML"]
   term = ["HTML"]

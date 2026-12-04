@@ -1,6 +1,6 @@
 ---
 title: Can You Use Vitamin C and Alpha arbutin Together?
-seo_title: Can You Mix Vitamin C and Alpha arbutin? Use together
+seo_title: Can You Mix Vitamin C and Alpha arbutin?
 description: Yes. Alpha arbutin and vitamin C are both gentle brighteners and can be used in the same routine.
 date: '2026-12-04'
 a: vitamin-c

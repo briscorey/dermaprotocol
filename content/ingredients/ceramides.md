@@ -53,4 +53,7 @@ references: [rajkumar2023, draelos2018, draelos2023, vansmeden2016]
 safety:
   pregnancy: "Ceramide moisturisers are considered safe in pregnancy and breastfeeding."
   see_a_doctor: "dry, itchy, cracked or weeping skin isn't improving with a moisturiser. It may be eczema or another condition that needs treatment."
+faq:
+  - q: Can I use ceramides with hyaluronic acid?
+    a: 'Yes. They work well together: hyaluronic acid draws water into the skin and ceramides help the barrier hold onto it. Many moisturisers contain both.'
 ---
