@@ -1,0 +1,40 @@
+# New references for explainers melanin-pathway and uv-sunscreen (builder d). Each verified in PubMed.
+petersen2014:
+  authors: Petersen B, Wulf HC
+  doi: 10.1111/phpp.12099
+  journal: Photodermatol Photoimmunol Photomed
+  pmid: '24313722'
+  title: Application of sunscreen--theory and reality
+  type: Review
+  year: 2014
+almutawa2013:
+  authors: Almutawa F, et al.
+  doi: 10.1111/phpp.12022
+  journal: Photodermatol Photoimmunol Photomed
+  pmid: '23458389'
+  title: Current status of photoprotection by window glass, automobile glass, window films, and sunglasses
+  type: Review
+  year: 2013
+ortonne2006:
+  authors: Ortonne JP
+  doi: 10.1111/j.1529-8019.2006.00085.x
+  journal: Dermatol Ther
+  pmid: '17014483'
+  title: Retinoid therapy of pigmentary disorders
+  type: Review
+  year: 2006
+davis2010:
+  authors: Davis EC, Callender VD
+  journal: J Clin Aesthet Dermatol
+  pmid: '20725554'
+  title: 'Postinflammatory hyperpigmentation: a review of the epidemiology, clinical features, and treatment options in skin of color'
+  type: Review
+  year: 2010
+sauer2023:
+  authors: Sauer N, et al.
+  doi: 10.5114/ada.2023.133955
+  journal: Postepy Dermatol Alergol
+  pmid: '38282869'
+  title: 'The multiple uses of azelaic acid in dermatology: mechanism of action, preparations, and potential therapeutic applications'
+  type: Review
+  year: 2023

@@ -1,0 +1,52 @@
+.ex--melanin-pathway .mp-lab{font-size:21px}
+.ex--melanin-pathway .mp-enz{font-weight:700;fill:var(--pen)}
+.ex--melanin-pathway .mp-nts{font-style:italic;fill:var(--text-muted)}
+.ex--melanin-pathway .mp-ah{fill:var(--pen)}
+.ex--melanin-pathway .mp-zone{fill:var(--hl-moderate);opacity:0;transition:opacity .3s}
+.ex--melanin-pathway .mp-zone.is-on{opacity:1}
+.ex--melanin-pathway .mp-sunc{fill:var(--hl-moderate);stroke:var(--ink);stroke-width:2}
+.ex--melanin-pathway .mp-rays path{stroke:var(--ink);stroke-width:2.5;stroke-linecap:square;fill:none}
+.ex--melanin-pathway .mp-signal{stroke:var(--pen);stroke-width:3;stroke-dasharray:8 6;fill:none}
+.ex--melanin-pathway .mp-cells rect{fill:none;stroke:var(--ink);stroke-width:2}
+.ex--melanin-pathway .mp-cells .mp-pig{fill:var(--hl-emerging)}
+.ex--melanin-pathway .mp-flake{fill:var(--ink);fill-opacity:.55;stroke:var(--ink);stroke-width:2}
+.ex--melanin-pathway .mp-base{stroke:var(--ink);stroke-width:2;fill:none;stroke-dasharray:6 4}
+.ex--melanin-pathway .mp-up{stroke:var(--pen);stroke-width:2.5;fill:none}
+.ex--melanin-pathway .mp-dots circle,.ex--melanin-pathway .mp-in,.ex--melanin-pathway .mp-go{fill:var(--ink)}
+.ex--melanin-pathway .mp-body{fill:var(--paper);stroke:var(--ink);stroke-width:2.5}
+.ex--melanin-pathway .mp-dend{stroke:var(--ink);stroke-width:5;fill:none;stroke-linecap:round}
+.ex--melanin-pathway .mp-react{stroke:var(--ink);stroke-width:2.5;fill:none}
+.ex--melanin-pathway .mp-tick{fill:var(--pen)}
+.ex--melanin-pathway .mp-step rect{fill:var(--paper);stroke:var(--ink);stroke-width:2;transition:fill .3s}
+.ex--melanin-pathway .mp-step text{font-size:22px;font-weight:700}
+.ex--melanin-pathway .mp-step.is-on rect{fill:var(--hl-moderate);stroke-width:3}
+.ex--melanin-pathway .mp-lead{stroke:var(--pen);stroke-width:1.5;stroke-dasharray:4 4;fill:none}
+.ex--melanin-pathway .mp-block{opacity:0;transition:opacity .3s}
+.ex--melanin-pathway .mp-block.is-on{opacity:1}
+.ex--melanin-pathway .mp-shield{stroke:var(--pen);stroke-width:7;fill:none}
+.ex--melanin-pathway .mp-note{font-size:21px;font-weight:700;fill:var(--pen)}
+.ex--melanin-pathway .mp-x{stroke:var(--pen);stroke-width:5;fill:none;stroke-linecap:square}
+.ex--melanin-pathway .mp-chev{stroke:var(--pen);stroke-width:4;fill:none}
+/* animation: signal flows, melanosomes travel up the branches, flakes shed, enzyme converts */
+.ex--melanin-pathway .mp-rays{transform-origin:52px 54px;animation:mp-pulse 3s ease-in-out infinite}
+.ex--melanin-pathway .mp-signal{animation:mp-flow 1.2s linear infinite}
+.ex--melanin-pathway .mp-go{animation:mp-l 3.6s ease-in-out infinite}
+.ex--melanin-pathway .mp-go--u{animation-name:mp-u;animation-delay:1.2s}
+.ex--melanin-pathway .mp-go--r{animation-name:mp-r;animation-delay:2.4s}
+.ex--melanin-pathway .mp-flake{animation:mp-shed 6s ease-in infinite}
+.ex--melanin-pathway .mp-flake:nth-child(2){animation-delay:2s}
+.ex--melanin-pathway .mp-flake:nth-child(3){animation-delay:4s}
+.ex--melanin-pathway .mp-tick{animation:mp-tyr 3s ease-in-out infinite}
+.ex--melanin-pathway .mp-block.is-on .mp-chev{animation:mp-bob 1s ease-in-out infinite}
+@keyframes mp-pulse{50%{transform:scale(1.15)}}
+@keyframes mp-flow{to{stroke-dashoffset:-28}}
+@keyframes mp-l{0%{transform:none;opacity:1}80%{transform:translate(-68px,-44px);opacity:1}100%{transform:translate(-68px,-44px);opacity:0}}
+@keyframes mp-u{0%{transform:none;opacity:1}80%{transform:translateY(-44px);opacity:1}100%{transform:translateY(-44px);opacity:0}}
+@keyframes mp-r{0%{transform:none;opacity:1}80%{transform:translate(68px,-44px);opacity:1}100%{transform:translate(68px,-44px);opacity:0}}
+@keyframes mp-shed{0%,40%{transform:none;opacity:1}80%{transform:translate(6px,-30px) rotate(-6deg);opacity:0}100%{opacity:0}}
+@keyframes mp-tyr{0%{transform:none;opacity:1}90%{transform:translateX(136px);opacity:1}100%{transform:translateX(136px);opacity:0}}
+@keyframes mp-bob{50%{transform:translateY(-5px)}}
+.ex--melanin-pathway .mp-flake,.ex--melanin-pathway .mp-go{transform-box:fill-box;transform-origin:center}
+@media(prefers-reduced-motion:reduce){.ex--melanin-pathway .mp-go--l{transform:translate(-34px,-22px)}.ex--melanin-pathway .mp-go--u{transform:translateY(-22px)}.ex--melanin-pathway .mp-go--r{transform:translate(34px,-22px)}}
+.ex--melanin-pathway .ex__controls .ex__btn{flex:0 1 auto}
+.ex--melanin-pathway .ex__btn[aria-pressed="true"],.ex--melanin-pathway .ex__btn:hover{color:var(--ink)}

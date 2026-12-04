@@ -1,0 +1,102 @@
+{{/* Melanin pathway: how a dark spot forms (trigger, tyrosinase, transfer, shedding) and which step each brightener acts on.
+     .focus: an ingredient slug (or a mix/comparison slug containing one) pre-selects that approach in JS. */}}
+<div class="ex__head">
+  <p class="ex__title">A dark spot is made in four steps, and each brightener blocks a different one</p>
+  <p class="ex__lede">Watch melanin being made at the base of the skin and passed up to the surface. Tap an approach to see which step it acts on.</p>
+</div>
+<svg viewBox="0 0 600 500" role="img" aria-labelledby="mp-t mp-d">
+  <title id="mp-t">How a dark spot forms</title>
+  <desc id="mp-d">A trigger such as UV light, inflammation or hormones reaches a melanocyte at the base of the epidermis. Inside it the enzyme tyrosinase turns tyrosine into melanin, packed into melanosomes. The melanocyte's branches pass melanosomes to the skin cells around it. Those cells move up and show as a dark patch until they shed from the surface. Not to scale.</desc>
+  <defs>
+    <marker id="mp-head" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mp-ah"/></marker>
+  </defs>
+  {{/* highlighter zones sit behind everything */}}
+  <rect class="mp-zone" data-s="1" x="16" y="8" width="404" height="92"/>
+  <rect class="mp-zone" data-s="2" x="174" y="324" width="94" height="66"/>
+  <rect class="mp-zone" data-s="2" x="16" y="402" width="404" height="68"/>
+  <rect class="mp-zone" data-s="3" x="100" y="268" width="242" height="62"/>
+  <rect class="mp-zone" data-s="4" x="100" y="120" width="242" height="98"/>
+
+  {{/* step 1: trigger */}}
+  <g class="mp-sun" aria-hidden="true">
+    <circle cx="52" cy="54" r="20" class="mp-sunc"/>
+    <g class="mp-rays"><path d="M52 22v-10M52 86v10M20 54h-10M84 54h10M29 31l-7-7M75 77l7 7M75 31l7-7M29 77l-7 7"/></g>
+  </g>
+  <text x="104" y="48" class="mp-lab">UV, inflammation,</text>
+  <text x="104" y="76" class="mp-lab">hormones</text>
+  <path class="mp-signal" d="M221 92 V 326" marker-end="url(#mp-head)"/>
+
+  {{/* skin: corneum flakes (row 0) and keratinocyte rows */}}
+  <g class="mp-cells">
+    <rect x="30" y="134" width="70" height="18"/><rect x="342" y="134" width="70" height="18"/>
+    <rect x="30" y="162" width="70" height="50"/><rect x="108" y="162" width="70" height="50" class="mp-pig"/><rect x="186" y="162" width="70" height="50" class="mp-pig"/><rect x="264" y="162" width="70" height="50" class="mp-pig"/><rect x="342" y="162" width="70" height="50"/>
+    <rect x="30" y="218" width="70" height="50"/><rect x="108" y="218" width="70" height="50" class="mp-pig"/><rect x="186" y="218" width="70" height="50" class="mp-pig"/><rect x="264" y="218" width="70" height="50" class="mp-pig"/><rect x="342" y="218" width="70" height="50"/>
+    <rect x="30" y="274" width="70" height="50"/><rect x="108" y="274" width="70" height="50" class="mp-pig"/><rect x="186" y="274" width="70" height="50" class="mp-pig"/><rect x="264" y="274" width="70" height="50" class="mp-pig"/><rect x="342" y="274" width="70" height="50"/>
+    <rect x="30" y="330" width="70" height="50"/><rect x="108" y="330" width="70" height="50"/><rect x="264" y="330" width="70" height="50"/><rect x="342" y="330" width="70" height="50"/>
+  </g>
+  {{/* shedding, pigmented flakes over the patch */}}
+  <g class="mp-flakes">
+    <rect x="108" y="134" width="70" height="18" class="mp-flake"/>
+    <rect x="186" y="134" width="70" height="18" class="mp-flake"/>
+    <rect x="264" y="134" width="70" height="18" class="mp-flake"/>
+  </g>
+  <path class="mp-base" d="M20 386 q 20 -8 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0"/>
+  <path class="mp-up" d="M12 372 V 150" marker-end="url(#mp-head)"/>
+
+  {{/* melanin dots already handed to skin cells */}}
+  <g class="mp-dots">
+    <circle cx="128" cy="292" r="4"/><circle cx="150" cy="306" r="4"/><circle cx="210" cy="296" r="4"/><circle cx="234" cy="308" r="4"/><circle cx="290" cy="294" r="4"/><circle cx="312" cy="306" r="4"/>
+    <circle cx="124" cy="236" r="4"/><circle cx="146" cy="250" r="4"/><circle cx="162" cy="234" r="4"/><circle cx="204" cy="240" r="4"/><circle cx="238" cy="252" r="4"/><circle cx="284" cy="236" r="4"/><circle cx="306" cy="252" r="4"/><circle cx="318" cy="232" r="4"/>
+    <circle cx="122" cy="178" r="4"/><circle cx="140" cy="194" r="4"/><circle cx="164" cy="182" r="4"/><circle cx="200" cy="186" r="4"/><circle cx="222" cy="198" r="4"/><circle cx="242" cy="178" r="4"/><circle cx="280" cy="194" r="4"/><circle cx="300" cy="178" r="4"/><circle cx="320" cy="198" r="4"/>
+  </g>
+
+  {{/* step 2 and 3: melanocyte with branches */}}
+  <g class="mp-mel">
+    <path class="mp-dend" d="M204 346 C 180 330 160 318 138 300 M221 340 V 294 M238 346 C 262 330 282 318 304 300"/>
+    <ellipse cx="221" cy="358" rx="38" ry="22" class="mp-body"/>
+    <circle cx="207" cy="356" r="4" class="mp-in"/><circle cx="223" cy="364" r="4" class="mp-in"/><circle cx="237" cy="352" r="4" class="mp-in"/>
+  </g>
+  <g class="mp-moving">
+    <circle cx="210" cy="346" r="5" class="mp-go mp-go--l"/>
+    <circle cx="221" cy="340" r="5" class="mp-go mp-go--u"/>
+    <circle cx="232" cy="346" r="5" class="mp-go mp-go--r"/>
+  </g>
+
+  {{/* chemistry line */}}
+  <text x="30" y="450" class="mp-lab">tyrosine</text>
+  <path class="mp-react" d="M118 444 H 262" marker-end="url(#mp-head)"/>
+  <text x="190" y="424" class="mp-lab mp-enz" text-anchor="middle">tyrosinase</text>
+  <text x="274" y="450" class="mp-lab">melanin</text>
+  <circle cx="126" cy="444" r="5" class="mp-tick"/>
+
+  {{/* step labels, right column */}}
+  <g class="mp-step" data-s="1"><rect x="430" y="40" width="164" height="32"/><text x="438" y="63">1 Trigger</text></g>
+  <g class="mp-step" data-s="4"><rect x="430" y="150" width="164" height="32"/><text x="438" y="173">4 Rise, shed</text></g>
+  <g class="mp-step" data-s="3"><rect x="430" y="280" width="164" height="32"/><text x="438" y="303">3 Pass on</text></g>
+  <g class="mp-step" data-s="2"><rect x="430" y="340" width="164" height="32"/><text x="438" y="363">2 Make</text></g>
+  <path class="mp-lead" d="M428 56 H 300 M428 166 H 416 M428 296 H 416 M428 356 H 416"/>
+  <text x="438" y="397" class="mp-lab mp-sm">melanocyte</text>
+  <text x="438" y="246" class="mp-lab mp-sm">skin cells</text>
+
+  {{/* block marks: shown for the selected approach */}}
+  <g class="mp-block" data-b="sun"><path d="M14 104 H 108" class="mp-shield"/><text x="114" y="112" class="mp-note">sunscreen</text></g>
+  <g class="mp-block" data-b="sig"><path d="M206 124 l30 -22 M206 102 l30 22" class="mp-x"/></g>
+  <g class="mp-block" data-b="tyr"><path d="M176 460 l30 -26 M176 434 l30 26" class="mp-x"/></g>
+  <g class="mp-block" data-b="tra"><path d="M118 316 l28 -20 M118 296 l28 20 M290 316 l28 -20 M290 296 l28 20" class="mp-x"/></g>
+  <g class="mp-block" data-b="shed"><path d="M131 126 l12 -12 l12 12 M131 112 l12 -12 l12 12 M287 126 l12 -12 l12 12 M287 112 l12 -12 l12 12" class="mp-chev"/></g>
+  <text x="590" y="492" text-anchor="end" class="mp-lab mp-sm mp-nts">not to scale</text>
+</svg>
+<div class="ex__controls" role="group" aria-label="Choose an approach">
+  <button type="button" class="ex__btn" data-mp="how" aria-pressed="true">How it forms</button>
+  <button type="button" class="ex__btn" data-mp="sun">Sunscreen</button>
+  <button type="button" class="ex__btn" data-mp="vitc">Vitamin C</button>
+  <button type="button" class="ex__btn" data-mp="arb">Alpha arbutin</button>
+  <button type="button" class="ex__btn" data-mp="aza">Azelaic acid</button>
+  <button type="button" class="ex__btn" data-mp="nia">Niacinamide</button>
+  <button type="button" class="ex__btn" data-mp="txa">Tranexamic acid</button>
+  <button type="button" class="ex__btn" data-mp="ret">Retinoids</button>
+  <button type="button" class="ex__btn" data-mp="aha">AHAs</button>
+</div>
+<p class="ex__readout" aria-live="polite" data-mp-out>A trigger (UV light, inflammation after a spot, or hormones in melasma) switches on melanocytes at the base of the skin. Inside, the enzyme tyrosinase turns tyrosine into melanin, packed into melanosomes that the cell's branches pass to the skin cells around it. Those cells rise and show as a dark patch until they shed, which is why fading takes 8–12 weeks or more.</p>
+<figcaption>Brighteners slow down new pigment; the pigment already in skin cells still has to rise and shed, so give any of them at least 8–12 weeks. None of them can keep up if UV keeps restarting step 1, so daily sunscreen comes first.
+{{ partial "ex-sources.html" (slice "davis2010" "konisky2023" "boo2021" "telang2013" "correia2023" "sauer2023" "hakozaki2002" "kim2017txa" "wang2023txa" "ortonne2006" "tang2018" "mckesey2020") }}</figcaption>
