@@ -1,0 +1,52 @@
+# New references added by builder e (ph-scale, supplement-journey). Each verified in PubMed (search + metadata).
+lambers2006:
+  authors: Lambers H, et al.
+  doi: 10.1111/j.1467-2494.2006.00344.x
+  journal: Int J Cosmet Sci
+  pmid: '18489300'
+  title: Natural skin surface pH is on average below 5, which is beneficial for its resident flora
+  year: 2006
+tarun2014:
+  authors: Tarun J, et al.
+  doi: 10.4103/0019-5154.139861
+  journal: Indian J Dermatol
+  pmid: '25284846'
+  title: Evaluation of pH of Bathing Soaps and Shampoos for Skin and Hair Care
+  year: 2014
+iwai2005:
+  authors: Iwai K, et al.
+  doi: 10.1021/jf050206p
+  journal: J Agric Food Chem
+  pmid: '16076145'
+  title: Identification of food-derived collagen peptides in human blood after oral ingestion of gelatin hydrolysates
+  year: 2005
+dawsonhughes2015:
+  authors: Dawson-Hughes B, et al.
+  doi: 10.1016/j.jand.2014.09.014
+  journal: J Acad Nutr Diet
+  pmid: '25441954'
+  title: Dietary fat increases vitamin D-3 absorption
+  type: Randomized Controlled Trial
+  year: 2015
+lawson1988:
+  authors: Lawson LD, Hughes BG
+  doi: 10.1016/s0006-291x(88)80937-9
+  journal: Biochem Biophys Res Commun
+  pmid: '2847723'
+  title: Absorption of eicosapentaenoic acid and docosahexaenoic acid from fish oil triacylglycerols or fish oil ethyl esters co-ingested with a high-fat meal
+  year: 1988
+merckeodeberg2003:
+  authors: Mercke Odeberg J, et al.
+  doi: 10.1016/s0928-0987(03)00135-0
+  journal: Eur J Pharm Sci
+  pmid: '12885395'
+  title: Oral bioavailability of the antioxidant astaxanthin in humans is enhanced by incorporation of lipid based formulations
+  year: 2003
+schoofs2024:
+  authors: Schoofs H, et al.
+  doi: 10.3390/molecules29133130
+  journal: Molecules
+  pmid: '38999082'
+  title: 'Zinc Toxicity: Understanding the Limits'
+  type: Review
+  year: 2024

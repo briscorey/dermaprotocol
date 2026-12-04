@@ -1,0 +1,24 @@
+/* ─── Science explainers: shared notebook styling ─── */
+.ex{margin:var(--sp-8) 0 var(--sp-10);padding:18px 18px 14px;border:2px solid var(--ink);background:var(--paper);position:relative;max-width:100%}
+.ex::before{content:attr(data-label);position:absolute;top:-13px;left:14px;background:var(--paper);padding:0 8px;font-family:var(--font-mono);font-size:.78rem;color:var(--pen)}
+.ex__title{font-family:var(--font-display);font-weight:800;font-size:1.25rem;letter-spacing:-.01em;margin:0 0 4px;color:var(--ink)}
+.ex__lede{color:var(--text-secondary);margin:0 0 12px;font-size:.98rem;max-width:62ch}
+.ex svg{display:block;width:100%;height:auto;overflow:visible}
+.ex svg text{font-family:var(--font-body);fill:var(--ink)}
+.ex svg .mono{font-family:var(--font-mono)}
+.ex__controls{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.ex__btn{min-height:40px;padding:0 14px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font:inherit;font-weight:700;font-size:.9rem;cursor:pointer;border-radius:2px}
+.ex__btn[aria-pressed="true"],.ex__btn:hover{background:var(--hl-moderate);color:#14213D}
+.ex__range{width:100%;accent-color:var(--pen)}
+.ex__readout{font-size:1rem;color:var(--ink);border-left:4px solid var(--pen);padding:6px 12px;margin:8px 0 0;min-height:3.2em}
+.ex figcaption,.ex__cap{font-size:.88rem;color:var(--text-muted);margin-top:10px;border-top:1px dashed var(--rule);padding-top:8px}
+.ex__src a{color:var(--pen)}
+.ex__note{font-family:var(--font-hand);font-style:italic;color:var(--pen)}
+.ex .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+/* Animations run only once the figure is on screen (.ex--live) and never for reduced-motion users */
+.ex:not(.ex--live) *{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){.ex *{animation:none!important;transition:none!important}}
+[data-theme="dark"] .ex__btn[aria-pressed="true"],[data-theme="dark"] .ex__btn:hover{background:#FFE94E;color:#14213D;border-color:#FFE94E}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .ex__btn[aria-pressed="true"],:root:not([data-theme="light"]) .ex__btn:hover{background:#FFE94E;color:#14213D;border-color:#FFE94E}}
+@media(max-width:600px){.ex{padding:14px 8px 10px;margin-left:-8px;margin-right:-8px}}
+.ex__src a,.ex figcaption a,.ex__readout a{text-decoration:underline;text-underline-offset:2px}

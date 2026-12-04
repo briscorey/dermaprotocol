@@ -20,9 +20,9 @@ skin_benefits:
 dosing: |
   **RDA:** 90mg for men, 75mg for women. Smokers need an additional 35mg/day due to increased oxidative turnover.
 
-  **Supplementation range:** 200–500mg daily is sufficient to reach plasma saturation in most people. Doses above 500mg have progressively lower absorption (bioavailability drops from ~70% at 200mg to ~50% at 500mg to under 30% at 1,000mg+).
+  **Supplementation range:** 200–500mg daily covers most people. In a careful dosing study, a 200mg dose was completely absorbed, absorption fell at 500mg and above, and the extra was lost in urine.
 
-  **Mega-dosing is wasteful:** Vitamin C is water-soluble with renal excretion. Doses above plasma saturation (~200–400mg from combined diet and supplements) are largely excreted. There is no meaningful skin benefit from 1,000mg+ doses in people with adequate status.
+  **Mega-dosing is wasteful:** Vitamin C is water-soluble with renal excretion. Blood levels are close to their maximum at around 400mg a day and fully saturated by 1,000mg; beyond that, extra vitamin C is largely excreted. There is no meaningful skin benefit from 1,000mg+ doses in people with adequate status.
 
   **Timing:** Can be taken at any time. If taking iron supplements, vitamin C enhances non-haem iron absorption — take together if iron absorption is a goal, or separate if iron overload is a concern.
 forms: |
@@ -52,7 +52,7 @@ common_mistakes:
 key_studies: |
   **Pullar et al. (2017):** Review of vitamin C's role in skin health. Vitamin C is essential for collagen synthesis and antioxidant protection; benefits of supplementing beyond an adequate intake are less clear. (*Nutrients*)
 
-  **Levine et al. (1996):** Pharmacokinetics study in healthy volunteers. Blood levels approach saturation at around 200–400mg a day, and absorption falls as doses rise. (*Proceedings of the National Academy of Sciences*)
+  **Levine et al. (1996):** Pharmacokinetics study in healthy volunteers. A 200mg dose was completely absorbed; absorption fell at 500mg and above, and blood levels were fully saturated at 1,000mg a day. (*Proceedings of the National Academy of Sciences*)
 
   **Telang (2013):** Review of vitamin C in dermatology, noting that it is hard to deliver into the skin and that topical forms are being developed for that reason. (*Indian Dermatology Online Journal*)
 timeline: "Correcting deficiency shows skin improvements within 1–4 weeks. For those with adequate status, additional supplementation effects on skin are minimal and gradual. Collagen synthesis support is ongoing with consistent intake."

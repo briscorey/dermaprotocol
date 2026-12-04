@@ -1,0 +1,8 @@
+.ex--evidence-pyramid .ep-tier{fill:var(--paper);stroke:var(--ink);stroke-width:2;cursor:pointer;transition:fill .25s}
+.ex--evidence-pyramid .ep-tier.is-on{fill:var(--hl-moderate)}
+.ex--evidence-pyramid .ep-labels text{font-size:15px;font-weight:700;pointer-events:none}
+.ex--evidence-pyramid .ep-arrow{stroke:var(--pen);stroke-width:2;fill:none}
+.ex--evidence-pyramid .ep-arrowhead{fill:var(--pen)}
+.ex--live.ex--evidence-pyramid .ep-tier{animation:ep-build .5s ease-out both}
+.ex--evidence-pyramid .ep-tier[data-i="1"]{animation-delay:.12s}.ex--evidence-pyramid .ep-tier[data-i="2"]{animation-delay:.24s}.ex--evidence-pyramid .ep-tier[data-i="3"]{animation-delay:.36s}.ex--evidence-pyramid .ep-tier[data-i="4"]{animation-delay:.48s}.ex--evidence-pyramid .ep-tier[data-i="5"]{animation-delay:.6s}
+@keyframes ep-build{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}

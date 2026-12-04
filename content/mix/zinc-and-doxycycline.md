@@ -1,7 +1,7 @@
 ---
 title: Can You Take Zinc and Doxycycline Together?
 seo_title: Can You Mix Zinc and Doxycycline? Check with a pharmacist first
-description: Take doxycycline at least 2 hours before zinc. Zinc (and iron, calcium, magnesium, antacids) can stop the antibiotic being absorbed.
+description: Take doxycycline at least 2 hours before zinc. Minerals like zinc, iron, calcium and magnesium can reduce how well tetracycline-type antibiotics are absorbed, so leaflets advise spacing them.
 date: '2026-12-04'
 a: zinc
 b: doxycycline
@@ -13,15 +13,15 @@ a_family: supplement
 b_family: antimicrobial
 verdict: check
 verdict_label: Check with a pharmacist first
-short_answer: Take doxycycline at least 2 hours before zinc. Zinc (and iron, calcium, magnesium, antacids) can stop the antibiotic being absorbed.
+short_answer: Take doxycycline at least 2 hours before zinc. Minerals like zinc, iron, calcium and magnesium can reduce how well tetracycline-type antibiotics are absorbed, so leaflets advise spacing them.
 how_to:
 - Take doxycycline first.
 - Wait at least 2 hours before zinc or other minerals.
 - Tell your prescriber or pharmacist about every supplement you take.
-why: In volunteers, zinc sulphate reduced how much tetracycline and doxycycline was absorbed.<sup class="cite"><a href="#ref-1">1</a></sup> That could make your acne antibiotic less effective.
+why: In volunteers, zinc taken at the same time cut absorption of tetracycline by about a third; doxycycline was not significantly affected in that small study.<sup class="cite"><a href="#ref-1">1</a></sup> Because minerals can bind this family of antibiotics, the medicine leaflets still advise spacing them, and it costs nothing to follow.
 watch_out:
 - This applies to other tetracyclines too (minocycline, lymecycline).
-evidence_note: Based on a drug absorption study.
+evidence_note: Based on one small absorption study and standard medicine-leaflet advice.
 references:
 - penttila1975
 - reynolds2024

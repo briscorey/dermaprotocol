@@ -58,7 +58,7 @@ key_studies: |
 
   **Brandt (2013):** Systematic review of oral and topical zinc for acne, concluding that the quality of evidence is limited. (*Journal of Drugs in Dermatology*)
 
-  **Penttilä et al. (1975):** Showed that zinc taken at the same time markedly reduces absorption of tetracycline and doxycycline. (*European Journal of Clinical Pharmacology*)
+  **Penttilä et al. (1975):** Zinc taken at the same time cut tetracycline absorption by about a third; doxycycline absorption was not significantly changed in this small study. Medicine leaflets still advise spacing minerals from tetracycline-class antibiotics. (*European Journal of Clinical Pharmacology*)
 timeline: "Initial effects on inflammation may begin at 4–6 weeks. Acne studies typically show meaningful improvement at 8–12 weeks. Wound healing support is more immediate if deficiency is corrected."
 reviewed: 2026-12-03
 evidence:
@@ -69,6 +69,6 @@ evidence:
 references: [yee2020, dreno2001, brandt2013, reynolds2024, penttila1975]
 safety:
   pregnancy: "Pregnancy multivitamins usually contain zinc; don't take extra unless advised."
-  medications: "Zinc reduces absorption of tetracycline antibiotics (doxycycline, minocycline, often prescribed for acne) and quinolones. Take them at least 2 hours before or 4–6 hours after zinc. Zinc can also reduce absorption of penicillamine."
+  medications: "Zinc can reduce absorption of tetracycline antibiotics (shown most clearly for tetracycline itself; often prescribed for acne) and quinolones. Take them at least 2 hours before or 4–6 hours after zinc. Zinc can also reduce absorption of penicillamine."
   conditions: "Long-term use above 40mg a day can cause copper deficiency (anaemia, numbness, tingling)."
 ---

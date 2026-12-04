@@ -1,0 +1,73 @@
+{{/* Skin layers: how far each ingredient gets in. focus pre-selects the page's ingredient. */}}
+{{ $map := dict "retinol" "ret" "tretinoin" "ret" "retinol-vs-tretinoin" "ret" "retinal-vs-retinol" "ret" "adapalene" "ret" "hyaluronic-acid" "ha" "hyaluronic-acid-vs-ceramides" "ha" "ceramides" "cer" "barrier-repair" "cer" "niacinamide" "nia" "niacinamide-vs-vitamin-c" "nia" "peptides" "pep" "sunscreen" "sun" "collagen-peptides" "oral" "oral-collagen-vs-topical-collagen" "col" }}
+{{ $f := .focus | default "" }}
+{{ $k := index $map $f | default "ret" }}
+{{ $items := slice
+  (dict "k" "sun" "b" "Sunscreen" "t" `<b>Sunscreen: stays on the surface.</b> Its UV filters form a thin film on top of the skin that absorbs or scatters UV before it gets in. <i>So:</i> it only protects where the film is, so put on enough and reapply.`)
+  (dict "k" "cer" "b" "Ceramides" "t" `<b>Ceramides (about 580 Da): work in the outer layer.</b> They are part of the fatty "mortar" between the dead cells there, with cholesterol and fatty acids, and a ceramide moisturiser tops it up to cut water loss. <i>So:</i> the first thing to reach for when skin is dry, tight or stinging.`)
+  (dict "k" "ha" "b" "Hyaluronic acid" "t" `<b>Hyaluronic acid: a huge molecule that stays near the surface.</b> In one trial the creams used sizes from 50,000 to 2,000,000 Da. All sizes improved hydration; only the smaller ones reduced wrinkle depth, which the authors think may be because they get a little further in. <i>So:</i> put it on damp skin and seal it with a moisturiser.`)
+  (dict "k" "nia" "b" "Niacinamide" "t" `<b>Niacinamide (122 Da): small enough to reach the living epidermis.</b> In a 12-week trial, 5% niacinamide improved fine lines, red blotchiness and dark spots. <i>So:</i> a gentle everyday option, but expect weeks, not days.`)
+  (dict "k" "ret" "b" "Retinol / tretinoin" "t" `<b>Retinol (287 Da) and tretinoin (300 Da) reach the living epidermis.</b> Retinol is converted to retinoic acid there (tretinoin already is retinoic acid), which switches genes on in skin cells; the signal reaches fibroblasts in the dermis, and in trials collagen production went up. <i>So:</i> use it at night, start slowly and wear sunscreen by day.`)
+  (dict "k" "pep" "b" "Peptides" "t" `<b>Peptides: often too big to get far.</b> A common one, palmitoyl pentapeptide-4, is 802 Da, above the 500 Da rule of thumb, so much of it probably stays in the outer layer. How much reaches the fibroblasts in the dermis is uncertain, and the trials are small. <i>So:</i> a gentle extra, not a replacement for a retinoid.`)
+  (dict "k" "col" "b" "Collagen in a cream" "t" `<b>Collagen in a cream: far too big to get in.</b> A collagen molecule is about 300,000 Da, so it sits on top as a moisturising film. It cannot add to the collagen in your dermis. <i>So:</i> judge a collagen cream as a moisturiser, on price and feel.`)
+  (dict "k" "oral" "b" "Collagen by mouth" "t" `<b>Collagen peptides by mouth: a different route.</b> They are digested into small pieces, absorbed from the gut and carried in the blood; some may reach the dermis. In trials, daily hydrolysed collagen for 8 to 12 weeks improved skin elasticity and hydration. <i>So:</i> if you want collagen, the supplement has the evidence, not the cream.`)
+}}
+<div class="ex__head">
+  <p class="ex__title">How far does it get in?</p>
+  <p class="ex__lede">The dead outer layer of skin is the main barrier. Tap an ingredient to see how deep it gets and what it does there.</p>
+</div>
+<svg viewBox="0 0 600 470" role="img" aria-labelledby="skin-layers-t skin-layers-d" data-sl="{{ $k }}" class="sl-run">
+  <title id="skin-layers-t">Cross-section of skin with an ingredient travelling in</title>
+  <desc id="skin-layers-d">Layers from the top: the skin surface, the dead outer layer (stratum corneum), the living epidermis, the dermis with collagen, fibroblasts and a blood vessel, and fat. Coloured dots show how far the chosen ingredient gets. Not to scale.</desc>
+  <defs><marker id="skin-layers-head" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" class="sl-arrowhead"/></marker></defs>
+  <rect class="sl-L" data-l="top" x="10" y="44" width="580" height="42"/>
+  <rect class="sl-L sl-fat" data-l="fat" x="10" y="380" width="580" height="70"/>
+  <rect class="sl-L" data-l="dermis" x="10" y="136" width="580" height="244"/>
+  <g class="sl-fibre" aria-hidden="true">
+    <path d="M10 292 C60 278 110 306 160 292 S260 278 310 292 S410 306 460 292 S560 278 590 290"/>
+    <path d="M10 366 C60 354 110 378 160 366 S260 354 310 366 S410 378 460 366 S560 354 590 364"/>
+  </g>
+  <rect class="sl-vessel" x="10" y="326" width="580" height="22"/>
+  <g class="sl-fb" aria-hidden="true">
+    <ellipse cx="362" cy="282" rx="18" ry="7" transform="rotate(-12 362 282)"/>
+    <ellipse cx="455" cy="270" rx="18" ry="7" transform="rotate(10 455 270)"/>
+    <ellipse cx="540" cy="290" rx="18" ry="7" transform="rotate(-8 540 290)"/>
+    <ellipse cx="262" cy="306" rx="18" ry="7" transform="rotate(8 262 306)"/>
+  </g>
+  <g class="sl-lob" aria-hidden="true"><circle cx="300" cy="415" r="20"/><circle cx="345" cy="415" r="20"/><circle cx="390" cy="415" r="20"/><circle cx="435" cy="415" r="20"/><circle cx="480" cy="415" r="20"/><circle cx="525" cy="415" r="20"/><circle cx="568" cy="415" r="18"/></g>
+  <path class="sl-L" data-l="epi" d="M10 136 H590 V212 C560 240 530 240 500 212 C470 186 440 186 410 212 C380 240 350 240 320 212 C290 186 260 186 230 212 C200 240 170 240 140 212 C110 186 80 186 50 212 C35 226 20 228 10 222 Z"/>
+  <g class="sl-cell" aria-hidden="true">
+    <circle cx="290" cy="158" r="11"/><circle cx="322" cy="158" r="11"/><circle cx="354" cy="158" r="11"/><circle cx="386" cy="158" r="11"/><circle cx="418" cy="158" r="11"/><circle cx="450" cy="158" r="11"/><circle cx="482" cy="158" r="11"/><circle cx="514" cy="158" r="11"/><circle cx="546" cy="158" r="11"/><circle cx="576" cy="158" r="10"/>
+    <circle cx="306" cy="184" r="11"/><circle cx="338" cy="186" r="11"/><circle cx="440" cy="184" r="11"/><circle cx="472" cy="186" r="11"/><circle cx="560" cy="186" r="11"/>
+  </g>
+  <rect class="sl-L" data-l="sc" x="10" y="86" width="580" height="50"/>
+  <path class="sl-sc" d="M10 103 H590 M10 120 H590 M60 86 V103 M150 86 V103 M240 86 V103 M330 86 V103 M420 86 V103 M510 86 V103 M105 103 V120 M195 103 V120 M285 103 V120 M375 103 V120 M465 103 V120 M555 103 V120 M60 120 V136 M150 120 V136 M240 120 V136 M330 120 V136 M420 120 V136 M510 120 V136" aria-hidden="true"/>
+  <rect class="sl-film" x="300" y="80" width="290" height="6"/>
+  <g class="sl-sig" aria-hidden="true">
+    <path d="M362 196 V262" marker-end="url(#skin-layers-head)"/>
+    <path d="M455 200 V252" marker-end="url(#skin-layers-head)"/>
+    <path d="M540 200 V270" marker-end="url(#skin-layers-head)"/>
+  </g>
+  <g class="sl-dots" aria-hidden="true">
+    <circle class="sl-dot sl-a" cx="345" cy="56" r="6"/><circle class="sl-dot sl-b" cx="385" cy="56" r="6"/><circle class="sl-dot sl-a" cx="425" cy="56" r="6"/><circle class="sl-dot sl-b" cx="465" cy="56" r="6"/><circle class="sl-dot sl-a" cx="505" cy="56" r="6"/><circle class="sl-dot sl-b" cx="545" cy="56" r="6"/>
+  </g>
+  <g class="sl-oral" aria-hidden="true">
+    <circle cx="340" cy="337" r="6"/><circle cx="430" cy="337" r="6"/><circle cx="515" cy="337" r="6"/>
+    <text x="584" y="372" text-anchor="end">from the gut</text>
+  </g>
+  <g class="sl-lab" aria-hidden="true">
+    <text x="18" y="72">Skin surface</text>
+    <text x="18" y="118">Outer layer (stratum corneum)</text>
+    <text x="18" y="170">Living epidermis</text>
+    <text x="18" y="264">Dermis: collagen, fibroblasts</text>
+    <text x="18" y="320">blood vessel</text>
+    <text x="18" y="422">Fat</text>
+    <text class="sl-nts" x="590" y="28" text-anchor="end">not to scale</text>
+  </g>
+</svg>
+<div class="ex__controls" role="group" aria-label="Choose an ingredient">
+{{ range $items }}  <button type="button" class="ex__btn" data-k="{{ .k }}" aria-pressed="{{ eq .k $k }}">{{ .b }}</button>
+{{ end }}</div>
+<p class="ex__readout" aria-live="polite">{{ range $items }}<span data-t="{{ .k }}"{{ if ne .k $k }} hidden{{ end }}>{{ .t | safeHTML }}</span>{{ end }}</p>
+<figcaption>Not to scale. As a rule of thumb, molecules over about 500 daltons (Da) struggle to cross the dead outer layer, so most creams act at or near the surface; to reach the dermis, an ingredient has to be small or arrive in the blood. Molecular weights from PubChem.
+{{ partial "ex-sources.html" (slice "bos2000" "vansmeden2016" "rajkumar2023" "pavicic2011" "bissett2005" "kafi2007" "milosheska2022" "imhof2021" "proksch2014" "demiranda2021") }}</figcaption>

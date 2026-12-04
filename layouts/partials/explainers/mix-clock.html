@@ -1,0 +1,55 @@
+{{/* Morning or night? Places the two ingredients of a "Can I mix" page into the morning and evening routines,
+     read from the page's how_to steps ([AM] / [PM] tags). On the hub (no pair page) it shows retinol + vitamin C. */}}
+{{ $pg := .page }}
+{{ if ne $pg.Section "mix" }}{{ $pg = site.GetPage "/mix/retinol-and-vitamin-c" }}{{ end }}
+{{ $p := $pg.Params }}
+{{ $names := slice (dict "key" "a" "name" $p.a_name "fam" $p.a_family) (dict "key" "b" "name" $p.b_name "fam" $p.b_family) }}
+{{ $am := slice }}{{ $pm := slice }}
+{{ range $p.how_to }}{{ $line := lower . }}
+  {{ $isAM := or (hasPrefix . "[AM]") (hasPrefix . "[AM or PM]") (hasPrefix . "[AM and/or PM]") }}
+  {{ $isPM := or (hasPrefix . "[PM]") (hasPrefix . "[AM or PM]") (hasPrefix . "[AM and/or PM]") }}
+  {{ range $names }}{{ $n := lower .name }}{{ $short := index (split $n " ") 0 }}
+    {{ if or (in $line $n) (and (gt (len $short) 5) (in $line $short)) }}
+      {{ if and $isAM (not (in $am .key)) }}{{ $am = $am | append .key }}{{ end }}
+      {{ if and $isPM (not (in $pm .key)) }}{{ $pm = $pm | append .key }}{{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ $placed := or $am $pm }}
+{{ $joined := delimit $p.how_to " " }}
+{{ $gapM := findRESubmatch `(\d+) hours?` $joined 1 }}{{ $gap := "" }}{{ with $gapM }}{{ $gap = index (index . 0) 1 }}{{ end }}
+{{ $first := "a" }}{{ range $p.how_to }}{{ if in (lower .) "first" }}{{ if in (lower .) (lower $p.b_name) }}{{ $first = "b" }}{{ end }}{{ end }}{{ end }}
+{{ $v := $p.verdict }}
+<div class="ex__head">
+  <p class="ex__title">{{ if $placed }}Where each one goes in your day{{ else if $gap }}Keep them at least {{ $gap }} hours apart{{ else if eq $v "avoid" }}These two don't belong in the same day{{ else }}Timing matters more than the routine{{ end }}</p>
+  <p class="ex__lede">{{ $p.a_name }} and {{ $p.b_name }}: {{ lower $p.verdict_label }}. {{ if $placed }}Watch where each one lands, then read the steps below.{{ else if eq $v "avoid" }}Read why below.{{ else }}The steps below explain the timing.{{ end }}</p>
+</div>
+{{ if and (eq $v "avoid") (not $placed) }}<svg viewBox="0 60 600 120" role="img" aria-labelledby="mc-t3"><title id="mc-t3">Do not combine {{ $p.a_name }} and {{ $p.b_name }}</title><g class="mc-chip" style="--fc:var(--f-{{ $p.a_family }});--d:0s" transform="translate(20,96)"><rect width="230" height="44"/><text x="14" y="30">{{ $p.a_name }}</text></g><g class="mc-chip" style="--fc:var(--f-{{ $p.b_family }});--d:.3s" transform="translate(350,96)"><rect width="230" height="44"/><text x="14" y="30">{{ replace $p.b_name " supplements" "" }}</text></g><path class="mc-x" d="M282 92l36 52M318 92l-36 52"/></svg>{{ else if or $placed (not $gap) }}<svg viewBox="0 0 600 310" role="img" aria-labelledby="mc-t mc-d">
+  <title id="mc-t">Morning and evening routine for {{ $p.a_name }} and {{ $p.b_name }}</title>
+  <desc id="mc-d">{{ if $placed }}Morning: {{ range $i, $k := $am }}{{ if $i }} and {{ end }}{{ if eq $k "a" }}{{ $p.a_name }}{{ else }}{{ $p.b_name }}{{ end }}{{ end }}{{ if not $am }}neither{{ end }}. Evening: {{ range $i, $k := $pm }}{{ if $i }} and {{ end }}{{ if eq $k "a" }}{{ $p.a_name }}{{ else }}{{ $p.b_name }}{{ end }}{{ end }}{{ if not $pm }}neither{{ end }}.{{ else }}{{ $p.verdict_label }}.{{ end }}</desc>
+  <path class="mc-arc" d="M40 250 A260 210 0 0 1 560 250"/>
+  <line class="mc-ground" x1="20" y1="250" x2="580" y2="250"/>
+  <g class="mc-sun"><circle cx="0" cy="0" r="16"/><path d="M0-28v8M0 20v8M-28 0h8M20 0h8M-20-20l6 6M14 14l6 6M20-20l-6 6M-14 14l-6 6"/></g>
+  <text x="40" y="292" class="mc-lab">☀ Morning</text>
+  <text x="560" y="292" class="mc-lab" text-anchor="end">Evening ☾</text>
+  <rect class="mc-slot mc-slot--am" x="30" y="140" width="250" height="96"/>
+  <rect class="mc-slot mc-slot--pm" x="320" y="140" width="250" height="96"/>
+  {{ $slots := dict "am" $am "pm" $pm }}
+  {{ range $si, $slot := slice "am" "pm" }}{{ $list := index $slots $slot }}{{ $x0 := cond (eq $slot "am") 44 334 }}
+    {{ range $i, $k := $list }}{{ $nm := cond (eq $k "a") $p.a_name $p.b_name }}{{ $fam := cond (eq $k "a") $p.a_family $p.b_family }}
+    <g class="mc-chip" style="--fc:var(--f-{{ $fam }});--d:{{ add (mul $si 0.5) (mul $i 0.25) }}s" transform="translate({{ $x0 }},{{ add 146 (mul $i 44) }})">
+      <rect width="222" height="38"/><text x="12" y="27">{{ $nm }}</text>
+    </g>{{ end }}
+    {{ if not $list }}<text class="mc-empty" x="{{ add $x0 111 }}" y="200" text-anchor="middle">{{ if $placed }}nothing needed{{ else }}any time{{ end }}</text>{{ end }}
+  {{ end }}
+  {{ if eq $v "avoid" }}<path class="mc-x" d="M150 60l300 120M450 60l-300 120"/>{{ end }}
+</svg>{{ else }}{{ $n1 := cond (eq $first "a") $p.a_name $p.b_name }}{{ $n2 := cond (eq $first "a") $p.b_name $p.a_name }}{{ $f1 := cond (eq $first "a") $p.a_family $p.b_family }}{{ $f2 := cond (eq $first "a") $p.b_family $p.a_family }}
+<svg viewBox="0 80 600 160" role="img" aria-labelledby="mc-t2"><title id="mc-t2">Take {{ $n1 }} first, then {{ $n2 }} at least {{ $gap }} hours later</title>
+  <line class="mc-ground" x1="20" y1="150" x2="580" y2="150"/>
+  <g class="mc-chip" style="--fc:var(--f-{{ $f1 }});--d:0s" transform="translate(30,96)"><rect width="230" height="40"/><text x="14" y="28">1. {{ $n1 }}</text></g>
+  <g class="mc-chip" style="--fc:var(--f-{{ $f2 }});--d:.6s" transform="translate(340,96)"><rect width="230" height="40"/><text x="14" y="28">2. {{ $n2 }}</text></g>
+  <path class="mc-gap" d="M145 176 V194 H455 V176"/><text class="mc-lab" x="300" y="222" text-anchor="middle">at least {{ $gap }} hours</text>
+  <g class="mc-sun mc-sun--line"><circle cx="0" cy="0" r="14"/></g>
+</svg>{{ end }}
+<p class="ex__readout" aria-live="polite">{{ $p.short_answer }}</p>
+<figcaption>Based on the steps on this page. {{ with $p.evidence_note }}{{ . }}{{ end }}</figcaption>

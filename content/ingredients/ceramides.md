@@ -8,7 +8,7 @@ summary: "Ceramides are lipid molecules that constitute approximately 50% of the
 evidence_strength: "strong"
 tags: ["topical", "barrier support", "beginner-friendly"]
 what_it_does: |
-  Ceramides are sphingolipids that form the primary structural component of the stratum corneum's lipid matrix — the "mortar" between skin cells (the "bricks" in the brick-and-mortar model of the skin barrier). They work alongside cholesterol and free fatty acids in a roughly 3:1:1 ratio to create the water-tight barrier that prevents transepidermal water loss (TEWL) and protects against environmental irritants.
+  Ceramides are sphingolipids that form the primary structural component of the stratum corneum's lipid matrix — the "mortar" between skin cells (the "bricks" in the brick-and-mortar model of the skin barrier). They work alongside cholesterol and free fatty acids to create the water-tight barrier that prevents transepidermal water loss (TEWL) and protects against environmental irritants.
 
   Topical ceramide-containing moisturisers replenish barrier lipids, which is particularly important when using active ingredients (retinoids, AHAs, BHAs) that temporarily disrupt the barrier as part of their mechanism. They do not provide "active" treatment — they maintain the structural foundation that enables active ingredients to work without excessive irritation.
 

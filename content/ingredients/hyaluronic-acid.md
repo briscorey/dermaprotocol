@@ -12,7 +12,7 @@ what_it_does: |
 
   Molecular weight matters significantly for HA:
   - **High molecular weight (>1,000 kDa):** Stays on the skin surface, forming a hydrating film. Immediate plumping effect. Does not penetrate.
-  - **Low molecular weight (20–300 kDa):** Penetrates into the upper epidermis. Deeper hydration. Some evidence for mild pro-inflammatory effects at very low MW (<50 kDa) — clinical significance in cosmetic products is debated.
+  - **Low molecular weight (20–300 kDa):** May penetrate a little further into the outer layers (one trial suggested this could explain its results; penetration was not measured). Some evidence for mild pro-inflammatory effects at very low MW (<50 kDa) — clinical significance in cosmetic products is debated.
   - **Multi-weight formulations:** Combine surface and deeper hydration. Often the best practical choice.
 
   Critical caveat: HA draws water from wherever it is available. In humid environments, this is from the air. In very dry environments, HA can draw water from deeper skin layers, potentially increasing transepidermal water loss. **Sealing HA with a moisturiser or occlusive is essential** to prevent this.

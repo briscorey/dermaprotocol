@@ -1,0 +1,80 @@
+{{/* Antioxidant relay: UV makes radicals, vitamin E catches them in the membrane, vitamin C regenerates E. */}}
+{{ $f := .focus | default "" }}
+{{ $sel := 3 }}
+{{ if eq $f "vitamin-e" }}{{ $sel = 2 }}{{ else if in $f "sunscreen" }}{{ $sel = 5 }}{{ else if eq $f "astaxanthin" }}{{ $sel = 1 }}{{ end }}
+{{ $steps := slice
+  (dict "n" 1 "label" "UV makes radicals" "text" "UV light makes reactive oxygen species, often called free radicals, in skin. They can start chain reactions that damage DNA, cell membranes and proteins such as collagen.")
+  (dict "n" 2 "label" "Vitamin E catches one" "text" "Vitamin E is fat-soluble, so it sits in the fatty cell membrane and protects it from oxidation. Catching a radical uses it up: it becomes oxidised and can't catch another until it is restored.")
+  (dict "n" 3 "label" "Vitamin C passes the baton" "text" "Vitamin C is water-soluble and works in the watery parts of the cell. It can restore oxidised vitamin E, so together they guard both compartments. In pig skin, 15% vitamin C with 1% vitamin E gave about 4-fold protection, better than either alone.")
+  (dict "n" 4 "label" "Add ferulic acid" "text" "Adding 0.5% ferulic acid made the vitamin C and E solution more stable and doubled its protection in pig skin, from about 4-fold to about 8-fold. These were lab studies on pig skin, not human trials.")
+  (dict "n" 5 "label" "Why sunscreen still?" "text" "Vitamin C does not absorb UV light: it mops up radicals after UV has got in. So an antioxidant serum supports sunscreen but never replaces it. Serum first, SPF on top every morning.")
+  (dict "n" 6 "label" "Why serums go brown" "text" "L-ascorbic acid is unstable: light and air oxidise it, which turns the serum yellow, and stability drops once the bottle is opened. A serum that has turned dark brown has oxidised, so replace it, and store it cool and dark.")
+}}
+{{ $cur := index (where $steps "n" $sel) 0 }}
+<div class="ex__head">
+  <p class="ex__title">Vitamin C and E pass the baton</p>
+  <p class="ex__lede">Watch a radical from UV light get caught. Tap the steps to see who does what, and what it means for your routine.</p>
+</div>
+<svg viewBox="0 0 600 470" role="img" aria-labelledby="ar-t ar-d">
+  <title id="ar-t">Vitamin E and vitamin C neutralising a radical made by UV light</title>
+  <desc id="ar-d">UV light makes a radical. Vitamin E in the fatty cell membrane catches it and is used up. Vitamin C in the watery part of the cell restores vitamin E. Below, protection in pig skin: vitamins C plus E about 4-fold; adding ferulic acid about 8-fold. A serum bottle shows oxidation turning it yellow.</desc>
+  <defs><marker id="ar-head" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" class="ar-ah"/></marker></defs>
+  <g class="ar-g ar-uv" data-on="1 5">
+    <circle class="ar-sun" cx="44" cy="44" r="22"/>
+    <path class="ar-rays" d="M44 6v10M44 72v10M6 44h10M72 44h10M17 17l7 7M64 64l7 7M17 71l7-7M64 24l7-7"/>
+    <text x="84" y="40">UV</text>
+    <path class="ar-wave" d="M90 66l12 14-14 6 12 14-14 6 12 14" marker-end="url(#ar-head)"/>
+    <path class="ar-wave" d="M60 84l12 14-14 6 12 14-14 6 12 14" marker-end="url(#ar-head)"/>
+  </g>
+  <g class="ar-g ar-spf" data-on="5">
+    <rect x="20" y="146" width="420" height="12" class="ar-spfband"/>
+    <text x="590" y="92" text-anchor="end" class="ar-spft">sunscreen blocks most UV</text>
+  </g>
+  <text class="ar-zone" x="590" y="120" text-anchor="end">watery</text>
+  <g class="ar-mem" aria-hidden="true">
+    {{ range $i := seq 0 17 }}{{ $x := add 30 (mul 24 $i) }}<path d="M{{ sub $x 4 }} 186v16M{{ add $x 4 }} 186v16M{{ sub $x 4 }} 210v16M{{ add $x 4 }} 210v16"/><circle cx="{{ $x }}" cy="180" r="8"/><circle cx="{{ $x }}" cy="232" r="8"/>{{ end }}
+  </g>
+  <text class="ar-zone" x="590" y="200" text-anchor="end">membrane</text>
+  <text class="ar-zone" x="590" y="226" text-anchor="end">(fatty)</text>
+  <text class="ar-zone" x="590" y="306" text-anchor="end">watery</text>
+  <g class="ar-g" data-on="1 2">
+    <g class="ar-rad"><path class="ar-star" d="M0-14l4 9 10-2-7 8 7 8-10-2-4 9-4-9-10 2 7-8-7-8 10 2z"/></g>
+    <text x="176" y="100" class="ar-lbl">radical</text>
+  </g>
+  <g class="ar-g ar-e" data-on="2 3">
+    <circle class="ar-tok ar-efresh" cx="230" cy="206" r="22"/>
+    <circle class="ar-tok ar-eox" cx="230" cy="206" r="22"/>
+    <text x="230" y="214" text-anchor="middle" class="ar-tt">E</text>
+    <text x="262" y="190" class="ar-used ar-eused">used</text>
+  </g>
+  <g class="ar-g ar-c" data-on="3">
+    <circle class="ar-tok ar-cfresh" cx="230" cy="300" r="22"/>
+    <circle class="ar-tok ar-cused" cx="230" cy="300" r="22"/>
+    <text x="230" y="308" text-anchor="middle" class="ar-tt">C</text>
+    <circle class="ar-baton" cx="230" cy="276" r="7"/>
+    <path class="ar-arc" d="M258 292c40-10 40-60 0-74" marker-end="url(#ar-head)"/>
+    <text x="300" y="262" class="ar-lbl">C restores E</text>
+  </g>
+  <g class="ar-g ar-bars" data-on="3 4">
+    <text x="20" y="364" class="ar-lbl">Protection in pig skin</text>
+    <text x="20" y="398">C + E</text>
+    <rect class="ar-bar ar-b1" x="130" y="378" width="140" height="26"/>
+    <text x="278" y="398">4×</text>
+    <text x="20" y="438">+ ferulic</text>
+    <rect class="ar-bar ar-b2" x="130" y="418" width="280" height="26"/>
+    <text x="418" y="438">≈8×</text>
+  </g>
+  <g class="ar-g ar-bottle" data-on="4 6">
+    <text x="530" y="346" text-anchor="middle" class="ar-lbl">serum</text>
+    <rect class="ar-glass" x="520" y="354" width="20" height="14"/>
+    <rect class="ar-liq" x="504" y="384" width="52" height="66"/>
+    <rect class="ar-glass" x="500" y="368" width="60" height="86"/>
+  </g>
+</svg>
+<div class="ex__controls" role="group" aria-label="Choose a step">
+  {{ range $steps }}<button type="button" class="ex__btn" data-ar="{{ .n }}" data-text="{{ .text }}" aria-pressed="{{ eq .n $sel }}">{{ .n }}. {{ .label }}</button>
+  {{ end }}
+</div>
+<p class="ex__readout" aria-live="polite" data-ar-out>{{ $cur.text }}</p>
+<figcaption>Antioxidants catch the radicals that get past sunscreen; they do not block UV. A vitamin C serum, ideally with vitamin E and ferulic acid, goes on in the morning under SPF. Drawing not to scale.
+{{ partial "ex-sources.html" (slice "telang2013" "keen2016" "lin2003" "lin2005") }}</figcaption>

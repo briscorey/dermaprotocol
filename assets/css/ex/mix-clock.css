@@ -1,0 +1,18 @@
+.ex--mix-clock .mc-arc{fill:none;stroke:var(--rule);stroke-width:2;stroke-dasharray:6 6}
+.ex--mix-clock .mc-ground{stroke:var(--ink);stroke-width:2}
+.ex--mix-clock .mc-sun circle{fill:var(--hl-moderate);stroke:var(--ink);stroke-width:2}
+.ex--mix-clock .mc-sun path{stroke:var(--am);stroke-width:3;stroke-linecap:round}
+.ex--mix-clock .mc-sun{offset-path:path('M40 250 A260 210 0 0 1 560 250');offset-rotate:0deg;offset-distance:8%;animation:mc-sun 6s ease-in-out infinite alternate}
+@keyframes mc-sun{from{offset-distance:8%}to{offset-distance:92%}}
+.ex--mix-clock .mc-lab{font-size:24px;font-weight:700;fill:var(--ink)}
+.ex--mix-clock .mc-slot{fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:8 5}
+.ex--mix-clock .mc-slot--am{fill:var(--am-w)}.ex--mix-clock .mc-slot--pm{fill:var(--pm-w)}
+.ex--mix-clock .mc-chip rect{fill:var(--paper);stroke:var(--fc);stroke-width:3}
+.ex--mix-clock .mc-chip text{font-size:22px;font-weight:700;fill:var(--ink)}
+.ex--live.ex--mix-clock .mc-chip{animation:mc-drop .6s cubic-bezier(.2,.9,.3,1.2) both;animation-delay:var(--d)}
+@keyframes mc-drop{from{opacity:0;translate:0 -60px}to{opacity:1;translate:0 0}}
+.ex--mix-clock .mc-empty{font-size:22px;fill:var(--text-muted);font-style:italic}
+.ex--mix-clock .mc-x{stroke:var(--redpen);stroke-width:6;stroke-linecap:round;opacity:.85}
+@media(prefers-reduced-motion:reduce){.ex--mix-clock .mc-sun{offset-distance:50%}}
+.ex--mix-clock .mc-gap{fill:none;stroke:var(--pen);stroke-width:3}
+.ex--mix-clock .mc-sun--line{offset-path:path('M30 150 H570');animation-duration:5s}

@@ -1,0 +1,36 @@
+.ex--uv-sunscreen .uv-lab{font-size:22px}
+.ex--uv-sunscreen .uv-b{font-weight:700}
+.ex--uv-sunscreen .uv-nts{font-style:italic;fill:var(--text-muted)}
+.ex--uv-sunscreen .uv-ah{fill:var(--pen)}
+.ex--uv-sunscreen .uv-sunc{fill:var(--hl-moderate);stroke:var(--ink);stroke-width:2}
+.ex--uv-sunscreen .uv-rays{stroke:var(--ink);stroke-width:2.5;fill:none}
+.ex--uv-sunscreen .uv-epi{fill:var(--hl-emerging);stroke:var(--ink);stroke-width:2}
+.ex--uv-sunscreen .uv-der{fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:6 5}
+.ex--uv-sunscreen .uv-bm{fill:none;stroke:var(--ink);stroke-width:2}
+.ex--uv-sunscreen .uv-film{fill:var(--hl-strong);stroke:var(--ink);stroke-width:2;opacity:0;transition:opacity .4s}
+.ex--uv-sunscreen .uv-filmlab{font-weight:700;opacity:0;transition:opacity .4s}
+.ex--uv-sunscreen.uv-on .uv-film,.ex--uv-sunscreen.uv-on .uv-filmlab{opacity:1}
+.ex--uv-sunscreen .uv-wave{fill:none;stroke-width:3.5;stroke-linejoin:round;stroke-dasharray:10 5;transition:opacity .4s}
+.ex--uv-sunscreen .uv-wave--b{stroke:var(--pen)}
+.ex--uv-sunscreen .uv-wave--a{stroke:var(--ink)}
+.ex--uv-sunscreen .uv-stop{stroke:var(--ink);stroke-width:4}
+.ex--uv-sunscreen .uv-eff{font-weight:700;transition:opacity .4s}
+.ex--uv-sunscreen .uv-in.is-dim,.ex--uv-sunscreen .uv-eff.is-dim{opacity:.18}
+.ex--uv-sunscreen .uv-div{stroke:var(--rule);stroke-width:2;stroke-dasharray:6 6}
+.ex--uv-sunscreen .uv-glass{fill:var(--grid);stroke:var(--ink);stroke-width:2}
+.ex--uv-sunscreen .uv-wave{animation:uv-flow 1s linear infinite}
+.ex--uv-sunscreen .uv-rays{transform-origin:240px 40px;animation:uv-spin 12s linear infinite}
+@keyframes uv-flow{to{stroke-dashoffset:-30}}
+@keyframes uv-spin{to{transform:rotate(45deg)}}
+.ex--uv-sunscreen .uv-ctl{display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px 18px;margin-top:10px}
+.ex--uv-sunscreen .uv-sl{flex:1 1 220px;display:flex;flex-direction:column;gap:4px;font-weight:700;color:var(--ink)}
+.ex--uv-sunscreen .uv-sl input{min-height:40px;margin:0}
+.ex--uv-sunscreen .uv-ctl .ex__controls{margin:0}
+.ex--uv-sunscreen .uv-meter{position:relative;height:30px;border:2px solid var(--ink);margin:10px 0 0;background:var(--paper)}
+.ex--uv-sunscreen .uv-meter__bar{position:absolute;left:0;top:0;bottom:0;background:var(--hl-against);transition:width .4s}
+.ex--uv-sunscreen .uv-meter__txt{position:relative;display:block;line-height:26px;padding:0 8px;font-weight:700;font-size:.9rem;color:var(--ink)}
+.ex--uv-sunscreen .uv-notes{margin:10px 0 0;padding-left:1.1em;font-size:.95rem;color:var(--ink)}
+.ex--uv-sunscreen .uv-notes li{margin:3px 0}
+.ex--uv-sunscreen .uv-notes .is-focus{background:var(--hl-moderate);color:var(--ink)}
+.ex--uv-sunscreen .ex__btn[aria-pressed="true"]{color:var(--ink)}
+.ex--uv-sunscreen .ex__btn:hover{color:var(--ink)}

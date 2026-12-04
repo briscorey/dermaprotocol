@@ -1,0 +1,40 @@
+.ex--retinoid-pathway svg text{font-size:21px;font-weight:700}
+.ex--retinoid-pathway svg .rp-sub{font-weight:400}
+.ex--retinoid-pathway svg .mono{font-size:19px;font-weight:400;fill:var(--pen)}
+.ex--retinoid-pathway .rp-cap{font-size:19px;font-weight:400;fill:var(--text-muted)}
+.ex--retinoid-pathway .rp-cell{fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:8 6}
+.ex--retinoid-pathway .rp-node rect,.ex--retinoid-pathway .rp-out rect{fill:var(--paper);stroke:var(--ink);stroke-width:2;transition:fill .35s,opacity .35s}
+.ex--retinoid-pathway .rp-step path,.ex--retinoid-pathway .rp-out path{fill:none;stroke:var(--pen);stroke-width:2.5;transition:opacity .35s}
+.ex--retinoid-pathway .rp-ah{fill:var(--pen)}
+.ex--retinoid-pathway .rp-nuc circle{fill:var(--paper);stroke:var(--ink);stroke-width:2;transition:fill .35s}
+.ex--retinoid-pathway .rp-rar{fill:none;stroke:var(--f-retinoid);stroke-width:4}
+.ex--retinoid-pathway .rp-dna{fill:none;stroke:var(--ink);stroke-width:2.5;stroke-dasharray:6 4}
+.ex--retinoid-pathway .rp-dot{fill:var(--f-retinoid);stroke:var(--ink);stroke-width:2;transition:transform .6s ease-in-out}
+/* Lit = on this product's route. Without JS the route is shown lit at once. */
+.ex--retinoid-pathway svg:not(.js) .rp-node rect,.ex--retinoid-pathway .rp-node.is-lit rect,.ex--retinoid-pathway svg:not(.js) .rp-out rect,.ex--retinoid-pathway .rp-out.is-lit rect{fill:var(--hl-moderate)}
+.ex--retinoid-pathway svg:not(.js) .rp-nuc circle,.ex--retinoid-pathway .rp-nuc.is-lit circle{fill:var(--hl-strong)}
+.ex--retinoid-pathway .rp-nuc.is-lit .rp-dna{animation:rp-dna 1s linear infinite}
+@keyframes rp-dna{to{stroke-dashoffset:-20}}
+.ex--retinoid-pathway svg.js .rp-step:not(.is-lit) path,.ex--retinoid-pathway svg.js .rp-out:not(.is-lit) path{opacity:.25}
+.ex--retinoid-pathway svg:not(.js) .rp-dot{display:none}
+/* Skipped = not part of this product's route */
+.ex--retinoid-pathway [data-sel=rp] :is([data-n="5"],[data-s="6"]),
+.ex--retinoid-pathway [data-sel=rol] :is([data-n="0"],[data-s="1"],[data-n="5"],[data-s="6"]),
+.ex--retinoid-pathway [data-sel=ral] :is([data-n="0"],[data-n="1"],[data-s="1"],[data-s="2"],[data-n="5"],[data-s="6"]),
+.ex--retinoid-pathway [data-sel=tre] :is([data-n="0"],[data-n="1"],[data-n="2"],[data-s="1"],[data-s="2"],[data-s="3"],[data-n="5"],[data-s="6"]),
+.ex--retinoid-pathway [data-sel=ada] :is([data-n="0"],[data-n="1"],[data-n="2"],[data-n="3"],[data-s="1"],[data-s="2"],[data-s="3"],[data-s="4"]){opacity:.3}
+/* Comparison panel */
+.ex--retinoid-pathway .rp-cmp{margin:12px 0 0;border-top:2px solid var(--ink);padding-top:8px}
+.ex--retinoid-pathway .rp-cmp__h{margin:0 0 6px;font-weight:700}
+.ex--retinoid-pathway .rp-cmp__h span{font-weight:400;color:var(--text-muted);font-size:.9rem}
+.ex--retinoid-pathway .rp-row{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;padding:6px 0;border-bottom:1px dashed var(--rule)}
+.ex--retinoid-pathway .rp-k{flex:0 0 13em;font-family:var(--font-mono);font-size:.88rem;color:var(--text-muted)}
+.ex--retinoid-pathway .rp-row b{font-weight:700}
+.ex--retinoid-pathway .rp-m{display:inline-flex;gap:3px}
+.ex--retinoid-pathway .rp-m i{display:block;width:22px;height:16px;border:2px solid var(--ink);background:var(--paper);transition:background .3s}
+.ex--retinoid-pathway .rp-m[data-v="1"] i:nth-child(-n+1),.ex--retinoid-pathway .rp-m[data-v="2"] i:nth-child(-n+2),.ex--retinoid-pathway .rp-m[data-v="3"] i:nth-child(-n+3),.ex--retinoid-pathway .rp-m[data-v="4"] i:nth-child(-n+4),.ex--retinoid-pathway .rp-m[data-v="5"] i{background:var(--f-retinoid)}
+.ex--retinoid-pathway .rp-m i.is-maybe{background:repeating-linear-gradient(45deg,var(--f-retinoid) 0 3px,transparent 3px 7px)}
+.ex--retinoid-pathway .rp-warn{margin:10px 0 0;padding:6px 12px;border-left:4px solid var(--redpen);font-size:.95rem}
+.ex--retinoid-pathway .rp-warn b{color:var(--redpen)}
+@media(max-width:480px){.ex--retinoid-pathway .rp-k{flex-basis:100%}}
+.ex--retinoid-pathway :is([data-sel=rp] [data-n="5"],[data-sel=rol] :is([data-n="0"],[data-n="5"]),[data-sel=ral] :is([data-n="0"],[data-n="1"],[data-n="5"]),[data-sel=tre] :is([data-n="0"],[data-n="1"],[data-n="2"],[data-n="5"]),[data-sel=ada] :is([data-n="0"],[data-n="1"],[data-n="2"],[data-n="3"])) rect{fill:var(--paper)!important}

@@ -1,0 +1,71 @@
+{{/* Acne pathway: the four steps inside a pore, and which steps each treatment acts on.
+     .focus pre-selects a treatment (benzoyl-peroxide, adapalene, azelaic-acid, salicylic-acid, niacinamide, acne protocol = the BP + adapalene pair). */}}
+<div class="ex__head">
+  <p class="ex__title">Four steps to a spot, and what blocks each</p>
+  <p class="ex__lede">A spot starts deep in a pore. Tap a treatment to see which of the four steps it acts on, and why pairing two of them covers more.</p>
+</div>
+<div class="ap-stage" data-t="">
+<svg viewBox="0 0 600 400" role="img" aria-labelledby="acne-pathway-t acne-pathway-d">
+  <title id="acne-pathway-t">Inside a pore: the four steps of acne</title>
+  <desc id="acne-pathway-d">A cross-section of a hair follicle (pore) with its oil gland. 1: the gland makes extra oil. 2: shed cells from the pore lining stick together and plug the opening. 3: C. acnes bacteria thrive in the blocked, oily pore. 4: the area around the pore becomes inflamed, red and swollen. A list on the right shows which steps a chosen treatment acts on.</desc>
+  <g class="ap-infl" aria-hidden="true"><ellipse cx="180" cy="235" rx="150" ry="125"/></g>
+  <g class="ap-skin" aria-hidden="true">
+    <path class="ap-surface" d="M10 90 H150 C157 90 160 95 162 104 M198 104 C200 95 203 90 210 90 H330"/>
+    <path class="ap-rule" d="M10 140 H156 M204 140 H330"/>
+    <path class="ap-fol" d="M162 104 L158 150 L157 330 C157 362 203 362 203 330 L202 150 L198 104"/>
+    <path class="ap-hair" d="M180 352 V36"/>
+    <g class="ap-gland">
+      <rect class="ap-duct" x="201" y="231" width="16" height="10"/>
+      <circle cx="234" cy="214" r="22"/><circle cx="262" cy="240" r="24"/><circle cx="234" cy="266" r="22"/>
+    </g>
+  </g>
+  <g class="ap-oils" aria-hidden="true">
+    <circle class="ap-oil" cx="210" cy="236" r="5"/>
+    <circle class="ap-oil" cx="190" cy="226" r="5"/>
+    <circle class="ap-oil" cx="186" cy="196" r="5"/>
+    <circle class="ap-oil" cx="174" cy="170" r="5"/>
+  </g>
+  <g class="ap-bacs" aria-hidden="true">
+    <rect class="ap-bac" x="164" y="176" width="14" height="7"/>
+    <rect class="ap-bac" x="183" y="190" width="14" height="7"/>
+    <rect class="ap-bac" x="166" y="208" width="14" height="7"/>
+    <rect class="ap-bac" x="184" y="244" width="14" height="7"/>
+    <rect class="ap-bac" x="164" y="262" width="14" height="7"/>
+    <rect class="ap-bac" x="182" y="286" width="14" height="7"/>
+    <rect class="ap-bac" x="166" y="306" width="14" height="7"/>
+  </g>
+  <g class="ap-plug" aria-hidden="true">
+    <rect x="163" y="104" width="15" height="11"/><rect x="182" y="104" width="15" height="11"/>
+    <rect x="161" y="118" width="17" height="11"/><rect x="182" y="118" width="17" height="11"/>
+    <rect x="160" y="132" width="18" height="11"/><rect x="182" y="132" width="18" height="11"/>
+    <rect x="160" y="146" width="18" height="11"/><rect x="182" y="146" width="18" height="11"/>
+  </g>
+  <g class="ap-tags" aria-hidden="true">
+    <text x="214" y="78">pore</text>
+    <text x="300" y="300" text-anchor="middle">oil gland</text>
+    <g class="ap-num"><circle cx="300" cy="196" r="15"/><text x="300" y="203" text-anchor="middle">1</text></g>
+    <g class="ap-num"><circle cx="128" cy="126" r="15"/><text x="128" y="133" text-anchor="middle">2</text></g>
+    <g class="ap-num"><circle cx="128" cy="232" r="15"/><text x="128" y="239" text-anchor="middle">3</text></g>
+    <g class="ap-num"><circle cx="58" cy="330" r="15"/><text x="58" y="337" text-anchor="middle">4</text></g>
+  </g>
+  <g class="ap-list">
+    <g class="ap-step" data-s="1"><rect x="350" y="12" width="242" height="86"/><text class="ap-n" x="368" y="48">1</text><text class="ap-lab" x="392" y="48">More oil</text><text class="ap-st" x="392" y="80">sebum</text></g>
+    <g class="ap-step" data-s="2"><rect x="350" y="108" width="242" height="86"/><text class="ap-n" x="368" y="144">2</text><text class="ap-lab" x="392" y="144">Pore plugs</text><text class="ap-st" x="392" y="176">comedone</text></g>
+    <g class="ap-step" data-s="3"><rect x="350" y="204" width="242" height="86"/><text class="ap-n" x="368" y="240">3</text><text class="ap-lab" x="392" y="240">Bacteria thrive</text><text class="ap-st" x="392" y="272">C. acnes</text></g>
+    <g class="ap-step" data-s="4"><rect x="350" y="300" width="242" height="86"/><text class="ap-n" x="368" y="336">4</text><text class="ap-lab" x="392" y="336">Inflammation</text><text class="ap-st" x="392" y="368">red, swollen</text></g>
+  </g>
+</svg>
+</div>
+<div class="ex__controls" role="group" aria-label="Choose a treatment">
+  <button type="button" class="ex__btn" data-ap="none" aria-pressed="true">The four steps</button>
+  <button type="button" class="ex__btn" data-ap="bpo" aria-pressed="false">Benzoyl peroxide</button>
+  <button type="button" class="ex__btn" data-ap="ada" aria-pressed="false">Adapalene</button>
+  <button type="button" class="ex__btn" data-ap="combo" aria-pressed="false">Both together</button>
+  <button type="button" class="ex__btn" data-ap="aza" aria-pressed="false">Azelaic acid</button>
+  <button type="button" class="ex__btn" data-ap="sal" aria-pressed="false">Salicylic acid</button>
+  <button type="button" class="ex__btn" data-ap="nia" aria-pressed="false">Niacinamide</button>
+  <button type="button" class="ex__btn" data-ap="iso" aria-pressed="false">Isotretinoin (tablets)</button>
+</div>
+<p class="ex__readout" aria-live="polite" data-ap-out>1: the oil gland makes more oil (sebum). 2: cells shed by the pore lining stick together and plug it, making a blackhead or whitehead. 3: C. acnes bacteria, which live in oily pores, thrive in the blocked one. 4: the body reacts, and the pore becomes a red, swollen spot.</p>
+<figcaption>No single cream acts on every step, which is why acne guidelines favour combining treatments that work in different ways, such as benzoyl peroxide with a retinoid like adapalene. Of the options here, only isotretinoin tablets (prescription only) cut oil production much.
+{{ partial "ex-sources.html" (slice "reynolds2024" "mavranezouli2022" "dreno2022" "liu2020cochrane" "arif2015" "vasam2023" "delrosso2024" "geissler2003") }}</figcaption>
