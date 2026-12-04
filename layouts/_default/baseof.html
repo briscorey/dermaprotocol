@@ -68,7 +68,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/ahn-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   {{/* All CSS inlined and minified: no render-blocking stylesheet requests */}}
-  {{ $css := slice (resources.Get "css/fonts.css") (resources.Get "css/dp.css") (resources.Get "css/v3.css") (resources.Get "css/notebook.css") (resources.Get "css/ex-base.css") (resources.Get "css/nav.css") (resources.Get "css/bestfor.css") | resources.Concat "css/site.css" | minify }}
+  {{ $css := slice (resources.Get "css/fonts.css") (resources.Get "css/dp.css") (resources.Get "css/v3.css") (resources.Get "css/notebook.css") (resources.Get "css/ex-base.css") (resources.Get "css/nav.css") (resources.Get "css/bestfor.css") (resources.Get "css/organic.css") | resources.Concat "css/site.css" | minify }}
   <style>{{ $css.Content | safeCSS }}</style>
   {{ $ex := partial "explainer-list.html" . }}
   {{ with $ex }}{{ $exCss := slice }}{{ range . }}{{ with resources.Get (printf "css/ex/%s.css" .) }}{{ $exCss = $exCss | append . }}{{ end }}{{ end }}{{ with $exCss }}<style>{{ (. | resources.Concat (printf "css/ex-%s.css" (md5 $.RelPermalink)) | minify).Content | safeCSS }}</style>{{ end }}{{ end }}
@@ -77,6 +77,7 @@
   {{ block "head" . }}{{ end }}
 </head>
 <body>
+  {{ partial "organic-defs.html" . }}
   <a class="skip-link" href="#main">Skip to content</a>
   {{ partial "nav.html" . }}
   <main id="main">
@@ -107,6 +108,7 @@
     })();
   </script>
   <script src="/js/nav.js" defer></script>
+  <script src="/js/organic.js" defer></script>
   {{ if partial "explainer-list.html" . }}<script src="/js/explainers.js" defer></script>{{ end }}
   {{ block "scripts" . }}{{ end }}
 </body>
