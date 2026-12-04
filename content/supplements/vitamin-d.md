@@ -18,7 +18,7 @@ skin_benefits:
   - "Supports wound healing"
   - "Correcting deficiency may help some people with eczema or acne (small trials)"
 dosing: |
-  **Maintenance dose:** 1,000–2,000 IU (25–50mcg) vitamin D3 daily for most adults. This maintains adequate levels in the absence of significant sun exposure.
+  **Maintenance dose:** 400–1,000 IU (10–25mcg) vitamin D3 a day is a common choice for most adults; some people with little sun exposure take up to 2,000 IU (50mcg).
 
   **Correcting deficiency:** Should be guided by a doctor and a blood test (25-hydroxyvitamin D). The tolerable upper limit for adults is 4,000 IU (100mcg) a day; do not take more than this without medical supervision.
 

@@ -19,7 +19,7 @@ how_to:
 - Leave at least 2 hours between them.
 why: Studies found high-dose iron can lower zinc absorption when both are taken as supplements in solution, though the effect largely disappears when taken with food.<sup class="cite"><a href="#ref-1">1</a></sup>
 watch_out:
-- Long-term zinc above 30 mg a day can lower copper levels.
+- Long-term zinc above 40 mg a day (the adult upper limit) can lower copper levels.
 evidence_note: Based on absorption studies, not skin outcomes.
 references:
 - whittaker1998

@@ -3,7 +3,7 @@ date: 2026-03-18
 title: "Pigmentation Protocol"
 seo_title: "Pigmentation Protocol: How to Treat Dark Spots and Uneven Tone"
 description: "A structured approach to addressing dark spots, uneven tone, and post-inflammatory hyperpigmentation."
-short_answer: "SPF 50+ every day comes first. Then vitamin C in the morning and azelaic acid at night. Dark spots usually take 8\u201312 weeks or more to fade."
+short_answer: "SPF 50+ every day comes first. Then vitamin C in the morning and azelaic acid at night. Dark spots usually take 8\u201316 weeks or more to fade."
 goal: "Even Tone"
 references: [mckesey2020, correia2023, liu2006, kim2017txa, hakozaki2002, hughes2013]
 safety:

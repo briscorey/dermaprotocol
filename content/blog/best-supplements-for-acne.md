@@ -34,7 +34,7 @@ In a randomised trial of 45 people, 2,000mg of EPA+DHA a day for 10 weeks reduce
 
 People with acne tend to have lower vitamin D levels, and small trials of supplements in people with low levels are encouraging.<sup class="cite"><a href="#ref-9">9</a>,<a href="#ref-10">10</a></sup> There's little evidence it helps if your levels are already normal.
 
-Daily sunscreen is not a reason to take vitamin D: although sunscreen blocks vitamin D production in the lab, real-world studies mostly find that sunscreen users don't have lower levels.<sup class="cite"><a href="#ref-11">11</a></sup> If you get little sun, have darker skin or have tested low, 1,000–2,000 IU a day is a common choice. Don't exceed 4,000 IU a day without medical advice.<sup class="cite"><a href="#ref-12">12</a></sup> See the [vitamin D profile](/supplements/vitamin-d/).
+Daily sunscreen is not a reason to take vitamin D: although sunscreen blocks vitamin D production in the lab, real-world studies mostly find that sunscreen users don't have lower levels.<sup class="cite"><a href="#ref-11">11</a></sup> If you get little sun, have darker skin or have tested low, 400–1,000 IU a day is a common choice, and some people take up to 2,000 IU. Don't exceed 4,000 IU a day without medical advice.<sup class="cite"><a href="#ref-12">12</a></sup> See the [vitamin D profile](/supplements/vitamin-d/).
 
 ## Probiotics: promising but early
 
