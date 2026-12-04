@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Niacinamide vs Vitamin C"
 seo_title: "Niacinamide vs Vitamin C: Can You Use Both?"
 description: "Two of the most popular active ingredients. Can you use them together? Which should you choose if you can only pick one?"
+short_answer: "You can use both: the old warning about combining them doesn't apply to modern products. If you can only pick one, niacinamide is cheaper, gentler and easier; vitamin C is better for daytime antioxidant protection."
 faq:
   - q: "Can I use niacinamide and vitamin C together?"
     a: "Yes. The old claim that they cannot be combined has been debunked. Modern formulations are pH-stable and the two ingredients complement each other. Vitamin C provides antioxidant protection while niacinamide supports barrier function and oil control."

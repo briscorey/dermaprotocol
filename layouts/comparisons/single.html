@@ -1,14 +1,15 @@
 {{ define "main" }}
-<div class="detail-hero">
+<div class="hero-v3 fam--brightener">
   <div class="container--narrow">
-    <span class="label">Comparison</span>
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "mix" }}</span>Comparison</span>
     <h1 class="display display--lg">{{ .Title }}</h1>
     {{ with .Description }}<p class="body body--lg" style="margin-top:var(--sp-3)">{{ . }}</p>{{ end }}
     {{ partial "last-reviewed.html" . }}
   </div>
 </div>
 <div class="detail-content">
-  <div class="container--narrow">
+  <div class="container--narrow fam--brightener">
+    {{ partial "quick-answer.html" . }}
     {{ .Content }}
 
     {{ with .Params.faq }}
@@ -33,6 +34,7 @@
       <p class="disclaimer__text">This comparison is educational and simplified. Individual responses vary. Consult a healthcare provider for personalised advice.</p>
     </div>
 
+    {{ partial "author-box.html" . }}
     {{ partial "references.html" . }}
   </div>
 </div>

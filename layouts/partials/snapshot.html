@@ -1,0 +1,14 @@
+{{/* Research snapshot: number of sources, strongest study type, review date */}}
+{{ with .Params.references }}
+{{ $rank := dict "Practice Guideline" 7 "Meta-Analysis" 6 "Systematic Review" 5 "Randomized Controlled Trial" 4 "Clinical Trial, Phase III" 3 "Clinical Trial" 3 "Review" 2 }}
+{{ $names := dict "Practice Guideline" "Clinical guideline" "Meta-Analysis" "Meta-analysis" "Systematic Review" "Systematic review" "Randomized Controlled Trial" "Randomised trial" "Clinical Trial, Phase III" "Clinical trial" "Clinical Trial" "Clinical trial" "Review" "Expert review" }}
+{{ $best := 0 }}{{ $bestName := "Individual studies" }}{{ $years := slice }}
+{{ range . }}{{ with index site.Data.references . }}{{ $years = $years | append .year }}{{ with .type }}{{ $r := index $rank . | default 1 }}{{ if gt $r $best }}{{ $best = $r }}{{ $bestName = index $names . | default . }}{{ end }}{{ end }}{{ end }}{{ end }}
+{{ $reviewed := $.Lastmod }}{{ with $.Params.reviewed }}{{ $reviewed = time . }}{{ end }}
+<div class="snapshot">
+  <div class="snapshot__head">{{ partial "icon.html" "research" }} Research snapshot</div>
+  <div class="snapshot__cell"><div class="snapshot__k">Sources cited</div><div class="snapshot__v">{{ len . }}</div><div class="snapshot__s">{{ with $years }}Published {{ index (sort .) 0 }}–{{ index (sort . "value" "desc") 0 }}{{ end }}</div></div>
+  <div class="snapshot__cell"><div class="snapshot__k">Strongest source type</div><div class="snapshot__v">{{ $bestName }}</div><div class="snapshot__s"><a href="#references">See all sources</a></div></div>
+  <div class="snapshot__cell"><div class="snapshot__k">{{ if $.Params.reviewed }}Evidence reviewed{{ else }}Last updated{{ end }}</div><div class="snapshot__v">{{ $reviewed.Format "Jan 2006" }}</div><div class="snapshot__s"><a href="/methodology/">How we grade</a></div></div>
+</div>
+{{ end }}

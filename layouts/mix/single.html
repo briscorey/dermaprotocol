@@ -1,0 +1,71 @@
+{{ define "main" }}
+{{ $p := .Params }}
+<div class="hero-v3 fam--{{ $p.a_family }}" style="background:linear-gradient(120deg,var(--f-{{ $p.a_family }}-w) 0%,var(--bg-hero) 50%,var(--f-{{ $p.b_family }}-w) 100%);border-bottom-color:var(--{{ if eq $p.verdict "together" }}g-strong{{ else if eq $p.verdict "separate" }}g-moderate{{ else if eq $p.verdict "avoid" }}g-against{{ else }}f-supplement{{ end }})">
+  <div class="container--narrow">
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "mix" }}</span>Can you mix them?</span>
+    <div class="pair-chips">
+      {{ with $p.a_link }}<a class="pair-chip fam--{{ $p.a_family }}" href="{{ . }}">{{ else }}<span class="pair-chip fam--{{ $p.a_family }}">{{ end }}<span class="fam-tab__ico">{{ partial "icon.html" $p.a_family }}</span>{{ $p.a_name }}{{ if $p.a_link }}</a>{{ else }}</span>{{ end }}
+      <span class="pair-plus" aria-hidden="true">+</span>
+      {{ with $p.b_link }}<a class="pair-chip fam--{{ $p.b_family }}" href="{{ . }}">{{ else }}<span class="pair-chip fam--{{ $p.b_family }}">{{ end }}<span class="fam-tab__ico">{{ partial "icon.html" $p.b_family }}</span>{{ $p.b_name }}{{ if $p.b_link }}</a>{{ else }}</span>{{ end }}
+    </div>
+    <h1 class="display display--lg">{{ .Title }}</h1>
+    {{ partial "last-reviewed.html" . }}
+  </div>
+</div>
+<div class="detail-content">
+  <div class="container--narrow">
+    <div class="verdict verdict--{{ $p.verdict }}">
+      <div class="verdict__ico">{{ partial "icon.html" $p.verdict }}</div>
+      <div>
+        <div class="verdict__k">The short answer</div>
+        <div class="verdict__v">{{ $p.verdict_label }}</div>
+        <p class="verdict__why">{{ $p.short_answer }}</p>
+      </div>
+    </div>
+
+    <div class="detail-section verdict--{{ $p.verdict }}" style="border:none;background:none;padding:0;display:block">
+      <h2 class="detail-section__title">How to use them</h2>
+      <ol class="steps">
+        {{ range $p.how_to }}<li>{{ . | replaceRE `^\[AM\]\s*` `<span class="slot slot--am">☀ AM</span>` | replaceRE `^\[PM\]\s*` `<span class="slot slot--pm">☾ PM</span>` | replaceRE `^\[AM or PM\]\s*` `<span class="slot slot--am">☀ AM</span><span class="slot slot--pm">☾ PM</span>` | replaceRE `^\[AM and/or PM\]\s*` `<span class="slot slot--am">☀ AM</span><span class="slot slot--pm">☾ PM</span>` | markdownify }}</li>{{ end }}
+      </ol>
+    </div>
+
+    <div class="detail-section">
+      <h2 class="detail-section__title">Why</h2>
+      <div class="detail-section__body"><p>{{ $p.why | markdownify }}</p>
+      {{ with $p.evidence_note }}<p class="evidence-note">{{ partial "icon.html" "research" | replaceRE `<svg ` `<svg style="width:16px;height:16px;vertical-align:-3px;margin-right:4px" ` | safeHTML }}<strong>About the evidence:</strong> {{ . }}</p>{{ end }}</div>
+    </div>
+
+    {{ with $p.watch_out }}
+    <div class="detail-section">
+      <h2 class="detail-section__title">Watch out for</h2>
+      <div class="alert alert--caution">{{ range . }}<p style="margin:0 0 6px">⚠ {{ . }}</p>{{ end }}</div>
+    </div>
+    {{ end }}
+
+    {{ with $p.faq }}
+    <div class="detail-section">
+      <h2 class="detail-section__title">Common questions</h2>
+      {{ range . }}<details class="faq"><summary>{{ .q }}</summary><p class="faq-a">{{ .a }}</p></details>{{ end }}
+    </div>
+    {{ end }}
+
+    {{ $a := $p.a }}{{ $b := $p.b }}{{ $self := . }}
+    {{ $more := slice }}{{ range where site.RegularPages "Section" "mix" }}{{ if and (ne . $self) (or (in (slice .Params.a .Params.b) $a) (in (slice .Params.a .Params.b) $b)) }}{{ $more = $more | append . }}{{ end }}{{ end }}
+    {{ with $more }}
+    <div class="detail-section">
+      <h2 class="detail-section__title">Related combinations</h2>
+      <div class="mix-grid">{{ range first 6 . }}{{ partial "mix-card.html" . }}{{ end }}</div>
+      <p style="margin-top:var(--sp-4)"><a href="/mix/" style="color:var(--accent);font-weight:600">See every combination →</a> · <a href="/stack-checker/" style="color:var(--accent);font-weight:600">Check your whole routine →</a></p>
+    </div>
+    {{ end }}
+
+    <div class="disclaimer" style="margin-top:var(--sp-10)">
+      <div class="disclaimer__title">Disclaimer</div>
+      <p class="disclaimer__text">General information, not personal medical advice. If you take prescription medicines, are pregnant or breastfeeding, or have a skin condition, check with a doctor or pharmacist.</p>
+    </div>
+    {{ partial "author-box.html" . }}
+    {{ partial "references.html" . }}
+  </div>
+</div>
+{{ end }}

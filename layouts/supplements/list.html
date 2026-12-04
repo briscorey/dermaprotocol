@@ -1,5 +1,5 @@
 {{ define "main" }}
-<div class="detail-hero">
+<div class="hero-v3 fam--supplement">
   <div class="container">
     <span class="label">Oral Supplements</span>
     <h1 class="display display--lg">Supplements for Skin Health</h1>
@@ -14,10 +14,10 @@
   <div class="container">
     <div class="grid grid--3">
       {{ range .Pages }}
-      <a href="{{ .RelPermalink }}" class="ingredient-card reveal">
+      {{ $f := partial "family.html" . }}<a href="{{ .RelPermalink }}" class="ingredient-card ingredient-card--v3 fam--{{ $f.key }} reveal">
         <div class="ingredient-card__body">
-          <div class="ingredient-card__category">{{ .Params.category }}</div>
-          <h3 class="ingredient-card__name">{{ .Title }}</h3>
+          <div class="ingredient-card__category" style="color:var(--fc);display:flex;align-items:center;gap:8px"><span class="fam-tab__ico" style="background:var(--fw);color:var(--fc)">{{ partial "icon.html" $f.key }}</span>{{ $f.label }}</div>
+          <h2 class="ingredient-card__name">{{ .Title }}</h2>
           <p class="ingredient-card__summary">{{ .Params.summary }}</p>
           <div class="ingredient-card__meta">
             {{ with .Params.evidence_strength }}

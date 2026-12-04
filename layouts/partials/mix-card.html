@@ -1,0 +1,5 @@
+{{ $v := .Params.verdict }}
+<a class="mix-card verdict--{{ $v }}" href="{{ .RelPermalink }}" data-verdict="{{ $v }}">
+  <div class="mix-card__t"><span class="fam-dot fam--{{ .Params.a_family }}"></span>{{ .Params.a_name }} + <span class="fam-dot fam--{{ .Params.b_family }}"></span>{{ .Params.b_name }}</div>
+  <span class="mix-card__v">{{ partial "icon.html" $v }}{{ .Params.verdict_label }}</span>
+</a>

@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Rosacea Protocol"
 seo_title: "Rosacea Protocol: Gentle Routine, Triggers & Supplements"
 description: "A careful, minimal approach to managing rosacea-prone skin — protecting the barrier, reducing triggers, and using the few evidence-backed actives that are tolerated."
+short_answer: "Keep it minimal: gentle cleanser, azelaic acid 10\u201315%, a barrier moisturiser and mineral SPF 30+, and track your triggers. Azelaic acid has the strongest evidence of the options you can start yourself."
 goal: "Calm & Control"
 references: [vanzuuren2011, liu2006, thiboutot2020, schaller2020, chen2015]
 safety:
@@ -43,7 +44,8 @@ Rosacea skin is simultaneously inflamed and fragile. Most acne and anti-ageing a
 <h2 class="detail-section__title">Core Protocol</h2>
 <div class="detail-section__body">
 
-<div class="routine-block">
+<div class="routine-pair">
+<div class="routine-block routine-block--am">
 <div class="routine-block__header">&#9728;&#65039; AM Routine</div>
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Gentle cream or micellar cleanser</div><div class="routine-step__detail">No foaming, no fragrance, no SLS. Lukewarm water only — never hot.</div></div></div>
@@ -52,13 +54,13 @@ Rosacea skin is simultaneously inflamed and fragile. Most acne and anti-ageing a
 <div class="routine-step"><div class="routine-step__order">4</div><div><div class="routine-step__name">Mineral sunscreen SPF 30+</div><div class="routine-step__detail">Zinc oxide-based preferred — zinc is anti-inflammatory and less likely to irritate than chemical filters.</div></div></div>
 </div>
 </div>
-
-<div class="routine-block" style="margin-top:var(--sp-4)">
+<div class="routine-block routine-block--pm">
 <div class="routine-block__header">&#127769; PM Routine</div>
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Gentle cleanser</div><div class="routine-step__detail">Oil-based or cream cleanser to remove sunscreen. Avoid micellar if it stings.</div></div></div>
 <div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Niacinamide 4–5%</div><div class="routine-step__detail">Barrier support, anti-inflammatory, well tolerated by most rosacea skin.</div></div></div>
 <div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Ceramide moisturiser</div><div class="routine-step__detail">Same as AM. Apply generously.</div></div></div>
+</div>
 </div>
 </div>
 

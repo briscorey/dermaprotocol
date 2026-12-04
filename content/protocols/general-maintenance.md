@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "General Maintenance Protocol"
 seo_title: "Skin Maintenance Protocol: A Simple Evidence-Based Routine"
 description: "A simple, well-rounded baseline for healthy skin. If you do not have a specific concern, start here."
+short_answer: "Three steps are enough for most people: a gentle cleanser, a moisturiser and SPF 30+ every morning. Add an active only if you have a specific goal."
 goal: "Healthy Baseline"
 references: [hughes2013, green2011, neale2019, ross2011, pullar2017, oyetakinwhite2015, meixiong2022]
 safety:
@@ -34,7 +35,8 @@ Three things account for roughly 80% of your skin health outcomes: sunscreen, a 
 <h2 class="detail-section__title">Core Protocol</h2>
 <div class="detail-section__body">
 
-<div class="routine-block">
+<div class="routine-pair">
+<div class="routine-block routine-block--am">
 <div class="routine-block__header">&#9728;&#65039; AM Routine</div>
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Gentle cleanser (or water rinse)</div><div class="routine-step__detail">Fragrance-free. If skin is not oily in the morning, water alone is fine.</div></div></div>
@@ -42,12 +44,12 @@ Three things account for roughly 80% of your skin health outcomes: sunscreen, a 
 <div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Sunscreen SPF 30+</div><div class="routine-step__detail">Broad-spectrum, daily. This is the single highest-impact skincare step. Apply generously — most people underapply by 50%.</div></div></div>
 </div>
 </div>
-
-<div class="routine-block" style="margin-top:var(--sp-4)">
+<div class="routine-block routine-block--pm">
 <div class="routine-block__header">&#127769; PM Routine</div>
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Cleanser</div><div class="routine-step__detail">Double cleanse if you wore sunscreen: oil-based first to dissolve SPF, then water-based to clean skin.</div></div></div>
 <div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Moisturiser</div><div class="routine-step__detail">Same as AM or slightly richer for overnight hydration.</div></div></div>
+</div>
 </div>
 </div>
 

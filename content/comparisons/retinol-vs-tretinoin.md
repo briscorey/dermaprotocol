@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Retinol vs Tretinoin"
 seo_title: "Retinol vs Tretinoin: Which Retinoid Is Right for You?"
 description: "OTC versus prescription retinoid. When to start with retinol and when to step up to tretinoin."
+short_answer: "Start with retinol if you've never used a retinoid. Move to prescription tretinoin, with a doctor, if retinol isn't enough after about 12 weeks or if your acne is more than mild. Tretinoin is stronger and better studied but more irritating."
 faq:
   - q: "Is retinol or tretinoin better for wrinkles?"
     a: "Tretinoin has stronger evidence for wrinkle reduction because it is the active form of vitamin A and does not require conversion in the skin. However, retinol is available without a prescription and produces meaningful results for most people when used consistently over several months."

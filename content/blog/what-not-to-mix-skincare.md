@@ -1,6 +1,7 @@
 ---
 title: "What Not to Mix in Skincare: A Complete Evidence-Based Guide"
 description: "The real rules about ingredient combinations — which conflicts are genuine, which are outdated myths, and how to structure your routine to avoid problems."
+short_answer: "Only a few combinations genuinely clash: benzoyl peroxide breaks down tretinoin and vitamin C. Most other 'don't mix' rules are about irritation, solved by using strong actives at different times. Niacinamide with vitamin C is a myth."
 date: 2026-03-18
 tags: ["ingredients", "routine building", "safety"]
 read_time: 8

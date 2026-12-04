@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Topical Vitamin C vs Oral Vitamin C"
 seo_title: "Topical vs Oral Vitamin C: Do You Need Both?"
 description: "Same molecule, completely different delivery. Understanding why you likely need both — and what each one actually does for your skin."
+short_answer: "Topical vitamin C puts far more vitamin C into the skin than tablets can; tablets matter for collagen building only if your diet is short of it. If you can choose only one for your skin, choose topical."
 faq:
   - q: "Do I need both topical and oral vitamin C?"
     a: "Yes, they are complementary rather than redundant. Topical vitamin C reaches 20 to 40 times higher concentrations in the skin than oral supplementation can achieve. Oral vitamin C provides the systemic cofactor needed for collagen synthesis throughout the body."

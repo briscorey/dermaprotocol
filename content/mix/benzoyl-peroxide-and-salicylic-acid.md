@@ -1,0 +1,36 @@
+---
+title: Can You Use Benzoyl peroxide and Salicylic acid Together?
+seo_title: Can You Mix Benzoyl peroxide and Salicylic acid? Use together
+description: Yes, they can be used together for acne, but the pair is drying. Many people use one as a wash and the other as a leave-on.
+date: '2026-12-04'
+a: benzoyl-peroxide
+b: salicylic-acid
+a_name: Benzoyl peroxide
+b_name: Salicylic acid
+a_link: /ingredients/benzoyl-peroxide/
+b_link: /ingredients/salicylic-acid/
+a_family: antimicrobial
+b_family: exfoliant
+verdict: together
+verdict_label: Use together
+short_answer: Yes, they can be used together for acne, but the pair is drying. Many people use one as a wash and the other as a leave-on.
+how_to:
+- '[AM] Benzoyl peroxide wash.'
+- '[PM] Salicylic acid 2–3 nights a week, or on nights you don''t use a retinoid.'
+- Moisturise well.
+why: Benzoyl peroxide has strong evidence for inflamed acne;<sup class="cite"><a href="#ref-1">1</a></sup> salicylic acid helps blackheads.<sup class="cite"><a href="#ref-2">2</a></sup> Their effects can complement each other, but both cause dryness.
+watch_out:
+- Stop and moisturise if your skin cracks or burns.
+evidence_note: No trial has tested this exact pair. The advice is based on how each ingredient works and on irritation seen with each one alone.
+references:
+- reynolds2024
+- arif2015
+faq:
+- q: Is this as good as benzoyl peroxide plus adapalene?
+  a: No. Guidelines rate the retinoid combination more highly.
+- q: Can I use both every day?
+  a: Start slowly; most people don't need both daily.
+tags:
+- benzoyl peroxide
+- salicylic acid
+---
