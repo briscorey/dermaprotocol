@@ -65,3 +65,11 @@ Pushing to `main` triggers the hosting build (`hugo --minify`, output in `public
 - **CSS is inlined and minified** in `baseof.html`, so there are no render-blocking stylesheet requests.
 - **`functions/_middleware.js`** permanently redirects `dermaprotocol.pages.dev` to `dermaprotocol.org` and marks preview deployments `noindex`.
 - Quick answers: add `short_answer:` to the front matter of any comparison, protocol or blog post.
+
+## The Lab Notebook look (v4)
+
+`assets/css/notebook.css` loads last and sets the notebook style: white paper with a blue grid and red margin line on page headers, ink text, pen-blue links, red pen for warnings, and evidence grades shown as highlighter swipes. One typeface family, Atkinson Hyperlegible Next (plus its Mono), self-hosted in `static/fonts/`.
+
+**Your handwriting:** make a font with Calligraphr, convert it to WOFF2, and save it as `static/fonts/corey-hand.woff2`. The site picks it up automatically for `.margin-note` text; until then notes use Atkinson italic.
+
+**Your photos:** add them under `static/img/` and reference them in page content; keep the same table and window light for every product shot.

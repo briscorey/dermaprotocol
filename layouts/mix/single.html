@@ -2,7 +2,7 @@
 {{ $p := .Params }}
 <div class="hero-v3 fam--{{ $p.a_family }}" style="background:linear-gradient(120deg,var(--f-{{ $p.a_family }}-w) 0%,var(--bg-hero) 50%,var(--f-{{ $p.b_family }}-w) 100%);border-bottom-color:var(--{{ if eq $p.verdict "together" }}g-strong{{ else if eq $p.verdict "separate" }}g-moderate{{ else if eq $p.verdict "avoid" }}g-against{{ else }}f-supplement{{ end }})">
   <div class="container--narrow">
-    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "mix" }}</span>Can you mix them?</span>
+    <span class="fam-tab" style="--fc:var(--ink)"><span class="fam-tab__ico">{{ partial "icon.html" "mix" }}</span>Can you mix them?</span>
     <div class="pair-chips">
       {{ with $p.a_link }}<a class="pair-chip fam--{{ $p.a_family }}" href="{{ . }}">{{ else }}<span class="pair-chip fam--{{ $p.a_family }}">{{ end }}<span class="fam-tab__ico">{{ partial "icon.html" $p.a_family }}</span>{{ $p.a_name }}{{ if $p.a_link }}</a>{{ else }}</span>{{ end }}
       <span class="pair-plus" aria-hidden="true">+</span>

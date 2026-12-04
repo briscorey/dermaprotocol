@@ -1,239 +1,103 @@
 {{ define "main" }}
-<!-- ═══ HERO — Dark gradient with inline stats ═══ -->
-<section class="hp-hero">
-  <div class="hp-hero__inner">
-    <div class="hp-hero__badge reveal">Evidence-Based Skin Health</div>
-    <h1 class="hp-hero__title reveal reveal-d1">Your skin deserves<br><em>better evidence.</em></h1>
-    <p class="hp-hero__sub reveal reveal-d2">Skincare ingredients, oral supplements and nutrition for skin, graded outcome by outcome with the studies linked, and shown working together.</p>
-    <div class="hp-hero__actions reveal reveal-d3">
-      <a href="/routine-builder/" class="btn btn--hero">Build Your Routine</a>
-      <a href="/stack-checker/" class="btn btn--hero-ghost">Check Your Stack</a>
+{{ $ing := where .Site.RegularPages "Section" "ingredients" }}
+{{ $sup := where .Site.RegularPages "Section" "supplements" }}
+{{ $mix := where .Site.RegularPages "Section" "mix" }}
+{{ $claims := 0 }}{{ range union $ing $sup }}{{ $claims = add $claims (len .Params.evidence) }}{{ end }}
+<!-- Page 1 of the notebook -->
+<section class="nb-intro paper">
+  <div class="container nb-intro__grid">
+    <div>
+      <p class="nb-kicker">notebook · page 1</p>
+      <h1 class="nb-h1">I read the studies, so you can check a skincare ingredient in&nbsp;a&nbsp;minute.</h1>
+      <p class="nb-lede">I'm {{ site.Params.author_name }}, a science and maths teacher. Every page here grades each claim against the research, <mark class="hl hl--moderate">outcome by outcome</mark>, with the papers linked so you can check my work. Not medically reviewed yet.</p>
+      <p class="nb-actions"><a class="nb-btn" href="/mix/">Can I mix two things?</a> <a class="nb-btn nb-btn--plain" href="/evidence-scorecard/">See every grade</a></p>
     </div>
-    <div class="hp-hero__stats reveal reveal-d4">
-      <span>{{ len (where .Site.RegularPages "Section" "ingredients") }} Ingredients</span>
-      <span class="hp-hero__dot"></span>
-      <span>{{ len (where .Site.RegularPages "Section" "supplements") }} Supplements</span>
-      <span class="hp-hero__dot"></span>
-      <span>{{ len (where .Site.RegularPages "Section" "protocols") }} Protocols</span>
-      <span class="hp-hero__dot"></span>
-      <span>{{ len (where .Site.RegularPages "Section" "comparisons") }} Comparisons</span>
-    </div>
+    <aside class="nb-tally" aria-label="What's in the notebook">
+      <p class="nb-tally__k">So far</p>
+      <p><b>{{ len site.Data.references }}</b> papers read and linked</p>
+      <p><b>{{ $claims }}</b> claims graded</p>
+      <p><b>{{ len $mix }}</b> combinations answered</p>
+      <p class="nb-stamp">checked by hand</p>
+    </aside>
   </div>
 </section>
 
-<!-- ═══ CAN I MIX? + INGREDIENT TILES ═══ -->
-<section class="section--sm" style="padding-top:0;margin-top:calc(-1 * var(--sp-16));position:relative;z-index:2">
+<section class="section--sm">
   <div class="container">
     {{ partial "mixbox.html" . }}
-    <div style="margin-top:var(--sp-10)">
-      <span class="label">Browse by ingredient family</span>
-      <div class="ing-grid">
-        {{ range sort (where .Site.RegularPages "Section" "ingredients") "Title" }}{{ $f := partial "family.html" . }}<a class="ing-tile fam--{{ $f.key }}" href="{{ .RelPermalink }}"><span class="fam-tab__ico">{{ partial "icon.html" $f.key }}</span>{{ .Title }}</a>{{ end }}
-      </div>
-      <p style="margin-top:var(--sp-4)"><a href="/evidence-scorecard/" style="color:var(--accent);font-weight:600">See every grade in the Evidence Scorecard →</a></p>
-    </div>
   </div>
 </section>
 
-<!-- ═══ EXPLORE — Three pillars with integrated tool CTAs ═══ -->
-<section class="hp-explore">
-  <div class="container">
-    <div class="hp-explore__header reveal">
-      <span class="label">Explore DermaProtocol</span>
-      <h2 class="display display--md">Three pillars. One integrated approach.</h2>
-    </div>
-    <div class="hp-explore__grid">
-      <a href="/ingredients/" class="hp-pillar reveal">
-        <div class="hp-pillar__icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-        </div>
-        <h3 class="hp-pillar__title">Topical Ingredients</h3>
-        <p class="hp-pillar__desc">{{ len (where .Site.RegularPages "Section" "ingredients") }} evidence-graded profiles. Retinoids, acids, antioxidants and barrier ingredients, each with its sources listed.</p>
-        <span class="hp-pillar__link">Explore Ingredients &rarr;</span>
-      </a>
-      <a href="/supplements/" class="hp-pillar hp-pillar--accent reveal reveal-d1">
-        <div class="hp-pillar__icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/></svg>
-        </div>
-        <h3 class="hp-pillar__title">Oral Supplements</h3>
-        <p class="hp-pillar__desc">{{ len (where .Site.RegularPages "Section" "supplements") }} supplement profiles with dosing, forms, and how each interacts with your topical skincare routine.</p>
-        <span class="hp-pillar__link">Explore Supplements &rarr;</span>
-      </a>
-      <a href="/protocols/" class="hp-pillar reveal reveal-d2">
-        <div class="hp-pillar__icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M11.35 3.836c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 00.75-.75 2.25 2.25 0 00-.1-.664m-5.8 0A2.251 2.251 0 0113.5 2.25H15a2.25 2.25 0 011.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C7.822 4.02 6.9 5.012 6.9 6.198v.855m5.65-3.217c.376.023.75.05 1.124.08 1.404.105 2.326 1.097 2.326 2.283V18a2.25 2.25 0 01-2.25 2.25H8.25A2.25 2.25 0 016 18V6.198"/></svg>
-        </div>
-        <h3 class="hp-pillar__title">Complete Protocols</h3>
-        <p class="hp-pillar__desc">{{ len (where .Site.RegularPages "Section" "protocols") }} goal-based protocols integrating topicals, supplements, and lifestyle for acne, ageing, rosacea, and more.</p>
-        <span class="hp-pillar__link">View Protocols &rarr;</span>
-      </a>
-    </div>
-    <!-- Tool CTAs inline -->
-    <div class="hp-explore__tools reveal">
-      <a href="/protocol-generator/" class="hp-explore__tool">
-        <strong>Protocol Generator</strong><span>Personalised protocol from 10 questions</span>
-      </a>
-      <a href="/nutrition-scorer/" class="hp-explore__tool">
-        <strong>Nutrition Scorer</strong><span>Score your diet for skin health</span>
-      </a>
-      <a href="/ingredient-decoder/" class="hp-explore__tool">
-        <strong>Ingredient Decoder</strong><span>Decode any product's ingredient list</span>
-      </a>
-      <a href="/interaction-matrix/" class="hp-explore__tool">
-        <strong>Interaction Matrix</strong><span>Visual grid of every interaction</span>
-      </a>
-      <a href="/meal-guide/" class="hp-explore__tool">
-        <strong>Meal Guide</strong><span>Full day of meals for your concern</span>
-      </a>
-      <a href="/timeline-tracker/" class="hp-explore__tool">
-        <strong>Timeline Tracker</strong><span>When to expect results</span>
-      </a>
-      <a href="/stack-checker/" class="hp-explore__tool">
-        <strong>Stack Checker</strong><span>Check for conflicts and synergies</span>
-      </a>
-      <a href="/routine-builder/" class="hp-explore__tool">
-        <strong>Routine Builder</strong><span>Build an AM/PM routine</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ GOALS — Quick self-selection ═══ -->
-<section class="hp-goals">
-  <div class="container">
-    <div style="text-align:center;margin-bottom:var(--sp-10)">
-      <span class="label reveal">Start With a Goal</span>
-      <h2 class="display display--md reveal reveal-d1" style="margin-top:var(--sp-3)">What are you working on?</h2>
-    </div>
-    <div class="grid grid--3">
-      <a href="/protocols/acne/" class="goal-card fam--antimicrobial reveal">
-        <div class="goal-card__icon">{{ partial "icon.html" "acne" }}</div>
-        <div class="goal-card__title">Acne &amp; Breakouts</div>
-        <div class="goal-card__desc">Evidence-based actives and protocols for clearer skin.</div>
-      </a>
-      <a href="/protocols/pigmentation/" class="goal-card fam--brightener reveal reveal-d1">
-        <div class="goal-card__icon">{{ partial "icon.html" "pigment" }}</div>
-        <div class="goal-card__title">Pigmentation</div>
-        <div class="goal-card__desc">Targeted brightening with realistic timelines.</div>
-      </a>
-      <a href="/protocols/anti-ageing/" class="goal-card fam--retinoid reveal reveal-d2">
-        <div class="goal-card__icon">{{ partial "icon.html" "ageing" }}</div>
-        <div class="goal-card__title">Anti-Ageing</div>
-        <div class="goal-card__desc">Retinoids, sunscreen and antioxidants, graded by evidence.</div>
-      </a>
-      <a href="/protocols/rosacea/" class="goal-card fam--exfoliant reveal">
-        <div class="goal-card__icon">{{ partial "icon.html" "rosacea" }}</div>
-        <div class="goal-card__title">Rosacea</div>
-        <div class="goal-card__desc">Gentle, minimal protocols for reactive skin.</div>
-      </a>
-      <a href="/protocols/barrier-repair/" class="goal-card fam--barrier reveal reveal-d1">
-        <div class="goal-card__icon">{{ partial "icon.html" "barrier" }}</div>
-        <div class="goal-card__title">Barrier Repair</div>
-        <div class="goal-card__desc">Rebuild a damaged barrier with ceramides and simplicity.</div>
-      </a>
-      <a href="/protocols/sensitive-skin/" class="goal-card fam--supplement reveal reveal-d2">
-        <div class="goal-card__icon">{{ partial "icon.html" "sensitive" }}</div>
-        <div class="goal-card__title">Sensitive Skin</div>
-        <div class="goal-card__desc">Low-irritation routines that prioritise calm.</div>
-      </a>
-    </div>
-    <p class="reveal" style="text-align:center;margin-top:var(--sp-6);color:var(--text-secondary)">No specific concern? Start with the <a href="/protocols/general-maintenance/" style="color:var(--accent);font-weight:600">General Maintenance protocol &rarr;</a></p>
-  </div>
-</section>
-
-<!-- ═══ EVIDENCE + FEATURED — Merged compact section ═══ -->
-<section class="hp-browse">
-  <div class="container">
-    <!-- Evidence bar inline -->
-    <div class="hp-browse__evidence reveal">
-      <div class="hp-browse__evidence-text">
-        <h3>Every claim is graded by evidence strength</h3>
-        <p>We assign grades per specific outcome, not per ingredient. <a href="/methodology/">Read our methodology &rarr;</a></p>
-      </div>
-      <div class="hp-browse__evidence-bars">
-        <div class="evidence-bar evidence-bar--strong evidence-bar--compact"><div class="evidence-bar__blocks">{{ range seq 10 }}{{ if le . 8 }}<span class="evidence-bar__block evidence-bar__block--filled"></span>{{ else }}<span class="evidence-bar__block"></span>{{ end }}{{ end }}</div><span class="evidence-bar__label">Strong</span></div>
-        <div class="evidence-bar evidence-bar--moderate evidence-bar--compact"><div class="evidence-bar__blocks">{{ range seq 10 }}{{ if le . 6 }}<span class="evidence-bar__block evidence-bar__block--filled"></span>{{ else }}<span class="evidence-bar__block"></span>{{ end }}{{ end }}</div><span class="evidence-bar__label">Moderate</span></div>
-        <div class="evidence-bar evidence-bar--limited evidence-bar--compact"><div class="evidence-bar__blocks">{{ range seq 10 }}{{ if le . 3 }}<span class="evidence-bar__block evidence-bar__block--filled"></span>{{ else }}<span class="evidence-bar__block"></span>{{ end }}{{ end }}</div><span class="evidence-bar__label">Limited</span></div>
-        <div class="evidence-bar evidence-bar--emerging evidence-bar--compact"><div class="evidence-bar__blocks">{{ range seq 10 }}{{ if le . 1 }}<span class="evidence-bar__block evidence-bar__block--filled"></span>{{ else }}<span class="evidence-bar__block"></span>{{ end }}{{ end }}</div><span class="evidence-bar__label">Emerging</span></div>
-      </div>
-    </div>
-    <!-- Featured content grid -->
-    <div class="featured-grid" style="margin-top:var(--sp-12)">
-      <div class="featured-col">
-        <div class="featured-col__header">
-          <span class="label reveal">Browse</span>
-          <h2 class="display--sm reveal reveal-d1" style="font-family:var(--font-display)">Ingredients</h2>
-        </div>
-        {{ range first 4 (where .Site.RegularPages "Section" "ingredients") }}
-        <a href="{{ .RelPermalink }}" class="featured-item reveal">
-          <span class="badge badge--neutral">{{ .Params.category }}</span>
-          <span class="featured-item__title">{{ .Title }}</span>
-        </a>
-        {{ end }}
-        <a href="/ingredients/" class="btn btn--ghost" style="margin-top:var(--sp-3)">All {{ len (where .Site.RegularPages "Section" "ingredients") }} &rarr;</a>
-      </div>
-      <div class="featured-col">
-        <div class="featured-col__header">
-          <span class="label reveal">Browse</span>
-          <h2 class="display--sm reveal reveal-d1" style="font-family:var(--font-display)">Supplements</h2>
-        </div>
-        {{ range first 4 (where .Site.RegularPages "Section" "supplements") }}
-        <a href="{{ .RelPermalink }}" class="featured-item reveal">
-          <span class="badge badge--accent">{{ .Params.category }}</span>
-          <span class="featured-item__title">{{ .Title }}</span>
-        </a>
-        {{ end }}
-        <a href="/supplements/" class="btn btn--ghost" style="margin-top:var(--sp-3)">All {{ len (where .Site.RegularPages "Section" "supplements") }} &rarr;</a>
-      </div>
-      <div class="featured-col">
-        <div class="featured-col__header">
-          <span class="label reveal">Browse</span>
-          <h2 class="display--sm reveal reveal-d1" style="font-family:var(--font-display)">Comparisons</h2>
-        </div>
-        {{ range first 4 (where .Site.RegularPages "Section" "comparisons") }}
-        <a href="{{ .RelPermalink }}" class="featured-item reveal">
-          <span class="badge badge--info">Compare</span>
-          <span class="featured-item__title">{{ .Title }}</span>
-        </a>
-        {{ end }}
-        <a href="/comparisons/" class="btn btn--ghost" style="margin-top:var(--sp-3)">All {{ len (where .Site.RegularPages "Section" "comparisons") }} &rarr;</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ BLOG + DISCLAIMER — Compact bottom ═══ -->
-{{ $blogs := where .Site.RegularPages "Section" "blog" }}
-{{ if $blogs }}
+<!-- Contents -->
 <section class="section--sm">
-  <div class="container" style="max-width:800px">
-    <div style="text-align:center;margin-bottom:var(--sp-8)">
-      <span class="label reveal">Latest</span>
-      <h2 class="display--sm reveal reveal-d1" style="font-family:var(--font-display)">From the Blog</h2>
+  <div class="container nb-two">
+    <div>
+      <h2 class="nb-h2">Contents</h2>
+      <ol class="nb-contents">
+        <li><a href="/ingredients/"><span>Skincare ingredients</span><i></i><b>{{ len $ing }}</b></a></li>
+        <li><a href="/supplements/"><span>Supplements</span><i></i><b>{{ len $sup }}</b></a></li>
+        <li><a href="/mix/"><span>Can I mix…?</span><i></i><b>{{ len $mix }}</b></a></li>
+        <li><a href="/protocols/"><span>Routines for a goal</span><i></i><b>{{ len (where .Site.RegularPages "Section" "protocols") }}</b></a></li>
+        <li><a href="/comparisons/"><span>This or that?</span><i></i><b>{{ len (where .Site.RegularPages "Section" "comparisons") }}</b></a></li>
+        <li><a href="/evidence-scorecard/"><span>The evidence scorecard</span><i></i><b>1</b></a></li>
+        <li><a href="/blog/"><span>Longer reads</span><i></i><b>{{ len (where .Site.RegularPages "Section" "blog") }}</b></a></li>
+        <li><a href="/stack-checker/"><span>Tools: stack checker, routine builder and more</span><i></i><b>8</b></a></li>
+      </ol>
     </div>
-    <div class="hp-blog__grid">
-      {{ range first 3 ($blogs.ByDate.Reverse) }}
-      <a href="{{ .RelPermalink }}" class="hp-blog__item reveal">
-        <div class="hp-blog__meta">
-          {{ range first 2 .Params.tags }}<span class="badge badge--neutral">{{ . }}</span>{{ end }}
-        </div>
-        <h3 class="hp-blog__title">{{ .Title }}</h3>
-      </a>
-      {{ end }}
-    </div>
-    <div style="text-align:center;margin-top:var(--sp-6)">
-      <a href="/blog/" class="btn btn--ghost">All Articles &rarr;</a>
+    <div>
+      <h2 class="nb-h2">How to read the grades</h2>
+      <p class="nb-note-intro">Each claim gets its own highlighter, so a cream can be strong for one thing and weak for another.</p>
+      <ul class="nb-legend">
+        <li><mark class="hl hl--strong">Strong</mark> several good trials or a guideline agree</li>
+        <li><mark class="hl hl--moderate">Moderate</mark> good trials, but fewer or smaller</li>
+        <li><mark class="hl hl--limited">Limited</mark> small or early studies</li>
+        <li><mark class="hl hl--emerging">Emerging</mark> lab or very early human work</li>
+        <li><mark class="hl hl--against">Evidence against</mark> the studies say it doesn't work</li>
+      </ul>
+      <p><a class="nb-link" href="/methodology/">How I grade a study →</a></p>
     </div>
   </div>
 </section>
-{{ end }}
 
-<section style="padding:var(--sp-8) 0 var(--sp-12)">
-  <div class="container" style="max-width:640px">
-    <div class="disclaimer reveal">
-      <div class="disclaimer__title">Important</div>
-      <p class="disclaimer__text">DermaProtocol provides educational decision-support content. It is not medical advice. Individual results vary. Consult a qualified healthcare provider.</p>
+<!-- Ingredients as an index -->
+<section class="section--sm">
+  <div class="container">
+    <h2 class="nb-h2">Index of ingredients</h2>
+    <div class="ing-grid">
+      {{ range sort $ing "Title" }}{{ $f := partial "family.html" . }}<a class="ing-tile fam--{{ $f.key }}" href="{{ .RelPermalink }}"><span class="fam-tab__ico">{{ partial "icon.html" $f.key }}</span>{{ .Title }}</a>{{ end }}
     </div>
+  </div>
+</section>
+
+<!-- Goals -->
+<section class="section--sm">
+  <div class="container nb-two">
+    <div>
+      <h2 class="nb-h2">What are you working on?</h2>
+      <ul class="nb-goals">
+        <li><a href="/protocols/acne/" class="fam--antimicrobial">{{ partial "icon.html" "acne" }}<span><b>Acne and breakouts</b>Benzoyl peroxide and adapalene, step by step</span></a></li>
+        <li><a href="/protocols/pigmentation/" class="fam--brightener">{{ partial "icon.html" "pigment" }}<span><b>Dark spots and uneven tone</b>Sunscreen first, then two actives</span></a></li>
+        <li><a href="/protocols/anti-ageing/" class="fam--retinoid">{{ partial "icon.html" "ageing" }}<span><b>Fine lines</b>Retinoids, sunscreen, patience</span></a></li>
+        <li><a href="/protocols/rosacea/" class="fam--exfoliant">{{ partial "icon.html" "rosacea" }}<span><b>Rosacea</b>Fewer products, azelaic acid</span></a></li>
+        <li><a href="/protocols/barrier-repair/" class="fam--barrier">{{ partial "icon.html" "barrier" }}<span><b>Damaged, stinging skin</b>Strip back and rebuild</span></a></li>
+        <li><a href="/protocols/sensitive-skin/" class="fam--supplement">{{ partial "icon.html" "sensitive" }}<span><b>Sensitive skin</b>Low-irritation basics</span></a></li>
+      </ul>
+      <p class="nb-note-intro">No particular goal? <a class="nb-link" href="/protocols/general-maintenance/">Start with the three-step basics →</a></p>
+    </div>
+    <div>
+      <h2 class="nb-h2">Longer reads</h2>
+      <ul class="nb-reads">
+        {{ range first 5 ((where .Site.RegularPages "Section" "blog").ByDate.Reverse) }}
+        <li><a href="{{ .RelPermalink }}"><b>{{ .Title }}</b>{{ with .Params.short_answer }}<span>{{ . | truncate 110 }}</span>{{ end }}</a></li>
+        {{ end }}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section--sm" style="padding-bottom:var(--sp-16)">
+  <div class="container" style="max-width:760px">
+    <p class="nb-footnote">This is educational information, not medical advice. If you're pregnant, breastfeeding, under 18 or taking medicines, check with a doctor or pharmacist before changing your routine.</p>
   </div>
 </section>
 {{ end }}

@@ -25,7 +25,7 @@
         <li>{{ index $count "against" | default 0 }} popular claims are contradicted by the evidence, such as vitamin E for scars and selenium for skin cancer prevention.</li>
       </ol>
     </div>
-    <div class="ev-legend" style="margin:var(--sp-6) 0 var(--sp-3)">{{ range $grades }}<span><i style="background:var(--g-{{ . }})"></i>{{ index $names . }}</span>{{ end }} · <a href="/methodology/#our-evidence-grading-system" style="color:var(--accent)">What the grades mean</a> · <a href="/evidence-scorecard/evidence-scorecard.csv" style="color:var(--accent);font-weight:600" download>Download the data (CSV)</a></div>
+    <div class="ev-legend" style="margin:var(--sp-6) 0 var(--sp-3)">{{ range $grades }}<span><i style="background:var(--hl-{{ . }})"></i>{{ index $names . }}</span>{{ end }} · <a href="/methodology/#our-evidence-grading-system" style="color:var(--accent)">What the grades mean</a> · <a href="/evidence-scorecard/evidence-scorecard.csv" style="color:var(--accent);font-weight:600" download>Download the data (CSV)</a></div>
     <div class="score-wrap">
       <table class="score">
         <thead><tr><th scope="col">Ingredient</th><th scope="col">Grade mix</th><th scope="col">Outcomes and grades</th></tr></thead>
@@ -33,7 +33,7 @@
         {{ range $all }}{{ $f := partial "family.html" . }}{{ $ev := .Params.evidence }}{{ $n := len $ev }}
           <tr class="fam--{{ $f.key }}">
             <td><a href="{{ .RelPermalink }}"><span class="fam-dot"></span>{{ .Title }}</a><br><span style="font-weight:400;font-size:.75rem;color:var(--text-muted)">{{ $f.label }}</span></td>
-            <td><div class="score__bar" role="img" aria-label="Grades for {{ .Title }}">{{ range $grades }}{{ $g := . }}{{ $k := len (where $ev "grade" $g) }}{{ if $k }}<i style="width:{{ mul 100 (div (float $k) $n) }}%;background:var(--g-{{ $g }})" title="{{ $k }} {{ index $names $g }}"></i>{{ end }}{{ end }}</div></td>
+            <td><div class="score__bar" role="img" aria-label="Grades for {{ .Title }}">{{ range $grades }}{{ $g := . }}{{ $k := len (where $ev "grade" $g) }}{{ if $k }}<i style="width:{{ mul 100 (div (float $k) $n) }}%;background:var(--hl-{{ $g }})" title="{{ $k }} {{ index $names $g }}"></i>{{ end }}{{ end }}</div></td>
             <td><div style="display:flex;flex-wrap:wrap;gap:6px">{{ range $ev }}<span class="ev-chip ev-chip--{{ .grade }}" style="font-size:.76rem;padding:4px 10px 4px 8px">{{ .outcome }}</span>{{ end }}</div></td>
           </tr>
         {{ end }}
