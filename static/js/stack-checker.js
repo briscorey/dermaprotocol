@@ -91,6 +91,9 @@
     tagsEl.querySelectorAll('.checker-tag__remove').forEach(function(btn){btn.addEventListener('click',function(){tags.splice(parseInt(btn.dataset.idx),1);renderTags();runCheck()})});
   }
 
+  /* Pre-fill from ?add=a,b (used by the "Can I mix?" picker) */
+  setTimeout(function(){try{var q=new URLSearchParams(location.search).get('add');if(q){q.split(',').map(normalize).forEach(function(t){if(t&&tags.indexOf(t)===-1)tags.push(t)});renderTags();runCheck()}}catch(e){}},0);
+
   function runCheck(){
     if(tags.length<1||(tags.length<2&&!tags.some(function(t){return known[normalize(t)]&&known[normalize(t)].category==='medicine'}))){results.innerHTML='';return}
     var normed=tags.map(normalize);var hits=[];

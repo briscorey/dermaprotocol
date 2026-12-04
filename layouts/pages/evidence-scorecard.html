@@ -1,0 +1,54 @@
+{{ define "main" }}
+{{ $all := sort (union (where site.RegularPages "Section" "ingredients") (where site.RegularPages "Section" "supplements")) "Title" }}
+{{ $grades := slice "strong" "moderate" "limited" "emerging" "against" }}
+{{ $names := dict "strong" "Strong" "moderate" "Moderate" "limited" "Limited" "emerging" "Emerging" "against" "Evidence against" }}
+{{ $count := dict }}{{ $total := 0 }}
+{{ range $all }}{{ range .Params.evidence }}{{ $count = merge $count (dict .grade (add (index $count .grade | default 0) 1)) }}{{ $total = add $total 1 }}{{ end }}{{ end }}
+<div class="hero-v3" style="background:linear-gradient(120deg,var(--g-strong-w),var(--g-moderate-w) 35%,var(--g-limited-w) 65%,var(--g-against-w));border-bottom-color:var(--accent)">
+  <div class="container">
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "research" }}</span>Original data · Updated {{ now.Format "January 2006" }}</span>
+    <h1 class="display display--lg">{{ .Title }}</h1>
+    <p class="body body--lg">{{ $total }} claimed benefits across {{ len $all }} skincare ingredients and supplements, each graded against the published research. One colour per grade, everywhere on the site.</p>
+    <div class="score-stats">
+      {{ range $grades }}{{ $n := index $count . | default 0 }}
+      <div class="score-stat ev-chip--{{ . }}" style="background:var(--g-{{ . }}-w);color:var(--g-{{ . }})"><b>{{ $n }}</b><span>{{ index $names . }} · {{ math.Round (mul 100 (div (float $n) $total)) }}%</span></div>
+      {{ end }}
+    </div>
+  </div>
+</div>
+<div class="section--sm">
+  <div class="container">
+    <div class="quick-answer" style="max-width:820px"><div class="quick-answer__k">Key findings</div>
+      <ol>
+        <li>Only {{ index $count "strong" | default 0 }} of {{ $total }} claims ({{ math.Round (mul 100 (div (float (index $count "strong" | default 0)) $total)) }}%) have strong evidence.</li>
+        <li>{{ add (index $count "limited" | default 0) (index $count "emerging" | default 0) }} claims ({{ math.Round (mul 100 (div (float (add (index $count "limited" | default 0) (index $count "emerging" | default 0))) $total)) }}%) rest on limited or emerging evidence.</li>
+        <li>{{ index $count "against" | default 0 }} popular claims are contradicted by the evidence, such as vitamin E for scars and selenium for skin cancer prevention.</li>
+      </ol>
+    </div>
+    <div class="ev-legend" style="margin:var(--sp-6) 0 var(--sp-3)">{{ range $grades }}<span><i style="background:var(--g-{{ . }})"></i>{{ index $names . }}</span>{{ end }} · <a href="/methodology/#our-evidence-grading-system" style="color:var(--accent)">What the grades mean</a> · <a href="/evidence-scorecard/evidence-scorecard.csv" style="color:var(--accent);font-weight:600" download>Download the data (CSV)</a></div>
+    <div class="score-wrap">
+      <table class="score">
+        <thead><tr><th scope="col">Ingredient</th><th scope="col">Grade mix</th><th scope="col">Outcomes and grades</th></tr></thead>
+        <tbody>
+        {{ range $all }}{{ $f := partial "family.html" . }}{{ $ev := .Params.evidence }}{{ $n := len $ev }}
+          <tr class="fam--{{ $f.key }}">
+            <td><a href="{{ .RelPermalink }}"><span class="fam-dot"></span>{{ .Title }}</a><br><span style="font-weight:400;font-size:.75rem;color:var(--text-muted)">{{ $f.label }}</span></td>
+            <td><div class="score__bar" role="img" aria-label="Grades for {{ .Title }}">{{ range $grades }}{{ $g := . }}{{ $k := len (where $ev "grade" $g) }}{{ if $k }}<i style="width:{{ mul 100 (div (float $k) $n) }}%;background:var(--g-{{ $g }})" title="{{ $k }} {{ index $names $g }}"></i>{{ end }}{{ end }}</div></td>
+            <td><div style="display:flex;flex-wrap:wrap;gap:6px">{{ range $ev }}<span class="ev-chip ev-chip--{{ .grade }}" style="font-size:.76rem;padding:4px 10px 4px 8px">{{ .outcome }}</span>{{ end }}</div></td>
+          </tr>
+        {{ end }}
+        </tbody>
+      </table>
+    </div>
+    <div class="detail-section" style="max-width:820px;margin-top:var(--sp-10)">
+      <h2 class="detail-section__title">How it was made</h2>
+      <div class="detail-section__body">
+        <p>Each ingredient page grades every outcome separately, using the study types described in our <a href="/methodology/">methodology</a>: guidelines, systematic reviews and randomised trials count most. This table pulls those grades together. It updates automatically whenever a page is re-reviewed, and every grade links back to the page with its sources.</p>
+        <p><strong>Using this data:</strong> you're welcome to cite or reuse the scorecard with a link to this page. Suggested citation: <em>Zocchi C. The DermaProtocol Evidence Scorecard. DermaProtocol; {{ now.Year }}. https://dermaprotocol.org/evidence-scorecard/</em></p>
+        <p>Spotted a grade you disagree with? <a href="/contact/">Tell us</a> and include the study.</p>
+      </div>
+    </div>
+    {{ partial "author-box.html" . }}
+  </div>
+</div>
+{{ end }}

@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Barrier Repair Protocol"
 seo_title: "Barrier Repair Protocol: How to Fix Damaged Skin"
 description: "Rebuild a compromised skin barrier with a minimal, gentle approach focused on ceramides and simplicity."
+short_answer: "Strip the routine back: gentle cleanser, ceramide moisturiser twice a day and SPF 30+. Stop all acids and retinoids until stinging and redness settle (usually 2\u20136 weeks), then add them back one at a time, 1\u20132 weeks apart."
 goal: "Barrier Health"
 references: [rajkumar2023, draelos2018, vansmeden2016]
 safety:
@@ -26,7 +27,8 @@ safety:
 Stop all actives. Simplify radically. Let your skin recover before reintroducing anything.
 </div>
 
-<div class="routine-block">
+<div class="routine-pair">
+<div class="routine-block routine-block--am">
 <div class="routine-block__header">&#9728;&#65039; AM Routine</div>
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Water rinse or very gentle cleanser</div><div class="routine-step__detail">No foaming, no fragrance</div></div></div>
@@ -34,13 +36,13 @@ Stop all actives. Simplify radically. Let your skin recover before reintroducing
 <div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Sunscreen SPF 30+</div><div class="routine-step__detail">Mineral/physical if skin is very reactive</div></div></div>
 </div>
 </div>
-
-<div class="routine-block" style="margin-top:var(--sp-4)">
+<div class="routine-block routine-block--pm">
 <div class="routine-block__header">&#127769; PM Routine</div>
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Gentle cleanser</div><div class="routine-step__detail">Cream or oil-based</div></div></div>
 <div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Ceramide-rich moisturiser</div><div class="routine-step__detail">Apply to slightly damp skin</div></div></div>
 <div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Occlusive layer (optional)</div><div class="routine-step__detail">Petrolatum or squalane to seal in moisture overnight</div></div></div>
+</div>
 </div>
 </div>
 

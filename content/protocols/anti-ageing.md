@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Anti-Ageing Protocol"
 seo_title: "Anti-Ageing Protocol: Retinoids, Collagen & Evidence-Based Routine"
 description: "A complete evidence-based protocol integrating topical skincare, supplements, and nutrition for skin ageing prevention and improvement."
+short_answer: "Daily SPF 30+ does the most. Add a retinoid at night (retinol, or tretinoin by prescription) and vitamin C in the morning. Expect texture to improve from about 8\u201312 weeks; wrinkle changes take months."
 goal: "Anti-Ageing"
 references: [weiss1988, kafi2007, milosheska2022, hughes2013, correia2023, demiranda2021, neale2019, chen2015, rau2024]
 safety:
@@ -37,7 +38,8 @@ safety:
 <h2 class="detail-section__title">Core Topical Protocol</h2>
 <div class="detail-section__body">
 
-<div class="routine-block">
+<div class="routine-pair">
+<div class="routine-block routine-block--am">
 <div class="routine-block__header">&#9728;&#65039; AM Routine</div>
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Gentle cleanser</div><div class="routine-step__detail">Hydrating, fragrance-free</div></div></div>
@@ -46,13 +48,13 @@ safety:
 <div class="routine-step"><div class="routine-step__order">4</div><div><div class="routine-step__name">Sunscreen SPF 30–50+</div><div class="routine-step__detail">The single most important anti-ageing step. Apply generously. <a href="/ingredients/sunscreen/">Full profile →</a></div></div></div>
 </div>
 </div>
-
-<div class="routine-block" style="margin-top:var(--sp-4)">
+<div class="routine-block routine-block--pm">
 <div class="routine-block__header">&#127769; PM Routine</div>
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Double cleanse</div><div class="routine-step__detail">Oil-based cleanser first (removes sunscreen), then gentle water-based cleanser</div></div></div>
 <div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Retinoid (retinol 0.3–0.5% or tretinoin 0.025–0.05%)</div><div class="routine-step__detail">The most evidence-backed anti-ageing active. Start low, increase gradually. <a href="/ingredients/retinol/">Retinol profile →</a> | <a href="/ingredients/tretinoin/">Tretinoin profile →</a></div></div></div>
 <div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Ceramide-rich moisturiser</div><div class="routine-step__detail">Supports barrier during retinoid use. Apply generously. <a href="/ingredients/ceramides/">Full profile →</a></div></div></div>
+</div>
 </div>
 </div>
 

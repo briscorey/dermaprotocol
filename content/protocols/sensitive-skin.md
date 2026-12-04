@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Sensitive Skin Protocol"
 seo_title: "Sensitive Skin Protocol: Low-Irritation Routine & Ingredients"
 description: "A minimal, low-irritation approach for reactive skin. Fewer products, gentler actives, and patience."
+short_answer: "Use as few products as possible: a gentle cream cleanser, a ceramide moisturiser and mineral SPF 30+. Add anything new one at a time, with a patch test, two weeks apart."
 goal: "Calm & Protect"
 references: [rajkumar2023, draelos2018, mah2021, neale2019]
 safety:
@@ -41,7 +42,8 @@ Fewer ingredients per product. Fewer products per routine. Fewer changes per mon
 <h2 class="detail-section__title">Core Protocol</h2>
 <div class="detail-section__body">
 
-<div class="routine-block">
+<div class="routine-pair">
+<div class="routine-block routine-block--am">
 <div class="routine-block__header">&#9728;&#65039; AM Routine</div>
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Gentle cream cleanser or water rinse</div><div class="routine-step__detail">No foaming agents, no fragrance, no SLS. If skin feels fine with just water in the morning, skip the cleanser.</div></div></div>
@@ -49,13 +51,13 @@ Fewer ingredients per product. Fewer products per routine. Fewer changes per mon
 <div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Mineral sunscreen SPF 30+</div><div class="routine-step__detail">Zinc oxide-based. Zinc is anti-inflammatory. Avoid chemical UV filters (oxybenzone, avobenzone) if they cause stinging.</div></div></div>
 </div>
 </div>
-
-<div class="routine-block" style="margin-top:var(--sp-4)">
+<div class="routine-block routine-block--pm">
 <div class="routine-block__header">&#127769; PM Routine</div>
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Gentle cleanser</div><div class="routine-step__detail">Oil-based or cream. One cleanse is usually sufficient unless wearing heavy sunscreen.</div></div></div>
 <div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Ceramide moisturiser</div><div class="routine-step__detail">Apply to slightly damp skin. This is your treatment — barrier repair IS the active strategy for sensitive skin.</div></div></div>
 <div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Occlusive layer (optional)</div><div class="routine-step__detail">A thin layer of petrolatum, squalane, or a balm to seal in moisture overnight. Especially useful in dry climates or heated interiors.</div></div></div>
+</div>
 </div>
 </div>
 

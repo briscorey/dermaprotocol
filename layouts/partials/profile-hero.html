@@ -1,0 +1,33 @@
+{{/* Colourful hero for ingredient and supplement profiles */}}
+{{ $f := partial "family.html" . }}
+{{ $m := index site.Data.meta .File.ContentBaseName }}
+<div class="hero-v3 fam--{{ $f.key }}">
+  <div class="container">
+    <div class="hero-v3__grid">
+      <div>
+        <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" $f.key }}</span>{{ $f.label }}{{ with .Params.category }}{{ if not (in (lower $f.label) (lower .)) }} · {{ . }}{{ end }}{{ end }}</span>
+        <h1 class="display display--lg">{{ .Title }}</h1>
+        <p class="body body--lg">{{ .Params.summary }}</p>
+        {{ with .Params.evidence }}
+        <div class="ev-strip" aria-label="Evidence grade for each outcome">
+          {{ range . }}<a class="ev-chip ev-chip--{{ .grade }}" href="#evidence-by-outcome">{{ .outcome | truncate 46 }} <b>· {{ if eq .grade "against" }}Evidence against{{ else }}{{ .grade | humanize }}{{ end }}</b></a>{{ end }}
+        </div>
+        {{ end }}
+        {{ partial "last-reviewed.html" . }}
+      </div>
+      {{ with $m }}{{ with .molecule }}{{ with resources.Get (printf "molecules/%s.svg" .) }}
+      <div class="hero-v3__mol">{{ .Content | safeHTML }}</div>
+      {{ end }}{{ else }}<div class="hero-v3__mol hero-v3__mol--icon">{{ partial "icon.html" $f.key }}</div>{{ end }}{{ else }}<div class="hero-v3__mol hero-v3__mol--icon">{{ partial "icon.html" $f.key }}</div>{{ end }}
+    </div>
+    {{ with $m }}{{ with .facts }}
+    <div class="facts">
+      {{ $labels := dict "strength" "Typical strength" "when" "When to use" "irritation" "Irritation" "pregnancy" "Pregnancy" "dose" "Typical dose" "take" "How to take" "watch" "Watch out for" }}
+      {{ $order := cond (isset . "dose") (slice "dose" "take" "watch" "pregnancy") (slice "strength" "when" "irritation" "pregnancy") }}
+      {{ range $order }}{{ $v := index $m.facts . | default "" }}
+      {{ $warn := and (eq . "pregnancy") (or (in $v "Avoid") (in $v "Do not")) }}
+      <div class="fact{{ if $warn }} fact--warn{{ end }}">{{ partial "icon.html" . }}<div><div class="fact__k">{{ index $labels . }}</div><div class="fact__v">{{ $v }}</div></div></div>
+      {{ end }}
+    </div>
+    {{ end }}{{ end }}
+  </div>
+</div>

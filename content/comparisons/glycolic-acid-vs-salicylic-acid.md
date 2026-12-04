@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Glycolic Acid vs Salicylic Acid (AHA vs BHA)"
 seo_title: "Glycolic Acid vs Salicylic Acid: AHA vs BHA Explained"
 description: "The two most popular chemical exfoliants. One works on the surface, the other works inside pores. Which do you need?"
+short_answer: "Salicylic acid for blackheads and oily skin, because it gets into pores. Glycolic acid for rough texture and dullness. If you use both, put them on different nights rather than layering."
 faq:
   - q: "Should I use glycolic acid or salicylic acid for acne?"
     a: "Salicylic acid is generally preferred for acne because it is oil-soluble and penetrates into pores to clear congestion and blackheads. Glycolic acid works on the skin surface and is better suited for texture, pigmentation, and anti-ageing concerns."

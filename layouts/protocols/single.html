@@ -1,7 +1,7 @@
 {{ define "main" }}
-<div class="detail-hero">
+<div class="hero-v3 fam--barrier">
   <div class="container--narrow">
-    <span class="label">Protocol</span>
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "barrier" }}</span>Protocol</span>
     <h1 class="display display--lg">{{ .Title }}</h1>
     {{ with .Params.goal }}<span class="badge badge--accent" style="margin-top:var(--sp-3)">Goal: {{ . }}</span>{{ end }}
     {{ with .Description }}<p class="body body--lg" style="margin-top:var(--sp-4)">{{ . }}</p>{{ end }}
@@ -9,7 +9,8 @@
   </div>
 </div>
 <div class="detail-content">
-  <div class="container--narrow">
+  <div class="container--narrow fam--barrier">
+    {{ partial "quick-answer.html" . }}
     {{ .Content }}
 
     {{ partial "evidence-table.html" . }}
@@ -21,6 +22,7 @@
       <p class="disclaimer__text">This protocol is educational and not a treatment plan. Results vary significantly between individuals. Consult a dermatologist or healthcare provider before starting any new protocol.</p>
     </div>
 
+    {{ partial "author-box.html" . }}
     {{ partial "references.html" . }}
   </div>
 </div>

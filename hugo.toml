@@ -45,21 +45,36 @@ enableGitInfo = true
     url = "/comparisons/"
     weight = 4
   [[menu.main]]
+    name = "Can I Mix?"
+    url = "/mix/"
+    weight = 5
+  [[menu.main]]
+    name = "Scorecard"
+    url = "/evidence-scorecard/"
+    weight = 6
+  [[menu.main]]
     name = "Blog"
     url = "/blog/"
-    weight = 5
+    weight = 7
   [[menu.main]]
     name = "About"
     url = "/about/"
-    weight = 6
+    weight = 8
 
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
 
+[outputFormats]
+  [outputFormats.CSV]
+    mediaType = "text/csv"
+    baseName = "evidence-scorecard"
+    isPlainText = true
+    notAlternative = true
+
 [outputs]
-  home = ["HTML", "RSS", "JSON"]
+  home = ["HTML", "RSS"]
   section = ["HTML", "RSS"]
   taxonomy = ["HTML"]
   term = ["HTML"]

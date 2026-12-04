@@ -23,8 +23,13 @@
   <meta property="og:site_name" content="{{ .Site.Title }}">
   <meta property="og:locale" content="en_GB">
 
-  <!-- Twitter (no share image yet, so the small card) -->
-  <meta name="twitter:card" content="summary">
+  {{ $og := partial "og-image.html" . }}
+  <meta property="og:image" content="{{ $og }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ .Title }} | DermaProtocol">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{{ $og }}">
   <meta name="twitter:title" content="{{ $pageTitle }}">
   <meta name="twitter:description" content="{{ $desc }}">
 
@@ -34,8 +39,8 @@
   {{ $site := dict "@type" "WebSite" "name" .Site.Title "url" .Site.BaseURL }}
   {{ if .IsHome }}
   <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" .Site.Title "url" .Site.BaseURL "description" .Site.Params.description "publisher" $publisher | jsonify | safeJS }}</script>
-  {{ else if and .IsPage (in (slice "ingredients" "supplements" "protocols" "comparisons") .Section) }}
-  {{ $ld := dict "@context" "https://schema.org" "@type" "MedicalWebPage" "name" .Title "description" $desc "url" .Permalink "dateModified" (.Lastmod.Format "2006-01-02") "author" $author "publisher" $publisher "isPartOf" $site }}
+  {{ else if and .IsPage (in (slice "ingredients" "supplements" "protocols" "comparisons" "mix") .Section) }}
+  {{ $ld := dict "@context" "https://schema.org" "@type" "MedicalWebPage" "name" .Title "description" $desc "url" .Permalink "image" $og "dateModified" (.Lastmod.Format "2006-01-02") "author" $author "publisher" $publisher "isPartOf" $site }}
   {{ with .Params.reviewed }}{{ $ld = merge $ld (dict "lastReviewed" ((time .).Format "2006-01-02")) }}{{ end }}
   {{ if eq .Section "ingredients" }}{{ $ld = merge $ld (dict "about" (dict "@type" "Substance" "name" .Title)) }}{{ end }}
   {{ if eq .Section "supplements" }}{{ $ld = merge $ld (dict "about" (dict "@type" "DietarySupplement" "name" .Title)) }}{{ end }}
@@ -45,7 +50,7 @@
   <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $qs | jsonify | safeJS }}</script>
   {{ end }}
   {{ else if and .IsPage (eq .Section "blog") }}
-  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Article" "headline" .Title "description" $desc "url" .Permalink "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink) "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "author" $author "publisher" $publisher "isPartOf" $site | jsonify | safeJS }}</script>
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Article" "headline" .Title "description" $desc "image" $og "url" .Permalink "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink) "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "author" $author "publisher" $publisher "isPartOf" $site | jsonify | safeJS }}</script>
   {{ end }}
   {{ if not .IsHome }}
   {{ $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" .Site.BaseURL) }}
@@ -57,13 +62,18 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/css/fonts.css">
-  <link rel="stylesheet" href="/css/dp.css?v={{ now.Unix }}">
+  <link rel="preload" href="/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/newsreader-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  {{/* All CSS inlined and minified: no render-blocking stylesheet requests */}}
+  {{ $css := slice (resources.Get "css/fonts.css") (resources.Get "css/dp.css") (resources.Get "css/v3.css") | resources.Concat "css/site.css" | minify }}
+  <style>{{ $css.Content | safeCSS }}</style>
+  <meta name="theme-color" content="#121712">
   {{ block "head" . }}{{ end }}
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   {{ partial "nav.html" . }}
-  <main>
+  <main id="main">
     {{ if in (slice "stack-checker" "routine-builder" "protocol-generator" "nutrition-scorer" "ingredient-decoder" "interaction-matrix" "meal-guide" "timeline-tracker") .Params.layout }}
     <noscript><div class="noscript-note">This interactive tool needs JavaScript. Please enable it, or browse the <a href="/ingredients/">ingredient</a> and <a href="/protocols/">protocol</a> pages instead.</div></noscript>
     {{ end }}

@@ -1,0 +1,8 @@
+{{ $k := .File.ContentBaseName }}
+{{ $pairs := slice }}{{ range where site.RegularPages "Section" "mix" }}{{ if in (slice .Params.a .Params.b) $k }}{{ $pairs = $pairs | append . }}{{ end }}{{ end }}
+{{ with $pairs }}
+<div class="detail-section reveal" id="mixing">
+  <h2 class="detail-section__title">Can you mix it with…?</h2>
+  <div class="mix-grid">{{ range . }}{{ partial "mix-card.html" . }}{{ end }}</div>
+</div>
+{{ end }}

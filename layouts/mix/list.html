@@ -1,0 +1,32 @@
+{{ define "main" }}
+<div class="hero-v3" style="background:linear-gradient(120deg,var(--g-strong-w),var(--g-moderate-w) 40%,var(--f-supplement-w) 70%,var(--g-against-w));border-bottom-color:var(--accent)">
+  <div class="container">
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "mix" }}</span>Can I mix…?</span>
+    <h1 class="display display--lg">Which ingredients can you use together?</h1>
+    <p class="body body--lg">{{ len .Pages }} common combinations of skincare ingredients, supplements and medicines, each with a colour-coded answer, how to use them, and the evidence behind it.</p>
+    <div class="mix-legend">
+      <span class="verdict--together" style="background:var(--vw);color:var(--vc)">{{ partial "icon.html" "together" | replaceRE `<svg ` `<svg width="16" height="16" ` | safeHTML }} Use together</span>
+      <span class="verdict--separate" style="background:var(--vw);color:var(--vc)">{{ partial "icon.html" "separate" | replaceRE `<svg ` `<svg width="16" height="16" ` | safeHTML }} Use at different times</span>
+      <span class="verdict--check" style="background:var(--vw);color:var(--vc)">{{ partial "icon.html" "check" | replaceRE `<svg ` `<svg width="16" height="16" ` | safeHTML }} Check with a pharmacist</span>
+      <span class="verdict--avoid" style="background:var(--vw);color:var(--vc)">{{ partial "icon.html" "avoid" | replaceRE `<svg ` `<svg width="16" height="16" ` | safeHTML }} Don't combine</span>
+    </div>
+  </div>
+</div>
+<div class="section--sm">
+  <div class="container">
+    {{ partial "mixbox.html" . }}
+    <div class="mix-filter" role="group" aria-label="Filter by answer" style="margin-top:var(--sp-10)">
+      <button type="button" aria-pressed="true" data-f="all">All</button>
+      <button type="button" aria-pressed="false" data-f="together">Use together</button>
+      <button type="button" aria-pressed="false" data-f="separate">Different times</button>
+      <button type="button" aria-pressed="false" data-f="check">Check first</button>
+      <button type="button" aria-pressed="false" data-f="avoid">Don't combine</button>
+    </div>
+    <div class="mix-grid" id="mixGrid">{{ range sort .Pages "Params.a_name" }}{{ partial "mix-card.html" . }}{{ end }}</div>
+    <p style="margin-top:var(--sp-8);color:var(--text-secondary)">Not listed? The <a href="/stack-checker/" style="color:var(--accent);font-weight:600">Stack Checker</a> checks your whole routine at once.</p>
+  </div>
+</div>
+{{ end }}
+{{ define "scripts" }}<script>
+document.querySelectorAll('.mix-filter button').forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.f;document.querySelectorAll('.mix-filter button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});document.querySelectorAll('#mixGrid .mix-card').forEach(function(c){c.style.display=(f==='all'||c.dataset.verdict===f)?'':'none'})})});
+</script>{{ end }}

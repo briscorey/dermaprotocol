@@ -1,23 +1,9 @@
 {{ define "main" }}
-<div class="detail-hero">
-  <div class="container--narrow">
-    <span class="label">{{ .Params.category }}</span>
-    <h1 class="display display--lg">{{ .Title }}</h1>
-    <p class="body body--lg" style="margin-top:var(--sp-3)">{{ .Params.summary }}</p>
-    <div style="margin-top:var(--sp-4);display:flex;gap:var(--sp-2);flex-wrap:wrap;align-items:center">
-      {{ range .Params.tags }}<span class="badge badge--neutral">{{ . }}</span> {{ end }}
-    </div>
-    {{ with .Params.evidence_strength }}
-    <div style="margin-top:var(--sp-4)">
-      {{ $best := "" }}{{ range $.Params.evidence }}{{ if and (not $best) (eq .grade $.Params.evidence_strength) }}{{ $best = .outcome | lower }}{{ end }}{{ end }}
-      {{ partial "evidence-bar.html" (dict "strength" . "outcome" $best) }}
-    </div>
-    {{ end }}
-    {{ partial "last-reviewed.html" . }}
-  </div>
-</div>
+{{ partial "profile-hero.html" . }}
 <div class="detail-content">
-  <div class="container--narrow">
+  <div class="container--narrow fam--{{ (partial "family.html" .).key }}">
+    <nav class="jump" aria-label="Jump to section">{{ if .Params.evidence }}<a href="#evidence-by-outcome">Evidence</a>{{ end }}{{ if or .Params.dosing .Params.best_use_cases }}<a href="#how-to-use">How to use</a>{{ end }}<a href="#safety">Safety</a>{{ if .Params.combines_well }}<a href="#combining">Combining</a>{{ end }}<a href="#references">Sources</a></nav>
+    {{ partial "snapshot.html" . }}
     {{ with .Params.what_it_does }}
     <div class="detail-section reveal">
       <h2 class="detail-section__title">What It Does</h2>
@@ -28,7 +14,7 @@
     {{ partial "evidence-table.html" . }}
 
     {{ with .Params.best_use_cases }}
-    <div class="detail-section reveal">
+    <div class="detail-section reveal" id="how-to-use">
       <h2 class="detail-section__title">Best Use Cases</h2>
       <div class="detail-section__body"><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></div>
     </div>
@@ -56,7 +42,7 @@
     {{ end }}
 
     {{ with .Params.combines_well }}
-    <div class="detail-section reveal">
+    <div class="detail-section reveal" id="combining">
       <h2 class="detail-section__title">Combines Well With</h2>
       <div class="detail-section__body"><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></div>
     </div>
@@ -83,6 +69,8 @@
       <p class="disclaimer__text">{{ with .Params.disclaimer }}{{ . }}{{ else }}This information is educational and not a substitute for professional medical advice. Results vary. Consult a qualified healthcare provider before starting any new skincare or supplement routine.{{ end }}</p>
     </div>
 
+    {{ partial "mixing-links.html" . }}
+    {{ partial "author-box.html" . }}
     {{ partial "references.html" . }}
 
     {{/* Related content cross-links */}}

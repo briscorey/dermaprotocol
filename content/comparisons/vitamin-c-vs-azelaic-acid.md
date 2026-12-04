@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Vitamin C vs Azelaic Acid"
 seo_title: "Vitamin C vs Azelaic Acid: Which Is Better for Your Skin?"
 description: "Two strong options for pigmentation and brightening. Which one fits your situation?"
+short_answer: "Vitamin C for brightening and daytime antioxidant protection; azelaic acid if you have acne or sensitive skin as well as dark marks. Many people use vitamin C in the morning and azelaic acid at night."
 faq:
   - q: "Is vitamin C or azelaic acid better for dark spots?"
     a: "Both inhibit melanin production through different pathways and are effective for hyperpigmentation. Azelaic acid is generally better tolerated, works at a wider pH range, and is safe during pregnancy. Vitamin C provides additional antioxidant benefits but is less stable."

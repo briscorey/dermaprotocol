@@ -54,3 +54,14 @@ safety:
 ## Deploy
 
 Pushing to `main` triggers the hosting build (`hugo --minify`, output in `public/`).
+
+## Design system v3 and growth features (December 2026)
+
+- **Colour carries meaning.** Evidence grades, ingredient families and compatibility verdicts each have one colour, used everywhere (`assets/css/v3.css`). Colour is always paired with a word or icon.
+- **Ingredient families, key facts and molecules** live in `data/meta.yaml`. Molecule drawings (`assets/molecules/*.svg`) were generated from PubChem structures with RDKit (`scripts` not included; rerun if you add an ingredient).
+- **"Can I mix…?" pages** are in `content/mix/` (template `layouts/mix/`). Each has a verdict (`together`, `separate`, `check`, `avoid`), steps, reasons, warnings, FAQs and references.
+- **Evidence Scorecard** (`/evidence-scorecard/`) is built from every page's `evidence:` front matter, with a CSV download.
+- **Share images** are generated at build time by `layouts/partials/og-image.html` from the backgrounds in `assets/og/`.
+- **CSS is inlined and minified** in `baseof.html`, so there are no render-blocking stylesheet requests.
+- **`functions/_middleware.js`** permanently redirects `dermaprotocol.pages.dev` to `dermaprotocol.org` and marks preview deployments `noindex`.
+- Quick answers: add `short_answer:` to the front matter of any comparison, protocol or blog post.

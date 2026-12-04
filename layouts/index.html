@@ -21,6 +21,20 @@
   </div>
 </section>
 
+<!-- ═══ CAN I MIX? + INGREDIENT TILES ═══ -->
+<section class="section--sm" style="padding-top:0;margin-top:calc(-1 * var(--sp-16));position:relative;z-index:2">
+  <div class="container">
+    {{ partial "mixbox.html" . }}
+    <div style="margin-top:var(--sp-10)">
+      <span class="label">Browse by ingredient family</span>
+      <div class="ing-grid">
+        {{ range sort (where .Site.RegularPages "Section" "ingredients") "Title" }}{{ $f := partial "family.html" . }}<a class="ing-tile fam--{{ $f.key }}" href="{{ .RelPermalink }}"><span class="fam-tab__ico">{{ partial "icon.html" $f.key }}</span>{{ .Title }}</a>{{ end }}
+      </div>
+      <p style="margin-top:var(--sp-4)"><a href="/evidence-scorecard/" style="color:var(--accent);font-weight:600">See every grade in the Evidence Scorecard →</a></p>
+    </div>
+  </div>
+</section>
+
 <!-- ═══ EXPLORE — Three pillars with integrated tool CTAs ═══ -->
 <section class="hp-explore">
   <div class="container">
@@ -92,33 +106,33 @@
       <h2 class="display display--md reveal reveal-d1" style="margin-top:var(--sp-3)">What are you working on?</h2>
     </div>
     <div class="grid grid--3">
-      <a href="/protocols/acne/" class="goal-card reveal">
-        <div class="goal-card__icon">&#128308;</div>
+      <a href="/protocols/acne/" class="goal-card fam--antimicrobial reveal">
+        <div class="goal-card__icon">{{ partial "icon.html" "acne" }}</div>
         <div class="goal-card__title">Acne &amp; Breakouts</div>
         <div class="goal-card__desc">Evidence-based actives and protocols for clearer skin.</div>
       </a>
-      <a href="/protocols/pigmentation/" class="goal-card reveal reveal-d1">
-        <div class="goal-card__icon">&#9728;&#65039;</div>
+      <a href="/protocols/pigmentation/" class="goal-card fam--brightener reveal reveal-d1">
+        <div class="goal-card__icon">{{ partial "icon.html" "pigment" }}</div>
         <div class="goal-card__title">Pigmentation</div>
         <div class="goal-card__desc">Targeted brightening with realistic timelines.</div>
       </a>
-      <a href="/protocols/anti-ageing/" class="goal-card reveal reveal-d2">
-        <div class="goal-card__icon">&#10024;</div>
+      <a href="/protocols/anti-ageing/" class="goal-card fam--retinoid reveal reveal-d2">
+        <div class="goal-card__icon">{{ partial "icon.html" "ageing" }}</div>
         <div class="goal-card__title">Anti-Ageing</div>
         <div class="goal-card__desc">Retinoids, sunscreen and antioxidants, graded by evidence.</div>
       </a>
-      <a href="/protocols/rosacea/" class="goal-card reveal">
-        <div class="goal-card__icon">&#127801;</div>
+      <a href="/protocols/rosacea/" class="goal-card fam--exfoliant reveal">
+        <div class="goal-card__icon">{{ partial "icon.html" "rosacea" }}</div>
         <div class="goal-card__title">Rosacea</div>
         <div class="goal-card__desc">Gentle, minimal protocols for reactive skin.</div>
       </a>
-      <a href="/protocols/barrier-repair/" class="goal-card reveal reveal-d1">
-        <div class="goal-card__icon">&#128737;&#65039;</div>
+      <a href="/protocols/barrier-repair/" class="goal-card fam--barrier reveal reveal-d1">
+        <div class="goal-card__icon">{{ partial "icon.html" "barrier" }}</div>
         <div class="goal-card__title">Barrier Repair</div>
         <div class="goal-card__desc">Rebuild a damaged barrier with ceramides and simplicity.</div>
       </a>
-      <a href="/protocols/sensitive-skin/" class="goal-card reveal reveal-d2">
-        <div class="goal-card__icon">&#127808;</div>
+      <a href="/protocols/sensitive-skin/" class="goal-card fam--supplement reveal reveal-d2">
+        <div class="goal-card__icon">{{ partial "icon.html" "sensitive" }}</div>
         <div class="goal-card__title">Sensitive Skin</div>
         <div class="goal-card__desc">Low-irritation routines that prioritise calm.</div>
       </a>

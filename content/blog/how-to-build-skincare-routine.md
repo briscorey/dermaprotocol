@@ -1,6 +1,7 @@
 ---
 title: "How to Build a Skincare Routine From Scratch: The Evidence-Based Approach"
 description: "Most routine guides overcomplicate things. Here is how to build a simple, effective routine using evidence-based principles — whether your goal is acne, ageing, pigmentation, or just healthy skin."
+short_answer: "Start with three steps: gentle cleanser, moisturiser and SPF 30+ every morning. Then add one active for your main goal, such as a retinoid for ageing or benzoyl peroxide for acne, and give it 8\u201312 weeks before adding another."
 date: 2026-03-15
 tags: ["routine building", "beginners", "guide"]
 read_time: 10

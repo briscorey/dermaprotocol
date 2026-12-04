@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Azelaic Acid vs Benzoyl Peroxide"
 seo_title: "Azelaic Acid vs Benzoyl Peroxide: Best for Acne?"
 description: "Two effective acne treatments with very different profiles. One is gentle and multi-tasking; the other is powerful but harsh. Which fits your skin?"
+short_answer: "Benzoyl peroxide works faster on lots of inflamed spots; azelaic acid is gentler and also fades dark marks and treats rosacea. Many people use both: benzoyl peroxide in the morning, azelaic acid at night."
 faq:
   - q: "Is azelaic acid or benzoyl peroxide better for acne?"
     a: "Both are effective first-line acne treatments. Benzoyl peroxide is stronger at killing acne-causing bacteria and works faster, but causes more dryness and bleaches fabrics. Azelaic acid is gentler, also helps with pigmentation, and is safe during pregnancy."

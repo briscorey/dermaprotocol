@@ -1,0 +1,6 @@
+{{/* Returns dict {key,label} for a page's family (from data/meta.yaml). Usage: partial "family.html" . */}}
+{{- $m := index site.Data.meta .File.ContentBaseName -}}
+{{- $k := cond (eq .Section "supplements") "supplement" "barrier" -}}
+{{- with $m }}{{ with .family }}{{ $k = . }}{{ end }}{{ end -}}
+{{- $labels := dict "retinoid" "Retinoid" "exfoliant" "Exfoliating acid" "antioxidant" "Antioxidant" "barrier" "Barrier and hydration" "brightener" "Brightener" "antimicrobial" "Acne fighter" "sun" "Sun protection" "supplement" "Oral supplement" -}}
+{{- return (dict "key" $k "label" (index $labels $k)) -}}

@@ -1,0 +1,6 @@
+{{ with .Params.short_answer }}
+<div class="quick-answer">
+  <div class="quick-answer__k">{{ partial "icon.html" "together" | replaceRE `<svg ` `<svg width="14" height="14" ` | safeHTML }} Quick answer</div>
+  <p>{{ . | markdownify }}</p>
+</div>
+{{ end }}

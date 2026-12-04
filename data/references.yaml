@@ -625,3 +625,32 @@ zhou2021:
   title: Systematic Review and Meta-Analysis on the Effects of Astaxanthin on Human Skin Ageing
   type: Meta-Analysis
   year: 2021
+martin1998:
+  authors: Martin B, Meunier C, Montels D, Watts O
+  doi: 10.1046/j.1365-2133.1998.1390s2008.x
+  journal: Br J Dermatol
+  pmid: '9990414'
+  title: Chemical stability of adapalene and tretinoin when combined with benzoyl peroxide in presence and in absence of visible light and ultraviolet radiation
+  year: 1998
+lin2003:
+  authors: Lin JY, et al.
+  doi: 10.1067/mjd.2003.425
+  journal: J Am Acad Dermatol
+  pmid: '12789176'
+  title: UV photoprotection by combination topical antioxidants vitamin C and vitamin E
+  year: 2003
+lin2005:
+  authors: Lin FH, et al.
+  doi: 10.1111/j.0022-202X.2005.23768.x
+  journal: J Invest Dermatol
+  pmid: '16185284'
+  title: Ferulic acid stabilizes a solution of vitamins C and E and doubles its photoprotection of skin
+  year: 2005
+whittaker1998:
+  authors: Whittaker P
+  doi: 10.1093/ajcn/68.2.442S
+  journal: Am J Clin Nutr
+  pmid: '9701159'
+  title: Iron and zinc interactions in humans
+  type: Review
+  year: 1998

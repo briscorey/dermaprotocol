@@ -1,6 +1,7 @@
 ---
 title: "The Evidence-Based Guide to Supplements for Skin Health"
 description: "Which oral supplements actually help your skin, which are overhyped, and how they interact with your topical routine — based on what the research shows."
+short_answer: "Only a few supplements have useful skin evidence: collagen peptides for hydration and elasticity, and nicotinamide for skin cancer prevention in high-risk people. Most others are limited or unproven. None replace sunscreen or topical treatments."
 date: 2026-03-15
 tags: ["supplements", "evidence review", "oral-topical integration"]
 read_time: 10

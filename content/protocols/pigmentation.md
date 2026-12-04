@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Pigmentation Protocol"
 seo_title: "Pigmentation Protocol: How to Treat Dark Spots and Uneven Tone"
 description: "A structured approach to addressing dark spots, uneven tone, and post-inflammatory hyperpigmentation."
+short_answer: "SPF 50+ every day comes first. Then vitamin C in the morning and azelaic acid at night. Dark spots usually take 8\u201312 weeks or more to fade."
 goal: "Even Tone"
 references: [mckesey2020, correia2023, liu2006, kim2017txa, hakozaki2002, hughes2013]
 safety:
@@ -21,7 +22,8 @@ safety:
 <h2 class="detail-section__title">Core Protocol</h2>
 <div class="detail-section__body">
 
-<div class="routine-block">
+<div class="routine-pair">
+<div class="routine-block routine-block--am">
 <div class="routine-block__header">&#9728;&#65039; AM Routine</div>
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Gentle cleanser</div><div class="routine-step__detail">Fragrance-free, non-stripping</div></div></div>
@@ -30,13 +32,13 @@ safety:
 <div class="routine-step"><div class="routine-step__order">4</div><div><div class="routine-step__name">Sunscreen SPF 50+</div><div class="routine-step__detail">Critical for pigmentation — UV undoes brightening work</div></div></div>
 </div>
 </div>
-
-<div class="routine-block" style="margin-top:var(--sp-4)">
+<div class="routine-block routine-block--pm">
 <div class="routine-block__header">&#127769; PM Routine</div>
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Gentle cleanser</div><div class="routine-step__detail">Double cleanse to remove sunscreen</div></div></div>
 <div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Azelaic acid 10-15%</div><div class="routine-step__detail">Tyrosinase inhibition and anti-inflammatory</div></div></div>
 <div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Moisturiser</div><div class="routine-step__detail">Barrier-supporting</div></div></div>
+</div>
 </div>
 </div>
 

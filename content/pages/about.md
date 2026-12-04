@@ -19,6 +19,12 @@ DermaProtocol is written and maintained by **Corey Zocchi**, a science and mathe
 
 Corey is not a dermatologist, doctor or pharmacist, and the content is **not medically reviewed**. That is exactly why every page grades its evidence per outcome and lists its sources, so you can check them yourself or take them to a professional.
 
+<div id="medical-reviewer"></div>
+
+## We're Looking for a Medical Reviewer
+
+We'd like every page checked by a qualified professional: a dermatologist, GP, pharmacist or dermatology nurse. Reviewers are named on each page they review, with their credentials, and their changes are published openly. If you can help, please [get in touch](/contact/).
+
 ## Independence
 
 DermaProtocol does not sell products, accept payment from brands, or use affiliate links. If that ever changes, it will be clearly disclosed on every affected page.

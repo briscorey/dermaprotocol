@@ -1,0 +1,18 @@
+{{/* "Can I mix…?" picker: jumps to the pair page if one exists, otherwise to the Stack Checker */}}
+{{ $pairs := where site.RegularPages "Section" "mix" }}
+{{ $names := dict }}{{ range $pairs }}{{ $names = merge $names (dict .Params.a .Params.a_name .Params.b .Params.b_name) }}{{ end }}
+{{ $map := dict }}{{ range $pairs }}{{ $map = merge $map (dict (printf "%s|%s" .Params.a .Params.b) .RelPermalink (printf "%s|%s" .Params.b .Params.a) .RelPermalink) }}{{ end }}
+<form class="mixbox" id="mixbox" action="/stack-checker/" onsubmit="return false">
+  <h2>Can I mix…?</h2>
+  <p>Pick two ingredients, supplements or medicines and get a colour-coded answer.</p>
+  <div class="mixbox__row">
+    <label class="sr-only" for="mixA">First ingredient</label>
+    <select id="mixA">{{ range $k, $v := $names }}<option value="{{ $k }}"{{ if eq $k "retinol" }} selected{{ end }}>{{ $v }}</option>{{ end }}</select>
+    <span class="mixbox__plus" aria-hidden="true">+</span>
+    <label class="sr-only" for="mixB">Second ingredient</label>
+    <select id="mixB">{{ range $k, $v := $names }}<option value="{{ $k }}"{{ if eq $k "vitamin-c" }} selected{{ end }}>{{ $v }}</option>{{ end }}</select>
+    <button type="submit">Check</button>
+  </div>
+  <div class="mixbox__popular">{{ range slice "retinol-and-vitamin-c" "retinol-and-niacinamide" "vitamin-c-and-niacinamide" "retinol-and-glycolic-acid" "adapalene-and-benzoyl-peroxide" "zinc-and-doxycycline" }}{{ with site.GetPage (printf "/mix/%s" .) }}<a href="{{ .RelPermalink }}">{{ .Params.a_name }} + {{ .Params.b_name }}</a>{{ end }}{{ end }}</div>
+</form>
+<script>(function(){var m={{ $map | jsonify | safeJS }};var f=document.getElementById('mixbox');f.addEventListener('submit',function(){var a=document.getElementById('mixA').value,b=document.getElementById('mixB').value;function n(x){return {'omega-3':'omega-3','vitamin-c-oral':'oral vitamin c','blood-thinners':'warfarin'}[x]||x.replace(/-/g,' ')}location.href=m[a+'|'+b]||'/stack-checker/?add='+encodeURIComponent(n(a)+','+n(b))})})();</script>
