@@ -1,0 +1,59 @@
+{{/* pH scale: why acidity matters. Presets and their texts live here; JS reads them from data attributes. */}}
+{{ $f := .focus | default "" }}
+{{ $sel := "vitc" }}
+{{ if in $f "vitamin-c" }}{{ $sel = "vitc" }}{{ else if in $f "salicylic" }}{{ $sel = "bha" }}{{ else if or (in $f "glycolic") (in $f "lactic") (in $f "mandelic") }}{{ $sel = "aha" }}{{ else if in $f "niacinamide" }}{{ $sel = "nia" }}{{ end }}
+{{ $presets := slice
+  (dict "id" "vitc" "label" "Vitamin C serum" "ph" 3.0 "pka" 4.17 "acid" "L-ascorbic acid" "text" "L-ascorbic acid serums are made below pH 3.5. At that pH the molecule loses its charge and crosses the skin's surface well. The same low pH is why they can sting: sensitive skin may do better with a gentler derivative.")
+  (dict "id" "aha" "label" "AHA (glycolic, lactic)" "ph" 3.5 "pka" 3.83 "acid" "glycolic acid" "text" "How well an AHA works depends on its pH, concentration and time on the skin. The lower the pH, the more acid is free to act, and the more it can sting; irritation falls as pH rises. So a higher-pH product is gentler but slower.")
+  (dict "id" "bha" "label" "Salicylic acid (BHA)" "ph" 3.0 "pka" 2.97 "acid" "salicylic acid" "text" "Salicylic acid products are low pH too. Stacking vitamin C, an AHA and a BHA in one step adds irritation, not benefit. So: vitamin C in the morning, an acid at night on its own schedule.")
+  (dict "id" "nia" "label" "Niacinamide" "ph" 6.0 "pka" 0 "acid" "" "mnote" "Niacinamide is not an acid: pH does not switch it on" "text" "Niacinamide works near neutral, close to skin's own pH, so it does not need acidity and rarely stings. Using it with vitamin C is fine: the old warning came from a reaction at high temperatures. Any flushing is more likely the vitamin C's low pH.")
+  (dict "id" "soap" "label" "Bar soap" "ph" 9.5 "pka" 0 "acid" "" "mnote" "Soap is alkaline: there is no free acid" "text" "Most bar soaps tested were pH 9 to 10, far above skin's average of about 4.7. Alkaline washing, even with tap water, raises skin pH for hours. If your skin is dry or sensitive, a cleanser closer to skin pH is the gentler choice.")
+}}
+{{ $p := index (where $presets "id" $sel) 0 }}
+{{ $x := add 48 (mul 36 $p.ph) }}
+{{ $free := 0 }}{{ if gt $p.pka 0 }}{{ $free = math.Round (div 100 (add 1 (math.Pow 10 (sub $p.ph $p.pka)))) }}{{ end }}
+<div class="ex__head">
+  <p class="ex__title">Acids work, and sting, at low pH</p>
+  <p class="ex__lede">Tap a product to drop it on the indicator strip, or drag the slider to change its pH. The readout says what that pH means for your skin.</p>
+</div>
+<svg viewBox="0 0 600 350" role="img" aria-labelledby="ph-t ph-d">
+  <title id="ph-t">A pH indicator strip from 0 to 14</title>
+  <desc id="ph-d">Skin's surface sits at about pH 4.7. Vitamin C serums and acid exfoliants sit around pH 3 to 3.5, niacinamide near neutral, and most bar soap at pH 9 to 10. A meter shows how much of an acid is in its free, active form at the chosen pH.</desc>
+  <g class="ph-strip">
+    {{ range $i := seq 0 14 }}<rect class="ph-cell ph-c{{ $i }}" x="{{ add 30 (mul 36 $i) }}" y="130" width="36" height="50" style="--i:{{ $i }}"/><text class="ph-num" x="{{ add 48 (mul 36 $i) }}" y="162" text-anchor="middle">{{ $i }}</text>{{ end }}
+    <rect class="ph-frame" x="30" y="130" width="540" height="50"/>
+  </g>
+  <g class="ph-skin" aria-hidden="true">
+    <path class="ph-tri" d="M217 186l-9 14h18z"/>
+    <text x="217" y="222" text-anchor="middle">skin ≈ 4.7</text>
+  </g>
+  <g class="ph-soap" aria-hidden="true">
+    <path class="ph-brk" d="M372 190v8h72v-8"/>
+    <text x="408" y="222" text-anchor="middle">most soap 9–10</text>
+  </g>
+  <g class="ph-zones" aria-hidden="true">
+    <text x="30" y="254">← more acidic</text>
+    <text x="570" y="254" text-anchor="end">more alkaline →</text>
+  </g>
+  <g class="ph-mark" data-ph-mark style="transform:translateX({{ $x }}px)">
+    <rect class="ph-bulb" x="-11" y="40" width="22" height="18"/>
+    <rect class="ph-tube" x="-6" y="58" width="12" height="44"/>
+    <path class="ph-tip" d="M-6 102h12l-6 14z"/>
+    <circle class="ph-drop" cx="0" cy="118" r="5"/>
+    <text class="ph-val" x="14" y="86" data-ph-val>pH {{ $p.ph }}</text>
+  </g>
+  <g class="ph-meter">
+    <text x="30" y="290" data-ph-mtxt>{{ if $p.acid }}Free (uncharged) {{ $p.acid }}: about {{ $free }}%{{ else }}{{ $p.mnote }}{{ end }}</text>
+    <rect class="ph-mbox" x="30" y="302" width="540" height="26"/>
+    <rect class="ph-mfill" data-ph-mfill x="30" y="302" width="{{ mul 5.4 $free }}" height="26"/>
+  </g>
+</svg>
+<div class="ex__controls" role="group" aria-label="Choose a product">
+  {{ range $presets }}<button type="button" class="ex__btn" data-ph="{{ .ph }}" data-pka="{{ .pka }}" data-acid="{{ .acid }}" data-mnote="{{ .mnote }}" data-text="{{ .text }}" aria-pressed="{{ eq .id $sel }}">{{ .label }}</button>
+  {{ end }}
+</div>
+<label class="ph-lab" for="ph-range-{{ $sel }}">Product pH: <output data-ph-out>{{ $p.ph }}</output></label>
+<input type="range" class="ex__range" id="ph-range-{{ $sel }}" min="2" max="11" step="0.5" value="{{ $p.ph }}" data-ph-range>
+<p class="ex__readout" aria-live="polite" data-ph-read>{{ $p.text }}</p>
+<figcaption>Low pH is what lets vitamin C and acid exfoliants work, and also what makes them sting. One low-pH product per routine step is plenty. The free-acid meter is textbook chemistry (from each acid's pKa); product pH values are typical examples, so check the label.
+{{ partial "ex-sources.html" (slice "lambers2006" "tarun2014" "telang2013" "tang2018") }}</figcaption>

@@ -1,0 +1,29 @@
+.ex--ph-scale svg text{font-size:22px}
+.ex--ph-scale .ph-cell{stroke:var(--ink);stroke-width:1;fill:var(--paper)}
+.ex--ph-scale .ph-c0,.ex--ph-scale .ph-c1,.ex--ph-scale .ph-c2{fill:var(--hl-against)}
+.ex--ph-scale .ph-c3,.ex--ph-scale .ph-c4{fill:var(--hl-limited)}
+.ex--ph-scale .ph-c5,.ex--ph-scale .ph-c6{fill:var(--hl-moderate)}
+.ex--ph-scale .ph-c7{fill:var(--hl-strong)}
+.ex--ph-scale .ph-c8,.ex--ph-scale .ph-c9,.ex--ph-scale .ph-c10{fill:var(--f-supplement-w)}
+.ex--ph-scale .ph-c11,.ex--ph-scale .ph-c12,.ex--ph-scale .ph-c13,.ex--ph-scale .ph-c14{fill:var(--f-retinoid-w)}
+.ex--ph-scale .ph-frame{fill:none;stroke:var(--ink);stroke-width:2}
+.ex--ph-scale .ph-num{font-weight:700;pointer-events:none}
+.ex--ph-scale .ph-tri{fill:var(--pen)}
+.ex--ph-scale .ph-skin text{fill:var(--pen);font-weight:700}
+.ex--ph-scale .ph-brk{fill:none;stroke:var(--ink);stroke-width:2}
+.ex--ph-scale .ph-zones text{fill:var(--text-muted)}
+.ex--ph-scale .ph-mark{transition:transform .45s ease}
+.ex--ph-scale .ph-bulb{fill:var(--ink)}
+.ex--ph-scale .ph-tube{fill:var(--paper);stroke:var(--ink);stroke-width:2}
+.ex--ph-scale .ph-tip{fill:var(--ink)}
+.ex--ph-scale .ph-drop{fill:var(--pen);opacity:0}
+.ex--ph-scale .ph-val{font-weight:800;fill:var(--ink)}
+.ex--ph-scale .ph-mbox{fill:var(--paper);stroke:var(--ink);stroke-width:2}
+.ex--ph-scale .ph-mfill{fill:var(--hl-limited);transition:width .45s ease}
+.ex--ph-scale .ph-meter text{font-weight:700}
+.ex--ph-scale .ph-lab{display:block;margin-top:10px;font-weight:700}
+.ex--ph-scale .ph-lab output{font-family:var(--font-mono)}
+.ex--live.ex--ph-scale .ph-cell{animation:ph-in .4s ease-out both;animation-delay:calc(var(--i) * 50ms)}
+.ex--live.ex--ph-scale .ph-drop{animation:ph-drip 2.4s ease-in 1s infinite}
+@keyframes ph-in{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+@keyframes ph-drip{0%{opacity:0;transform:translateY(-4px)}15%{opacity:1}60%{opacity:1;transform:translateY(22px)}75%,100%{opacity:0;transform:translateY(24px)}}

@@ -1,0 +1,73 @@
+{{/* Supplement journey: capsule -> stomach -> small intestine -> blood -> skin, with one practical lesson per supplement
+     and a 24-hour spacing clock for minerals + tetracycline antibiotics (shown for zinc and magnesium). */}}
+{{ $f := .focus | default "" }}
+{{ $sel := "zinc" }}
+{{ if in $f "collagen" }}{{ $sel = "collagen" }}{{ else if in $f "zinc" }}{{ $sel = "zinc" }}{{ else if in $f "vitamin-d" }}{{ $sel = "vitd" }}{{ else if in $f "magnesium" }}{{ $sel = "mg" }}{{ else if in $f "omega-3" }}{{ $sel = "o3" }}{{ else if in $f "astaxanthin" }}{{ $sel = "astax" }}{{ else if in $f "vitamin-a" }}{{ $sel = "vita" }}{{ else if in $f "vitamin-c" }}{{ $sel = "vitc" }}{{ else if in $f "nicotinamide" }}{{ $sel = "nico" }}{{ end }}
+{{ $gut := "M330 196 L262 252" }}{{ $stom := "M330 196 L182 150" }}{{ $blood := "M340 196 L340 344" }}{{ $cap := "M294 138 L100 50" }}
+{{ $sups := slice
+  (dict "id" "collagen" "label" "Collagen" "kind" "pep" "n1" "small" "n2" "peptides" "arrow" $blood "text" "Collagen is a protein, so digestion breaks it into pieces. Small collagen fragments, mostly two or three building blocks long, show up in the blood an hour or two after a dose, and trials found modest gains in skin elasticity and hydration. Your body also needs vitamin C to build collagen; a diet with fruit and vegetables usually covers it.")
+  (dict "id" "zinc" "label" "Zinc" "kind" "fe" "n1" "iron" "n2" "competes" "arrow" $gut "text" "Zinc is absorbed in the small intestine. Large doses of iron taken at the same time without food can cut how much zinc gets in, so take them at different times. Zinc can also stop tetracycline antibiotics being absorbed (see the clock). Long-term high doses can lower copper: stay at or below 40 mg a day unless a doctor advises more.")
+  (dict "id" "mg" "label" "Magnesium" "kind" "fe" "n1" "binds some" "n2" "antibiotics" "arrow" $gut "text" "Magnesium, like zinc, iron and calcium, can bind tetracycline antibiotics in the gut so less of the medicine is absorbed. Keep them at least 2 hours apart (see the clock). With kidney disease, don't take magnesium unless your doctor advises it.")
+  (dict "id" "vitd" "label" "Vitamin D" "kind" "fat" "n1" "+ a meal" "n2" "with fat" "arrow" $stom "text" "Vitamin D is fat-soluble. In a trial, taking it with a meal containing fat gave about a third more vitamin D in the blood afterwards than a fat-free meal. So: take it with your main meal, and stay at or below 4,000 IU a day unless a doctor advises more.")
+  (dict "id" "o3" "label" "Omega-3" "kind" "fat" "n1" "+ a meal" "n2" "with fat" "arrow" $stom "text" "Omega-3 oils are absorbed along with the fat in your meal. In a small study, fish oil, especially the ethyl-ester form, was absorbed much better with a high-fat meal. So: take it with food. Higher doses may raise bleeding risk if you take blood thinners.")
+  (dict "id" "astax" "label" "Astaxanthin" "kind" "fat" "n1" "+ a meal" "n2" "with fat" "arrow" $stom "text" "Astaxanthin is very fat-loving and poorly absorbed on its own: oil-based formulas raised absorption 1.7 to 3.7 times in volunteers. So: take it with a meal containing fat. Avoid it in pregnancy and breastfeeding, as there isn't enough safety data.")
+  (dict "id" "vita" "label" "Vitamin A" "kind" "fat" "n1" "stored:" "n2" "excess builds up" "arrow" $blood "text" "Vitamin A is fat-soluble and the body stores it, so excess builds up. High intakes of preformed vitamin A in early pregnancy were linked to birth defects. Most people get enough from food; never combine a supplement with isotretinoin or other oral retinoids.")
+  (dict "id" "vitc" "label" "Vitamin C tablets" "kind" "none" "n1" "big doses:" "n2" "less absorbed" "arrow" $gut "text" "The gut absorbs vitamin C with a carrier that can be saturated. A 200 mg dose was fully absorbed, but from 500 mg up the share absorbed fell and the extra was lost in urine. So: mega-doses are mostly wasted; food or a modest supplement covers most people.")
+  (dict "id" "nico" "label" "Nicotinamide" "kind" "none" "n1" "trial dose:" "n2" "500 mg × 2" "arrow" $cap "text" "Nicotinamide (vitamin B3) dissolves in water and is easily absorbed. In a trial of people at high risk, 500 mg twice a day for a year cut new non-melanoma skin cancers by 23%, and the benefit stopped when they stopped. Don't confuse it with niacin (nicotinic acid), which causes flushing.")
+}}
+{{ $s := index (where $sups "id" $sel) 0 }}
+{{ $clock := or (eq $sel "zinc") (eq $sel "mg") }}
+<div class="ex__head">
+  <p class="ex__title">A supplement has to survive the gut before it reaches skin</p>
+  <p class="ex__lede">Watch a capsule travel from stomach to skin. Tap a supplement to see the step that matters for it, and how to take it.</p>
+</div>
+<svg viewBox="0 0 600 {{ cond $clock 700 420 }}" role="img" aria-labelledby="sj-t sj-d" data-sj-svg data-kind="{{ $s.kind }}" data-clock="{{ cond $clock 1 0 }}">
+  <title id="sj-t">The route from capsule to skin</title>
+  <desc id="sj-d">A capsule is swallowed, breaks down in the stomach, is absorbed in the small intestine, travels in the blood and reaches the skin. A note marks the step that matters for the chosen supplement. For zinc and magnesium, a 24-hour clock shows the antibiotic taken first and minerals at least 2 hours later.</desc>
+  <defs><marker id="sj-head" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" class="sj-ah"/></marker></defs>
+  <rect class="sj-cap" x="40" y="30" width="52" height="24" rx="12"/>
+  <path class="sj-org" d="M60 112c40-26 112-20 112 26 0 40-52 58-92 44-28-10-22-38 2-34 26 4 34-18-22-36z"/>
+  <text x="182" y="120" class="sj-lbl">1 Stomach</text>
+  <text x="40" y="214" class="sj-lbl">2 Small intestine</text>
+  <path class="sj-gut" d="M50 232h190a17 17 0 0 1 0 34H60a17 17 0 0 0 0 34h190"/>
+  <rect class="sj-vein" x="40" y="344" width="430" height="34"/>
+  <text x="54" y="369" class="sj-lbl">3 Blood</text>
+  <rect class="sj-epi" x="470" y="150" width="120" height="48"/>
+  <rect class="sj-der" x="470" y="198" width="120" height="180"/>
+  <text x="530" y="140" text-anchor="middle" class="sj-lbl">4 Skin</text>
+  <g class="sj-x sj-x-fat"><ellipse cx="96" cy="150" rx="12" ry="8"/><ellipse cx="130" cy="164" rx="9" ry="6"/><ellipse cx="200" cy="249" rx="9" ry="6"/></g>
+  <g class="sj-x sj-x-fe"><circle cx="150" cy="283" r="16"/><text x="150" y="290" text-anchor="middle">Fe</text></g>
+  <g class="sj-x sj-x-pep"><circle cx="230" cy="361" r="5"/><circle cx="270" cy="356" r="5"/><circle cx="310" cy="366" r="5"/><circle cx="380" cy="358" r="5"/><circle cx="420" cy="366" r="5"/><circle cx="500" cy="260" r="5"/><circle cx="540" cy="300" r="5"/></g>
+  <g class="sj-note">
+    <text x="300" y="150" data-sj-n1>{{ $s.n1 }}</text>
+    <text x="300" y="178" data-sj-n2>{{ $s.n2 }}</text>
+    <path class="sj-arrow" d="{{ $s.arrow }}" marker-end="url(#sj-head)" data-sj-arrow/>
+  </g>
+  <circle class="sj-dose" cx="0" cy="0" r="9"/>
+  <g class="sj-clock">
+    <path class="sj-rule" d="M20 430H580"/>
+    <circle class="sj-face" cx="140" cy="575" r="105"/>
+    <path class="sj-gap" d="M140 575L230.9 627.5A105 105 0 0 1 192.5 665.9z"/>
+    {{ range $h := seq 0 23 }}{{ $a := mul $h 0.2618 }}<path class="sj-tick" d="M{{ add 140 (mul 97 (math.Sin $a)) }} {{ sub 575 (mul 97 (math.Cos $a)) }}L{{ add 140 (mul 105 (math.Sin $a)) }} {{ sub 575 (mul 105 (math.Cos $a)) }}"/>{{ end }}
+    <text x="140" y="514" text-anchor="middle">0</text><text x="204" y="583" text-anchor="middle">6</text><text x="140" y="652" text-anchor="middle">12</text><text x="76" y="583" text-anchor="middle">18</text>
+    <line class="sj-hand" x1="140" y1="575" x2="140" y2="490"/>
+    <circle class="sj-pin" cx="140" cy="575" r="5"/>
+    <circle class="sj-mA" cx="230.9" cy="627.5" r="16"/><text x="230.9" y="634" text-anchor="middle" class="sj-mt">A</text>
+    <circle class="sj-mZ" cx="112.8" cy="676.4" r="16"/><text x="112.8" y="683" text-anchor="middle" class="sj-mt">M</text>
+    <text x="270" y="474" class="sj-lbl">Antibiotic + minerals</text>
+    <text x="270" y="512"><tspan class="sj-lbl">A</tspan>&#160;&#160;antibiotic first,</text>
+    <text x="300" y="540">e.g. 08:00</text>
+    <text x="270" y="578">then wait at least 2 h</text>
+    <text x="270" y="616"><tspan class="sj-lbl">M</tspan>&#160;&#160;zinc, iron, calcium,</text>
+    <text x="300" y="644">magnesium: later,</text>
+    <text x="300" y="672">e.g. with lunch</text>
+  </g>
+</svg>
+<div class="ex__controls" role="group" aria-label="Choose a supplement">
+  {{ range $sups }}<button type="button" class="ex__btn" data-sj="{{ .id }}" data-kind="{{ .kind }}" data-n1="{{ .n1 }}" data-n2="{{ .n2 }}" data-arrow="{{ .arrow }}" data-text="{{ .text }}" aria-pressed="{{ eq .id $sel }}">{{ .label }}</button>
+  {{ end }}
+</div>
+<p class="ex__readout" aria-live="polite" data-sj-out>{{ $s.text }}</p>
+<p class="ex__note sj-clocknote" data-sj-clocknote{{ if not $clock }} hidden{{ end }}>The clock: in a small 1975 study, zinc taken at the same moment cut tetracycline absorption by about 30%; doxycycline was not significantly affected there. This site, like medicine leaflets, still advises keeping minerals apart from these antibiotics; check yours with a pharmacist.</p>
+<figcaption>Timing and food decide how much of a supplement gets in. Take fat-soluble ones with a meal, keep minerals away from tetracycline antibiotics, and don't expect big doses to work better. Drawing not to scale; ask a pharmacist about your medicines.
+{{ partial "ex-sources.html" (slice "iwai2005" "proksch2014" "demiranda2021" "pullar2017" "whittaker1998" "penttila1975" "schoofs2024" "dawsonhughes2015" "ross2011" "lawson1988" "merckeodeberg2003" "rothman1995" "levine1996" "telang2013" "chen2015") }}</figcaption>
