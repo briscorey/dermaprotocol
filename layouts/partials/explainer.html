@@ -1,0 +1,11 @@
+{{/* Renders one science explainer by name. Usage: partial "explainer.html" (dict "name" "skin-layers" "page" . "focus" "retinol")
+     Each explainer lives in layouts/partials/explainers/<name>.html, with optional assets/css/ex/<name>.css (inlined per page by baseof)
+     and static/js/ex/<name>.js (loaded with defer). "focus" lets an explainer highlight the current ingredient. */}}
+{{ $name := .name }}
+{{ $tpl := printf "explainers/%s.html" $name }}
+{{ if templates.Exists (printf "partials/%s" $tpl) }}
+<figure class="ex ex--{{ $name }}" id="ex-{{ $name }}" data-ex="{{ $name }}"{{ with .focus }} data-focus="{{ . }}"{{ end }}>
+  {{ partial $tpl . }}
+</figure>
+{{ if fileExists (printf "static/js/ex/%s.js" $name) }}<script src="/js/ex/{{ $name }}.js" defer></script>{{ end }}
+{{ end }}

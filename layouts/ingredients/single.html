@@ -11,6 +11,8 @@
     </div>
     {{ end }}
 
+    {{ partial "page-explainers.html" . }}
+
     {{ partial "evidence-table.html" . }}
 
     {{ with .Params.best_use_cases }}

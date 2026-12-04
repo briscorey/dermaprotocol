@@ -23,6 +23,9 @@
       </div>
     </div>
 
+    {{ partial "explainer.html" (dict "name" "mix-clock" "page" . "focus" .File.ContentBaseName) }}
+    {{ partial "page-explainers.html" . }}
+
     <div class="detail-section verdict--{{ $p.verdict }}" style="border:none;background:none;padding:0;display:block">
       <h2 class="detail-section__title">How to use them</h2>
       <ol class="steps">

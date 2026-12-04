@@ -1,0 +1,6 @@
+{{/* Returns the explainer names shown on this page */}}
+{{- $list := slice -}}
+{{- if .File -}}{{- with index site.Data.explainers (printf "%s/%s" .Section .File.ContentBaseName) -}}{{- $list = . -}}{{- end -}}{{- end -}}
+{{- if and .IsPage (eq .Section "mix") -}}{{- $list = slice "mix-clock" | append $list -}}{{- end -}}
+{{- if eq .Params.layout "how-skin-works" -}}{{- $list = slice -}}{{- range site.Data.explainer_catalog -}}{{- $list = $list | append .name -}}{{- end -}}{{- end -}}
+{{- return $list -}}

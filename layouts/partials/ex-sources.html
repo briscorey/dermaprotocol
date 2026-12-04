@@ -1,0 +1,10 @@
+{{/* Small linked source list for an explainer caption. Usage: partial "ex-sources.html" (slice "milosheska2022" "kafi2007")
+     Looks up keys in data/references.yaml, then in any data/refs_extra/*.yaml file. */}}
+{{ $all := site.Data.references }}
+{{ range $f, $m := site.Data.refs_extra }}{{ $all = merge $all $m }}{{ end }}
+{{ $out := slice }}
+{{ range . }}{{ $r := index $all . }}{{ if not $r }}{{ errorf "ex-sources: unknown reference key %q" . }}{{ end }}
+{{ $u := cond (isset $r "doi") (printf "https://doi.org/%s" $r.doi) (printf "https://pubmed.ncbi.nlm.nih.gov/%s/" $r.pmid) }}
+{{ $a := index (split $r.authors ",") 0 }}{{ $a = replace $a " et al." "" }}
+{{ $out = $out | append (printf `<a href="%s" rel="noopener" target="_blank">%s %v</a>` $u (trim $a " ") $r.year) }}{{ end }}
+<span class="ex__src">Sources: {{ delimit $out ", " | safeHTML }}</span>

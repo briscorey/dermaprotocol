@@ -1,0 +1,14 @@
+# Every explainer, grouped for the /how-skin-works/ hub. Order = order on the hub.
+- {name: skin-layers, group: "How skin works", title: "How far does it get in?"}
+- {name: skin-barrier, group: "How skin works", title: "The brick wall that keeps water in"}
+- {name: uv-sunscreen, group: "How skin works", title: "What sunlight does, and what SPF means"}
+- {name: ph-scale, group: "How skin works", title: "Why acidity matters"}
+- {name: retinoid-pathway, group: "How the ingredients work", title: "From retinol to retinoic acid"}
+- {name: exfoliation, group: "How the ingredients work", title: "AHA on the surface, BHA in the pore"}
+- {name: acne-pathway, group: "How the ingredients work", title: "Four steps to a spot, and what blocks each"}
+- {name: melanin-pathway, group: "How the ingredients work", title: "How a dark spot forms, and where brighteners act"}
+- {name: antioxidant-relay, group: "How the ingredients work", title: "Vitamin C and E pass the baton"}
+- {name: supplement-journey, group: "Supplements", title: "From capsule to skin"}
+- {name: results-timeline, group: "Using them", title: "What to expect, week by week"}
+- {name: mix-clock, group: "Using them", title: "Morning or night?"}
+- {name: evidence-pyramid, group: "How I grade evidence", title: "Not all studies count the same"}

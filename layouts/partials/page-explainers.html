@@ -1,0 +1,3 @@
+{{/* Renders this page's explainers (except mix-clock, placed by the mix template) */}}
+{{ $p := . }}
+{{ range partial "explainer-list.html" . }}{{ if ne . "mix-clock" }}{{ partial "explainer.html" (dict "name" . "page" $p "focus" $p.File.ContentBaseName) }}{{ end }}{{ end }}
