@@ -1,0 +1,74 @@
+# "Where it comes from" photos on ingredient and supplement pages, from Wikimedia Commons.
+# Licence and author checked on each Commons file page (December 2026). Hot-linked, lazy-loaded.
+ingredients/centella-asiatica:
+  file: "Centella asiatica (gotu kola), close-up of rounded leaves and small fruit clusters near the ground (SaatPilot).jpg"
+  w: 3000
+  h: 2000
+  by: "Steffen Bauer (www.saatpilot.de)"
+  lic: "CC BY 4.0"
+  licurl: "https://creativecommons.org/licenses/by/4.0/"
+  alt: "Centella asiatica plant with round, kidney-shaped leaves and tiny flower clusters"
+  cap: "Centella asiatica (gotu kola), a creeping plant of damp ground. Skincare uses extracts of its leaves, rich in madecassoside and asiaticoside."
+ingredients/salicylic-acid:
+  file: "Salix alba bark (Andreas Plank).jpg"
+  w: 2736
+  h: 3648
+  by: "Andreas Plank"
+  lic: "CC BY-SA 3.0"
+  licurl: "https://creativecommons.org/licenses/by-sa/3.0/"
+  alt: "Trunk of a white willow tree with deeply ridged grey bark"
+  cap: "White willow bark contains salicin, which the body turns into salicylic acid; that's where the name comes from. The salicylic acid in skincare is made in a lab."
+ingredients/glycolic-acid:
+  file: "Sugar Cane Pieces (3232149734).jpg"
+  w: 3296
+  h: 2472
+  by: "Chris McBrien"
+  lic: "CC BY-SA 2.0"
+  licurl: "https://creativecommons.org/licenses/by-sa/2.0/"
+  alt: "Peeled sticks of sugarcane in a red dish on a banana leaf"
+  cap: "Glycolic acid occurs naturally in sugarcane, which is why it is often called a fruit or sugar acid. The glycolic acid in products is almost always made synthetically."
+ingredients/alpha-arbutin:
+  file: "Arctostaphylos uva-ursi. Gabuxal (frutu).jpg"
+  w: 3072
+  h: 2304
+  by: "SABENCIA Guillermo César Ruiz"
+  lic: "CC BY-SA 4.0"
+  licurl: "https://creativecommons.org/licenses/by-sa/4.0/"
+  alt: "Bearberry shrub with small glossy leaves and a cluster of round berries"
+  cap: "Bearberry leaves contain arbutin (the beta form). Alpha-arbutin in serums is a lab-made relative, produced using enzymes."
+ingredients/squalane:
+  file: "Olea europaea 03 by-dpc.jpg"
+  w: 3872
+  h: 2592
+  by: "David Perez"
+  lic: "CC BY 3.0"
+  licurl: "https://creativecommons.org/licenses/by/3.0/"
+  alt: "Olive branch with narrow silvery leaves and small green and purple olives"
+  cap: "Squalane is made by hydrogenating squalene, an oil found in olives (and sugarcane, or shark liver in the past), which makes it stable and slow to go off."
+supplements/astaxanthin:
+  file: "Red Algae Haematococcus pluvialis 1000X.jpg"
+  w: 4750
+  h: 3164
+  by: "Rendodge"
+  lic: "CC BY 4.0"
+  licurl: "https://creativecommons.org/licenses/by/4.0/"
+  alt: "Microscope view of round red algal cells at 1000 times magnification"
+  cap: "Haematococcus pluvialis at 1000× magnification. Under stress this freshwater alga fills with red astaxanthin; most supplement astaxanthin comes from farmed cultures of it."
+supplements/vitamin-c-oral:
+  file: "Tangerine halves.jpg"
+  w: 4800
+  h: 2400
+  by: "多多123"
+  lic: "CC BY 4.0"
+  licurl: "https://creativecommons.org/licenses/by/4.0/"
+  alt: "A peeled tangerine pulled into two halves"
+  cap: "Food first: citrus, peppers, kiwi and berries are all good sources of vitamin C, and most people who eat fruit and vegetables daily get enough."
+supplements/omega-3:
+  file: "Omega 3 Fish oil softgel capsules.jpg"
+  w: 4080
+  h: 2648
+  by: "Gpkp"
+  lic: "CC BY-SA 4.0"
+  licurl: "https://creativecommons.org/licenses/by-sa/4.0/"
+  alt: "A pile of amber fish oil softgel capsules"
+  cap: "Fish oil softgels. The EPA and DHA in fish come from the algae they eat, which is why algae oil works as a vegan alternative."

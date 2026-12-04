@@ -1,0 +1,23 @@
+{{- /* "See the real thing": real micrographs from Wikimedia Commons for one explainer (data/micrographs.yaml).
+  Usage: partial "micrographs.html" "skin-layers". Images sit inside a closed <details>, so with loading="lazy" the
+  browser fetches them from Wikimedia only when the reader opens the panel. Each one carries its author and licence. */ -}}
+{{- $name := . -}}
+{{- $list := slice -}}
+{{- range site.Data.micrographs -}}{{- if in .ex $name -}}{{- $list = $list | append . -}}{{- end -}}{{- end -}}
+{{- with $list -}}
+<details class="mg">
+  <summary>{{ partial "doodle.html" (dict "n" "magnifier" "size" 22) }}<span>See the real thing</span><small>{{ if gt (len .) 1 }}{{ len . }} microscope images{{ else }}a microscope image{{ end }}, from Wikimedia Commons</small></summary>
+  <div class="mg__grid">
+  {{- range $i, $m := . }}
+    {{- $file := replace $m.file " " "_" -}}
+    {{- $page := printf "https://commons.wikimedia.org/wiki/File:%s" ($file | urlquery | replaceRE "%2F" "/") -}}
+    {{- $src := printf "https://commons.wikimedia.org/wiki/Special:FilePath/%s?width=%d" ($file | urlquery) (math.Min $m.w (cond (gt $m.h $m.w) 640 960) | int) -}}
+    <figure class="mg__item mg__item--{{ cond (gt $m.h $m.w) "tall" "wide" }}">
+      <a class="mg__img" href="{{ $page }}" target="_blank" rel="noopener"><img src="{{ $src }}" width="{{ $m.w }}" height="{{ $m.h }}" alt="{{ $m.alt }}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>
+      <figcaption>{{ $m.cap }} <span class="mg__credit">Image: {{ $m.by }}, <a href="{{ $m.licurl }}" target="_blank" rel="noopener license">{{ $m.lic }}</a>, via <a href="{{ $page }}" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+    </figure>
+  {{- end }}
+  </div>
+  <p class="mg__note">Real tissue is stained to show its parts (usually purple for cell nuclei, pink for protein), so colours differ from the drawing.</p>
+</details>
+{{- end -}}

@@ -19,7 +19,7 @@ DermaProtocol ([dermaprotocol.org](https://dermaprotocol.org)) is run by Corey Z
 
 **Server logs.** Like every website, the site is delivered by a hosting and content-delivery provider. That provider may automatically process technical information such as your IP address, browser type, the page requested and the time of the request, so it can deliver the site and protect it from abuse. We do not use this information to identify you.
 
-**Fonts and other files** are served from our own domain. Your browser does not contact third-party services such as Google Fonts when you load a page.
+**Fonts and other files** are served from our own domain. Your browser does not contact third-party services such as Google Fonts when you load a page. There are three exceptions, and each happens only when you ask for it: opening **See the real thing** under a diagram loads microscope images from Wikimedia Commons; looking up your location in the **Sunscreen Helper** sends the place name or rough location to the free Open-Meteo weather service; and reading a label **from a photo** in the Ingredient Checker downloads the open-source text-recognition library from jsDelivr (the photo itself is read on your device and never uploaded). Those services see your IP address, as any website you visit would.
 
 **Email.** If you email us, we receive your email address and whatever you choose to include. We use it only to reply, and we don't add you to any mailing list.
 

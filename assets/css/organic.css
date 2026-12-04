@@ -88,3 +88,37 @@ mark.swipe.is-in,.swipe.is-in{background-size:100% 78%}
 
 /* Performance: skip rendering diagrams until they are near the viewport (they are big, filtered SVGs). */
 .ex{content-visibility:auto;contain-intrinsic-size:auto 820px}
+
+/* ── "See the real thing": real micrographs from Wikimedia Commons under a diagram ── */
+.mg{margin:14px 0 4px;border-top:1px dashed var(--rule);padding-top:10px}
+.mg summary{display:flex;align-items:center;gap:8px;flex-wrap:wrap;cursor:pointer;list-style:none;font-weight:700;color:var(--ink);min-height:40px}
+.mg summary::-webkit-details-marker{display:none}
+.mg summary span{font-family:var(--font-hand);font-size:1.45rem;color:var(--hand-ink);line-height:1}
+.mg summary small{font-weight:400;color:var(--text-muted);font-size:.85rem}
+.mg summary::after{content:"+";margin-left:auto;font-family:var(--font-hand);font-size:1.6rem;color:var(--hand-ink);transition:transform .25s}
+.mg[open] summary::after{transform:rotate(45deg)}
+.mg summary:focus-visible{outline:3px solid var(--pen);outline-offset:3px}
+.mg__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px 18px;margin:14px 0 6px}
+.mg__item{margin:0;background:var(--paper);padding:10px 10px 12px;box-shadow:0 1px 0 var(--rule),2px 4px 10px rgba(20,33,61,.12);transform:rotate(-.8deg);position:relative}
+.mg__item:nth-child(even){transform:rotate(.9deg)}
+.mg__item::before{content:"";position:absolute;top:-9px;left:50%;width:74px;height:18px;margin-left:-37px;background:var(--hl-moderate);opacity:.55;transform:rotate(-3deg)}
+.mg__img{display:block;background:var(--bg-muted)}
+.mg__img img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain}
+.mg__item--tall .mg__img img{max-height:460px}
+.mg__item figcaption{font-size:.9rem;line-height:1.45;color:var(--text-secondary);margin-top:8px;border:0;padding:0}
+.mg__credit{display:block;margin-top:4px;font-size:.78rem;color:var(--text-muted)}
+.mg__credit a{color:inherit}
+.mg__note{font-size:.82rem;color:var(--text-muted);margin:4px 0 0}
+@media(prefers-reduced-motion:reduce){.mg__item,.mg__item:nth-child(even){transform:none}}
+.ex .mg summary svg.dd{display:inline-block;width:24px;height:24px;flex:0 0 24px;color:var(--hand-ink)}
+@media(max-width:600px){.mg__img img,.mg__item--tall .mg__img img{max-height:340px}}
+
+/* ── "Where it comes from" photo on ingredient and supplement pages ── */
+.src-photo{margin:6px 0 34px;max-width:440px;background:var(--paper);padding:12px 12px 14px;box-shadow:0 1px 0 var(--rule),3px 5px 12px rgba(20,33,61,.13);transform:rotate(-1.2deg);position:relative}
+.src-photo::before{content:"";position:absolute;top:-10px;left:28px;width:80px;height:20px;background:var(--hl-strong);opacity:.6;transform:rotate(-4deg)}
+.src-photo__tag{position:absolute;top:-30px;right:6px;transform:rotate(3deg)}
+.src-photo__img{display:block;background:var(--bg-muted)}
+.src-photo__img img{display:block;width:100%;height:auto;max-height:360px;object-fit:cover}
+.src-photo figcaption{font-size:.92rem;line-height:1.45;color:var(--text-secondary);margin-top:8px}
+@media(min-width:900px){.src-photo{margin:8px 0 40px 12px}}
+@media(prefers-reduced-motion:reduce){.src-photo{transform:none}}

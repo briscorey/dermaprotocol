@@ -1,0 +1,11 @@
+{{- /* "Where it comes from": one Wikimedia Commons photo for an ingredient or supplement (data/source_photos.yaml). */ -}}
+{{- with .File -}}{{- with index site.Data.source_photos (printf "%s/%s" $.Section .ContentBaseName) -}}
+{{- $m := . -}}{{- $file := replace $m.file " " "_" -}}
+{{- $page := printf "https://commons.wikimedia.org/wiki/File:%s" ($file | urlquery) -}}
+{{- $src := printf "https://commons.wikimedia.org/wiki/Special:FilePath/%s?width=720" ($file | urlquery) -}}
+<figure class="src-photo">
+  <span class="src-photo__tag hand-note">where it comes from</span>
+  <a class="src-photo__img" href="{{ $page }}" target="_blank" rel="noopener"><img src="{{ $src }}" width="{{ $m.w }}" height="{{ $m.h }}" alt="{{ $m.alt }}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>
+  <figcaption>{{ $m.cap }} <span class="mg__credit">Photo: {{ $m.by }}, <a href="{{ $m.licurl }}" target="_blank" rel="noopener license">{{ $m.lic }}</a>, via <a href="{{ $page }}" target="_blank" rel="noopener">Wikimedia Commons</a>.</span></figcaption>
+</figure>
+{{- end -}}{{- end -}}

@@ -1,0 +1,113 @@
+# Real images from Wikimedia Commons shown under the diagrams ("See the real thing").
+# Every licence and author was checked on the Commons file page (December 2026). Images are hot-linked from Wikimedia
+# (loaded only when the reader opens the panel). Keys: file = exact Commons file name, w/h = original size (for aspect ratio),
+# by = author as Commons credits them, lic/licurl = licence, alt = what is in the picture, cap = plain-English caption.
+# ex = explainers that show it, in order.
+- file: "Epidermis, papillary dermis and reticular dermis.png"
+  w: 843
+  h: 737
+  by: "Kilbad, derivative by Mikael Häggström"
+  lic: "CC0"
+  licurl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  alt: "Microscope slice of human skin stained pink and purple, labelled epidermis, papillary dermis and reticular dermis"
+  cap: "Real human skin under a microscope (H&E stain: nuclei purple, protein pink). The basket-weave at the very top is the dead outer layer; below it the purple living epidermis, the looser papillary dermis and the dense, collagen-packed reticular dermis."
+  ex: [skin-layers, retinoid-pathway]
+- file: "Micrograph of keratinocytes, basal cells and melanocytes in the epidermis.jpg"
+  w: 708
+  h: 595
+  by: "Setijanti H.B., Rusmawati E., Fitria R., Erlina T., Adriany R., Murtiningsih"
+  lic: "CC BY 4.0"
+  licurl: "https://creativecommons.org/licenses/by/4.0/"
+  alt: "Micrograph of lab-grown human epidermis with labels pointing to basal cells, keratinocytes, melanin and a melanocyte"
+  cap: "Lab-grown human epidermis. New cells are made in the basal layer at the bottom and rise as keratinocytes, the same trip the drawing follows; dark specks of melanin sit among them."
+  ex: [cell-journey]
+- file: "Micrograph of melanocytes in the epidermis.jpg"
+  w: 631
+  h: 502
+  by: "Setijanti H.B., Rusmawati E., Fitria R., Erlina T., Adriany R., Murtiningsih"
+  lic: "CC BY 4.0"
+  licurl: "https://creativecommons.org/licenses/by/4.0/"
+  alt: "Micrograph of epidermis with arrows pointing to pale melanocytes along the bottom layer"
+  cap: "Melanocytes (arrows) sit in the bottom layer of the epidermis, among the keratinocytes they pass pigment to."
+  ex: [melanin-pathway]
+- file: "Insertion of sebaceous glands into hair shaft x10.jpg"
+  w: 2048
+  h: 1536
+  by: "Kilbad"
+  lic: "Public domain"
+  licurl: "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia"
+  alt: "Micrograph of a hair follicle with pale, bubbly oil-gland lobules opening into it"
+  cap: "A real hair follicle and its oil glands (10× magnification). The pale, foamy lobules are oil-gland cells, which empty sebum into the follicle canal: the canal that clogs in acne."
+  ex: [acne-pathway]
+- file: "Comedones.jpg"
+  w: 701
+  h: 513
+  by: "Hilda Bastian"
+  lic: "CC BY-SA 3.0"
+  licurl: "https://creativecommons.org/licenses/by-sa/3.0/"
+  alt: "Labelled drawing of an open comedo (blackhead) and a closed comedo (whitehead) in hair follicles with oil glands"
+  cap: "Another artist's drawing of the same idea: an open comedo (blackhead), whose plug darkens at the surface, and a closed one (whitehead) under a thin skin cap."
+  ex: [acne-pathway]
+- file: "Histology of thin skin.jpg"
+  w: 720
+  h: 796
+  by: "Bhavya akula"
+  lic: "CC BY-SA 4.0"
+  licurl: "https://creativecommons.org/licenses/by-sa/4.0/"
+  alt: "Circular microscope view of thin skin with its layers, a hair follicle and glands"
+  cap: "Thin skin seen down a microscope, with a hair follicle and glands. The thin top edge is the dead outer layer: the whole barrier this diagram is about is thinner than a sheet of paper."
+  ex: [skin-barrier, exfoliation]
+- file: "Micrograph of solar elastosis.jpg"
+  w: 1509
+  h: 1248
+  by: "Miri Kim and Hyun Jeong Park"
+  lic: "CC BY 3.0"
+  licurl: "https://creativecommons.org/licenses/by/3.0/"
+  alt: "Micrograph of sun-damaged skin labelled epidermis, grenz zone and solar elastosis"
+  cap: "Sun-damaged skin. Under a thin band of normal collagen (the grenz zone), the dermis is filled with clumped, greyish-blue damaged elastic fibres: solar elastosis, the tissue behind deep wrinkles."
+  ex: [photoageing]
+- file: "Solar elastosis - intermed mag.jpg"
+  w: 2848
+  h: 4272
+  by: "Nephron"
+  lic: "CC BY-SA 3.0"
+  licurl: "https://creativecommons.org/licenses/by-sa/3.0/"
+  alt: "Micrograph of skin with a wide pale bluish band of damaged fibres under the epidermis"
+  cap: "Years of UVA show up deep in the dermis: the pale bluish band is damaged elastic fibres (solar elastosis), well below where sunburn happens."
+  ex: [uv-sunscreen, photoageing]
+- file: "Spongiotic dermatitis - intermed mag.jpg"
+  w: 2848
+  h: 4272
+  by: "Nephron"
+  lic: "CC BY-SA 3.0"
+  licurl: "https://creativecommons.org/licenses/by-sa/3.0/"
+  alt: "Micrograph of inflamed skin with fluid between the cells of the epidermis"
+  cap: "Eczema-type inflammation (spongiotic dermatitis). Fluid seeps between the epidermis cells and pushes them apart, so the barrier loosens."
+  ex: [itch-scratch]
+- file: "Lichen simplex chronicus - intermed mag.jpg"
+  w: 2848
+  h: 4272
+  by: "Nephron"
+  lic: "CC BY-SA 3.0"
+  licurl: "https://creativecommons.org/licenses/by-sa/3.0/"
+  alt: "Micrograph of thickened skin with a deep epidermis and a thick outer layer"
+  cap: "What months of scratching do (lichen simplex chronicus): the epidermis and its dead outer layer thicken into leathery skin, the end point of the itch-scratch cycle."
+  ex: [itch-scratch]
+- file: "Cross-section histology of small intestinal villi of the terminal ileum.jpg"
+  w: 2048
+  h: 1532
+  by: "Mikael Häggström, M.D."
+  lic: "CC0"
+  licurl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  alt: "Micrograph of many small intestinal villi cut across, each a ring of cells around a core"
+  cap: "Small-intestine villi cut across. Each finger-like villus has blood and lymph vessels in its core, which is where supplements are absorbed before travelling on to the skin."
+  ex: [supplement-journey]
+- file: "Collagen fibrils in rabbit skin.jpg"
+  w: 2048
+  h: 2048
+  by: "Vincent R. Sherman and Maria I. Lopez"
+  lic: "CC BY-SA 4.0"
+  licurl: "https://creativecommons.org/licenses/by-sa/4.0/"
+  alt: "Black and white electron micrograph of banded collagen fibrils running diagonally"
+  cap: "Collagen fibrils in (rabbit) skin under an electron microscope. Each striped strand is a bundle of thousands of collagen molecules, which is why collagen in a cream cannot slip into skin."
+  ex: [molecule-ruler]
