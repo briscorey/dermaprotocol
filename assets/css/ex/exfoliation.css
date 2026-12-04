@@ -1,0 +1,53 @@
+.ex--exfoliation svg text{font-size:21px}
+.ex--exfoliation .ex-heads text{font-size:22px;font-weight:800;transition:opacity .3s}
+.ex--exfoliation .ex-tags>text{font-weight:700}
+.ex--exfoliation .ex-c{fill:var(--paper);stroke:var(--ink);stroke-width:1.5;transform-box:fill-box;transform-origin:center;transition:opacity .4s}
+.ex--exfoliation .ex-lc{fill:var(--paper);stroke:var(--ink);stroke-width:1.5;transition:fill .4s}
+.ex--exfoliation .ex-nu{fill:var(--ink);opacity:.55}
+.ex--exfoliation .ex-rv{fill:var(--pen);transition:opacity .4s}
+.ex--exfoliation .ex-pore-wall{fill:var(--paper);stroke:var(--ink);stroke-width:2.5}
+.ex--exfoliation .ex-oil{fill:var(--hl-moderate)}
+.ex--exfoliation .ex-plug rect{fill:var(--paper);stroke:var(--ink);stroke-width:1.5;transform-box:fill-box;transform-origin:center}
+.ex--exfoliation .ex-mols circle{stroke:var(--ink);stroke-width:1.5;transition:r .3s,opacity .3s}
+.ex--exfoliation .ex-m-aha circle{fill:var(--f-exfoliant)}
+.ex--exfoliation .ex-m-bha circle{fill:var(--pen)}
+.ex--exfoliation .ex-sun circle{fill:var(--hl-moderate);stroke:var(--f-sun);stroke-width:2}
+.ex--exfoliation .ex-sun path{stroke:var(--f-sun);stroke-width:2.5;stroke-linecap:round}
+.ex--exfoliation .ex-dmg{display:none}
+.ex--exfoliation .ex-dmg rect{fill:var(--paper);stroke:var(--redpen);stroke-width:2}
+.ex--exfoliation .ex-dmg text{fill:var(--redpen);font-weight:800}
+/* Which acid: AHA molecules sized by molecule size (glycolic smallest, mandelic largest) */
+.ex--exfoliation [data-acid="gly"] .ex-m-aha circle{r:4px}
+.ex--exfoliation [data-acid="man"] .ex-m-aha circle{r:8px}
+.ex--exfoliation [data-acid="sal"] .ex-m-aha,.ex--exfoliation [data-acid="gly"] .ex-m-bha,.ex--exfoliation [data-acid="lac"] .ex-m-bha,.ex--exfoliation [data-acid="man"] .ex-m-bha{opacity:0}
+.ex--exfoliation [data-acid="sal"] .ex-h-aha,.ex--exfoliation [data-acid="gly"] .ex-h-bha,.ex--exfoliation [data-acid="lac"] .ex-h-bha,.ex--exfoliation [data-acid="man"] .ex-h-bha{opacity:.35}
+.ex--exfoliation .ex-stage{--sp:4s}
+.ex--exfoliation [data-acid="gly"]{--sp:2.8s}.ex--exfoliation [data-acid="lac"]{--sp:4s}.ex--exfoliation [data-acid="man"]{--sp:6s}.ex--exfoliation [data-acid="sal"]{--sp:5s}
+/* Static pose (no motion): loosened rivets and lifting cells, deeper with more exfoliation */
+.ex--exfoliation .ex-v0{opacity:.2}
+.ex--exfoliation .ex-r0:nth-of-type(2n){transform:translate(-4px,-10px) rotate(-6deg)}
+.ex--exfoliation [data-level="0"] .ex-v0{opacity:.55}
+.ex--exfoliation [data-level="2"] .ex-v1,.ex--exfoliation [data-level="3"] .ex-v1,.ex--exfoliation [data-level="3"] .ex-v2,.ex--exfoliation [data-level="3"] .ex-v3{opacity:.15}
+.ex--exfoliation [data-level="2"] .ex-r0,.ex--exfoliation [data-level="3"] .ex-r0,.ex--exfoliation [data-level="3"] .ex-r1{opacity:.12}
+.ex--exfoliation [data-level="2"] .ex-r1:nth-of-type(2n),.ex--exfoliation [data-level="3"] .ex-r2:nth-of-type(2n){transform:translate(-4px,-8px) rotate(-5deg)}
+.ex--exfoliation [data-level="3"] .ex-lc{fill:var(--hl-against)}
+.ex--exfoliation [data-level="3"] .ex-dmg{display:inline}
+.ex--exfoliation [data-acid="sal"] .ex-plug rect:nth-child(-n+2),.ex--exfoliation [data-acid="both"] .ex-plug rect:nth-child(-n+2){transform:translateY(-12px);opacity:.4}
+/* Motion: molecules arrive, old cells lift off, the plug breaks up */
+.ex--live.ex--exfoliation .ex-m-aha circle{animation:ex-fall 2.4s ease-in infinite}
+.ex--live.ex--exfoliation .ex-m-bha circle{animation:ex-dive 3.2s ease-in infinite}
+.ex--exfoliation .ex-mols circle:nth-child(2n){animation-delay:.8s}.ex--exfoliation .ex-mols circle:nth-child(3n){animation-delay:1.6s}
+.ex--live.ex--exfoliation .ex-r0{animation:ex-shed var(--sp) ease-in var(--d) infinite}
+.ex--live.ex--exfoliation [data-level="0"] .ex-r0{animation-duration:calc(var(--sp)*2)}
+.ex--live.ex--exfoliation [data-level="2"] .ex-r0,.ex--live.ex--exfoliation [data-level="3"] .ex-r0,.ex--live.ex--exfoliation [data-level="3"] .ex-r1{animation:none}
+.ex--live.ex--exfoliation [data-level="2"] .ex-r1,.ex--live.ex--exfoliation [data-level="3"] .ex-r2{animation:ex-shed var(--sp) ease-in var(--d) infinite}
+.ex--live.ex--exfoliation [data-acid="sal"] .ex-plug rect,.ex--live.ex--exfoliation [data-acid="both"] .ex-plug rect{animation:ex-unplug 4s ease-in infinite}
+.ex--exfoliation .ex-plug rect:nth-child(2n){animation-delay:1.3s}.ex--exfoliation .ex-plug rect:nth-child(3n){animation-delay:2.6s}
+@keyframes ex-fall{0%{transform:translateY(-12px);opacity:0}30%{opacity:1}100%{transform:translateY(22px);opacity:0}}
+@keyframes ex-dive{0%{transform:translateY(-8px);opacity:0}20%{opacity:1}100%{transform:translateY(160px);opacity:0}}
+@keyframes ex-shed{0%,30%{transform:none;opacity:1}80%{transform:translate(-8px,-28px) rotate(-10deg);opacity:.6}100%{transform:translate(-12px,-42px) rotate(-14deg);opacity:0}}
+@keyframes ex-unplug{0%,35%{transform:none;opacity:1}100%{transform:translateY(-46px) rotate(-8deg);opacity:0}}
+.ex--exfoliation .ex-slider{margin:12px 0 4px}
+.ex--exfoliation .ex-slider label{display:block;font-size:.95rem;margin-bottom:4px}
+.ex--exfoliation .ex__range{min-height:40px}
+.ex--exfoliation .ex-scale{display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:.78rem;color:var(--text-muted)}
