@@ -1,0 +1,122 @@
+/* Is it small enough to get in? (generated SVG: tools/gen_molecule_ruler.py, which also writes the GENERATED block below) */
+.ex--molecule-ruler .mr-svg{--mc:var(--f-brightener)}
+.ex--molecule-ruler .mr-frame{fill:var(--paper);stroke:var(--tx-outline);stroke-width:1.6;opacity:.9}
+.ex--molecule-ruler .mr-dframe{stroke:var(--tx-outline);stroke-width:1.6}
+.ex--molecule-ruler .mr-mol{display:none}
+.ex--molecule-ruler svg text.mr-name{font-size:20px}
+.ex--molecule-ruler svg text.mr-wt{font-size:30px}
+.ex--molecule-ruler svg text.mr-sm{font-size:19px;fill:var(--text-muted)}
+.ex--molecule-ruler .mr-bond{fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ex--molecule-ruler svg text.mr-o,.ex--molecule-ruler svg text.mr-n{font-size:12px;font-weight:700}
+.ex--molecule-ruler svg text.mr-tiny{font-size:9px}
+.ex--molecule-ruler svg text.mr-o{fill:var(--tx-inflame)}.ex--molecule-ruler svg text.mr-n{fill:var(--f-supplement)}
+.ex--molecule-ruler .mr-ring{fill:var(--f-barrier);fill-opacity:.25;stroke:var(--ink);stroke-width:1.6}
+.ex--molecule-ruler .mr-ring2{fill:var(--tx-water);fill-opacity:.3}
+.ex--molecule-ruler .mr-rope{fill:none;stroke-width:5;stroke-linecap:round}
+.ex--molecule-ruler .mr-rope1{stroke:var(--tx-collagen)}.ex--molecule-ruler .mr-rope2{stroke:var(--hl-limited)}.ex--molecule-ruler .mr-rope3{stroke:var(--tx-elastin)}
+/* family colours */
+.ex--molecule-ruler .mr-f-exfoliant,.ex--molecule-ruler .mr-c-exfoliant{fill:var(--f-exfoliant)}
+.ex--molecule-ruler .mr-f-brightener,.ex--molecule-ruler .mr-c-brightener{fill:var(--f-brightener)}
+.ex--molecule-ruler .mr-f-antioxidant,.ex--molecule-ruler .mr-c-antioxidant{fill:var(--f-antioxidant)}
+.ex--molecule-ruler .mr-f-antimicrobial,.ex--molecule-ruler .mr-c-antimicrobial{fill:var(--f-antimicrobial)}
+.ex--molecule-ruler .mr-f-retinoid,.ex--molecule-ruler .mr-c-retinoid{fill:var(--f-retinoid)}
+.ex--molecule-ruler .mr-f-barrier,.ex--molecule-ruler .mr-c-barrier{fill:var(--f-barrier)}
+.ex--molecule-ruler .mr-f-supplement,.ex--molecule-ruler .mr-c-supplement{fill:var(--f-supplement)}
+.ex--molecule-ruler .mr-c-limited{fill:var(--tx-collagen)}
+/* door test */
+.ex--molecule-ruler .mr-air{fill:var(--tx-air);opacity:.6}
+.ex--molecule-ruler .mr-living{fill:var(--tx-epi)}
+.ex--molecule-ruler .mr-lipid{fill:var(--tx-lipid)}
+.ex--molecule-ruler .mr-brick{fill:var(--tx-corneum);stroke:var(--tx-outline);stroke-width:1}
+.ex--molecule-ruler .mr-cell{fill:var(--tx-cell);stroke:var(--tx-outline);stroke-width:.9}
+.ex--molecule-ruler .mr-surface{fill:none;stroke:var(--tx-outline);stroke-width:2}
+.ex--molecule-ruler .mr-tok{fill:var(--mc);stroke:var(--ink);stroke-width:1.5;animation-duration:3.2s;animation-timing-function:ease-in-out;animation-fill-mode:both}
+.ex--molecule-ruler .mr-tok:nth-child(2){animation-delay:.35s}.ex--molecule-ruler .mr-tok:nth-child(3){animation-delay:.7s}
+.ex--molecule-ruler svg text.mr-dl{font-size:21px}
+.ex--molecule-ruler svg text.mr-dl2{font-size:18px}
+.ex--molecule-ruler .mr-svg{--end-in:translate(22px,110px);--end-sc:translate(22px,59.5px);--end-top:translate(0px,22px)}
+@keyframes mr-in{0%{transform:none;opacity:0}8%{opacity:1}20%{transform:translate(0px,44.5px)}32%{transform:translate(22px,44.5px)}44%{transform:translate(22px,59.5px)}56%{transform:translate(0px,59.5px)}68%{transform:translate(0px,74.5px)}78%{transform:translate(22px,74.5px)}92%,100%{transform:translate(22px,110px);opacity:1}}
+@keyframes mr-sc{0%{transform:none;opacity:0}10%{opacity:1}35%{transform:translate(0px,44.5px)}55%{transform:translate(22px,44.5px)}75%,100%{transform:translate(22px,59.5px);opacity:1}}
+@keyframes mr-top{0%{transform:none;opacity:0}12%{opacity:1}55%,100%{transform:translate(0px,22px);opacity:1}}
+/* rulers */
+.ex--molecule-ruler .mr-zone-ok{fill:var(--hl-strong)}
+.ex--molecule-ruler .mr-zone-big{fill:var(--hl-against)}
+.ex--molecule-ruler .mr-axis{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+.ex--molecule-ruler .mr-tick{fill:none;stroke:var(--ink);stroke-width:1.3}
+.ex--molecule-ruler .mr-tl{font-size:15px;font-family:var(--font-mono)}
+.ex--molecule-ruler svg text.mr-zt{font-size:19px;fill:var(--ink)}
+.ex--molecule-ruler .mr-500{fill:none;stroke:var(--tx-inflame);stroke-width:2.6;stroke-dasharray:7 5;stroke-linecap:round}
+.ex--molecule-ruler svg text.mr-500t{font-size:24px;fill:var(--tx-inflame)}
+.ex--molecule-ruler svg text.mr-500s{font-size:19px;fill:var(--tx-inflame)}
+.ex--molecule-ruler .mr-stalk{fill:none;stroke:var(--ink);stroke-width:1.2;opacity:.7}
+.ex--molecule-ruler .mr-dot{stroke:var(--ink);stroke-width:1.5;transform-box:fill-box;transform-origin:center;transition:transform .3s}
+.ex--molecule-ruler .mr-ml{font-size:15px;fill:var(--text-secondary)}
+.ex--molecule-ruler .mr-mdot{stroke:var(--ink);stroke-width:.8}
+.ex--molecule-ruler .mr-haband{fill:none;stroke:var(--f-barrier);stroke-width:6;stroke-linecap:round;opacity:.85}
+.ex--molecule-ruler .mr-colmk{fill:none;stroke:var(--tx-collagen);stroke-width:4;stroke-linecap:round}
+.ex--molecule-ruler svg text.mr-bl{font-size:19px;fill:var(--text-secondary)}
+.ex--molecule-ruler .mr-brace{fill:none;stroke:var(--hand-ink);stroke-width:1.6}
+.ex--molecule-ruler .mr-ah{fill:var(--hand-ink)}
+.ex--molecule-ruler .mr-ptr{transition:transform .45s cubic-bezier(.5,.1,.3,1)}
+.ex--molecule-ruler .mr-ptr path{fill:var(--mc);stroke:var(--ink);stroke-width:1.5}
+.ex--molecule-ruler .mr-off{display:none}
+.ex--molecule-ruler [data-m="ha"] .mr-off,.ex--molecule-ruler [data-m="col"] .mr-off{display:inline}
+.ex--molecule-ruler [data-m="ha"] .mr-500s,.ex--molecule-ruler [data-m="col"] .mr-500s{display:none}
+.ex--molecule-ruler svg .lab-narrow{display:none}
+@media(max-width:560px){
+  .ex--molecule-ruler svg .lab-wide{display:none}.ex--molecule-ruler svg .lab-narrow{display:inline}
+  .ex--molecule-ruler .mr-ml{font-size:22px}.ex--molecule-ruler .mr-tl{font-size:22px}
+  .ex--molecule-ruler svg text.mr-sm,.ex--molecule-ruler svg text.mr-dl2{display:none}
+  .ex--molecule-ruler svg text.mr-name{font-size:26px}.ex--molecule-ruler svg text.mr-wt{font-size:36px}
+  .ex--molecule-ruler svg text.mr-bl,.ex--molecule-ruler svg text.mr-zt,.ex--molecule-ruler svg text.mr-500s{font-size:24px}
+}
+/* GENERATED by tools/gen_molecule_ruler.py */
+.ex--molecule-ruler [data-m="gly"] .mr-ptr{transform:translate(51px,416px)}
+.ex--molecule-ruler [data-m="gly"] .mr-mol[data-d="gly"]{display:inline}
+.ex--molecule-ruler [data-m="gly"]{--mc:var(--f-exfoliant)}.ex--molecule-ruler [data-m="gly"] .mr-tok{r:3.6px}
+.ex--molecule-ruler .mr-run[data-m="gly"] .mr-tok{animation-name:mr-in}.ex--molecule-ruler [data-m="gly"] .mr-tok{transform:var(--end-in)}
+.ex--molecule-ruler [data-m="nia"] .mr-ptr{transform:translate(74.6px,416px)}
+.ex--molecule-ruler [data-m="nia"] .mr-mol[data-d="nia"]{display:inline}
+.ex--molecule-ruler [data-m="nia"]{--mc:var(--f-brightener)}.ex--molecule-ruler [data-m="nia"] .mr-tok{r:3.6px}
+.ex--molecule-ruler .mr-run[data-m="nia"] .mr-tok{animation-name:mr-in}.ex--molecule-ruler [data-m="nia"] .mr-tok{transform:var(--end-in)}
+.ex--molecule-ruler [data-m="sal"] .mr-ptr{transform:translate(80.8px,416px)}
+.ex--molecule-ruler [data-m="sal"] .mr-mol[data-d="sal"]{display:inline}
+.ex--molecule-ruler [data-m="sal"]{--mc:var(--f-exfoliant)}.ex--molecule-ruler [data-m="sal"] .mr-tok{r:3.6px}
+.ex--molecule-ruler .mr-run[data-m="sal"] .mr-tok{animation-name:mr-in}.ex--molecule-ruler [data-m="sal"] .mr-tok{transform:var(--end-in)}
+.ex--molecule-ruler [data-m="vc"] .mr-ptr{transform:translate(92.9px,416px)}
+.ex--molecule-ruler [data-m="vc"] .mr-mol[data-d="vc"]{display:inline}
+.ex--molecule-ruler [data-m="vc"]{--mc:var(--f-antioxidant)}.ex--molecule-ruler [data-m="vc"] .mr-tok{r:3.9px}
+.ex--molecule-ruler .mr-run[data-m="vc"] .mr-tok{animation-name:mr-in}.ex--molecule-ruler [data-m="vc"] .mr-tok{transform:var(--end-in)}
+.ex--molecule-ruler [data-m="aze"] .mr-ptr{transform:translate(96.3px,416px)}
+.ex--molecule-ruler [data-m="aze"] .mr-mol[data-d="aze"]{display:inline}
+.ex--molecule-ruler [data-m="aze"]{--mc:var(--f-antimicrobial)}.ex--molecule-ruler [data-m="aze"] .mr-tok{r:4.0px}
+.ex--molecule-ruler .mr-run[data-m="aze"] .mr-tok{animation-name:mr-in}.ex--molecule-ruler [data-m="aze"] .mr-tok{transform:var(--end-in)}
+.ex--molecule-ruler [data-m="rol"] .mr-ptr{transform:translate(117.3px,416px)}
+.ex--molecule-ruler [data-m="rol"] .mr-mol[data-d="rol"]{display:inline}
+.ex--molecule-ruler [data-m="rol"]{--mc:var(--f-retinoid)}.ex--molecule-ruler [data-m="rol"] .mr-tok{r:4.6px}
+.ex--molecule-ruler .mr-run[data-m="rol"] .mr-tok{animation-name:mr-in}.ex--molecule-ruler [data-m="rol"] .mr-tok{transform:var(--end-in)}
+.ex--molecule-ruler [data-m="tre"] .mr-ptr{transform:translate(119.6px,416px)}
+.ex--molecule-ruler [data-m="tre"] .mr-mol[data-d="tre"]{display:inline}
+.ex--molecule-ruler [data-m="tre"]{--mc:var(--f-retinoid)}.ex--molecule-ruler [data-m="tre"] .mr-tok{r:4.7px}
+.ex--molecule-ruler .mr-run[data-m="tre"] .mr-tok{animation-name:mr-in}.ex--molecule-ruler [data-m="tre"] .mr-tok{transform:var(--end-in)}
+.ex--molecule-ruler [data-m="cer"] .mr-ptr{transform:translate(152.9px,416px)}
+.ex--molecule-ruler [data-m="cer"] .mr-mol[data-d="cer"]{display:inline}
+.ex--molecule-ruler [data-m="cer"]{--mc:var(--f-barrier)}.ex--molecule-ruler [data-m="cer"] .mr-tok{r:5.9px}
+.ex--molecule-ruler .mr-run[data-m="cer"] .mr-tok{animation-name:mr-sc}.ex--molecule-ruler [data-m="cer"] .mr-tok{transform:var(--end-sc)}
+.ex--molecule-ruler [data-m="pep"] .mr-ptr{transform:translate(168.7px,416px)}
+.ex--molecule-ruler [data-m="pep"] .mr-mol[data-d="pep"]{display:inline}
+.ex--molecule-ruler [data-m="pep"]{--mc:var(--f-supplement)}.ex--molecule-ruler [data-m="pep"] .mr-tok{r:6.5px}
+.ex--molecule-ruler .mr-run[data-m="pep"] .mr-tok{animation-name:mr-sc}.ex--molecule-ruler [data-m="pep"] .mr-tok{transform:var(--end-sc)}
+.ex--molecule-ruler [data-m="ha"] .mr-ptr{transform:translate(467.5px,410px)}
+.ex--molecule-ruler [data-m="ha"] .mr-mol[data-d="ha"]{display:inline}
+.ex--molecule-ruler [data-m="ha"]{--mc:var(--f-barrier)}.ex--molecule-ruler [data-m="ha"] .mr-tok{r:11px}
+.ex--molecule-ruler .mr-run[data-m="ha"] .mr-tok{animation-name:mr-top}.ex--molecule-ruler [data-m="ha"] .mr-tok{transform:var(--end-top)}
+.ex--molecule-ruler [data-m="col"] .mr-ptr{transform:translate(464.9px,382px)}
+.ex--molecule-ruler [data-m="col"] .mr-mol[data-d="col"]{display:inline}
+.ex--molecule-ruler [data-m="col"]{--mc:var(--hl-limited)}.ex--molecule-ruler [data-m="col"] .mr-tok{r:13px}
+.ex--molecule-ruler .mr-run[data-m="col"] .mr-tok{animation-name:mr-top}.ex--molecule-ruler [data-m="col"] .mr-tok{transform:var(--end-top)}
+.ex--molecule-ruler :is([data-m="gly"] .mr-pt[data-d="gly"],[data-m="nia"] .mr-pt[data-d="nia"],[data-m="sal"] .mr-pt[data-d="sal"],[data-m="vc"] .mr-pt[data-d="vc"],[data-m="aze"] .mr-pt[data-d="aze"],[data-m="rol"] .mr-pt[data-d="rol"],[data-m="tre"] .mr-pt[data-d="tre"],[data-m="cer"] .mr-pt[data-d="cer"],[data-m="pep"] .mr-pt[data-d="pep"],[data-m="ha"] .mr-pt[data-d="ha"],[data-m="col"] .mr-pt[data-d="col"]) .mr-dot{stroke-width:3;transform:scale(1.35)}
+.ex--molecule-ruler :is([data-m="gly"] .mr-pt[data-d="gly"],[data-m="nia"] .mr-pt[data-d="nia"],[data-m="sal"] .mr-pt[data-d="sal"],[data-m="vc"] .mr-pt[data-d="vc"],[data-m="aze"] .mr-pt[data-d="aze"],[data-m="rol"] .mr-pt[data-d="rol"],[data-m="tre"] .mr-pt[data-d="tre"],[data-m="cer"] .mr-pt[data-d="cer"],[data-m="pep"] .mr-pt[data-d="pep"],[data-m="ha"] .mr-pt[data-d="ha"],[data-m="col"] .mr-pt[data-d="col"]) .mr-ml{font-weight:700;fill:var(--ink);opacity:1}
+.ex--molecule-ruler :is([data-m="gly"] .mr-pt[data-d="gly"],[data-m="nia"] .mr-pt[data-d="nia"],[data-m="sal"] .mr-pt[data-d="sal"],[data-m="vc"] .mr-pt[data-d="vc"],[data-m="aze"] .mr-pt[data-d="aze"],[data-m="rol"] .mr-pt[data-d="rol"],[data-m="tre"] .mr-pt[data-d="tre"],[data-m="cer"] .mr-pt[data-d="cer"],[data-m="pep"] .mr-pt[data-d="pep"],[data-m="ha"] .mr-pt[data-d="ha"],[data-m="col"] .mr-pt[data-d="col"]) .mr-haband,.ex--molecule-ruler :is([data-m="gly"] .mr-pt[data-d="gly"],[data-m="nia"] .mr-pt[data-d="nia"],[data-m="sal"] .mr-pt[data-d="sal"],[data-m="vc"] .mr-pt[data-d="vc"],[data-m="aze"] .mr-pt[data-d="aze"],[data-m="rol"] .mr-pt[data-d="rol"],[data-m="tre"] .mr-pt[data-d="tre"],[data-m="cer"] .mr-pt[data-d="cer"],[data-m="pep"] .mr-pt[data-d="pep"],[data-m="ha"] .mr-pt[data-d="ha"],[data-m="col"] .mr-pt[data-d="col"]) .mr-colmk{stroke-width:9}
+.ex--molecule-ruler :is([data-m="gly"] .mr-pt[data-d="gly"],[data-m="nia"] .mr-pt[data-d="nia"],[data-m="sal"] .mr-pt[data-d="sal"],[data-m="vc"] .mr-pt[data-d="vc"],[data-m="aze"] .mr-pt[data-d="aze"],[data-m="rol"] .mr-pt[data-d="rol"],[data-m="tre"] .mr-pt[data-d="tre"],[data-m="cer"] .mr-pt[data-d="cer"],[data-m="pep"] .mr-pt[data-d="pep"],[data-m="ha"] .mr-pt[data-d="ha"],[data-m="col"] .mr-pt[data-d="col"]) .mr-bl{fill:var(--ink)}
+/* END GENERATED */

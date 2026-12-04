@@ -75,6 +75,6 @@
 .ex--skin-layers [data-sl="ret"] [data-l="dermis"],.ex--skin-layers [data-sl="oral"] [data-l="dermis"]{opacity:.55}
 .ex--skin-layers [data-sl="ha"] [data-l="sc"],.ex--skin-layers [data-sl="ret"] [data-l="dermis"]{opacity:.3}
 /* Labels: a compact two-line variant on phones, where the SVG is scaled to about 60% */
-.ex--skin-layers .lab-narrow{display:none;font-size:25px}
+.ex--skin-layers svg .lab-narrow{display:none;font-size:25px}
 .ex--skin-layers .sl-air{opacity:.35}
-@media(max-width:560px){.ex--skin-layers .lab-wide{display:none}.ex--skin-layers .lab-narrow{display:inline}.ex--skin-layers .sl-lab .leader{display:none}}
+@media(max-width:560px){.ex--skin-layers .lab-wide{display:none}.ex--skin-layers svg .lab-narrow{display:inline}.ex--skin-layers .sl-lab .leader{display:none}}

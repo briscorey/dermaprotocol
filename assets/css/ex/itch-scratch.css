@@ -1,0 +1,139 @@
+/* Eczema itch-scratch cycle (generated SVG: tools/gen_itch_scratch.py). Tissue palette from organic.css.
+   State lives on the <svg>: data-step="1..4", data-fix="" | moist | anti | cool. Animations restart via .is-run (JS). */
+.ex--itch-scratch .is-air{fill:var(--tx-air);opacity:.45}
+.ex--itch-scratch .is-derm{fill:var(--tx-dermis)}
+.ex--itch-scratch .is-pap{fill:var(--tx-dermis-up)}
+.ex--itch-scratch .is-col{fill:none;stroke:var(--tx-collagen);stroke-width:7;stroke-linecap:round;opacity:.8}
+.ex--itch-scratch .is-ela{fill:none;stroke:var(--tx-elastin);stroke-width:1.4;opacity:.8}
+.ex--itch-scratch .is-fb path{fill:var(--tx-fibro);stroke:var(--tx-outline);stroke-width:1}
+.ex--itch-scratch .is-nuc{fill:var(--tx-nucleus)}
+.ex--itch-scratch .is-vessel{fill:none;stroke:var(--tx-vessel);stroke-width:12;stroke-linecap:round}
+.ex--itch-scratch .is-cap{fill:none;stroke:var(--tx-vessel);stroke-width:4;stroke-linecap:round}
+.ex--itch-scratch .is-epi{fill:var(--tx-epi);stroke:var(--tx-outline);stroke-width:2}
+.ex--itch-scratch .is-kb{fill:var(--tx-cell);stroke:var(--tx-outline);stroke-width:.8}
+.ex--itch-scratch .is-ks{fill:var(--tx-cell);stroke:var(--tx-outline);stroke-width:.8;opacity:.85}
+.ex--itch-scratch .is-kg{fill:var(--tx-corneum);stroke:var(--tx-outline);stroke-width:.8}
+.ex--itch-scratch .is-lipid{fill:var(--tx-lipid);opacity:.75}
+.ex--itch-scratch .is-brick{fill:var(--tx-corneum);stroke:var(--tx-outline);stroke-width:1}
+.ex--itch-scratch .is-scale{opacity:.85}
+.ex--itch-scratch .is-crack{fill:var(--tx-air);stroke:var(--tx-outline);stroke-width:1.3;stroke-linejoin:round}
+.ex--itch-scratch .is-surface{fill:none;stroke:var(--tx-outline);stroke-width:2.2}
+.ex--itch-scratch .is-ah{fill:var(--hand-ink)}
+.ex--itch-scratch .is-nts{font-size:19px;opacity:.8}
+
+/* dynamic parts: hidden unless a state shows them */
+.ex--itch-scratch .is-dyn>g,.ex--itch-scratch .is-flush,.ex--itch-scratch .is-note,.ex--itch-scratch .is-ttl,.ex--itch-scratch .is-fttl{opacity:0;transition:opacity .45s}
+.ex--itch-scratch .is-flush{fill:var(--tx-inflame);mix-blend-mode:multiply}
+.ex--itch-scratch .is-dil path{fill:none;stroke:var(--tx-inflame);stroke-width:7;stroke-linecap:round;opacity:.55}
+.ex--itch-scratch .is-dil path:first-child{stroke-width:20;opacity:.35}
+.ex--itch-scratch .is-worse .is-crack{fill:var(--tx-air)}
+.ex--itch-scratch .is-scraped{fill:var(--tx-air);stroke:var(--tx-outline);stroke-width:1.3;stroke-dasharray:3 3}
+.ex--itch-scratch .is-mark{fill:none;stroke:var(--tx-inflame);stroke-width:3.2;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+.ex--itch-scratch .is-cream path{fill:var(--f-barrier);opacity:.5}
+.ex--itch-scratch .is-cream path:first-child{opacity:.38}
+.ex--itch-scratch .is-glow{fill:var(--tx-inflame);opacity:.28}
+.ex--itch-scratch .is-cellb{fill:var(--f-supplement);fill-opacity:.35;stroke:var(--tx-outline);stroke-width:1.3}
+.ex--itch-scratch .is-cnuc{fill:var(--f-supplement);opacity:.85}
+.ex--itch-scratch .is-gr{fill:var(--tx-inflame)}
+.ex--itch-scratch .is-dcarm{fill:none;stroke:var(--f-supplement);stroke-width:3;stroke-linecap:round;opacity:.6}
+.ex--itch-scratch .is-sig circle{fill:var(--tx-inflame);stroke:var(--tx-outline);stroke-width:.6;transform:translate(var(--dx),var(--dy))}
+.ex--itch-scratch .is-nvc{fill:none;stroke:var(--tx-outline);stroke-width:5.6;stroke-linecap:round}
+.ex--itch-scratch .is-nv{fill:none;stroke:var(--tx-visible);stroke-width:3.4;stroke-linecap:round}
+.ex--itch-scratch .is-nend{fill:var(--tx-visible);stroke:var(--tx-outline);stroke-width:.8}
+.ex--itch-scratch .is-pulse path{fill:none;stroke:var(--tx-inflame);stroke-width:5;stroke-linecap:round;stroke-dasharray:4 14;stroke-dashoffset:0}
+.ex--itch-scratch .is-pulse .is-zap{stroke:var(--tx-visible);stroke-width:2.2;stroke-dasharray:none;stroke-linejoin:round}
+.ex--itch-scratch .is-p{fill:var(--tx-visible);stroke:var(--tx-outline);stroke-width:1}
+.ex--itch-scratch .is-i{fill:var(--tx-bacteria);stroke:var(--tx-outline);stroke-width:1}
+.ex--itch-scratch .is-wat path{fill:var(--tx-water);stroke:var(--tx-outline);stroke-width:.9}
+.ex--itch-scratch .is-calm path{fill:var(--hl-strong);stroke:var(--tx-outline);stroke-width:1}
+.ex--itch-scratch .is-flk rect{fill:var(--tx-corneum);stroke:var(--tx-outline);stroke-width:1;transform-box:fill-box;transform-origin:center;transform:translate(var(--dx),var(--dy)) rotate(var(--r))}
+.ex--itch-scratch .is-cloth{fill:var(--tx-water);fill-opacity:.45;stroke:var(--tx-outline);stroke-width:1.6}
+.ex--itch-scratch .is-clothl{fill:none;stroke:var(--tx-outline);stroke-width:1;opacity:.6}
+.ex--itch-scratch .is-snow{fill:none;stroke:var(--paper);stroke-width:2;stroke-linecap:round}
+.ex--itch-scratch .is-skin{fill:var(--tx-cell);stroke:var(--tx-outline);stroke-width:2;stroke-linejoin:round}
+.ex--itch-scratch .is-nail{fill:var(--tx-lipid);stroke:var(--tx-outline);stroke-width:1.6;stroke-linejoin:round}
+.ex--itch-scratch .is-nail-short{display:none}
+.ex--itch-scratch .is-knk{fill:none;stroke:var(--tx-outline);stroke-width:1.2;opacity:.7}
+.ex--itch-scratch .is-ttl,.ex--itch-scratch .is-fttl{font-size:27px}
+
+/* ---- which parts each step shows (cumulative where the biology carries on) ---- */
+.ex--itch-scratch [data-step="1"] .is-al,.ex--itch-scratch [data-step="1"] .is-wat,
+.ex--itch-scratch [data-step="2"] .is-al,.ex--itch-scratch [data-step="3"] .is-al,
+.ex--itch-scratch [data-step="2"] .is-imm,.ex--itch-scratch [data-step="3"] .is-imm,.ex--itch-scratch [data-step="4"] .is-imm,
+.ex--itch-scratch [data-step="2"] .is-sig,.ex--itch-scratch [data-step="3"] .is-sig,
+.ex--itch-scratch [data-step="2"] .is-dil,.ex--itch-scratch [data-step="3"] .is-dil,.ex--itch-scratch [data-step="4"] .is-dil,
+.ex--itch-scratch svg .is-nerve,
+.ex--itch-scratch [data-step="3"] .is-pulse,.ex--itch-scratch [data-step="4"] .is-pulse,
+.ex--itch-scratch [data-step="4"] .is-worse,.ex--itch-scratch [data-step="4"] .is-marks,.ex--itch-scratch [data-step="4"] .is-flk,.ex--itch-scratch [data-step="4"] .is-fing{opacity:1}
+.ex--itch-scratch .is-imm{opacity:.55}
+.ex--itch-scratch [data-step="2"] .is-flush,.ex--itch-scratch [data-step="3"] .is-flush,.ex--itch-scratch [data-step="4"] .is-flush{opacity:.22}
+.ex--itch-scratch [data-step="4"] .is-pulse{opacity:.6}
+.ex--itch-scratch [data-fix=""][data-step="1"] [data-s="1"],.ex--itch-scratch [data-fix=""][data-step="2"] [data-s="2"],
+.ex--itch-scratch [data-fix=""][data-step="3"] [data-s="3"],.ex--itch-scratch [data-fix=""][data-step="4"] [data-s="4"],
+.ex--itch-scratch [data-fix=""][data-step="1"] [data-n="n1"],.ex--itch-scratch [data-fix=""][data-step="2"] [data-n="n2"],
+.ex--itch-scratch [data-fix=""][data-step="3"] [data-n="n3"],.ex--itch-scratch [data-fix=""][data-step="4"] [data-n="n4"]{opacity:1}
+/* nerve looks calm until the signals reach it */
+.ex--itch-scratch svg[data-step="1"] .is-nerve,.ex--itch-scratch svg[data-step="2"] .is-nerve{opacity:.6}
+
+/* ---- break the cycle ---- */
+.ex--itch-scratch [data-fix="moist"] .is-cream,.ex--itch-scratch [data-fix="moist"] [data-n="nm"],.ex--itch-scratch [data-fix="moist"] [data-f="moist"]{opacity:1}
+.ex--itch-scratch [data-fix="moist"] .is-wat{opacity:0}
+.ex--itch-scratch [data-fix="anti"] .is-calm,.ex--itch-scratch [data-fix="anti"] [data-n="na"],.ex--itch-scratch [data-fix="anti"] [data-f="anti"]{opacity:1}
+.ex--itch-scratch [data-fix="anti"] .is-sig,.ex--itch-scratch [data-fix="anti"] .is-dil{opacity:0}
+.ex--itch-scratch [data-fix="anti"] .is-flush{opacity:.06}
+.ex--itch-scratch [data-fix="anti"] .is-glow{opacity:0;animation:none!important}
+.ex--itch-scratch [data-fix="anti"] .is-imm{opacity:.45}
+.ex--itch-scratch [data-fix="cool"] .is-cool,.ex--itch-scratch [data-fix="cool"] [data-n="nc"],.ex--itch-scratch [data-fix="cool"] [data-f="cool"]{opacity:1}
+.ex--itch-scratch [data-fix="cool"] .is-nail-long,.ex--itch-scratch [data-fix="cool"] .is-worse,.ex--itch-scratch [data-fix="cool"] .is-marks,.ex--itch-scratch [data-fix="cool"] .is-flk{opacity:0;display:none}
+.ex--itch-scratch [data-fix="cool"] .is-nail-short{display:inline}
+.ex--itch-scratch [data-fix="cool"] .is-pulse{opacity:.25}
+.ex--itch-scratch [data-fix="cool"] .is-fing{opacity:1}
+
+/* ---- motion (only while on screen: explainers.js; never for reduced motion: ex-base.css) ---- */
+.ex--itch-scratch .is-run[data-step="1"][data-fix=""] .is-al path{animation:is-in 3.2s cubic-bezier(.4,0,.6,1) infinite}
+.ex--itch-scratch .is-run[data-step="1"] .is-wat path{animation:is-out 3.2s ease-out infinite}
+.ex--itch-scratch [data-fix="moist"] .is-al path{transform:translateY(-92px)}
+.ex--itch-scratch .is-run[data-fix="moist"] .is-al path{animation:is-bounce 2.4s ease-in-out infinite}
+.ex--itch-scratch .is-run .is-sig circle{animation:is-sig 2s ease-out infinite}
+.ex--itch-scratch .is-run .is-glow{transform-box:fill-box;transform-origin:center;animation:is-glow 2s ease-in-out infinite}
+.ex--itch-scratch .is-run .is-pulse path{animation:is-pulse 1.3s linear infinite}
+.ex--itch-scratch .is-run[data-fix="cool"] .is-pulse path{animation-duration:4s}
+.ex--itch-scratch .is-run .is-zap{animation:is-zap .65s steps(2) infinite!important}
+.ex--itch-scratch .is-run[data-step="4"][data-fix=""] .is-fmove{animation:is-scratch 1.1s ease-in-out infinite}
+.ex--itch-scratch .is-run[data-step="4"] .is-flk rect{animation:is-flake 1.6s ease-out infinite}
+.ex--itch-scratch .is-run[data-step="4"] .is-mark{animation:is-mark 1.2s ease-out both}
+.ex--itch-scratch .is-run[data-fix="anti"] .is-calm path{animation:is-calm 2.6s ease-out both}
+.ex--itch-scratch .is-run[data-fix="moist"] .is-cream{transform-origin:150px 80px;animation:is-spread 1.4s ease-out both}
+@keyframes is-in{0%{transform:translateY(-130px);opacity:0}12%{opacity:1}60%,100%{transform:none;opacity:1}}
+@keyframes is-out{0%{transform:translateY(120px);opacity:0}15%{opacity:1}70%,100%{transform:none;opacity:1}}
+@keyframes is-bounce{0%,100%{transform:translateY(-104px)}50%{transform:translateY(-92px)}}
+@keyframes is-sig{0%{transform:none;opacity:0}20%{opacity:1}100%{transform:translate(var(--dx),var(--dy));opacity:.15}}
+@keyframes is-glow{50%{transform:scale(1.25);opacity:.45}}
+@keyframes is-pulse{to{stroke-dashoffset:-18}}
+@keyframes is-zap{50%{opacity:0}}
+@keyframes is-scratch{0%,100%{transform:translateX(0)}50%{transform:translateX(-62px)}}
+@keyframes is-flake{0%{transform:none;opacity:0}15%{opacity:1}100%{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}}
+@keyframes is-mark{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes is-calm{0%{transform:translateY(-150px);opacity:0}20%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes is-spread{from{transform:scaleX(0)}to{transform:none}}
+/* reduced motion: the flakes and pulses sit at a readable mid-point */
+@media(prefers-reduced-motion:reduce){.ex--itch-scratch .is-flk rect{transform:translate(calc(var(--dx)*.5),calc(var(--dy)*.5)) rotate(var(--r))}}
+
+/* ---- controls ---- */
+.ex--itch-scratch .is-steps .ex__btn{display:inline-flex;align-items:center;gap:6px}
+.ex--itch-scratch .is-num{display:inline-grid;place-items:center;width:1.6em;height:1.6em;border:2px solid currentColor;border-radius:50% 46% 52% 48%;font-size:.85rem;line-height:1}
+.ex--itch-scratch .is-next{border-style:dashed}
+.ex--itch-scratch .is-fixes{align-items:center}
+.ex--itch-scratch .is-fixlab{font-family:var(--font-hand);font-weight:600;font-size:1.3rem;color:var(--hand-ink);margin-right:2px}
+.ex--itch-scratch .is-fixes .ex__btn[aria-pressed="true"]{background:var(--hl-strong);color:#14213D}
+.ex--itch-scratch .is-steps .ex__btn.is-cut{outline:3px dashed var(--hl-strong);outline-offset:2px}
+
+/* ---- labels on phones ---- */
+.ex--itch-scratch .lab-narrow{display:none;font-size:25px}
+@media(max-width:560px){
+  .ex--itch-scratch .lab-wide{display:none}.ex--itch-scratch .lab-narrow{display:inline}.ex--itch-scratch .is-lab .leader{display:none}
+  .ex--itch-scratch .is-lab text.hand{font-size:29px}.ex--itch-scratch .is-lab text.is-nts{font-size:24px}
+  .ex--itch-scratch .is-ttl,.ex--itch-scratch .is-fttl{font-size:34px}
+}
+[data-theme="dark"] .ex--itch-scratch .is-flush{mix-blend-mode:screen}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .ex--itch-scratch .is-flush{mix-blend-mode:screen}}

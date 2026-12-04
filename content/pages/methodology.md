@@ -2,6 +2,7 @@
 title: "Our Methodology"
 description: "How DermaProtocol evaluates evidence, grades ingredients, and maintains editorial independence."
 url: /methodology/
+layout: methodology
 ---
 
 ## How We Evaluate Evidence

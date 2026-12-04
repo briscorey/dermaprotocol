@@ -1,0 +1,7 @@
+{{- /* Symbols for the doodle icons used on this page (collected by partials/doodle.html). Must render after all page content. */ -}}
+{{- with page.Store.Get "doodles" -}}
+{{- $paths := partialCached "doodle-paths.html" "dd" -}}
+<svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false"><defs>
+{{- range $k, $_ := . }}{{ with index $paths $k }}<symbol id="dd-{{ $k }}" viewBox="0 0 32 32">{{ index . 0 | safeHTML }}{{ index . 1 | safeHTML }}</symbol>{{ end }}{{ end -}}
+</defs></svg>
+{{- end -}}
