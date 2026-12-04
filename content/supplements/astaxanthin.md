@@ -1,7 +1,7 @@
 ---
 date: 2026-03-18
 title: "Astaxanthin"
-seo_title: "Astaxanthin for Skin: Benefits, Dosing & Evidence"
+seo_title: "Astaxanthin for Skin: Benefits, Dosage per Day and Evidence"
 description: "A carotenoid antioxidant with moderate evidence for skin moisture and elasticity, and weaker evidence for wrinkles and UV protection."
 category: "Carotenoid Antioxidant"
 summary: "Astaxanthin is a xanthophyll carotenoid with exceptionally strong antioxidant activity. Small randomised trials support modest improvements in skin moisture and elasticity at 4–12mg daily; the evidence for wrinkles and UV protection is weaker."
@@ -73,4 +73,11 @@ references: [zhou2021, tominaga2012, ito2018, camera2009]
 safety:
   pregnancy: "Avoid in pregnancy and breastfeeding: there isn't enough safety data."
   medications: "May slightly lower blood pressure. Check with a pharmacist if you take blood pressure medicines."
+faq:
+  - q: How much astaxanthin per day for skin?
+    a: "Studies showing skin benefits mostly used 4\u20136 mg a day, and the studied range is 4\u201312 mg. Take it with a meal that contains some fat."
+  - q: What does astaxanthin do for skin?
+    a: Small trials found modest improvements in skin moisture and elasticity. The evidence for wrinkles and for protection from UV damage is weaker. It does not replace sunscreen.
+  - q: Is astaxanthin safe in pregnancy?
+    a: There isn't enough safety data, so it is best avoided in pregnancy and breastfeeding.
 ---

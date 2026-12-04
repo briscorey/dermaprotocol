@@ -1,7 +1,7 @@
 ---
 date: 2026-03-18
 title: "Tretinoin"
-seo_title: "Tretinoin: The Gold Standard Retinoid (Complete Guide)"
+seo_title: "Tretinoin: What It Is, Is It a Retinol, Strengths, Side Effects"
 description: "The gold-standard prescription retinoid. The most extensively studied topical for wrinkles, photoageing, and acne."
 category: "Prescription Retinoid"
 summary: "Tretinoin (all-trans retinoic acid) is the most studied topical anti-ageing ingredient in dermatology. It is the active form of vitamin A — no conversion required — and has strong evidence for reducing wrinkles, improving skin texture, treating acne, and reversing photoageing."
@@ -54,4 +54,11 @@ safety:
   pregnancy: "Do not use in pregnancy. If you could become pregnant, talk to your prescriber about contraception, and stop and tell your doctor straight away if you become pregnant. Not recommended while breastfeeding."
   conditions: "Rosacea, eczema or very sensitive skin. Avoid waxing treated areas."
   see_a_doctor: "irritation is severe or not settling after the first few weeks. Tretinoin needs a prescription and follow-up."
+faq:
+  - q: Is tretinoin a retinol?
+    a: No. Both are retinoids, but tretinoin is retinoic acid, the active form. Retinol has to be converted in the skin, twice, before it works, which is why it is gentler and weaker.
+  - q: Is tretinoin a retinoid?
+    a: Yes. Tretinoin (all-trans retinoic acid) is the retinoid that the others are converted into, and the best-studied one for wrinkles and acne. It needs a prescription.
+  - q: Can I use tretinoin and retinol together?
+    a: No need. Using two retinoids adds irritation without clear extra benefit. Pick one.
 ---

@@ -72,4 +72,9 @@ safety:
   pregnancy: "Do not take vitamin A supplements (or cod liver oil, or eat liver regularly) if you are pregnant or trying to conceive, unless your doctor advises it. High intakes cause birth defects."
   medications: "Never combine with isotretinoin, acitretin or other oral retinoids. Smokers should avoid high-dose beta-carotene supplements."
   conditions: "Liver disease, osteoporosis, or heavy alcohol use."
+faq:
+  - q: Should I take vitamin A tablets for my skin?
+    a: Usually not. Most people get enough vitamin A from food, there is little evidence of skin benefit from extra, and high doses can be harmful. Topical retinoids are the evidence-based way to use vitamin A for skin.
+  - q: Can I take vitamin A in pregnancy?
+    a: Don't take vitamin A supplements, cod liver oil or regular liver if you are pregnant or trying to conceive unless your doctor advises it; high intakes cause birth defects.
 ---

@@ -71,4 +71,9 @@ safety:
   pregnancy: "Pregnancy multivitamins usually contain zinc; don't take extra unless advised."
   medications: "Zinc can reduce absorption of tetracycline antibiotics (shown most clearly for tetracycline itself; often prescribed for acne) and quinolones. Take them at least 2 hours before or 4–6 hours after zinc. Zinc can also reduce absorption of penicillamine."
   conditions: "Long-term use above 40mg a day can cause copper deficiency (anaemia, numbness, tingling)."
+faq:
+  - q: Does zinc help acne?
+    a: Zinc has limited evidence for inflamed acne, at about 30 mg of elemental zinc a day. In a head-to-head trial it worked less well than the antibiotic minocycline. Topical treatments come first.
+  - q: Can I take zinc with doxycycline?
+    a: 'Keep them apart: take the antibiotic first and minerals at least 2 hours later, as medicine leaflets advise, and check with your pharmacist.'
 ---

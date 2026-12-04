@@ -1,6 +1,6 @@
 ---
 title: Can You Use Vitamin C and Azelaic acid Together?
-seo_title: Can You Mix Vitamin C and Azelaic acid? Use together
+seo_title: Can You Mix Vitamin C and Azelaic acid?
 description: Yes, for most people. If you get stinging, use vitamin C in the morning and azelaic acid at night.
 date: '2026-12-04'
 a: vitamin-c

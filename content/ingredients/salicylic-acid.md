@@ -1,7 +1,7 @@
 ---
 date: 2026-03-18
 title: "Salicylic Acid (BHA)"
-seo_title: "Salicylic Acid (BHA): Benefits for Acne, Pores & Blackheads"
+seo_title: "Salicylic Acid (BHA) for Blackheads and Pores: What It Does"
 description: "The oil-soluble exfoliant that penetrates pores. First-line OTC treatment for blackheads and oily skin."
 category: "Beta Hydroxy Acid"
 summary: "Salicylic acid is a lipophilic (oil-soluble) exfoliant that can penetrate into pores to dissolve sebum plugs and dead cell buildup. It has moderate evidence for comedonal acne (blackheads, whiteheads) and limited evidence for inflammatory acne."
@@ -52,4 +52,13 @@ references: [reynolds2024, liu2020cochrane, arif2015, mavranezouli2022, ly2023]
 safety:
   pregnancy: "Low-strength (up to 2%) cleansers or spot treatments on small areas are generally considered acceptable. Avoid high-strength peels and large areas, and check with your doctor or midwife."
   medications: "Salicylic acid is related to aspirin. If you are allergic to aspirin or take blood thinners, ask a pharmacist before using it on large areas."
+faq:
+  - q: Is salicylic acid a BHA?
+    a: Yes. Salicylic acid is the beta hydroxy acid (BHA) used in skincare. Unlike AHAs it is oil-soluble, so it can get into the oily lining of pores.
+  - q: Does salicylic acid help with blackheads?
+    a: "Yes. It has moderate evidence for blackheads and whiteheads, because it loosens the plug of oil and dead cells inside the pore. A 0.5\u20132% cleanser or leave-on product a few times a week is a common start."
+  - q: Does salicylic acid shrink pores?
+    a: It can make pores look smaller by clearing what is in them, but it doesn't change their actual size.
+  - q: What is salicylic acid good for?
+    a: Mainly blackheads, whiteheads and oily, congested skin. The evidence for inflamed spots is more limited; benzoyl peroxide and adapalene are stronger for those.
 ---

@@ -1,6 +1,6 @@
 ---
 title: Can You Use Tretinoin and Benzoyl peroxide Together?
-seo_title: Can You Mix Tretinoin and Benzoyl peroxide? Use at different times
+seo_title: Can You Mix Tretinoin and Benzoyl peroxide?
 description: 'Yes, but at different times: benzoyl peroxide in the morning, tretinoin at night. Mixed together under light, benzoyl peroxide breaks tretinoin down.'
 date: '2026-12-04'
 a: tretinoin

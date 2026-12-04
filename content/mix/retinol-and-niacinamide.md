@@ -1,6 +1,6 @@
 ---
 title: Can You Use Retinol and Niacinamide Together?
-seo_title: Can You Mix Retinol and Niacinamide? Use together
+seo_title: Can You Mix Retinol and Niacinamide?
 description: Yes. Niacinamide is gentle and pairs well with retinol in the same routine, and many products already contain both.
 date: '2026-12-04'
 a: retinol

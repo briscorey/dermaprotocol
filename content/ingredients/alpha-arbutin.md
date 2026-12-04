@@ -45,4 +45,9 @@ safety:
   pregnancy: "There is little safety data in pregnancy or breastfeeding. Ask your doctor or pharmacist before using it."
   conditions: "Arbutin is related to hydroquinone. European safety regulators consider alpha-arbutin safe at up to 2% in face creams; avoid stronger or unlabelled products."
   see_a_doctor: "a dark patch is new, changing, raised, itchy or bleeding (it should be checked before you treat it as pigmentation), or if you think you have melasma."
+faq:
+  - q: What is alpha arbutin?
+    a: A brightening ingredient related to hydroquinone (it is hydroquinone joined to a sugar). It slows the enzyme tyrosinase that makes melanin. It is much milder than hydroquinone.
+  - q: Does alpha arbutin work?
+    a: 'The evidence is limited: mostly lab studies and small trials, often of mixed products. Use it with daily sunscreen and expect slow results.'
 ---

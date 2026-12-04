@@ -1,6 +1,6 @@
 ---
 title: Can You Use Retinol and Ceramides Together?
-seo_title: Can You Mix Retinol and Ceramides? Use together
+seo_title: Can You Mix Retinol and Ceramides?
 description: 'Yes. A ceramide moisturiser is one of the best partners for retinol: it helps with the dryness and flaking while your skin adjusts.'
 date: '2026-12-04'
 a: retinol

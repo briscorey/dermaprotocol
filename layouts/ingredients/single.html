@@ -64,6 +64,13 @@
     </div>
     {{ end }}
 
+    {{ with .Params.faq }}
+    <div class="detail-section" id="faq">
+      <h2 class="detail-section__title">Common questions</h2>
+      {{ range . }}<details class="faq"><summary>{{ .q }}</summary><p class="faq-a">{{ .a }}</p></details>{{ end }}
+    </div>
+    {{ end }}
+
     {{ partial "safety.html" . }}
 
     <div class="disclaimer reveal" style="margin-top:var(--sp-12)">

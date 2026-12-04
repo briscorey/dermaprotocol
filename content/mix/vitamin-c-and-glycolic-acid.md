@@ -1,6 +1,6 @@
 ---
 title: Can You Use Vitamin C and Glycolic acid Together?
-seo_title: Can You Mix Vitamin C and Glycolic acid? Use at different times
+seo_title: Can You Mix Vitamin C and Glycolic acid?
 description: 'Better at different times: vitamin C in the morning, glycolic acid at night a few times a week.'
 date: '2026-12-04'
 a: vitamin-c

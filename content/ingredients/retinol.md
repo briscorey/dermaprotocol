@@ -44,4 +44,9 @@ references: [kafi2007, milosheska2022, rau2024]
 safety:
   pregnancy: "Not recommended. Topical retinoids are avoided in pregnancy as a precaution: oral retinoids cause birth defects, and although very little of a topical retinoid is absorbed, safety has not been proven. If you become pregnant while using it, stop and tell your doctor. Ask before using it while breastfeeding."
   conditions: "Rosacea, eczema or very sensitive skin. Avoid the eye area at first, and broken or sunburned skin."
+faq:
+  - q: Is retinol the same as tretinoin?
+    a: No. Retinol is an over-the-counter retinoid that the skin converts into retinoic acid (tretinoin). Tretinoin is the active form, stronger, more irritating and prescription-only.
+  - q: How often should I use retinol at first?
+    a: "Start with a low strength (about 0.25\u20130.3%) two or three nights a week, then increase slowly over 8\u201312 weeks if your skin copes. Use sunscreen every morning."
 ---

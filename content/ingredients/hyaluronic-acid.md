@@ -52,4 +52,7 @@ evidence:
 references: [pavicic2011, draelos2018]
 safety:
   pregnancy: "Topical hyaluronic acid is considered safe in pregnancy and breastfeeding."
+faq:
+  - q: Can I use hyaluronic acid with ceramides?
+    a: Yes. Apply hyaluronic acid on damp skin, then a ceramide moisturiser to seal it in.
 ---

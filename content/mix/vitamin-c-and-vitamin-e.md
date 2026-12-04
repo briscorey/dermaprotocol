@@ -1,6 +1,6 @@
 ---
 title: Can You Use Vitamin C and Vitamin E Together?
-seo_title: Can You Mix Vitamin C and Vitamin E? Use together
+seo_title: Can You Mix Vitamin C and Vitamin E?
 description: Yes. Vitamin C and vitamin E work well together, which is why many serums combine them (often with ferulic acid).
 date: '2026-12-04'
 a: vitamin-c

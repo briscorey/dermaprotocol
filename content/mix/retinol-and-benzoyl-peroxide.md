@@ -1,6 +1,6 @@
 ---
 title: Can You Use Retinol and Benzoyl peroxide Together?
-seo_title: Can You Mix Retinol and Benzoyl peroxide? Use at different times
+seo_title: Can You Mix Retinol and Benzoyl peroxide?
 description: 'Yes, at different times: benzoyl peroxide in the morning, retinol at night. Benzoyl peroxide can break down some retinoids on contact.'
 date: '2026-12-04'
 a: retinol

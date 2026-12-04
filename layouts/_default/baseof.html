@@ -6,12 +6,15 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  {{ $pageTitle := cond .IsHome (printf "%s — %s" .Site.Title .Site.Params.home_title) (printf "%s — %s" (.Params.seo_title | default .Title) .Site.Title) }}
+  {{ $base := .Params.seo_title | default .Title }}
+  {{ $pageTitle := cond .IsHome (printf "%s — %s" .Site.Title .Site.Params.home_title) (cond (gt (len $base) 50) $base (printf "%s — %s" $base .Site.Title)) }}
   {{ $desc := .Description | default .Site.Params.description }}
+  {{ if gt (len $desc) 160 }}{{ $m := findRE `^.*?[.!?](\s|$)` $desc 1 }}{{ $first := "" }}{{ with $m }}{{ $first = index . 0 | strings.TrimSpace }}{{ end }}{{ if and $first (le (len $first) 160) (ge (len $first) 70) }}{{ $desc = $first }}{{ else }}{{ $desc = printf "%s…" (strings.TrimRight " ,;:" (substr $desc 0 155)) }}{{ end }}{{ end }}
   {{ $reviewed := .Lastmod }}{{ with .Params.reviewed }}{{ $reviewed = time . }}{{ end }}
   <title>{{ $pageTitle }}</title>
   <meta name="description" content="{{ $desc }}">
   <meta name="author" content="{{ .Site.Params.author_name }}">
+  {{ if or (in (slice "taxonomy" "term") .Kind) (and (eq .Kind "section") (eq .Section "pages")) }}<meta name="robots" content="noindex, follow">{{ else }}<meta name="robots" content="max-image-preview:large, max-snippet:-1">{{ end }}
   <link rel="canonical" href="{{ .Permalink }}">
   <link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }} updates" href="/index.xml">
 
@@ -35,15 +38,14 @@
 
   <!-- JSON-LD structured data (values passed through jsonify so quotes can't break the JSON) -->
   {{ $publisher := dict "@type" "Organization" "name" .Site.Title "url" .Site.BaseURL }}
-  {{ $author := dict "@type" "Person" "name" .Site.Params.author_name "url" (absURL "/about/#who-writes-this") }}
+  {{ $author := dict "@type" "Person" "name" .Site.Params.author_name "url" (absURL "/about/#who-writes-this") "jobTitle" "Science and mathematics teacher" }}
   {{ $site := dict "@type" "WebSite" "name" .Site.Title "url" .Site.BaseURL }}
   {{ if .IsHome }}
   <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" .Site.Title "url" .Site.BaseURL "description" .Site.Params.description "publisher" $publisher | jsonify | safeJS }}</script>
   {{ else if and .IsPage (in (slice "ingredients" "supplements" "protocols" "comparisons" "mix") .Section) }}
   {{ $ld := dict "@context" "https://schema.org" "@type" "MedicalWebPage" "name" .Title "description" $desc "url" .Permalink "image" $og "dateModified" (.Lastmod.Format "2006-01-02") "author" $author "publisher" $publisher "isPartOf" $site }}
   {{ with .Params.reviewed }}{{ $ld = merge $ld (dict "lastReviewed" ((time .).Format "2006-01-02")) }}{{ end }}
-  {{ if eq .Section "ingredients" }}{{ $ld = merge $ld (dict "about" (dict "@type" "Substance" "name" .Title)) }}{{ end }}
-  {{ if eq .Section "supplements" }}{{ $ld = merge $ld (dict "about" (dict "@type" "DietarySupplement" "name" .Title)) }}{{ end }}
+  {{/* No Product-type "about" (Google treated DietarySupplement as a product and flagged missing offers) */}}
   {{ with .Params.references }}{{ $cites := slice }}{{ range . }}{{ with index site.Data.references . }}{{ $u := cond (isset . "doi") (printf "https://doi.org/%s" .doi) (printf "https://pubmed.ncbi.nlm.nih.gov/%s/" .pmid) }}{{ $cites = $cites | append (dict "@type" "ScholarlyArticle" "name" .title "url" $u) }}{{ end }}{{ end }}{{ $ld = merge $ld (dict "citation" $cites) }}{{ end }}
   <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
   {{ with .Params.faq }}{{ $qs := slice }}{{ range . }}{{ $qs = $qs | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" .a)) }}{{ end }}

@@ -1,6 +1,6 @@
 ---
 title: Can You Use Vitamin C and Hyaluronic acid Together?
-seo_title: Can You Mix Vitamin C and Hyaluronic acid? Use together
+seo_title: Can You Mix Vitamin C and Hyaluronic acid?
 description: Yes. Hyaluronic acid is a gentle hydrator that goes with almost anything, including vitamin C.
 date: '2026-12-04'
 a: vitamin-c
