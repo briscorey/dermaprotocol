@@ -10,6 +10,7 @@
       <div class="detail-section__body">{{ . | markdownify }}</div>
     </div>
     {{ end }}
+    {{ partial "source-photo.html" . }}
 
     {{ partial "page-explainers.html" . }}
 

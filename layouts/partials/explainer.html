@@ -6,6 +6,7 @@
 {{ if templates.Exists (printf "partials/%s" $tpl) }}
 <figure class="ex ex--{{ $name }}" id="ex-{{ $name }}" data-ex="{{ $name }}" data-label="diagram · try it"{{ with .focus }} data-focus="{{ . }}"{{ end }}>
   {{ partial $tpl . }}
+  {{ partial "micrographs.html" $name }}
 </figure>
 {{ if fileExists (printf "static/js/ex/%s.js" $name) }}<script src="/js/ex/{{ $name }}.js" defer></script>{{ end }}
 {{ end }}
