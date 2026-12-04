@@ -1,0 +1,51 @@
+.ex--skin-layers .sl-L{fill:var(--paper);stroke:var(--ink);stroke-width:2;transition:fill .3s}
+.ex--skin-layers .sl-L[data-l="top"]{stroke:none;fill:transparent}
+.ex--skin-layers .sl-sc{stroke:var(--ink);stroke-width:1.2;fill:none;opacity:.55}
+.ex--skin-layers .sl-cell circle{fill:none;stroke:var(--ink);stroke-width:1.5;opacity:.6}
+.ex--skin-layers .sl-fibre path{fill:none;stroke:var(--hl-limited);stroke-width:7;stroke-linecap:round}
+.ex--skin-layers .sl-vessel{fill:var(--hl-against);stroke:var(--ink);stroke-width:2}
+.ex--skin-layers .sl-fb ellipse{fill:var(--paper);stroke:var(--ink);stroke-width:2}
+.ex--skin-layers .sl-lob circle{fill:none;stroke:var(--ink);stroke-width:1.5;opacity:.6}
+.ex--skin-layers .sl-lab text{font-size:19px;font-weight:700;paint-order:stroke;stroke:var(--paper);stroke-width:6px;stroke-linejoin:round}
+.ex--skin-layers .sl-lab .sl-nts{font-weight:400;font-style:italic;fill:var(--pen);font-family:var(--font-hand)}
+.ex--skin-layers .sl-arrowhead{fill:var(--pen)}
+.ex--skin-layers .sl-film,.ex--skin-layers .sl-sig,.ex--skin-layers .sl-oral{display:none}
+.ex--skin-layers .sl-film{fill:var(--f-sun)}
+.ex--skin-layers .sl-sig path{stroke:var(--pen);stroke-width:2.5;fill:none;stroke-dasharray:6 5}
+.ex--skin-layers .sl-oral circle{fill:var(--f-supplement);stroke:var(--ink);stroke-width:1.5}
+.ex--skin-layers .sl-oral text{font-size:19px;font-weight:700;fill:var(--pen);paint-order:stroke;stroke:var(--paper);stroke-width:6px}
+.ex--skin-layers .sl-dot{stroke:var(--ink);stroke-width:1.5;fill:var(--pen)}
+/* where each ingredient stops: surface 22, outer layer 54, living epidermis 116 (viewBox units) */
+.ex--skin-layers [data-sl="sun"] .sl-dot,.ex--skin-layers [data-sl="ha"] .sl-a,.ex--skin-layers [data-sl="col"] .sl-dot{transform:translateY(22px)}
+.ex--skin-layers [data-sl="cer"] .sl-dot,.ex--skin-layers [data-sl="ha"] .sl-b,.ex--skin-layers [data-sl="pep"] .sl-a{transform:translateY(54px)}
+.ex--skin-layers [data-sl="nia"] .sl-dot,.ex--skin-layers [data-sl="ret"] .sl-dot,.ex--skin-layers [data-sl="pep"] .sl-b{transform:translateY(116px)}
+.ex--skin-layers .sl-run[data-sl="sun"] .sl-dot,.ex--skin-layers .sl-run[data-sl="ha"] .sl-a,.ex--skin-layers .sl-run[data-sl="col"] .sl-dot{animation:sl-surf 2.6s ease-in both}
+.ex--skin-layers .sl-run[data-sl="cer"] .sl-dot,.ex--skin-layers .sl-run[data-sl="ha"] .sl-b,.ex--skin-layers .sl-run[data-sl="pep"] .sl-a{animation:sl-sc 2.6s ease-in both}
+.ex--skin-layers .sl-run[data-sl="nia"] .sl-dot,.ex--skin-layers .sl-run[data-sl="ret"] .sl-dot,.ex--skin-layers .sl-run[data-sl="pep"] .sl-b{animation:sl-epi 2.6s ease-in both}
+.ex--skin-layers .sl-dot:nth-child(2){animation-delay:.2s!important}.ex--skin-layers .sl-dot:nth-child(3){animation-delay:.4s!important}.ex--skin-layers .sl-dot:nth-child(4){animation-delay:.6s!important}.ex--skin-layers .sl-dot:nth-child(5){animation-delay:.8s!important}.ex--skin-layers .sl-dot:nth-child(6){animation-delay:1s!important}
+@keyframes sl-surf{0%{transform:none;opacity:0}10%{opacity:1}50%,100%{transform:translateY(22px);opacity:1}}
+@keyframes sl-sc{0%{transform:none;opacity:0}10%{opacity:1}55%,100%{transform:translateY(54px);opacity:1}}
+@keyframes sl-epi{0%{transform:none;opacity:0}10%{opacity:1}65%,100%{transform:translateY(116px);opacity:1}}
+/* colours and sizes per ingredient */
+.ex--skin-layers [data-sl="sun"] .sl-dot{fill:var(--f-sun);r:5px}
+.ex--skin-layers [data-sl="cer"] .sl-dot{fill:var(--f-barrier)}
+.ex--skin-layers [data-sl="ha"] .sl-dot{fill:var(--f-barrier)}.ex--skin-layers [data-sl="ha"] .sl-a{r:9px}.ex--skin-layers [data-sl="ha"] .sl-b{r:4px;fill-opacity:.6}
+.ex--skin-layers [data-sl="nia"] .sl-dot{fill:var(--f-brightener);r:4px}
+.ex--skin-layers [data-sl="ret"] .sl-dot{fill:var(--f-retinoid);r:5px}
+.ex--skin-layers [data-sl="pep"] .sl-dot{fill:var(--f-antioxidant)}.ex--skin-layers [data-sl="pep"] .sl-a{r:7px}.ex--skin-layers [data-sl="pep"] .sl-b{r:4px;fill-opacity:.35;stroke-dasharray:3 2}
+.ex--skin-layers [data-sl="col"] .sl-dot{fill:var(--hl-limited);r:10px}
+.ex--skin-layers [data-sl="oral"] .sl-dots{display:none}
+.ex--skin-layers [data-sl="sun"] .sl-film{display:inline}
+.ex--skin-layers [data-sl="ret"] .sl-sig,.ex--skin-layers [data-sl="oral"] .sl-oral{display:inline}
+.ex--skin-layers .sl-run[data-sl="ret"] .sl-sig path{animation:sl-dash 1.2s linear 1.6s infinite}
+.ex--skin-layers .sl-run[data-sl="oral"] .sl-oral circle{animation:sl-blood 3s ease-in-out both}
+.ex--skin-layers .sl-oral circle:nth-child(2){animation-delay:.3s!important}.ex--skin-layers .sl-oral circle:nth-child(3){animation-delay:.6s!important}
+.ex--skin-layers [data-sl="oral"] .sl-oral circle{transform:translateY(-46px)}
+@keyframes sl-dash{to{stroke-dashoffset:-22}}
+@keyframes sl-blood{0%{transform:translateX(70px);opacity:0}10%{opacity:1}50%{transform:none}85%,100%{transform:translateY(-46px);opacity:1}}
+/* highlight the layer where it acts */
+.ex--skin-layers [data-sl="sun"] [data-l="top"],.ex--skin-layers [data-sl="ha"] [data-l="top"],.ex--skin-layers [data-sl="col"] [data-l="top"],
+.ex--skin-layers [data-sl="cer"] [data-l="sc"],.ex--skin-layers [data-sl="pep"] [data-l="sc"],.ex--skin-layers [data-sl="ha"] [data-l="sc"],
+.ex--skin-layers [data-sl="nia"] [data-l="epi"],.ex--skin-layers [data-sl="ret"] [data-l="epi"],
+.ex--skin-layers [data-sl="ret"] [data-l="dermis"],.ex--skin-layers [data-sl="oral"] [data-l="dermis"]{fill:var(--hl-moderate)}
+.ex--skin-layers [data-sl="ha"] [data-l="sc"],.ex--skin-layers [data-sl="ret"] [data-l="dermis"]{fill:var(--hl-emerging)}

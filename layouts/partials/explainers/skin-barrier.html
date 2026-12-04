@@ -1,0 +1,63 @@
+{{/* Skin barrier: brick-and-mortar model, water loss and the three kinds of moisturiser ingredient. */}}
+{{ $map := dict "ceramides" "cer" "barrier-repair" "cer" "hyaluronic-acid" "hum" "hyaluronic-acid-vs-ceramides" "hum" "squalane" "emo" "centella-asiatica" "bad" "sensitive-skin" "bad" }}
+{{ $f := .focus | default "" }}
+{{ $k := index $map $f | default "bad" }}
+{{ $state := slice
+  (dict "k" "ok" "b" "Healthy" "t" `<b>Healthy barrier.</b> Flat, dead skin cells (the bricks) sit in a "mortar" made of three main kinds of fat: ceramides, cholesterol and free fatty acids. The mortar keeps water in and keeps many irritants out. <i>So:</i> gentle cleansing and a moisturiser help keep it like this.`)
+  (dict "k" "bad" "b" "Damaged" "t" `<b>Damaged barrier.</b> With gaps in the mortar, water escapes from the skin into the air (transepidermal water loss) and irritants get in more easily, so skin feels dry, tight and stings. Over-exfoliating, harsh cleansers and dry air are common causes. <i>So:</i> pause acids and retinoids, and moisturise.`)
+}}
+{{ $fix := slice
+  (dict "k" "hum" "b" "Humectant" "t" `<b>Humectants (hyaluronic acid, glycerin) draw water in.</b> They pull water into the outer layer from the deeper skin, and from the air when it is humid. They do not close the gaps, so water can still escape. <i>So:</i> apply to damp skin and put a moisturiser on top.`)
+  (dict "k" "emo" "b" "Emollient" "t" `<b>Emollients (squalane) smooth the gaps.</b> These oils sink into the outer layer and fill the spaces between the cells, so skin feels softer and loses less water. They do not rebuild the mortar itself. <i>So:</i> good for softness, and light enough for most skin types.`)
+  (dict "k" "occ" "b" "Occlusive" "t" `<b>Occlusives (petrolatum) seal the top.</b> They lay a film over the skin that water cannot easily pass, so it stays in while the barrier repairs underneath; irritants stay out too. <i>So:</i> a thin layer over your moisturiser at night, especially in dry weather.`)
+  (dict "k" "cer" "b" "Ceramides" "t" `<b>Ceramides replace the mortar.</b> They are one of its three main fats, so a ceramide moisturiser fills the gaps with the right material. In a trial alongside acne treatment, a ceramide cleanser and moisturiser kept water loss lower and caused less dryness. <i>So:</i> the core of barrier repair, twice a day until stinging settles.`)
+}}
+<div class="ex__head">
+  <p class="ex__title">The brick wall that keeps water in</p>
+  <p class="ex__lede">The outer layer of skin works like a brick wall. Switch between a healthy and a damaged wall, then try each kind of moisturiser ingredient on the damage.</p>
+</div>
+<svg viewBox="0 0 600 425" role="img" aria-labelledby="skin-barrier-t skin-barrier-d" data-sb="{{ $k }}" class="sb-run">
+  <title id="skin-barrier-t">Brick-and-mortar model of the skin barrier</title>
+  <desc id="skin-barrier-d">Dead skin cells are drawn as bricks in a mortar of fats. Below is living skin full of water; above is the outside air with irritants. In a damaged barrier, water escapes through gaps in the mortar and irritants get in. Moisturiser ingredients draw water in, fill the gaps, seal the top or replace the mortar.</desc>
+  <rect class="sb-live" x="20" y="294" width="560" height="86"/>
+  <rect class="sb-mortar" x="20" y="106" width="560" height="188"/>
+  <g class="sb-brick"><rect x="20" y="114" width="120" height="28"/><rect x="150" y="114" width="120" height="28"/><rect x="280" y="114" width="120" height="28"/><rect x="410" y="114" width="120" height="28"/><rect x="540" y="114" width="40" height="28"/><rect x="20" y="150" width="55" height="28"/><rect x="85" y="150" width="120" height="28"/><rect x="215" y="150" width="120" height="28"/><rect x="345" y="150" width="120" height="28"/><rect x="475" y="150" width="105" height="28"/><rect x="20" y="186" width="120" height="28"/><rect x="150" y="186" width="120" height="28"/><rect x="280" y="186" width="120" height="28"/><rect x="410" y="186" width="120" height="28"/><rect x="540" y="186" width="40" height="28"/><rect x="20" y="222" width="55" height="28"/><rect x="85" y="222" width="120" height="28"/><rect x="215" y="222" width="120" height="28"/><rect x="345" y="222" width="120" height="28"/><rect x="475" y="222" width="105" height="28"/><rect x="20" y="258" width="120" height="28"/><rect x="150" y="258" width="120" height="28"/><rect x="280" y="258" width="120" height="28"/><rect x="410" y="258" width="120" height="28"/><rect x="540" y="258" width="40" height="28"/></g>
+  <g class="sb-gap" aria-hidden="true">
+    <polyline class="sb-gap__hole" points="275,294 275,254 210,254 210,218 275,218 275,182 340,182 340,146 275,146 275,106"/>
+    <polyline class="sb-gap__hole" points="535,294 535,254 470,254 470,218 535,218 535,182 470,182 470,146 405,146 405,106"/>
+    <polyline class="sb-gap__line" points="275,294 275,254 210,254 210,218 275,218 275,182 340,182 340,146 275,146 275,106"/>
+    <polyline class="sb-gap__line" points="535,294 535,254 470,254 470,218 535,218 535,182 470,182 470,146 405,146 405,106"/>
+  </g>
+  <g class="sb-held" aria-hidden="true"><circle cx="190" cy="128" r="5"/><circle cx="440" cy="128" r="5"/><circle cx="130" cy="164" r="5"/><circle cx="400" cy="164" r="5"/><circle cx="330" cy="200" r="5"/><circle cx="480" cy="200" r="5"/><circle cx="120" cy="236" r="5"/><circle cx="420" cy="236" r="5"/><circle cx="60" cy="272" r="5"/><circle cx="350" cy="272" r="5"/></g>
+  <rect class="sb-film" x="20" y="80" width="560" height="24"/>
+  <text class="sb-film-t" x="300" y="98" text-anchor="middle">occlusive seal</text>
+  <g class="sb-water" aria-hidden="true">
+    <circle cx="90" cy="334" r="5"/><circle cx="160" cy="318" r="5"/><circle cx="390" cy="326" r="5"/><circle cx="440" cy="342" r="5"/><circle cx="560" cy="330" r="5"/>
+    <circle class="sb-wa" cx="275" cy="310" r="5"/><circle class="sb-wa sb-late" cx="275" cy="310" r="5"/>
+    <circle class="sb-wb" cx="535" cy="310" r="5"/><circle class="sb-wb sb-late" cx="535" cy="310" r="5"/>
+  </g>
+  <g class="sb-irr" aria-hidden="true">
+    <path d="M150 33L158 47H142Z"/><path class="sb-ia" d="M275 33L283 47H267Z"/><path class="sb-ib" d="M405 33L413 47H397Z"/><path d="M515 33L523 47H507Z"/>
+  </g>
+  <g class="sb-lab" aria-hidden="true">
+    <text x="20" y="30">Outside</text>
+    <text x="80" y="206" text-anchor="middle">dead cell</text>
+    <text x="30" y="372">Living skin</text>
+  </g>
+  <g class="sb-key" aria-hidden="true">
+    <rect class="sb-k-brick" x="20" y="396" width="28" height="18"/><text x="56" y="412">dead cell</text>
+    <rect class="sb-mortar" x="170" y="396" width="28" height="18"/><text x="206" y="412">fats (mortar)</text>
+    <circle class="sb-k-water" cx="356" cy="405" r="6"/><text x="368" y="412">water</text>
+    <path class="sb-k-irr" d="M460 397L469 413H451Z"/><text x="476" y="412">irritant</text>
+  </g>
+</svg>
+<div class="ex__controls" role="group" aria-label="Barrier">
+{{ range $state }}  <button type="button" class="ex__btn" data-k="{{ .k }}" aria-pressed="{{ eq .k $k }}">{{ .b }}</button>
+{{ end }}</div>
+<div class="ex__controls" role="group" aria-label="Put on the damaged barrier">
+  <span class="sb-ctl">On the damage:</span>
+{{ range $fix }}  <button type="button" class="ex__btn" data-k="{{ .k }}" aria-pressed="{{ eq .k $k }}">{{ .b }}</button>
+{{ end }}</div>
+<p class="ex__readout" aria-live="polite">{{ range ($state | append $fix) }}<span data-t="{{ .k }}"{{ if ne .k $k }} hidden{{ end }}>{{ .t | safeHTML }}</span>{{ end }}</p>
+<figcaption>A simplified model, not to scale. Many moisturisers combine all three kinds: a humectant to draw water in, emollients to smooth, and an occlusive or barrier lipids to keep it there.
+{{ partial "ex-sources.html" (slice "vansmeden2016" "rajkumar2023" "draelos2018" "pavicic2011" "kim2012squalane" "draelos2023") }}</figcaption>
