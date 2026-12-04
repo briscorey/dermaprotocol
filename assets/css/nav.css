@@ -111,7 +111,7 @@
 .dn__find{display:flex;align-items:center;gap:8px;height:36px;padding:0 8px 0 10px;font:inherit;font-weight:700;font-size:.88rem;color:var(--ink);background:var(--paper);border:2px solid var(--ink);border-radius:3px;cursor:pointer;box-shadow:3px 3px 0 var(--dn-shadow);transition:transform .15s,box-shadow .15s}
 .dn__find:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--dn-shadow)}.dn__find:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--dn-shadow)}
 .dn__find svg,.dm__find svg,.dk__field svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
-.dn__find kbd,.dk kbd{font-family:var(--font-mono);font-size:.72rem;font-weight:700;padding:0 6px;background:var(--hl-moderate);border:1.5px solid var(--ink);border-radius:3px;color:#14213D}
+.dn__find kbd,.dk kbd{font-family:var(--font-mono);font-size:.72rem;font-weight:700;padding:0 6px;background:var(--hl-moderate);border:1.5px solid var(--ink);border-radius:3px;color:var(--on-hl,#14213D)}
 .dn__theme{width:36px;height:36px}
 .dn__burger{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:44px;height:44px;background:none;border:2px solid var(--ink);border-radius:3px;cursor:pointer}
 .dn__burger span{display:block;width:20px;height:2.5px;background:var(--ink);border-radius:2px;transition:transform .35s var(--dn-ease),opacity .2s}
@@ -196,3 +196,11 @@ html.dm-lock,html.dk-lock{overflow:hidden}
   .dm__list>li{opacity:1;transform:none}.dn__circle{stroke-dashoffset:0}.dn__bars i{transform:none}
 }
 @media print{.dn,.dm,.dk{display:none!important}}
+
+/* related cards (shared) */
+.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.related-card{display:flex;flex-direction:column;gap:6px;padding:14px 16px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);text-decoration:none;transition:transform .2s var(--dn-ease),box-shadow .2s}
+.related-card:hover{transform:translate(-3px,-3px);box-shadow:4px 4px 0 var(--dn-shadow)}
+.related-card__k{align-self:flex-start;font-family:var(--font-mono);font-size:.72rem;font-weight:700;padding:1px 6px;background:var(--hl-moderate);color:var(--on-hl,#14213D)}
+.related-card b{font-size:1.02rem}
+.related-card__d{font-size:.86rem;color:var(--text-muted);line-height:1.4}

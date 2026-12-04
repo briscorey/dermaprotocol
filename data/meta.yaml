@@ -1,119 +1,156 @@
 # Per-profile design data: ingredient family (drives colour + icon), molecule file,
 # and the four "key facts" shown at the top of each page. Keyed by file name.
+# preg: ok | caution | avoid  (pregnancy flag used by the finder and pregnancy hub)
 # Families: retinoid, exfoliant, antioxidant, barrier, brightener, antimicrobial, sun, supplement
 
 adapalene:
+  preg: avoid
   family: retinoid
   molecule: adapalene
   facts: {strength: "0.1% (stronger by prescription)", when: "Evening", irritation: "Medium", pregnancy: "Avoid"}
 alpha-arbutin:
+  preg: caution
   family: brightener
   molecule: alpha-arbutin
   facts: {strength: "1–2%", when: "Morning or evening", irritation: "Low", pregnancy: "Ask first"}
 azelaic-acid:
+  preg: ok
   family: antimicrobial
   molecule: azelaic-acid
   facts: {strength: "10% (15–20% by prescription)", when: "Morning and/or evening", irritation: "Low", pregnancy: "Usually suitable, ask first"}
 benzoyl-peroxide:
+  preg: ok
   family: antimicrobial
   molecule: benzoyl-peroxide
   facts: {strength: "2.5–5%", when: "Morning (wash or gel)", irritation: "Medium", pregnancy: "Usually suitable, ask first"}
 centella-asiatica:
+  preg: ok
   family: barrier
   facts: {strength: "Varies by product", when: "Morning or evening", irritation: "Very low", pregnancy: "Low risk"}
 ceramides:
+  preg: ok
   family: barrier
   facts: {strength: "In a moisturiser", when: "Morning and evening", irritation: "Very low", pregnancy: "Safe"}
 glycolic-acid:
+  preg: caution
   family: exfoliant
   molecule: glycolic-acid
   facts: {strength: "5–10% leave-on", when: "Evening, 2–3 times a week", irritation: "Medium to high", pregnancy: "Low strengths low risk"}
 hyaluronic-acid:
+  preg: ok
   family: barrier
   facts: {strength: "0.1–2%", when: "Morning and evening", irritation: "Very low", pregnancy: "Safe"}
 lactic-acid:
+  preg: caution
   family: exfoliant
   molecule: lactic-acid
   facts: {strength: "5–10%", when: "Evening, 2–3 times a week", irritation: "Medium", pregnancy: "Low strengths low risk"}
 mandelic-acid:
+  preg: caution
   family: exfoliant
   molecule: mandelic-acid
   facts: {strength: "5–10%", when: "Evening", irritation: "Low to medium", pregnancy: "Ask first"}
 niacinamide:
+  preg: ok
   family: brightener
   molecule: niacinamide
   facts: {strength: "4–5%", when: "Morning or evening", irritation: "Low", pregnancy: "Low risk"}
 peptides:
+  preg: caution
   family: barrier
   facts: {strength: "Varies by product", when: "Morning or evening", irritation: "Low", pregnancy: "Ask first"}
+retinal:
+  preg: avoid
+  family: retinoid
+  molecule: retinal
+  facts: {strength: "0.05–0.1%", when: "Evening", irritation: "Low to medium", pregnancy: "Avoid"}
 retinol:
+  preg: avoid
   family: retinoid
   molecule: retinol
   facts: {strength: "0.25–1%", when: "Evening", irritation: "Medium to high", pregnancy: "Avoid"}
 salicylic-acid:
+  preg: caution
   family: exfoliant
   molecule: salicylic-acid
   facts: {strength: "0.5–2%", when: "Morning or evening", irritation: "Medium", pregnancy: "Low strengths, small areas"}
 squalane:
+  preg: ok
   family: barrier
   molecule: squalane
   facts: {strength: "Neat or in a moisturiser", when: "Morning or evening", irritation: "Very low", pregnancy: "Safe"}
 sunscreen:
+  preg: ok
   family: sun
   facts: {strength: "SPF 30 or higher", when: "Every morning, reapply outdoors", irritation: "Very low", pregnancy: "Safe and recommended"}
 tranexamic-acid:
+  preg: caution
   family: brightener
   molecule: tranexamic-acid
   facts: {strength: "2–5% topical", when: "Morning or evening", irritation: "Low", pregnancy: "Ask first"}
 tretinoin:
+  preg: avoid
   family: retinoid
   molecule: tretinoin
   facts: {strength: "0.025–0.1% (prescription)", when: "Evening", irritation: "High", pregnancy: "Do not use"}
 vitamin-c:
+  preg: ok
   family: antioxidant
   molecule: vitamin-c
   facts: {strength: "10–20% L-ascorbic acid", when: "Morning, under sunscreen", irritation: "Medium", pregnancy: "Low risk"}
 vitamin-e:
+  preg: ok
   family: antioxidant
   molecule: vitamin-e
   facts: {strength: "Usually 0.5–1%, with vitamin C", when: "Morning", irritation: "Low", pregnancy: "Low risk"}
 
 # Supplements: facts keys differ (dose, take, watch, pregnancy)
 astaxanthin:
+  preg: avoid
   family: supplement
   molecule: astaxanthin
   facts: {dose: "4–12 mg a day", take: "With a meal containing fat", watch: "May tint skin at higher doses", pregnancy: "Avoid"}
 collagen-peptides:
+  preg: caution
   family: supplement
   facts: {dose: "2.5–10 g a day (as studied)", take: "Any time, in a drink", watch: "Fish allergy (marine collagen)", pregnancy: "Ask first"}
 magnesium:
+  preg: caution
   family: supplement
   facts: {dose: "200–400 mg a day", take: "Evening, with food", watch: "Kidney disease; some antibiotics", pregnancy: "Ask first"}
 nicotinamide:
+  preg: caution
   family: supplement
   molecule: niacinamide
   facts: {dose: "500 mg twice a day (as studied)", take: "With or without food", watch: "Not the same as niacin", pregnancy: "Ask first"}
 omega-3:
+  preg: caution
   family: supplement
   facts: {dose: "About 1–2 g EPA+DHA a day", take: "With a meal", watch: "Blood thinners", pregnancy: "Food first; no cod liver oil"}
 probiotics:
+  preg: caution
   family: supplement
   facts: {dose: "Depends on the strain", take: "As the label says", watch: "Weakened immune system", pregnancy: "Ask first"}
 selenium:
+  preg: caution
   family: supplement
   facts: {dose: "50–200 mcg a day, only if intake is low", take: "With food", watch: "Narrow safety margin", pregnancy: "Ask first"}
 vitamin-a:
+  preg: avoid
   family: supplement
   molecule: retinol
   facts: {dose: "Food first; no high-dose supplements", take: "With food", watch: "Toxic in excess; isotretinoin", pregnancy: "Avoid supplements"}
 vitamin-c-oral:
+  preg: caution
   family: supplement
   molecule: vitamin-c
   facts: {dose: "200–500 mg a day", take: "With food if it upsets your stomach", watch: "Kidney stones; iron overload", pregnancy: "Food is enough"}
 vitamin-d:
+  preg: caution
   family: supplement
   molecule: vitamin-d3
   facts: {dose: "1,000–2,000 IU a day", take: "With a meal containing fat", watch: "Over 4,000 IU only with a doctor", pregnancy: "Usually 400 IU recommended"}
 zinc:
+  preg: caution
   family: supplement
   facts: {dose: "30 mg a day for acne (as studied)", take: "With food", watch: "Copper loss; antibiotics", pregnancy: "Don't double up"}

@@ -8,7 +8,14 @@
 </div>
 <div class="section">
   <div class="container" style="max-width:780px">
-    {{ range .Pages.ByDate.Reverse }}
+    {{ $hype := where .Pages "Params.hype" "!=" nil }}
+    {{ with $hype }}{{ $names := dict "strong" "Strong" "moderate" "Moderate" "limited" "Limited" "emerging" "Emerging" "against" "Evidence against" }}
+    <section id="hype-check" class="hype-index" aria-labelledby="hype-h">
+      <h2 class="heading--md" id="hype-h"><span class="hype__stamp" style="position:static;display:inline-block;margin-right:8px">Hype check</span>Trending ingredients, graded</h2>
+      <div class="hype-grid">{{ range . }}<a href="{{ .RelPermalink }}" class="hype-tile" style="--g:var(--hl-{{ .Params.hype.grade }})"><b>{{ index (split .Title ":") 0 }}</b><span class="ev-chip ev-chip--{{ .Params.hype.grade }}">{{ index $names .Params.hype.grade }}</span><span class="hype-tile__v">{{ .Params.hype.verdict }}</span></a>{{ end }}</div>
+    </section>
+    {{ end }}
+    {{ range .Pages.ByDate.Reverse }}{{ if not .Params.hype }}
     <a href="{{ .RelPermalink }}" class="card card--interactive reveal" style="margin-bottom:var(--sp-6);display:block">
       <div style="display:flex;gap:var(--sp-3);align-items:center;margin-bottom:var(--sp-2)">
         {{ range .Params.tags }}<span class="badge badge--neutral" style="font-size:0.7rem">{{ . }}</span> {{ end }}
@@ -17,7 +24,7 @@
       <h3 class="heading--md" style="margin-bottom:var(--sp-2)">{{ .Title }}</h3>
       <p class="body--sm" style="color:var(--text-secondary)">{{ .Description }}</p>
     </a>
-    {{ end }}
+    {{ end }}{{ end }}
   </div>
 </div>
 {{ end }}

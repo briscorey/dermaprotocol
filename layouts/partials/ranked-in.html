@@ -1,0 +1,11 @@
+{{/* "Ranked in" badges: which best-for hubs list this ingredient, and at what position */}}
+{{ $me := .RelPermalink }}{{ $hits := slice }}
+{{ range sort (where site.RegularPages "Section" "best-for") "Weight" }}{{ $h := . }}
+  {{ range $i, $p := partial "best-for-picks.html" $h }}{{ if eq $p.page.RelPermalink $me }}{{ $hits = $hits | append (dict "h" $h "n" (add $i 1) "g" $p.grade) }}{{ end }}{{ end }}
+{{ end }}
+{{ with $hits }}
+<div class="ranked-in reveal">
+  <span class="ranked-in__k">Ranked in</span>
+  {{ range . }}<a href="{{ .h.RelPermalink }}" style="--c:{{ .h.Params.emoji_color | safeCSS }}"><b>#{{ .n }}</b> {{ replace .h.Title "Best Ingredients for " "Best for " }}</a>{{ end }}
+</div>
+{{ end }}

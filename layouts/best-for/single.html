@@ -1,0 +1,61 @@
+{{ define "main" }}
+{{ $picks := partial "best-for-picks.html" . }}
+{{ $names := dict "strong" "Strong" "moderate" "Moderate" "limited" "Limited" "emerging" "Emerging" "against" "Evidence against" }}
+{{ $level := dict "strong" 4 "moderate" 3 "limited" 2 "emerging" 1 "against" 0 }}
+{{ $pregName := dict "ok" "Usually fine in pregnancy" "caution" "Pregnancy: ask first" "avoid" "Avoid in pregnancy" }}
+<div class="hero-v3 bf-hero" style="--c:{{ .Params.emoji_color | safeCSS }}">
+  <div class="container--narrow">
+    <a class="fam-tab" href="/best-for/"><span class="fam-tab__ico">{{ partial "icon.html" "research" }}</span>Ingredient finder</a>
+    <h1 class="display display--lg">{{ .Title }}, <span class="bf-hl">ranked by evidence</span></h1>
+    {{ with .Description }}<p class="body body--lg" style="margin-top:var(--sp-4)">{{ . }}</p>{{ end }}
+    <div class="bf-podium" aria-hidden="true">{{ range first 3 $picks }}<span class="bf-podium__chip" style="--g:var(--hl-{{ .grade }})">{{ .page.Title }}</span>{{ end }}</div>
+    {{ partial "last-reviewed.html" . }}
+  </div>
+</div>
+<div class="detail-content">
+  <div class="container--narrow">
+    {{ partial "quick-answer.html" . }}
+
+    <div class="detail-section" id="ranking">
+      <h2 class="detail-section__title">The ranking</h2>
+      <p class="bf-intro">Ordered by the strength of the research for {{ .Params.concern }}, strongest first. Grades come straight from each ingredient's page, so this list updates whenever the evidence does. <a href="/methodology/#our-evidence-grading-system">How we grade</a>.</p>
+      <ol class="bf-list">
+      {{ range $i, $p := $picks }}{{ $lv := index $level $p.grade }}
+        <li class="bf-card fam--{{ $p.family }}" style="--g:var(--hl-{{ $p.grade }});--i:{{ $i }}">
+          <div class="bf-card__no">{{ add $i 1 }}</div>
+          <div class="bf-card__body">
+            <h3 class="bf-card__name"><a href="{{ $p.page.RelPermalink }}">{{ $p.page.Title }}</a>{{ if eq $p.page.Section "supplements" }} <span class="bf-tag">Supplement</span>{{ end }}</h3>
+            <div class="bf-card__grade">
+              <span class="ev-chip ev-chip--{{ $p.grade }}">{{ index $names $p.grade }} evidence</span>
+              <span class="bf-meter" role="img" aria-label="{{ index $names $p.grade }} evidence: {{ $lv }} of 4">{{ range seq 4 }}<i{{ if le . $lv }} class="on"{{ end }}></i>{{ end }}</span>
+            </div>
+            <p class="bf-card__o"><b>What was studied:</b> {{ $p.ev.outcome }}{{ with $p.ev.note }}. {{ . }}{{ end }}</p>
+            <p class="bf-card__how"><b>How to use:</b> {{ $p.how }}</p>
+            <span class="bf-preg bf-preg--{{ $p.preg }}">{{ index $pregName $p.preg }}</span>
+          </div>
+        </li>
+      {{ end }}
+      </ol>
+    </div>
+
+    {{ .Content }}
+
+    {{ partial "faq.html" . }}
+
+    <div class="detail-section">
+      <h2 class="detail-section__title">Other concerns</h2>
+      <div class="bf-others">{{ range where (where site.RegularPages "Section" "best-for") "RelPermalink" "ne" .RelPermalink }}<a href="{{ .RelPermalink }}" style="--c:{{ .Params.emoji_color | safeCSS }}">{{ replace .Title "Best Ingredients for " "" }}</a>{{ end }}<a href="/best-for/" class="bf-others__finder">Open the finder →</a></div>
+    </div>
+
+    {{ partial "related.html" . }}
+    <div class="disclaimer reveal" style="margin-top:var(--sp-12)">
+      <div class="disclaimer__title">Disclaimer</div>
+      <p class="disclaimer__text">This ranking is educational and summarises published research; it isn't a personal recommendation. Check with a doctor or pharmacist if you are pregnant, take medicines, or have a skin condition.</p>
+    </div>
+    {{ partial "author-box.html" . }}
+    {{ partial "references.html" . }}
+  </div>
+</div>
+{{ $items := slice }}{{ range $i, $p := $picks }}{{ $items = $items | append (dict "@type" "ListItem" "position" (add $i 1) "name" $p.page.Title "url" $p.page.Permalink) }}{{ end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "ItemList" "name" .Title "itemListOrder" "https://schema.org/ItemListOrderDescending" "numberOfItems" (len $picks) "itemListElement" $items | jsonify | safeJS }}</script>
+{{ end }}

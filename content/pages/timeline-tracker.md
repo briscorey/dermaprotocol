@@ -1,7 +1,7 @@
 ---
 title: "Timeline Tracker"
-seo_title: "Skincare Results Timeline: When to Expect Results"
-description: "Started a new ingredient? See exactly when to expect results based on published clinical evidence. Manage expectations, stay consistent."
+seo_title: "How Long Until Skincare Works? Results Timeline"
+description: "Started retinol, vitamin C, niacinamide or another active? See week by week when to expect results, then add free check-in reminders at weeks 4, 8 and 12 to your calendar."
 url: /timeline-tracker/
 layout: timeline-tracker
 ---

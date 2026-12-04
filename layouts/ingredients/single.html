@@ -78,6 +78,7 @@
       <p class="disclaimer__text">{{ with .Params.disclaimer }}{{ . }}{{ else }}This information is educational and not a substitute for professional medical advice. Results vary. Consult a qualified healthcare provider before starting any new skincare or supplement routine.{{ end }}</p>
     </div>
 
+    {{ partial "ranked-in.html" . }}
     {{ partial "mixing-links.html" . }}
     {{ partial "author-box.html" . }}
     {{ partial "references.html" . }}

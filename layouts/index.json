@@ -1,4 +1,4 @@
-{{- $labels := dict "ingredients" "Ingredient" "supplements" "Supplement" "protocols" "Protocol" "comparisons" "Comparison" "mix" "Can I mix" "blog" "Guide" "pages" "Tool" -}}
+{{- $labels := dict "ingredients" "Ingredient" "supplements" "Supplement" "protocols" "Protocol" "comparisons" "Comparison" "mix" "Can I mix" "blog" "Guide" "pages" "Tool" "best-for" "Best for" -}}
 {{- $skip := slice "/privacy/" "/terms/" "/contact/" -}}
 {{- $out := slice -}}
 {{- range site.RegularPages -}}

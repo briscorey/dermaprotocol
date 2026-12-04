@@ -1,20 +1,40 @@
 ---
 date: 2026-03-18
 title: "Barrier Repair Protocol"
-seo_title: "Barrier Repair Protocol: How to Fix Damaged Skin"
-description: "Rebuild a compromised skin barrier with a minimal, gentle approach focused on ceramides and simplicity."
+seo_title: "Over-Exfoliated Skin? How to Repair Your Skin Barrier"
+description: "Stinging, tight, shiny or suddenly sensitive skin after too many acids or retinoids? A step-by-step skin barrier reset: what to stop, what to use, and how to bring actives back safely."
 short_answer: "Strip the routine back: gentle cleanser, ceramide moisturiser twice a day and SPF 30+. Stop all acids and retinoids until stinging and redness settle (usually 2\u20136 weeks), then add them back one at a time, 1\u20132 weeks apart."
 goal: "Barrier Health"
-references: [rajkumar2023, draelos2018, vansmeden2016]
+references: [rajkumar2023, draelos2018, vansmeden2016, poelhekken2026, patel2022]
+reviewed: 2026-12-04
 safety:
   pregnancy: "This routine (gentle cleanser, ceramide moisturiser, sunscreen) is suitable in pregnancy."
   see_a_doctor: "skin is cracked, weeping, crusting or very itchy, or doesn't improve after 4 weeks of a gentle routine. These can be signs of eczema, infection or contact allergy."
+faq:
+  - q: "How do I know if I've over-exfoliated my skin?"
+    a: "Common signs are stinging when you apply products that never stung before, tightness, a shiny or waxy look, redness, flaking and new small bumps. It usually follows using acids, retinoids or scrubs too often, or several at once."
+  - q: "How long does it take to repair a damaged skin barrier?"
+    a: "Usually 2 to 6 weeks of a very simple routine: gentle cleanser, moisturiser and sunscreen. Wait until stinging has stopped completely before bringing any active back."
+  - q: "What should I stop using when my skin barrier is damaged?"
+    a: "All exfoliating acids (AHA, BHA, PHA), retinoids, vitamin C serums, benzoyl peroxide, scrubs, toners with alcohol, and anything fragranced. Keep sunscreen."
+  - q: "Is over-exfoliation common?"
+    a: "Yes. In a 2026 survey, 88% of dermatologists said they regularly see skin problems caused by skincare, and irritated, eczema-like skin was the most common. Retinoids and exfoliating acids were among the products most often blamed."
+related: ["/protocols/perioral-dermatitis/", "/protocols/eczema/", "/ingredients/ceramides/", "/protocols/sensitive-skin/"]
 ---
 
 <div class="detail-section">
 <h2 class="detail-section__title">Who This Is For</h2>
 <div class="detail-section__body">
 <p>This protocol is for people experiencing signs of a damaged skin barrier: persistent dryness, tightness, stinging with products that did not previously sting, redness, and increased sensitivity. Common causes include over-exfoliation, too many actives, harsh products, and environmental stress.</p>
+<p>It is the skincare problem dermatologists see most. In a 2026 survey of 168 dermatologists, 69.6% regularly saw irritant eczema caused by skincare, more than any other complaint, with retinoids and exfoliating acids often to blame. Doctors call it <strong>irritant contact dermatitis</strong>, and the treatment is the same as below: remove the irritant and protect the barrier while it heals.</p>
+<h3 style="margin-top:var(--sp-6)">Signs you've over-done it</h3>
+<ul>
+<li>Moisturiser or sunscreen suddenly stings or burns</li>
+<li>Skin feels tight yet looks shiny or waxy (not glowing)</li>
+<li>New redness, flaking or rough patches, often around the nose and mouth</li>
+<li>Tiny bumps that aren't your usual spots</li>
+</ul>
+<p>Small, itchy bumps around the mouth that don't settle can be <a href="/protocols/perioral-dermatitis/">perioral dermatitis</a> instead, which needs its own approach.</p>
 </div>
 </div>
 

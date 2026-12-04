@@ -15,7 +15,7 @@ references: [milosheska2022, kafi2007]
 <div class="detail-section">
 <h2 class="detail-section__title">Overview</h2>
 <div class="detail-section__body">
-<p>Retinal (retinaldehyde) and retinol are both over-the-counter forms of vitamin A that convert to retinoic acid in the skin. Retinal is one conversion step closer to the active form, which may make it faster-acting, though direct head-to-head evidence is more limited than the overall retinoid literature.</p>
+<p><a href="/ingredients/retinal/">Retinal (retinaldehyde)</a> and <a href="/ingredients/retinol/">retinol</a> are both over-the-counter forms of vitamin A that convert to retinoic acid in the skin. Retinal is one conversion step closer to the active form, which may make it faster-acting, though direct head-to-head evidence is more limited than the overall retinoid literature.</p>
 </div>
 </div>
 

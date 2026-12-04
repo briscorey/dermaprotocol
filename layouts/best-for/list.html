@@ -1,0 +1,63 @@
+{{ define "main" }}
+{{ $hubs := sort .Pages "Weight" }}
+{{ $names := dict "strong" "Strong" "moderate" "Moderate" "limited" "Limited" "emerging" "Emerging" "against" "Evidence against" }}
+{{ $level := dict "strong" 4 "moderate" 3 "limited" 2 "emerging" 1 "against" 0 }}
+<div class="hero-v3 bf-hero bf-hero--finder">
+  <div class="container">
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "research" }}</span>Free tool · no sign-up</span>
+    <h1 class="display display--lg">Find the best ingredient <span class="bf-hl">for your skin</span></h1>
+    <p class="body body--lg" style="margin-top:var(--sp-3);max-width:640px">Pick what's bothering you. Every ingredient is ranked by how strong the research is, using the same grades as the rest of the site.</p>
+  </div>
+</div>
+<div class="section--sm">
+  <div class="container">
+    <div class="bf-finder" id="bfFinder">
+      <fieldset class="bf-step">
+        <legend><span class="bf-step__n">1</span> What's your main concern?</legend>
+        <div class="bf-chips" role="radiogroup" aria-label="Skin concern">
+          {{ range $i, $h := $hubs }}<button type="button" role="radio" class="bf-chip" data-k="{{ .File.ContentBaseName }}" aria-checked="{{ if eq $i 0 }}true{{ else }}false{{ end }}" style="--c:{{ .Params.emoji_color | safeCSS }}">{{ replace .Title "Best Ingredients for " "" }}</button>{{ end }}
+        </div>
+      </fieldset>
+      <fieldset class="bf-step">
+        <legend><span class="bf-step__n">2</span> Anything we should know?</legend>
+        <label class="bf-toggle"><input type="checkbox" id="bfPreg"><span class="bf-toggle__sw" aria-hidden="true"></span>Pregnant, trying or breastfeeding</label>
+        <label class="bf-toggle"><input type="checkbox" id="bfSens"><span class="bf-toggle__sw" aria-hidden="true"></span>Sensitive or easily irritated skin</label>
+      </fieldset>
+      <div class="bf-results" aria-live="polite">
+      {{ range $hi, $h := $hubs }}{{ $picks := partial "best-for-picks.html" $h }}
+        <section class="bf-panel" data-k="{{ $h.File.ContentBaseName }}" {{ if gt $hi 0 }}hidden{{ end }} aria-labelledby="bfp-{{ $h.File.ContentBaseName }}">
+          <h2 class="bf-panel__t" id="bfp-{{ $h.File.ContentBaseName }}"><span class="bf-step__n">3</span> {{ $h.Title }}</h2>
+          <p class="bf-panel__sa">{{ $h.Params.short_answer }}</p>
+          <ol class="bf-mini">
+          {{ range $i, $p := $picks }}{{ $meta := index site.Data.meta $p.page.File.ContentBaseName }}{{ $irr := $meta.facts.irritation | default "" }}
+            <li class="bf-mini__row" data-preg="{{ $p.preg }}" data-irr="{{ if or (in $irr "Medium") (in $irr "High") (in $irr "high") }}1{{ else }}0{{ end }}" data-rank="{{ $p.rank }}" style="--g:var(--hl-{{ $p.grade }})">
+              <a href="{{ $p.page.RelPermalink }}"><span class="bf-mini__name">{{ $p.page.Title }}</span>
+              <span class="bf-meter" aria-hidden="true">{{ range seq 4 }}<i{{ if le . (index $level $p.grade) }} class="on"{{ end }}></i>{{ end }}</span>
+              <span class="ev-chip ev-chip--{{ $p.grade }}">{{ index $names $p.grade }}</span></a>
+              <span class="bf-mini__flags"><span class="bf-flag bf-flag--preg">Not in pregnancy</span><span class="bf-flag bf-flag--ask">Pregnancy: ask first</span><span class="bf-flag bf-flag--irr">Can irritate: start slowly</span></span>
+            </li>
+          {{ end }}
+          </ol>
+          <a class="bf-panel__more" href="{{ $h.RelPermalink }}">Full ranking, how to use each one, and FAQs →</a>
+        </section>
+      {{ end }}
+      </div>
+    </div>
+
+    <div class="detail-section" style="margin-top:var(--sp-12)">
+      <h2 class="detail-section__title">Browse by concern</h2>
+      <div class="bf-hubgrid">
+      {{ range $hubs }}{{ $picks := partial "best-for-picks.html" . }}
+        <a class="bf-hub" href="{{ .RelPermalink }}" style="--c:{{ .Params.emoji_color | safeCSS }}">
+          <span class="bf-hub__t">{{ replace .Title "Best Ingredients for " "" }}</span>
+          <span class="bf-hub__n">{{ len $picks }} ingredients ranked</span>
+          <span class="bf-hub__top">Top pick: <b>{{ (index $picks 0).page.Title }}</b></span>
+        </a>
+      {{ end }}
+      </div>
+    </div>
+    {{ partial "author-box.html" . }}
+  </div>
+</div>
+<script src="/js/best-for.js" defer></script>
+{{ end }}

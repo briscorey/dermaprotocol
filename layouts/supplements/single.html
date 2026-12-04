@@ -96,6 +96,7 @@
       <p class="disclaimer__text">{{ with .Params.disclaimer }}{{ . }}{{ else }}Supplements are not substitutes for a balanced diet or professional medical advice. Consult a qualified healthcare provider before starting any supplement, especially if you are pregnant, nursing, taking medication, or have a medical condition.{{ end }}</p>
     </div>
 
+    {{ partial "ranked-in.html" . }}
     {{ partial "mixing-links.html" . }}
     {{ partial "author-box.html" . }}
     {{ partial "references.html" . }}
