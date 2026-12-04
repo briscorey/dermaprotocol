@@ -2,7 +2,7 @@
 {{- $theme := "default" -}}
 {{- $label := "DermaProtocol" -}}
 {{- if in (slice "ingredients" "supplements") .Section -}}{{- if .IsPage -}}{{- $f := partial "family.html" . -}}{{- $theme = $f.key -}}{{- $label = $f.label -}}{{- else -}}{{- $label = .Section | humanize -}}{{- end -}}
-{{- else if eq .Section "mix" -}}{{- $theme = .Params.verdict | default "default" -}}{{- $label = "Can you mix them?" -}}{{- if .IsPage }}{{ $label = printf "Can you mix them? · %s" (.Params.verdict_label | default "") }}{{ end -}}
+{{- else if eq .Section "mix" -}}{{- $theme = .Params.verdict | default "default" -}}{{- $label = "Can you mix them?" -}}
 {{- else if eq .Section "protocols" -}}{{- $theme = "barrier" -}}{{- $label = "Protocol" -}}
 {{- else if eq .Section "comparisons" -}}{{- $theme = "brightener" -}}{{- $label = "Comparison" -}}
 {{- else if eq .Section "blog" -}}{{- $theme = "retinoid" -}}{{- $label = "Guide" -}}
@@ -16,9 +16,9 @@
 {{- $size := cond (gt (len $lines) 3) 54 66 -}}
 {{- $base := resources.Get (printf "og/%s.png" $theme) | default (resources.Get "og/default.png") -}}
 {{- $tf := resources.Get "fonts/og-title.ttf" -}}{{- $lf := resources.Get "fonts/og-label.ttf" -}}
-{{- $filters := slice (images.Text (upper $label) (dict "color" "#F2F2EE" "size" 26 "x" 72 "y" 72 "font" $lf)) -}}
+{{- $filters := slice (images.Text $label (dict "color" "#1B3A8C" "size" 26 "x" 72 "y" 72 "font" $lf)) -}}
 {{- $y := 128 -}}
-{{- range first 5 $lines -}}{{- $filters = $filters | append (images.Text . (dict "color" "#FFFFFF" "size" $size "x" 70 "y" $y "font" $tf)) -}}{{- $y = add $y (add $size 14) -}}{{- end -}}
+{{- range first 5 $lines -}}{{- $filters = $filters | append (images.Text . (dict "color" "#14213D" "size" $size "x" 70 "y" $y "font" $tf)) -}}{{- $y = add $y (add $size 14) -}}{{- end -}}
 {{- $img := ($base | images.Filter $filters).Process "jpg q82" -}}
 {{- $img = $img | resources.Copy (printf "og/%s.jpg" (cond .IsHome "home" (.RelPermalink | strings.TrimPrefix "/" | strings.TrimSuffix "/" | replaceRE "/" "-"))) -}}
 {{- return $img.Permalink -}}
