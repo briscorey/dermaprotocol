@@ -12,13 +12,17 @@
 {{- $tools := slice
   (dict "u" "/best-for/" "n" "Ingredient Finder" "d" "Best ingredients for your concern, ranked" "i" "M4 6h16M7 12h10M10 18h4")
   (dict "u" "/pregnancy-safe-skincare/" "n" "Pregnancy-Safe List" "d" "Every ingredient: fine, ask first or avoid" "i" "M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 11c0 5.5-7 10-7 10z")
+  (dict "u" "/ingredient-decoder/" "n" "Ingredient Checker" "d" "Is this product OK for me? Paste or snap a label" "i" "M9 3h6v3H9zM6 5H5v16h14V5h-1M8 11h8M8 15h5")
+  (dict "u" "/my-routine/" "n" "My Routine" "d" "Order, clashes and a weekly plan, saved" "i" "M5 5h14M5 12h14M5 19h9M17 17l2 2 3-4")
   (dict "u" "/how-skin-works/" "n" "How Skin Works" "d" "13 animated science diagrams" "i" "M4 18c3-8 13-8 16 0M8 14v6M12 12v8M16 14v6")
   (dict "u" "/routine-builder/" "n" "Routine Builder" "d" "A simple AM and PM routine for your goal" "i" "M5 5h14M5 12h14M5 19h9")
   (dict "u" "/stack-checker/" "n" "Stack Checker" "d" "Spot overlaps and irritation risk" "i" "M4 7l8-4 8 4-8 4zM4 12l8 4 8-4M4 17l8 4 8-4")
   (dict "u" "/protocol-generator/" "n" "Protocol Generator" "d" "10 questions, one personal plan" "i" "M9 4h6v4H9zM6 6H5v15h14V6h-1M9 13l2 2 4-4")
-  (dict "u" "/ingredient-decoder/" "n" "Ingredient Decoder" "d" "Paste a label, see what is in it" "i" "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16 16l5 5")
   (dict "u" "/interaction-matrix/" "n" "Interaction Matrix" "d" "Which actives clash, at a glance" "i" "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z")
   (dict "u" "/timeline-tracker/" "n" "Timeline Tracker" "d" "When to expect results" "i" "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2")
+  (dict "u" "/sunscreen-helper/" "n" "Sunscreen Helper" "d" "How much to use, plus today's UV" "i" "M12 4v2M12 18v2M4 12h2M18 12h2M6.3 6.3l1.4 1.4M16.3 16.3l1.4 1.4M6.3 17.7l1.4-1.4M16.3 7.7l1.4-1.4M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z")
+  (dict "u" "/skin-diary/" "n" "Skin Diary" "d" "Private weekly photos, before and after" "i" "M4 7h4l2-3h4l2 3h4v12H4zM12 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6z")
+  (dict "u" "/cost-per-active/" "n" "Cost Calculator" "d" "What a product really costs per month" "i" "M12 3v18M16 7H10a3 3 0 0 0 0 6h4a3 3 0 0 1 0 6H8")
   (dict "u" "/nutrition-scorer/" "n" "Nutrition Scorer" "d" "Score your diet for skin nutrients" "i" "M12 21c-5-3-8-7-8-11a8 8 0 0 1 16 0c0 4-3 8-8 11z")
   (dict "u" "/meal-guide/" "n" "Meal Guide" "d" "A day of meals for your skin goal" "i" "M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 0-3 3-3 6s1 4 3 4v8")
 -}}
@@ -27,9 +31,9 @@
   (dict "k" "sup" "n" "Supplements" "u" "/supplements/" "c" "var(--hl-moderate)" "panel" true)
   (dict "k" "pro" "n" "Protocols" "u" "/protocols/" "c" "var(--hl-limited)" "panel" true)
   (dict "k" "cmp" "n" "Compare" "u" "/comparisons/" "c" "var(--dn-blue)" "panel" true "also" (slice "/mix/" "/evidence-scorecard/"))
-  (dict "k" "tools" "n" "Tools" "u" "/best-for/" "c" "var(--dn-lilac)" "panel" true "also" (slice "/how-skin-works/" "/pregnancy-safe-skincare/" "/routine-builder/" "/stack-checker/" "/protocol-generator/" "/ingredient-decoder/" "/interaction-matrix/" "/timeline-tracker/" "/nutrition-scorer/" "/meal-guide/"))
+  (dict "k" "tools" "n" "Tools" "u" "/best-for/" "c" "var(--dn-lilac)" "panel" true "also" (slice "/how-skin-works/" "/pregnancy-safe-skincare/" "/my-routine/" "/sunscreen-helper/" "/skin-diary/" "/cost-per-active/" "/routine-builder/" "/stack-checker/" "/protocol-generator/" "/ingredient-decoder/" "/interaction-matrix/" "/timeline-tracker/" "/nutrition-scorer/" "/meal-guide/"))
   (dict "k" "blog" "n" "Blog" "u" "/blog/" "c" "var(--dn-teal)")
-  (dict "k" "about" "n" "About" "u" "/about/" "c" "var(--hl-against)" "also" (slice "/methodology/" "/contact/"))
+  (dict "k" "about" "n" "About" "u" "/about/" "c" "var(--hl-against)" "also" (slice "/methodology/" "/contact/" "/corrections/" "/ask/"))
 -}}
 <header class="dn" id="dn" data-dn>
   <div class="dn__bar">

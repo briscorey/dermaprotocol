@@ -17,7 +17,7 @@ Always get advice from a qualified healthcare professional before starting, stop
 
 ## Interactive Tools
 
-The Stack Checker, Routine Builder, Protocol Generator, Interaction Matrix, Ingredient Decoder, Nutrition Scorer, Meal Guide and Timeline Tracker use simple, general rules. They:
+The Stack Checker, Routine Builder, Protocol Generator, Interaction Matrix, Ingredient Checker, My Routine, Sunscreen Helper, Cost Calculator, Skin Diary, Nutrition Scorer, Meal Guide and Timeline Tracker use simple, general rules. They:
 
 - do not know your medical history, medicines, allergies or skin type beyond what you enter
 - do not check drug interactions with prescription medicines

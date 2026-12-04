@@ -1,0 +1,34 @@
+{{ define "main" }}
+<div class="hero-v3 bf-hero ask-hero">
+  <div class="container--narrow">
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "research" }}</span>Reader questions</span>
+    <h1 class="display display--lg">Ask a <span class="bf-hl">question</span></h1>
+    <p class="body body--lg" style="margin-top:var(--sp-3)">Can't find the answer on the site? Ask it. Questions that would help other people are answered publicly as new FAQs, with your first name or initials if you'd like.</p>
+  </div>
+</div>
+<div class="section--sm"><div class="container--narrow">
+  <form class="lc-card ask" id="askForm">
+    <label for="askQ" class="lc-label"><span class="bf-step__n">?</span> Your question</label>
+    <textarea id="askQ" rows="4" required maxlength="1200" placeholder="e.g. Can I use azelaic acid and tretinoin on the same night?"></textarea>
+    <div class="ask-row">
+      <label>Topic<select id="askT"><option>Skincare ingredient</option><option>Supplement</option><option>Mixing products</option><option>A skin condition</option><option>Pregnancy or breastfeeding</option><option>Something on the site looks wrong</option><option>Other</option></select></label>
+      <label>First name or initials <small>(optional)</small><input id="askN" maxlength="40"></label>
+    </div>
+    <label class="bf-toggle"><input type="checkbox" id="askOk" checked><span class="bf-toggle__sw" aria-hidden="true"></span>You may publish my question (without my email) if it helps others</label>
+    <input type="hidden" id="askFrom">
+    <div class="lc-actions"><button type="submit" class="tl-btn tl-btn--main">Send by email</button></div>
+    <p class="lc-status">This opens your email app with the question filled in, so you can check it before sending. We don't store anything on this site. No personal medical advice: for that, please see a pharmacist, GP or dermatologist.</p>
+  </form>
+  <div class="detail-section"><h2 class="detail-section__title">Before you ask</h2><div class="detail-section__body"><ul>
+    <li>Search the site: press <kbd>/</kbd> anywhere.</li>
+    <li>Two products together? Check <a href="/mix/">Can I mix…?</a> or build your routine in <a href="/my-routine/">My Routine</a>.</li>
+    <li>Checking a specific product? Paste its label into the <a href="/ingredient-decoder/">ingredient checker</a>.</li>
+  </ul></div></div>
+</div></div>
+<script>
+(function(){var f=document.getElementById('askForm');if(!f)return;var q=new URLSearchParams(location.search).get('from');if(q&&/^\/[\w\-\/]*$/.test(q))document.getElementById('askFrom').value=q;
+f.addEventListener('submit',function(e){e.preventDefault();var t=document.getElementById('askT').value,n=document.getElementById('askN').value.trim(),ok=document.getElementById('askOk').checked,fr=document.getElementById('askFrom').value;
+var body=document.getElementById('askQ').value.trim()+'\n\n---\nTopic: '+t+'\nName to show: '+(n||'(none)')+'\nOK to publish: '+(ok?'yes':'no')+(fr?'\nAsked from: https://dermaprotocol.org'+fr:'');
+location.href='mailto:corrections@dermaprotocol.org?subject='+encodeURIComponent('Reader question: '+t)+'&body='+encodeURIComponent(body);});})();
+</script>
+{{ end }}

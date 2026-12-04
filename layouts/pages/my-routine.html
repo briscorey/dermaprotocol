@@ -1,0 +1,41 @@
+{{ define "main" }}
+{{ $pairs := slice }}{{ range where site.RegularPages "Section" "mix" }}{{ $pairs = $pairs | append (dict "a" .Params.a "b" .Params.b "v" .Params.verdict "u" .RelPermalink "s" .Params.short_answer) }}{{ end }}
+<div class="hero-v3 bf-hero mr-hero">
+  <div class="container--narrow">
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "research" }}</span>Free tool · saved on your device</span>
+    <h1 class="display display--lg">My Routine: <span class="bf-hl">build it, check it, keep it</span></h1>
+    <p class="body body--lg" style="margin-top:var(--sp-3)">Add your products to morning and evening. We'll put them in order, flag clashes, plan your active nights across the week, and keep it here for next time.</p>
+  </div>
+</div>
+<div class="section--sm">
+  <div class="container">
+    <div class="mr" id="myRoutine">
+      <div class="mr-add lc-card">
+        <h2 class="lc-label"><span class="bf-step__n">1</span> Add a product</h2>
+        <div class="mr-form">
+          <label>What is it?<select id="mrType"></select></label>
+          <label>Name (optional)<input id="mrName" type="text" placeholder="e.g. my night cream" maxlength="60"></label>
+          <label>When?<select id="mrWhen"><option value="pm">Evening</option><option value="am">Morning</option><option value="both">Morning and evening</option></select></label>
+          <label>How often?<select id="mrFreq"><option value="7">Every day</option><option value="alt">Every other day</option><option value="3">3 times a week</option><option value="2">2 times a week</option><option value="1">Once a week</option></select></label>
+          <button type="button" class="tl-btn tl-btn--main" id="mrAddBtn">Add to routine</button>
+        </div>
+        <p class="lc-status">Starting from scratch? <button type="button" class="mr-link" data-preset="basic">Load the three-step basics</button> · <button type="button" class="mr-link" data-preset="acne">an acne routine</button> · <button type="button" class="mr-link" data-preset="ageing">an anti-ageing routine</button></p>
+      </div>
+      <div class="mr-grid">
+        <section class="mr-col mr-col--am" aria-labelledby="mrAmH"><h2 id="mrAmH"><span aria-hidden="true">☀</span> Morning</h2><ol class="mr-steps" id="mrAm"></ol></section>
+        <section class="mr-col mr-col--pm" aria-labelledby="mrPmH"><h2 id="mrPmH"><span aria-hidden="true">☾</span> Evening</h2><ol class="mr-steps" id="mrPm"></ol></section>
+      </div>
+      <section class="mr-checks" aria-labelledby="mrCkH"><h2 class="lc-h" id="mrCkH"><span class="bf-step__n">2</span> Checks</h2><div class="lc-verdicts" id="mrChecks"></div></section>
+      <section class="mr-week" aria-labelledby="mrWkH"><h2 class="lc-h" id="mrWkH"><span class="bf-step__n">3</span> Your week</h2><div class="mr-weekgrid" id="mrWeek"></div><p class="lc-status">Strong actives are spread across the week so no night has two. Tap a coloured square to move it.</p></section>
+      <div class="lc-actions mr-actions"><button type="button" class="tl-btn" id="mrShare">Copy share link</button><button type="button" class="tl-btn" onclick="window.print()">Print my routine card</button><a class="tl-btn" href="/timeline-tracker/">Track when results should show</a><button type="button" class="tl-btn mr-clear" id="mrClear">Start again</button></div>
+      <p class="lc-status" id="mrMsg" aria-live="polite">Saved automatically in this browser. Nothing is sent to us.</p>
+    </div>
+    <div class="container--narrow" style="padding:0">
+      {{ partial "faq.html" . }}
+      {{ partial "author-box.html" . }}
+    </div>
+  </div>
+</div>
+<script id="mrPairs" type="application/json">{{ $pairs | jsonify | safeJS }}</script>
+{{ end }}
+{{ define "scripts" }}<script src="/js/my-routine.js" defer></script>{{ end }}

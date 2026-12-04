@@ -23,7 +23,15 @@ Corey is not a dermatologist, doctor or pharmacist, and the content is **not med
 
 ## We're Looking for a Medical Reviewer
 
-We'd like every page checked by a qualified professional: a dermatologist, GP, pharmacist or dermatology nurse. Reviewers are named on each page they review, with their credentials, and their changes are published openly. If you can help, please [get in touch](/contact/).
+We'd like every page checked by a qualified professional: a dermatologist, GP, pharmacist or dermatology nurse. Reviewers are named on each page they review, with their credentials, and their changes are published openly in the [corrections log](/corrections/). If you can help, please [get in touch](/contact/).
+
+**What reviewing involves:** reading a condition or treatment page (about 10 to 20 minutes each), checking the claims and evidence grades against your clinical knowledge, and sending any corrections. You choose which pages and how many. Your name, credentials and a link to your public profile appear on the pages you have reviewed, with the date.
+
+<div id="reviewers"></div>
+
+### Our reviewers
+
+{{< reviewers >}}
 
 ## Independence
 

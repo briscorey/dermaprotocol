@@ -1,4 +1,4 @@
 <div class="author-box">
   <div class="author-box__av" aria-hidden="true">CZ</div>
-  <p><strong>Written by {{ site.Params.author_name }}</strong>, a science teacher who reads the research so you don't have to. Every claim links to its source. Not medically reviewed yet (<a href="/about/#medical-reviewer">are you a clinician?</a>). <a href="/about/#who-writes-this">About the author</a> · <a href="/contact/">Report an error</a></p>
+  <p><strong>Written by {{ site.Params.author_name }}</strong>, a science teacher who reads the research so you don't have to. Every claim links to its source. {{ $rv := false }}{{ with .Params.reviewed_by }}{{ $rv = index site.Data.reviewers . }}{{ end }}{{ if and $rv .Params.medically_reviewed }}Medically reviewed by <a href="/about/#reviewers">{{ $rv.name }}</a> ({{ $rv.role }}).{{ else }}Not medically reviewed yet (<a href="/about/#medical-reviewer">are you a clinician?</a>).{{ end }} <a href="/about/#who-writes-this">About the author</a> · <a href="/contact/">Report an error</a></p>
 </div>
