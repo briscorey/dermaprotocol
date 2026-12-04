@@ -66,7 +66,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/ahn-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   {{/* All CSS inlined and minified: no render-blocking stylesheet requests */}}
-  {{ $css := slice (resources.Get "css/fonts.css") (resources.Get "css/dp.css") (resources.Get "css/v3.css") (resources.Get "css/notebook.css") (resources.Get "css/ex-base.css") | resources.Concat "css/site.css" | minify }}
+  {{ $css := slice (resources.Get "css/fonts.css") (resources.Get "css/dp.css") (resources.Get "css/v3.css") (resources.Get "css/notebook.css") (resources.Get "css/ex-base.css") (resources.Get "css/nav.css") | resources.Concat "css/site.css" | minify }}
   <style>{{ $css.Content | safeCSS }}</style>
   {{ $ex := partial "explainer-list.html" . }}
   {{ with $ex }}{{ $exCss := slice }}{{ range . }}{{ with resources.Get (printf "css/ex/%s.css" .) }}{{ $exCss = $exCss | append . }}{{ end }}{{ end }}{{ with $exCss }}<style>{{ (. | resources.Concat (printf "css/ex-%s.css" (md5 $.RelPermalink)) | minify).Content | safeCSS }}</style>{{ end }}{{ end }}
@@ -87,9 +87,6 @@
   <script>
     var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');ro.unobserve(e.target);}});},{threshold:0.1,rootMargin:'0px 0px -30px 0px'});
     document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});
-    var burger=document.getElementById('burger'),mob=document.getElementById('mobileNav');
-    if(burger&&mob){burger.addEventListener('click',function(){var o=mob.classList.toggle('active');burger.setAttribute('aria-expanded',o);mob.setAttribute('aria-hidden',!o);if(o){mob.removeAttribute('inert')}else{mob.setAttribute('inert','')}});mob.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mob.classList.remove('active');burger.setAttribute('aria-expanded','false');mob.setAttribute('aria-hidden','true');mob.setAttribute('inert','');});});}
-
     /* Theme toggle */
     (function(){
       function toggleTheme(){
@@ -107,6 +104,7 @@
       if(btn2)btn2.addEventListener('click',toggleTheme);
     })();
   </script>
+  <script src="/js/nav.js" defer></script>
   {{ if partial "explainer-list.html" . }}<script src="/js/explainers.js" defer></script>{{ end }}
   {{ block "scripts" . }}{{ end }}
 </body>

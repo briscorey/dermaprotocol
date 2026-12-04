@@ -1,0 +1,9 @@
+{{- $labels := dict "ingredients" "Ingredient" "supplements" "Supplement" "protocols" "Protocol" "comparisons" "Comparison" "mix" "Can I mix" "blog" "Guide" "pages" "Tool" -}}
+{{- $skip := slice "/privacy/" "/terms/" "/contact/" -}}
+{{- $out := slice -}}
+{{- range site.RegularPages -}}
+{{- if not (in $skip .RelPermalink) -}}
+{{- $out = $out | append (dict "t" .Title "u" .RelPermalink "s" (index $labels .Section | default "Page") "k" .Section "g" (.Params.evidence_strength | default "") "d" (.Description | plainify | truncate 120) "x" (delimit (.Params.tags | default slice) " ")) -}}
+{{- end -}}
+{{- end -}}
+{{- $out | jsonify -}}

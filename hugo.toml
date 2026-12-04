@@ -73,7 +73,7 @@ enableGitInfo = true
     notAlternative = true
 
 [outputs]
-  home = ["HTML", "RSS", "robots"]
+  home = ["HTML", "RSS", "robots", "JSON"]
   section = ["HTML", "RSS"]
   taxonomy = ["HTML"]
   term = ["HTML"]
