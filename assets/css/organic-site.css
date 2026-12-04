@@ -1,0 +1,198 @@
+/* ═══ Organic site layer: the hand-made finish for everything that isn't a diagram ═══
+   Loaded after organic.css. Hand-inked icons (partials/doodle.html), sketched card edges, tape and pins,
+   hand-coloured evidence chips, marker underlines that draw in, squiggle rules.
+   Rules: text and grade colours never change; decoration is CSS/inline SVG only; motion respects reduced-motion. */
+
+:root{
+  --r-w1:5px 12px 6px 10px/11px 5px 12px 6px;
+  --r-w2:11px 5px 10px 6px/6px 11px 5px 10px;
+  --r-w3:7px 6px 13px 5px/5px 12px 6px 9px;
+  --pencil:rgba(20,33,61,.55);
+  --streak:rgba(255,255,255,.3);
+  --lift:0 1px 1px rgba(20,33,61,.08),6px 12px 18px -12px rgba(20,33,61,.45);
+  --stack:4px 5px 0 -2px var(--paper),4px 5px 0 0 var(--ink);
+  --note:#FFF4A8;--note-ink:#14213D;
+  --tape:rgba(255,226,60,.6);--tape-blue:rgba(120,165,255,.42);--tape-pink:rgba(255,140,170,.45);
+}
+[data-theme="dark"]{--pencil:rgba(238,242,250,.45);--streak:rgba(14,24,48,.2);--lift:0 1px 1px rgba(0,0,0,.3),6px 12px 18px -10px rgba(0,0,0,.7);--note:#3A3820;--note-ink:#FFF6C8;--tape:rgba(255,226,60,.32);--tape-blue:rgba(120,165,255,.3);--tape-pink:rgba(255,140,170,.3)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--pencil:rgba(238,242,250,.45);--streak:rgba(14,24,48,.2);--lift:0 1px 1px rgba(0,0,0,.3),6px 12px 18px -10px rgba(0,0,0,.7);--note:#3A3820;--note-ink:#FFF6C8;--tape:rgba(255,226,60,.32);--tape-blue:rgba(120,165,255,.3);--tape-pink:rgba(255,140,170,.3)}}
+
+/* ── Doodle icons ── */
+.dd{fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;display:inline-block;flex-shrink:0;vertical-align:middle;overflow:visible}
+.dd{--dd-wash:.22}
+symbol .w{fill:currentColor;stroke:none;opacity:var(--dd-wash,.22);transform:translate(1.2px,1px)}
+.fam-tab .dd{--dd-wash:.3}
+.dn__grid--tools .dd{stroke-width:2.2;padding:6px}
+.nb-goals .dd{width:34px;height:34px;margin-top:-2px}
+.nb-goals li:nth-child(odd) .dd{transform:rotate(-6deg)}.nb-goals li:nth-child(even) .dd{transform:rotate(5deg)}
+.ing-tile .fam-tab__ico .dd{width:24px;height:24px}
+.hero-v3__mol--icon .dd{width:130px;height:130px;stroke-width:1.6}
+.alert__row{display:flex;gap:8px;align-items:flex-start;margin:0 0 6px}.alert__row .dd{margin-top:2px}
+.slot .dd{vertical-align:-2px;margin-right:2px}
+.mr-col h2 .dd{vertical-align:-5px;margin-right:4px}
+.mr-col--am h2 .dd{color:var(--am)}.mr-col--pm h2 .dd{color:var(--pm)}
+
+/* ── Handwriting where a person would write: kickers, card titles, footer heads ──
+   The handwriting font is switched on after first paint (organic.js adds .dp-hand) so it never delays the page. */
+.dp-hand{--hand-face:var(--font-hand)}
+.nb-kicker,.label,.nb-tally__k,.quick-answer__k,.snapshot__head,.footer__heading,.footer__col h4{font-family:var(--hand-face,inherit)!important;font-weight:600;letter-spacing:.01em!important;text-transform:none!important}
+.nb-kicker{font-size:1.45rem;line-height:1.1;height:1.6rem;color:var(--pen);transform:rotate(-1.5deg);transform-origin:0 50%;display:inline-block}
+.hero-v3 .label{display:inline-block;font-size:1.4rem;color:var(--pen);transform:rotate(-1.5deg)}
+.quick-answer__k{font-size:1.3rem!important;letter-spacing:0!important}
+.snapshot__head{font-size:1.35rem;padding-top:6px;padding-bottom:6px}
+.footer__heading,.footer__col h4{font-size:1.45rem!important;color:var(--pen)!important}
+.fact__k,.snapshot__k{font-family:var(--font-body)!important;font-size:.8rem!important;font-weight:600;color:var(--text-muted)}
+.footer__bottom p{font-family:var(--font-body)!important;font-size:.82rem}
+
+/* ── Sketched cards: irregular corners and a few different ways of sitting on the page ── */
+.mixbox,.facts,.snapshot,.bf-card,.bf-panel,.hype,.hype-tile,.bf-hub,.preg-card,.related-card,.author-box,.mr-col,.lc-card,.lc-out,.tl-remind,.cpa-out,.card,.routine-block,.goal-card,.ingredient-card--v3,.dn__card,.dk__box,.bf-chip,.tl-btn,.dn__find,.nb-btn,.mixbox button,.mixbox__popular a{border-radius:var(--r-w1)!important}
+.facts,.bf-panel,.hype-tile:nth-child(3n+2),.bf-hub:nth-child(3n+2),.preg-card:nth-child(3n+2),.related-card:nth-child(3n+2),.lc-out,.mr-col--pm,.tl-btn:nth-child(even),.mixbox__popular a:nth-child(even){border-radius:var(--r-w2)!important}
+.snapshot,.author-box,.hype-tile:nth-child(3n),.bf-hub:nth-child(3n),.preg-card:nth-child(3n),.related-card:nth-child(3n),.card:nth-child(even),.mixbox__popular a:nth-child(3n){border-radius:var(--r-w3)!important}
+/* a sheet of paper on top of another (instead of one identical hard shadow everywhere) */
+.mixbox,.bf-panel,.lc-card,.lc-out,.cpa-out,.dn__card,.dk__box{box-shadow:var(--stack)!important}
+.facts,.hype,.tl-remind{box-shadow:var(--lift)!important}
+.bf-card{box-shadow:3px 4px 0 -1px var(--ink)}
+.mr-col{box-shadow:4px 4px 0 -1px var(--ink)}.mr-col--pm{box-shadow:-3px 5px 0 -1px var(--ink)}
+.snapshot{box-shadow:-4px 5px 0 -2px var(--paper),-4px 5px 0 0 var(--pencil)!important}
+/* small seeded tilts on sticky-note style pieces (straighten on hover/focus) */
+.hype-tile,.bf-hub,.preg-card,.related-card,.nb-concerns a,.dn__concerns a,.bf-others a,.ranked-in a,.bf-podium__chip{transform:rotate(var(--tilt,-.6deg))}
+:is(.hype-tile,.bf-hub,.preg-card,.related-card,.nb-concerns a,.dn__concerns a,.bf-others a,.ranked-in a):nth-child(3n+2){--tilt:.5deg}
+:is(.hype-tile,.bf-hub,.preg-card,.related-card,.nb-concerns a,.dn__concerns a,.bf-others a,.ranked-in a):nth-child(3n){--tilt:-.25deg}
+:is(.hype-tile,.bf-hub,.preg-card,.related-card,.nb-concerns a,.bf-others a,.ranked-in a):is(:hover,:focus-visible){transform:translate(-2px,-3px) rotate(0)!important;box-shadow:var(--lift)!important}
+.bf-list li:nth-child(odd) .bf-card{transform:rotate(-.2deg)}.bf-list li:nth-child(even) .bf-card{transform:rotate(.25deg)}
+.nb-concerns a,.dn__concerns a,.bf-others a,.ranked-in a{border-width:1.5px!important;border-radius:3px 9px 4px 8px/8px 3px 9px 4px;box-shadow:2px 3px 0 -1px var(--ink)}
+.nb-concerns a:nth-child(even),.bf-others a:nth-child(even){border-radius:9px 3px 8px 4px/4px 9px 3px 8px}
+
+/* blog list cards become index cards: ruled lines, red top rule */
+.card{border:1.5px solid var(--rule)!important;background:linear-gradient(var(--paper) 0 52px,transparent 52px),repeating-linear-gradient(transparent 0 27px,var(--grid) 27px 28px),var(--paper)!important;position:relative}
+.card::before{content:"";position:absolute;left:0;right:0;top:52px;height:1.5px;background:var(--margin);opacity:.8}
+.card--interactive:hover{transform:translate(-2px,-3px) rotate(-.3deg)!important;box-shadow:var(--lift)!important}
+
+/* ── Tape, paper clips and pins on a few feature cards ── */
+.mixbox,.facts,.author-box,.hype,.hype-tile:first-child,.bf-hub:first-child{position:relative}
+.mixbox::after,.author-box::after,.hype-tile:first-child::after,.bf-hub:first-child::after{content:"";position:absolute;top:-13px;left:28px;width:104px;height:26px;background:var(--tape);transform:rotate(-4deg);pointer-events:none;
+  clip-path:polygon(0 8%,4% 0,8% 10%,12% 0,100% 4%,96% 14%,100% 28%,96% 44%,100% 60%,96% 76%,100% 92%,94% 100%,0 96%,4% 82%,0 66%,4% 50%,0 34%,4% 20%)}
+.author-box::after{left:auto;right:30px;width:84px;background:var(--tape-blue);transform:rotate(5deg)}
+.hype-tile:first-child::after{left:auto;right:14px;width:62px;height:20px;top:-14px;background:var(--tape-pink);transform:rotate(6deg)}
+.bf-hub:first-child::after{width:64px;height:20px;top:-18px;left:40%;transform:rotate(-5deg)}
+.facts::before,.hype::before{content:"";position:absolute;top:-18px;right:34px;width:12px;height:38px;border:2px solid var(--text-muted);border-radius:7px;outline:2px solid var(--text-muted);outline-offset:-6px;border-bottom-color:transparent;transform:rotate(-8deg);pointer-events:none;z-index:2}
+.hype::before{right:150px}
+
+/* quick answer: a sticky note with real washi tape */
+.quick-answer{border-radius:2px 3px 14px 2px/2px 3px 22px 2px!important;box-shadow:var(--lift)!important;transform:rotate(-.35deg)}
+.quick-answer::before{background:var(--tape-blue)!important;height:24px!important;clip-path:polygon(0 10%,5% 0,9% 12%,14% 0,100% 6%,95% 22%,100% 40%,95% 58%,100% 76%,95% 92%,90% 100%,0 94%,5% 76%,0 58%,5% 40%,0 24%)}
+
+/* ── Marker underlines on section headings: drawn in once on screen ── */
+.nb-h2,.detail-section__title,.prose>h2{position:relative;border-bottom:0!important;padding-bottom:14px!important;background:linear-gradient(var(--rule),var(--rule)) 0 100%/100% 1px no-repeat}
+.nb-h2::after,.detail-section__title::after,.prose>h2::after{content:"";position:absolute;left:-4px;bottom:-1px;width:min(100%,7.5em);height:7px;background:var(--hc,var(--hl-moderate));border-radius:45% 60% 55% 40%/70% 50% 60% 45%;transform:rotate(-.8deg) skewX(-12deg);box-shadow:16px 6px 0 -2px var(--hc,var(--hl-moderate));clip-path:inset(-2px 100% -8px -2px);transition:clip-path 1s cubic-bezier(.6,.1,.3,1) .1s;pointer-events:none}
+.nb-h2.is-in::after,.detail-section__title.is-in::after,.prose>h2.is-in::after{clip-path:inset(-2px -20px -8px -2px)}
+.detail-section__title::after,.prose>h2::after{width:min(100%,5.5em);height:6px}
+section:nth-of-type(4n+1) .nb-h2,.detail-section:nth-of-type(5n+1) .detail-section__title{--hc:var(--hl-strong)}
+section:nth-of-type(4n+2) .nb-h2,.detail-section:nth-of-type(5n+2) .detail-section__title{--hc:var(--hl-limited)}
+section:nth-of-type(4n+3) .nb-h2,.detail-section:nth-of-type(5n+3) .detail-section__title{--hc:var(--dn-blue)}
+.nb-two>div+div .nb-h2,.detail-section:nth-of-type(5n+4) .detail-section__title{--hc:var(--hl-against)}
+.detail-section:nth-of-type(5n) .detail-section__title{--hc:var(--dn-lilac)}
+
+/* ── Highlighter: marker streaks inside every highlight (colours unchanged) ── */
+.hl--strong{--hc:var(--hl-strong)}.hl--moderate{--hc:var(--hl-moderate)}.hl--limited{--hc:var(--hl-limited)}.hl--emerging{--hc:var(--hl-emerging)}.hl--against{--hc:var(--hl-against)}
+mark.hl:not(.swipe){background:repeating-linear-gradient(-64deg,transparent 0 6px,var(--streak) 6px 7.5px),linear-gradient(100deg,transparent .15em,var(--hc) .35em calc(100% - .3em),transparent calc(100% - .12em));border-radius:.25em .7em .3em .6em/.5em .25em .6em .3em}
+.nb-legend li:nth-child(even) mark{transform:rotate(.8deg);display:inline-block}.nb-legend li:nth-child(odd) mark{transform:rotate(-.8deg);display:inline-block}
+.bf-hl[data-reveal]{background-size:0% 55%;transition:background-size .9s cubic-bezier(.6,.1,.3,1) .2s}
+.bf-hl[data-reveal].is-in{background-size:100% 55%}
+
+/* ── Phase 4: evidence grades as hand-coloured highlighter marks with a pencil outline ──
+   Same grade colours, same text labels; streaks lighten (light) or darken (dark) the fill, so text contrast only improves. */
+.ev-chip--strong,.grade--strong{--gw:var(--hl-strong)}.ev-chip--moderate,.grade--moderate{--gw:var(--hl-moderate)}.ev-chip--limited,.grade--limited{--gw:var(--hl-limited)}.ev-chip--emerging,.grade--emerging{--gw:var(--hl-emerging)}.ev-chip--against,.grade--against{--gw:var(--hl-against)}
+.ev-chip[class],.grade[class]{position:relative;isolation:isolate;background:none!important;padding:4px 10px;border-radius:0}
+.ev-chip[class]::before,.grade[class]::before,.ev-chip[class]::after,.grade[class]::after{content:"";display:block;position:absolute;width:auto;height:auto;pointer-events:none;z-index:-1}
+.ev-chip[class]::before,.grade[class]::before{inset:1px -1px 0 0;background:repeating-linear-gradient(-62deg,transparent 0 5px,var(--streak) 5px 6.5px),linear-gradient(100deg,transparent 0 1.5%,var(--gw) 4% 96%,transparent 99%);border-radius:4px 10px 3px 12px/10px 3px 12px 4px;transform:skewX(-7deg) rotate(-.4deg)}
+.ev-chip[class]::after,.grade[class]::after{inset:-1px 2px -1px 1px;border:1.3px solid var(--pencil);border-radius:7px 14px 6px 12px/12px 6px 14px 7px;transform:rotate(.5deg)}
+.ev-strip .ev-chip:nth-child(even)::before,tr:nth-child(even) .grade::before{transform:skewX(-5deg) rotate(.45deg)}
+.ev-strip .ev-chip:nth-child(even)::after,tr:nth-child(even) .grade::after{transform:rotate(-.5deg);border-radius:12px 6px 14px 7px/7px 14px 6px 12px}
+.ev-chip[class]:hover::before{filter:saturate(1.3)}
+/* 4-box meters on best-for pages: coloured in by hand */
+.bf-meter{gap:4px}
+.bf-meter i{border:1.3px solid var(--pencil)!important;border-radius:3px 6px 2px 5px/5px 2px 6px 3px!important;transform:rotate(-3deg)}
+.bf-meter i:nth-child(even){transform:rotate(2.5deg);border-radius:6px 2px 5px 3px/3px 6px 2px 5px!important}
+.bf-meter i.on{background:repeating-linear-gradient(-62deg,transparent 0 3px,var(--streak) 3px 4.5px),var(--g)!important;border-color:var(--ink)!important}
+.bf-meter i:not(.on){border-style:dashed!important}
+.bf-podium__chip{border-width:1.5px;border-radius:4px 10px 3px 9px/9px 3px 10px 4px;background:repeating-linear-gradient(-62deg,transparent 0 5px,var(--streak) 5px 6.5px),var(--g)}
+.dn__g{border-radius:3px 5px 2px 4px/4px 2px 5px 3px;transform:rotate(-4deg)}
+
+/* ── Buttons: not all the same ── */
+.nb-btn{border-radius:4px 12px 5px 10px/10px 4px 12px 5px;box-shadow:4px 5px 0 -1px var(--hl-moderate)}
+.nb-btn--plain{position:relative;border-color:transparent!important;box-shadow:none}
+.nb-btn--plain::after{content:"";position:absolute;inset:-1px;border:2px solid var(--ink);border-radius:10px 4px 12px 5px/5px 12px 4px 10px;transform:rotate(-.8deg);pointer-events:none;transition:transform .2s}
+.nb-btn--plain:hover::after{transform:rotate(.6deg) scale(1.02)}
+.mixbox button{border-radius:12px 4px 10px 5px/5px 10px 4px 12px!important;box-shadow:3px 4px 0 -1px var(--hl-strong)!important}
+.footer__newsletter .btn--primary{border-radius:4px 12px 5px 10px/10px 4px 12px 5px!important;box-shadow:4px 4px 0 -1px var(--hl-limited)}
+.footer__newsletter a:not(.btn){border-radius:12px 4px 10px 5px/5px 10px 4px 12px!important;border-style:solid!important}
+
+/* ── Squiggle rules instead of generic dividers ── */
+.footer{border-top:0!important;position:relative}
+.footer::before,.nb-footnote::before,.disclaimer::before,.detail-content hr,.post-body hr{content:"";display:block;height:12px;background:radial-gradient(6px 5px at 6px 100%,transparent calc(100% - 2px),var(--wc,var(--rule)) calc(100% - 1.6px) 100%,transparent calc(100% + .4px)) 0 1px/24px 5px repeat-x,radial-gradient(6px 5px at 18px 0,transparent calc(100% - 2px),var(--wc,var(--rule)) calc(100% - 1.6px) 100%,transparent calc(100% + .4px)) 0 6px/24px 5px repeat-x;border:0}
+.footer::before{position:absolute;top:-6px;left:0;right:0;--wc:var(--text-light)}
+.nb-footnote,.disclaimer{border-top:0!important}
+.nb-footnote::before,.disclaimer::before{margin-bottom:12px;width:min(100%,360px)}
+.detail-content hr,.post-body hr{margin:var(--sp-8) auto;width:min(100%,420px)}
+.footer__bottom{border-top:1px dashed var(--rule)!important}
+
+/* ── Hero pages: watercolour blob instead of a flat circle; family-colour wash behind the molecule ── */
+.bf-hero::after{border-radius:58% 42% 63% 37%/44% 58% 42% 56%;transform:rotate(-14deg);opacity:.55}
+.hero-v3__mol{position:relative;isolation:isolate}
+.hero-v3__mol::before{content:"";position:absolute;inset:-6% 2%;z-index:-1;background:var(--fc,var(--hl-moderate));opacity:.13;border-radius:61% 39% 54% 46%/42% 57% 43% 58%;transform:rotate(8deg);pointer-events:none}
+.fam-tab{border-radius:3px 10px 0 0/8px 10px 0 0;font-family:var(--font-body)!important;font-size:.88rem!important;letter-spacing:0!important}
+.nb-concerns__k,.ranked-in__k,.dn__kicker{font-family:var(--hand-face,inherit)!important;font-size:1.3rem!important;font-weight:600;letter-spacing:0!important}
+
+/* ── Home hero: red-pen underline, doodle and the pinned "So far" note ── */
+.nb-ul{position:relative;display:inline-block}
+.nb-ul svg{position:absolute;left:-3%;bottom:-.16em;width:106%;height:.3em;overflow:visible;pointer-events:none}
+.nb-ul path{fill:none;stroke:var(--redpen);stroke-width:3.2;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.1s cubic-bezier(.6,.1,.3,1) .5s}
+.nb-ul.is-in path{stroke-dashoffset:0}
+.nb-side{display:flex;flex-direction:column;align-items:center;gap:0}
+.nb-doodle{display:block;width:100%;max-width:300px;height:auto;aspect-ratio:300/196;margin-bottom:-6px;overflow:visible}
+
+.nbd-epi{fill:var(--tx-epi)}.nbd-derm{fill:var(--tx-dermis)}
+.nbd-brick{fill:url(#nbd-b)}#nbd-b path{fill:var(--tx-corneum);stroke:var(--tx-outline);stroke-width:.7;stroke-opacity:.6}
+.nbd-cell{fill:url(#nbd-k)}#nbd-k ellipse{fill:var(--tx-cell);stroke:var(--tx-outline);stroke-width:.8;stroke-opacity:.55}
+.nbd-col{fill:none;stroke:var(--tx-collagen);stroke-width:3.2;stroke-linecap:round}
+.nbd-line{fill:none;stroke:var(--tx-outline);stroke-width:2.2;stroke-linecap:round}
+.nbd-lens{fill:var(--tx-air);opacity:.8}
+.nbd-ink{fill:none;stroke:var(--ink);stroke-width:3.4;stroke-linecap:round}
+.nbd-handle{fill:none;stroke:var(--ink);stroke-width:9;stroke-linecap:round}
+.nbd-glint{fill:none;stroke:var(--paper);stroke-width:3;stroke-linecap:round;opacity:.9}
+.nbd-mol path{fill:none;stroke:var(--pen);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.nbd-mol circle{fill:var(--hl-against);stroke:var(--pen);stroke-width:1.6}
+.nbd-note path{fill:none;stroke:var(--redpen);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nbd-note text{font-family:var(--hand-face,inherit);font-weight:600;font-size:23px;fill:var(--redpen)}
+.nb-doodle .dl{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.3s cubic-bezier(.6,.1,.3,1)}
+.nb-doodle .d2{transition-delay:.45s}.nb-doodle .d3{transition-delay:.9s}
+.nb-doodle.is-in .dl{stroke-dashoffset:0}
+.nb-tally{background:var(--note)!important;color:var(--note-ink);border:0!important;border-radius:2px 3px 16px 3px/3px 2px 26px 3px;box-shadow:var(--lift)!important;transform:rotate(1.8deg);padding:26px 22px 18px!important;width:100%}
+.nb-tally p,.nb-tally b{color:var(--note-ink)}
+.nb-tally__k{font-size:1.6rem;color:var(--pen)!important;margin-bottom:8px!important;line-height:1}
+.nb-tally b{font-family:var(--font-display)!important;font-weight:800}
+.nb-pin{position:absolute;top:-9px;left:50%;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:radial-gradient(circle at 35% 32%,#FF9A9A 0 18%,#D7263D 30%,#9E1528 100%);box-shadow:2px 4px 3px -1px rgba(20,33,61,.4)}
+.nb-pin::after{content:"";position:absolute;left:9px;top:16px;width:2px;height:7px;background:rgba(20,33,61,.35);transform:rotate(12deg)}
+@media(max-width:860px){.nb-side{flex-direction:row;align-items:flex-end;gap:16px}.nb-doodle{max-width:46%;margin:0}.nb-tally{transform:rotate(1.2deg)}}
+@media(max-width:560px){.nb-side{flex-direction:column;align-items:stretch}.nb-doodle{max-width:260px;align-self:center}}
+
+/* ── Ingredient index: colour-coded tiles get a hand-coloured hover ── */
+.ing-tile:hover,.ing-tile:focus-visible{background:linear-gradient(100deg,transparent 0 1%,var(--hl-moderate) 3% 97%,transparent 99%)!important}
+
+/* ── Visible, friendly focus everywhere ── */
+:is(a,button,summary,select,input,textarea,[tabindex]):focus-visible{outline:3px solid var(--pen);outline-offset:3px}
+
+/* ── No-JS and reduced motion: show the finished drawing ── */
+@media(scripting:none){.nb-doodle .dl,.nb-ul path{stroke-dashoffset:0}.nb-h2::after,.detail-section__title::after,.prose>h2::after{clip-path:none}.bf-hl[data-reveal]{background-size:100% 55%}}
+@media(prefers-reduced-motion:reduce){
+  .nb-doodle .dl,.nb-ul path{stroke-dashoffset:0!important;transition:none!important}
+  .nb-h2::after,.detail-section__title::after,.prose>h2::after{clip-path:none!important;transition:none!important}
+  .bf-hl[data-reveal]{background-size:100% 55%!important;transition:none!important}
+  .hype-tile,.bf-hub,.preg-card,.related-card,.card,.nb-concerns a,.bf-others a,.ranked-in a,.nb-btn--plain::after{transition:none!important}
+}
+@media print{.nb-doodle,.nb-pin,.mixbox::after,.author-box::after,.facts::before,.hype::before{display:none}.nb-tally,.quick-answer{transform:none;box-shadow:none!important}}
+/* dark mode: index tiles keep their family colour (the fam-tab rule above them darkens icons for coloured tabs only) */
+.ing-tile .fam-tab__ico{color:var(--fc)!important}
+@media(max-width:760px){.hero-v3__mol::before{display:none}}
+.prose>h2:nth-of-type(5n+1){--hc:var(--hl-strong)}.prose>h2:nth-of-type(5n+2){--hc:var(--hl-limited)}.prose>h2:nth-of-type(5n+3){--hc:var(--dn-blue)}.prose>h2:nth-of-type(5n+4){--hc:var(--hl-against)}.prose>h2:nth-of-type(5n){--hc:var(--dn-lilac)}

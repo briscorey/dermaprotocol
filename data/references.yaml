@@ -864,3 +864,124 @@ petersen2014:
   title: Application of sunscreen--theory and reality
   type: Review
   year: 2014
+
+weinstein1965:
+  authors: Weinstein GD, Van Scott EJ
+  doi: 10.1038/jid.1965.126
+  journal: J Invest Dermatol
+  pmid: '5837896'
+  title: Autoradiographic analysis of turnover times of normal and psoriatic epidermis
+  year: 1965
+grove1983:
+  authors: Grove GL, Kligman AM
+  doi: 10.1093/geronj/38.2.137
+  journal: J Gerontol
+  pmid: '6827031'
+  title: Age-associated changes in human epidermal cell renewal
+  year: 1983
+eckhart2013:
+  authors: Eckhart L, et al.
+  doi: 10.1016/j.bbamcr.2013.06.010
+  journal: Biochim Biophys Acta
+  pmid: '23792051'
+  title: Cell death by cornification
+  type: Review
+  year: 2013
+vanscott1984:
+  authors: Van Scott EJ, Yu RJ
+  doi: 10.1016/s0190-9622(84)80466-1
+  journal: J Am Acad Dermatol
+  pmid: '6096420'
+  title: Hyperkeratinization, corneocyte cohesion, and alpha hydroxy acids
+  year: 1984
+pinnell2001:
+  authors: Pinnell SR, et al.
+  doi: 10.1046/j.1524-4725.2001.00264.x
+  journal: Dermatol Surg
+  pmid: '11207686'
+  title: 'Topical L-ascorbic acid: percutaneous absorption studies'
+  year: 2001
+shoulders2009:
+  authors: Shoulders MD, Raines RT
+  doi: 10.1146/annurev.biochem.77.032207.120833
+  journal: Annu Rev Biochem
+  pmid: '19344236'
+  title: Collagen structure and stability
+  type: Review
+  year: 2009
+palmer2006:
+  authors: Palmer CN, et al.
+  doi: 10.1038/ng1767
+  journal: Nat Genet
+  pmid: '16550169'
+  title: Common loss-of-function variants of the epidermal barrier protein filaggrin are a major predisposing factor for atopic dermatitis
+  year: 2006
+mack2018:
+  authors: Mack MR, Kim BS
+  doi: 10.1016/j.it.2018.10.001
+  journal: Trends Immunol
+  pmid: '30471983'
+  title: 'The Itch-Scratch Cycle: A Neuroimmune Perspective'
+  type: Review
+  year: 2018
+weisshaar2019:
+  authors: Weisshaar E, et al.
+  doi: 10.2340/00015555-3164
+  journal: Acta Derm Venereol
+  pmid: '30931482'
+  title: European S2k Guideline on Chronic Pruritus
+  type: Guideline
+  year: 2019
+battie2014:
+  authors: Battie C, et al.
+  doi: 10.1111/exd.12388
+  journal: Exp Dermatol
+  pmid: '25234829'
+  title: New insights in photoaging, UVA induced damage and skin types
+  type: Review
+  year: 2014
+fisher1997:
+  authors: Fisher GJ, et al.
+  doi: 10.1056/NEJM199711133372003
+  journal: N Engl J Med
+  pmid: '9358139'
+  title: Pathophysiology of premature skin aging induced by ultraviolet light
+  year: 1997
+fisher2002:
+  authors: Fisher GJ, et al.
+  doi: 10.1001/archderm.138.11.1462
+  journal: Arch Dermatol
+  pmid: '12437452'
+  title: Mechanisms of photoaging and chronological skin aging
+  type: Review
+  year: 2002
+griffiths1993:
+  authors: Griffiths CE, et al.
+  doi: 10.1056/NEJM199308193290803
+  journal: N Engl J Med
+  pmid: '8336752'
+  title: Restoration of collagen formation in photodamaged human skin by tretinoin (retinoic acid)
+  type: Randomized Controlled Trial
+  year: 1993
+uitto2008:
+  authors: Uitto J
+  journal: J Drugs Dermatol
+  pmid: '18404866'
+  title: 'The role of elastin and collagen in cutaneous aging: intrinsic aging versus photoexposure'
+  type: Review
+  year: 2008
+hoath2003:
+  authors: Hoath SB, Leahy DG
+  doi: 10.1046/j.1523-1747.2003.12606.x
+  journal: J Invest Dermatol
+  pmid: '14675195'
+  title: 'The organization of human epidermis: functional epidermal units and phi proportionality'
+  year: 2003
+gollnick2003:
+  authors: Gollnick HP, Krautheim A
+  doi: 10.1159/000067820
+  journal: Dermatology
+  pmid: '12566803'
+  title: 'Topical treatment in acne: current status and future aspects'
+  type: Review
+  year: 2003

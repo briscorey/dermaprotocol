@@ -1,7 +1,8 @@
-{{/* Results timeline: what the site's own pages say to expect, week by week. Data mirrors the `timeline:` front matter and
-     protocol text (retinol, tretinoin, adapalene, benzoyl peroxide, azelaic acid, niacinamide, vitamin C, sunscreen, collagen, zinc,
-     nicotinamide, the retinol beginners' guide schedule and the acne protocol). Layout numbers are precomputed (x = 40 + 20 x week). */}}
-{{ $items := `[{"id":"retinol","n":"Retinol","g":"skin","src":"Retinol page","sum":"Initial retinisation (dryness, peeling) may occur in weeks 1–4. Texture improvements often visible by 8–12 weeks. Anti-ageing benefits build over 3–6+ months of consistent use.","doc":"Persistent stinging, peeling or redness is not normal: use it less often. Ask a dermatologist if you have sensitive skin or want to try a prescription retinoid. Not recommended in pregnancy.","rows":[{"a":0,"b":4,"k":"adj","l":"Dryness, peeling","r":"Retinisation: dryness and peeling may happen in weeks 1 to 4. Mild dryness is normal; keep to 2 or 3 nights a week and use moisturiser.","x":40,"w":80,"xc":120,"y":50,"ta":"start","tx":40},{"a":7,"b":12,"k":"imp","l":"Texture improves","r":"Texture improvements are often visible by 8 to 12 weeks.","x":180,"w":100,"xc":280,"y":106,"ta":"start","tx":180},{"a":12,"b":27,"k":"keep","l":"Anti-ageing benefits build","r":"Anti-ageing benefits build over 3 to 6 months and more of consistent use.","x":280,"w":296,"xc":580,"y":162,"ta":"start","tx":280}],"top":50,"ax":226,"h":292},{"id":"rsched","n":"Retinol: starting plan","g":"skin","src":"Retinol for beginners guide","sum":"Start with 0.25–0.3% retinol two or three nights a week, a pea-sized amount on dry skin, with moisturiser and daily sunscreen. Increase slowly over 8–12 weeks. This plan counts two weeks of getting the basics right first, so retinol itself starts in week 3.","doc":"Signs you are going too fast: tightness that lasts, stinging when you put on moisturiser, flaking that doesn't settle between retinol nights, or more redness. If so, use it less often. Not recommended in pregnancy.","grid":[0,0,2,2,3,3,3,3,4,3,4,3],"rows":[{"a":0,"b":2,"k":"keep","l":"Basics first","r":"No retinol yet. Use a gentle cleanser, a moisturiser and sunscreen every day, and sort out anything that irritates.","x":40,"w":40,"xc":80,"y":210,"ta":"start","tx":40},{"a":2,"b":4,"k":"adj","l":"2 nights a week","r":"Start 0.25 to 0.3% retinol on two nights a week: a pea-sized amount on dry skin, between two thin layers of moisturiser. Mild dryness is normal.","x":80,"w":40,"xc":120,"y":266,"ta":"start","tx":80},{"a":4,"b":8,"k":"imp","l":"3 nights a week","r":"If there has been no significant irritation, go up to three nights a week.","x":120,"w":80,"xc":200,"y":322,"ta":"start","tx":120},{"a":8,"b":12,"k":"full","l":"Every other night, if OK","r":"Move gradually towards every other night if your skin copes. Staying at three nights a week is fine too.","x":200,"w":80,"xc":280,"y":378,"ta":"start","tx":200},{"a":12,"b":27,"k":"keep","l":"Month 4+: keep going","r":"Keep your rhythm. If your skin has fully adapted you could try 0.5%, or ask a dermatologist about tretinoin.","x":280,"w":296,"xc":580,"y":434,"ta":"start","tx":280}],"top":210,"ax":498,"h":564},{"id":"tretinoin","n":"Tretinoin","g":"skin","src":"Tretinoin page","sum":"Acne: initial purging weeks 2–6, significant improvement by 8–12 weeks, optimal results at 3–6 months. Anti-ageing: texture improvements at 8–12 weeks, wrinkle reduction at 6–12 months, continued improvement up to 2 years of use. The adjustment period typically lasts 4–12 weeks.","doc":"See your prescriber if irritation is severe or not settling after the first few weeks. Tretinoin needs a prescription and follow-up. Do not use it in pregnancy.","rows":[{"a":0,"b":4,"k":"adj","l":"Irritation (can last to week 12)","r":"Retinisation: dryness, peeling, redness and stinging are expected. This typically lasts 4 to 12 weeks.","c":12,"x":40,"w":80,"xc":280,"y":50,"ta":"start","tx":40},{"a":1,"b":6,"k":"purge","l":"Acne: purging","r":"For acne, a temporary flare (purging) is common in weeks 2 to 6. Don't give up during it.","x":60,"w":100,"xc":160,"y":106,"ta":"start","tx":60},{"a":7,"b":12,"k":"imp","l":"Clear improvement","r":"Acne: significant improvement by 8 to 12 weeks. Ageing: texture improves at 8 to 12 weeks.","x":180,"w":100,"xc":280,"y":162,"ta":"start","tx":180},{"a":12,"b":27,"k":"keep","l":"Best acne results; wrinkles later","r":"Acne: best results at 3 to 6 months. Wrinkles take 6 to 12 months, and skin can keep improving for up to 2 years. Benefits fade if you stop.","x":280,"w":296,"xc":580,"y":218,"ta":"end","tx":580}],"top":50,"ax":282,"h":348},{"id":"adapalene","n":"Adapalene","g":"skin","src":"Adapalene page","sum":"Initial retinoid adjustment (dryness, peeling) in weeks 1–4. Acne improvement typically begins at 4–8 weeks. Full assessment at 12 weeks. Some worsening in weeks 2–6 is common, and settles by around week 8.","doc":"Stop if you get swelling, hives or blistering, or burning and redness that spread beyond where you usually break out: that is irritation or allergy, not purging. See a doctor for painful deep lumps, scarring or dark marks, or no clear improvement after 12 weeks.","rows":[{"a":0,"b":4,"k":"adj","l":"Dryness, peeling","r":"Retinoid adjustment: dryness and peeling in weeks 1 to 4.","x":40,"w":80,"xc":120,"y":50,"ta":"start","tx":40},{"a":1,"b":6,"k":"purge","l":"Purging (settles by week 8)","r":"Some worsening in weeks 2 to 6 is common. Purging happens where you usually break out, and settles by around week 8.","c":8,"x":60,"w":100,"xc":200,"y":106,"ta":"start","tx":60},{"a":3,"b":8,"k":"imp","l":"Acne starts to improve","r":"Acne improvement typically begins at 4 to 8 weeks.","x":100,"w":100,"xc":200,"y":162,"ta":"start","tx":100},{"a":11,"b":12,"k":"full","l":"Judge it at week 12","r":"Week 12 is the time for a full assessment of whether it is working.","pt":1,"x":272,"w":16,"xc":280,"y":218,"ta":"start","tx":292}],"top":50,"ax":282,"h":348},{"id":"benzoyl-peroxide","n":"Benzoyl peroxide","g":"skin","src":"Benzoyl peroxide page","sum":"Bacterial reduction begins within days. Visible improvement in inflammatory lesions typically at 2–4 weeks. Optimal results at 6–8 weeks. Continued use is recommended for maintenance.","doc":"Stop if you get swelling, intense itching, hives or blistering (a possible allergy). See a doctor for painful deep lumps, scarring, or no improvement after 8 to 12 weeks. It bleaches towels and pillowcases.","rows":[{"a":0,"b":1,"k":"imp","l":"Bacteria fall (days)","r":"Acne bacteria on the skin start to fall within days.","x":40,"w":20,"xc":60,"y":50,"ta":"start","tx":40},{"a":0,"b":2,"k":"adj","l":"Dryness, stinging","r":"Dryness, peeling, redness and stinging are usually worst in weeks 1 and 2, and ease with continued use.","x":40,"w":40,"xc":80,"y":106,"ta":"start","tx":40},{"a":1,"b":4,"k":"imp","l":"Inflamed spots improve","r":"Visible improvement in inflamed spots, typically at 2 to 4 weeks.","x":60,"w":60,"xc":120,"y":162,"ta":"start","tx":60},{"a":5,"b":8,"k":"full","l":"Best results","r":"Best results at 6 to 8 weeks.","x":140,"w":60,"xc":200,"y":218,"ta":"start","tx":140},{"a":8,"b":27,"k":"keep","l":"Keep using to maintain","r":"Keep using it to maintain the improvement.","x":200,"w":376,"xc":580,"y":274,"ta":"start","tx":200}],"top":50,"ax":338,"h":404},{"id":"azelaic-acid","n":"Azelaic acid","g":"skin","src":"Azelaic acid page","sum":"Acne improvement may begin within 4–6 weeks. Pigmentation changes are slower, typically 8–16+ weeks. Consistency matters more than concentration.","doc":"See a doctor if rosacea affects your eyes, the skin thickens around your nose, or acne or rosacea isn't improving after 12 weeks.","rows":[{"a":0,"b":1,"k":"adj","l":"Mild tingling at first","r":"Some people feel mild tingling or stinging when they first apply it. This usually settles.","x":40,"w":20,"xc":60,"y":50,"ta":"start","tx":40},{"a":3,"b":6,"k":"imp","l":"Acne may improve","r":"Acne improvement may begin within 4 to 6 weeks.","x":100,"w":60,"xc":160,"y":106,"ta":"start","tx":100},{"a":7,"b":16,"k":"imp","l":"Dark marks fade (slower)","r":"Pigmentation changes are slower, typically 8 to 16 weeks or more. Consistency matters more than strength.","c":27,"x":180,"w":180,"xc":576,"y":162,"ta":"start","tx":180}],"top":50,"ax":226,"h":292},{"id":"niacinamide","n":"Niacinamide","g":"skin","src":"Niacinamide page","sum":"Visible improvements in texture (and, for some people, oiliness) may appear within 4–8 weeks. Pigmentation changes are typically slower, often 8–12+ weeks.","doc":"Generally very well tolerated. Mild flushing can happen at 10% or more; start with 4 to 5% if you are new to actives.","rows":[{"a":3,"b":8,"k":"imp","l":"Texture, oil may improve","r":"Visible improvements in texture, and for some people oiliness, may appear within 4 to 8 weeks.","x":100,"w":100,"xc":200,"y":50,"ta":"start","tx":100},{"a":7,"b":12,"k":"imp","l":"Dark spots (slower)","r":"Pigmentation changes are typically slower, often 8 to 12 weeks or more.","c":27,"x":180,"w":100,"xc":576,"y":106,"ta":"start","tx":180}],"top":50,"ax":170,"h":236},{"id":"vitamin-c","n":"Vitamin C serum","g":"skin","src":"Vitamin C page","sum":"Brightening effects may be noticeable within 4–8 weeks. Full antioxidant and collagen benefits develop over 3–6+ months of consistent AM use.","doc":"Pure vitamin C serums can sting, especially on sensitive skin. It is not a sunscreen: use SPF as well.","rows":[{"a":3,"b":8,"k":"imp","l":"Brightening may show","r":"Brightening effects may be noticeable within 4 to 8 weeks.","x":100,"w":100,"xc":200,"y":50,"ta":"start","tx":100},{"a":12,"b":27,"k":"keep","l":"Longer-term benefits build","r":"Full antioxidant and collagen benefits develop over 3 to 6 months or more of consistent morning use.","x":280,"w":296,"xc":580,"y":106,"ta":"start","tx":280}],"top":50,"ax":170,"h":236},{"id":"sunscreen","n":"Sunscreen","g":"skin","src":"Sunscreen page","sum":"Protection is immediate upon application. Photoageing prevention is cumulative: consistent daily use for years produces much less ageing than inconsistent use.","doc":"See a doctor if a mole or spot is new, changing in size, shape or colour, bleeding, itching or not healing.","rows":[{"a":0,"b":27,"k":"full","l":"Protects once it's on","r":"Protection starts as soon as it is applied, on every day you wear it.","x":40,"w":536,"xc":580,"y":50,"ta":"start","tx":40},{"a":0,"b":27,"k":"keep","l":"Less ageing, over years","r":"Prevention adds up. In a trial in Australia, adults who used sunscreen daily for four and a half years showed no detectable increase in skin ageing, unlike those who used it only when they chose to.","x":40,"w":536,"xc":580,"y":106,"ta":"start","tx":40}],"top":50,"ax":170,"h":236},{"id":"collagen-peptides","n":"Collagen peptides","g":"supp","src":"Collagen peptides page","sum":"Hydration improvements may be noticeable within 4–6 weeks. Elasticity and wrinkle depth changes typically require 8–12 weeks of consistent daily use. Benefits may diminish after discontinuation.","doc":"Evidence is moderate and mostly from industry-funded studies. If you have kidney disease or have been told to limit protein, check with your doctor first.","rows":[{"a":3,"b":6,"k":"imp","l":"Hydration may improve","r":"Skin hydration improvements may be noticeable within 4 to 6 weeks.","x":100,"w":60,"xc":160,"y":50,"ta":"start","tx":100},{"a":7,"b":12,"k":"full","l":"Elasticity, wrinkle depth","r":"Changes in elasticity and wrinkle depth typically need 8 to 12 weeks of daily use. Benefits may fade after you stop.","x":180,"w":100,"xc":280,"y":106,"ta":"start","tx":180}],"top":50,"ax":170,"h":236},{"id":"zinc","n":"Zinc","g":"supp","src":"Zinc page","sum":"Initial effects on inflammation may begin at 4–6 weeks. Acne studies typically show meaningful improvement at 8–12 weeks.","doc":"Evidence for acne is limited. Nausea is common on an empty stomach. Don't take more than 40 mg a day without medical supervision. Take acne antibiotics (doxycycline, minocycline) at least 2 hours before or 4 to 6 hours after zinc.","rows":[{"a":3,"b":6,"k":"imp","l":"Inflammation may ease","r":"Effects on inflammation may begin at 4 to 6 weeks.","x":100,"w":60,"xc":160,"y":50,"ta":"start","tx":100},{"a":7,"b":12,"k":"full","l":"Acne trials: clear change","r":"Acne studies typically show meaningful improvement at 8 to 12 weeks.","x":180,"w":100,"xc":280,"y":106,"ta":"start","tx":180}],"top":50,"ax":170,"h":236},{"id":"nicotinamide","n":"Nicotinamide (oral)","g":"supp","src":"Nicotinamide page","sum":"NAD+ level increases occur within days of starting. Protective effects on skin cancer and actinic keratoses are measured over 3–12 months in clinical trials.","doc":"If you have had skin cancer or many sun-damage patches, it is an add-on to regular skin checks with your doctor, not a replacement.","rows":[{"a":0,"b":1,"k":"imp","l":"NAD+ rises (days)","r":"Levels of NAD+, a molecule cells use for energy and DNA repair, rise within days. You won't see this.","x":40,"w":20,"xc":60,"y":50,"ta":"start","tx":40},{"a":12,"b":27,"k":"keep","l":"Protection, over months","r":"In trials, protective effects on skin cancers and sun-damage patches were measured over 3 to 12 months.","x":280,"w":296,"xc":580,"y":106,"ta":"start","tx":280}],"top":50,"ax":170,"h":236},{"id":"acne","n":"Acne routine (protocol)","g":"rout","src":"Acne protocol","sum":"Weeks 1–4: dryness and peeling are common, and with adapalene some spots may come to the surface in weeks 2–6. Weeks 4–8: fewer new breakouts for many people. Weeks 8–12: a fair test of whether the routine is working.","doc":"See a GP or dermatologist if acne is painful, deep (nodules or cysts), scarring, spreading quickly, affecting your mood, or not improving after 12 weeks. Seek urgent help if spots become hot, swollen and very painful, or you feel unwell. Adapalene is not for use in pregnancy.","rows":[{"a":0,"b":2,"k":"keep","l":"Basics + benzoyl peroxide","r":"Weeks 1 to 2: cleanser, moisturiser and sunscreen, plus a benzoyl peroxide wash in the morning.","x":40,"w":40,"xc":80,"y":50,"ta":"start","tx":40},{"a":2,"b":4,"k":"keep","l":"Add adapalene, alternate nights","r":"Weeks 3 to 4: add adapalene every other night. From week 5, every night if your skin is coping.","x":80,"w":40,"xc":120,"y":106,"ta":"start","tx":80},{"a":0,"b":4,"k":"adj","l":"Dryness, peeling","r":"Dryness and peeling are common in the first 4 weeks.","x":40,"w":80,"xc":120,"y":162,"ta":"start","tx":40},{"a":1,"b":6,"k":"purge","l":"Purging (adapalene)","r":"With adapalene, some spots may come to the surface in weeks 2 to 6, where you usually break out.","x":60,"w":100,"xc":160,"y":218,"ta":"start","tx":60},{"a":3,"b":8,"k":"imp","l":"Fewer new spots","r":"Fewer new breakouts for many people, and inflamed spots start to calm.","x":100,"w":100,"xc":200,"y":274,"ta":"start","tx":100},{"a":7,"b":12,"k":"full","l":"Fair test of the routine","r":"A fair test of whether the routine is working. No clear improvement by week 12? See a doctor or pharmacist.","x":180,"w":100,"xc":280,"y":330,"ta":"start","tx":180}],"top":50,"ax":394,"h":460}]
+{{/* Results timeline: what the site's own pages say to expect, week by week. GENERATED by tools/gen_results_timeline.py from the JSON below
+     (edit the JSON here, then re-run the script). Data mirrors the `timeline:` front matter and protocol text (retinol, tretinoin, adapalene,
+     benzoyl peroxide, azelaic acid, niacinamide, vitamin C, sunscreen, collagen, zinc, nicotinamide, the retinol beginners' guide schedule and
+     the acne protocol). Layout numbers are precomputed (x = 40 + 20 x week). */}}
+{{ $items := `[{"id":"retinol","n":"Retinol","g":"skin","src":"Retinol page","sum":"Initial retinisation (dryness, peeling) may occur in weeks 1–4. Texture improvements often visible by 8–12 weeks. Anti-ageing benefits build over 3–6+ months of consistent use.","doc":"Persistent stinging, peeling or redness is not normal: use it less often. Ask a dermatologist if you have sensitive skin or want to try a prescription retinoid. Not recommended in pregnancy.","rows":[{"a":0,"b":4,"k":"adj","l":"Dryness, peeling","r":"Retinisation: dryness and peeling may happen in weeks 1 to 4. Mild dryness is normal; keep to 2 or 3 nights a week and use moisturiser.","x":40,"w":80,"xc":120,"y":50,"ta":"start","tx":40},{"a":7,"b":12,"k":"imp","l":"Texture improves","r":"Texture improvements are often visible by 8 to 12 weeks.","x":180,"w":100,"xc":280,"y":106,"ta":"start","tx":180},{"a":12,"b":27,"k":"keep","l":"Anti-ageing benefits build","r":"Anti-ageing benefits build over 3 to 6 months and more of consistent use.","x":280,"w":296,"xc":580,"y":162,"ta":"start","tx":280}],"top":50,"ax":226,"h":322,"h0":292},{"id":"rsched","n":"Retinol: starting plan","g":"skin","src":"Retinol for beginners guide","sum":"Start with 0.25–0.3% retinol two or three nights a week, a pea-sized amount on dry skin, with moisturiser and daily sunscreen. Increase slowly over 8–12 weeks. This plan counts two weeks of getting the basics right first, so retinol itself starts in week 3.","doc":"Signs you are going too fast: tightness that lasts, stinging when you put on moisturiser, flaking that doesn't settle between retinol nights, or more redness. If so, use it less often. Not recommended in pregnancy.","grid":[0,0,2,2,3,3,3,3,4,3,4,3],"rows":[{"a":0,"b":2,"k":"keep","l":"Basics first","r":"No retinol yet. Use a gentle cleanser, a moisturiser and sunscreen every day, and sort out anything that irritates.","x":40,"w":40,"xc":80,"y":210,"ta":"start","tx":40},{"a":2,"b":4,"k":"adj","l":"2 nights a week","r":"Start 0.25 to 0.3% retinol on two nights a week: a pea-sized amount on dry skin, between two thin layers of moisturiser. Mild dryness is normal.","x":80,"w":40,"xc":120,"y":266,"ta":"start","tx":80},{"a":4,"b":8,"k":"imp","l":"3 nights a week","r":"If there has been no significant irritation, go up to three nights a week.","x":120,"w":80,"xc":200,"y":322,"ta":"start","tx":120},{"a":8,"b":12,"k":"full","l":"Every other night, if OK","r":"Move gradually towards every other night if your skin copes. Staying at three nights a week is fine too.","x":200,"w":80,"xc":280,"y":378,"ta":"start","tx":200},{"a":12,"b":27,"k":"keep","l":"Month 4+: keep going","r":"Keep your rhythm. If your skin has fully adapted you could try 0.5%, or ask a dermatologist about tretinoin.","x":280,"w":296,"xc":580,"y":434,"ta":"start","tx":280}],"top":210,"ax":498,"h":594,"h0":564},{"id":"tretinoin","n":"Tretinoin","g":"skin","src":"Tretinoin page","sum":"Acne: initial purging weeks 2–6, significant improvement by 8–12 weeks, optimal results at 3–6 months. Anti-ageing: texture improvements at 8–12 weeks, wrinkle reduction at 6–12 months, continued improvement up to 2 years of use. The adjustment period typically lasts 4–12 weeks.","doc":"See your prescriber if irritation is severe or not settling after the first few weeks. Tretinoin needs a prescription and follow-up. Do not use it in pregnancy.","rows":[{"a":0,"b":4,"k":"adj","l":"Irritation (can last to week 12)","r":"Retinisation: dryness, peeling, redness and stinging are expected. This typically lasts 4 to 12 weeks.","c":12,"x":40,"w":80,"xc":280,"y":50,"ta":"start","tx":40},{"a":1,"b":6,"k":"purge","l":"Acne: purging","r":"For acne, a temporary flare (purging) is common in weeks 2 to 6. Don't give up during it.","x":60,"w":100,"xc":160,"y":106,"ta":"start","tx":60},{"a":7,"b":12,"k":"imp","l":"Clear improvement","r":"Acne: significant improvement by 8 to 12 weeks. Ageing: texture improves at 8 to 12 weeks.","x":180,"w":100,"xc":280,"y":162,"ta":"start","tx":180},{"a":12,"b":27,"k":"keep","l":"Best acne results; wrinkles later","r":"Acne: best results at 3 to 6 months. Wrinkles take 6 to 12 months, and skin can keep improving for up to 2 years. Benefits fade if you stop.","x":280,"w":296,"xc":580,"y":218,"ta":"end","tx":580}],"top":50,"ax":282,"h":378,"h0":348},{"id":"adapalene","n":"Adapalene","g":"skin","src":"Adapalene page","sum":"Initial retinoid adjustment (dryness, peeling) in weeks 1–4. Acne improvement typically begins at 4–8 weeks. Full assessment at 12 weeks. Some worsening in weeks 2–6 is common, and settles by around week 8.","doc":"Stop if you get swelling, hives or blistering, or burning and redness that spread beyond where you usually break out: that is irritation or allergy, not purging. See a doctor for painful deep lumps, scarring or dark marks, or no clear improvement after 12 weeks.","rows":[{"a":0,"b":4,"k":"adj","l":"Dryness, peeling","r":"Retinoid adjustment: dryness and peeling in weeks 1 to 4.","x":40,"w":80,"xc":120,"y":50,"ta":"start","tx":40},{"a":1,"b":6,"k":"purge","l":"Purging (settles by week 8)","r":"Some worsening in weeks 2 to 6 is common. Purging happens where you usually break out, and settles by around week 8.","c":8,"x":60,"w":100,"xc":200,"y":106,"ta":"start","tx":60},{"a":3,"b":8,"k":"imp","l":"Acne starts to improve","r":"Acne improvement typically begins at 4 to 8 weeks.","x":100,"w":100,"xc":200,"y":162,"ta":"start","tx":100},{"a":11,"b":12,"k":"full","l":"Judge it at week 12","r":"Week 12 is the time for a full assessment of whether it is working.","pt":1,"x":272,"w":16,"xc":280,"y":218,"ta":"start","tx":292}],"top":50,"ax":282,"h":378,"h0":348},{"id":"benzoyl-peroxide","n":"Benzoyl peroxide","g":"skin","src":"Benzoyl peroxide page","sum":"Bacterial reduction begins within days. Visible improvement in inflammatory lesions typically at 2–4 weeks. Optimal results at 6–8 weeks. Continued use is recommended for maintenance.","doc":"Stop if you get swelling, intense itching, hives or blistering (a possible allergy). See a doctor for painful deep lumps, scarring, or no improvement after 8 to 12 weeks. It bleaches towels and pillowcases.","rows":[{"a":0,"b":1,"k":"imp","l":"Bacteria fall (days)","r":"Acne bacteria on the skin start to fall within days.","x":40,"w":20,"xc":60,"y":50,"ta":"start","tx":40},{"a":0,"b":2,"k":"adj","l":"Dryness, stinging","r":"Dryness, peeling, redness and stinging are usually worst in weeks 1 and 2, and ease with continued use.","x":40,"w":40,"xc":80,"y":106,"ta":"start","tx":40},{"a":1,"b":4,"k":"imp","l":"Inflamed spots improve","r":"Visible improvement in inflamed spots, typically at 2 to 4 weeks.","x":60,"w":60,"xc":120,"y":162,"ta":"start","tx":60},{"a":5,"b":8,"k":"full","l":"Best results","r":"Best results at 6 to 8 weeks.","x":140,"w":60,"xc":200,"y":218,"ta":"start","tx":140},{"a":8,"b":27,"k":"keep","l":"Keep using to maintain","r":"Keep using it to maintain the improvement.","x":200,"w":376,"xc":580,"y":274,"ta":"start","tx":200}],"top":50,"ax":338,"h":434,"h0":404},{"id":"azelaic-acid","n":"Azelaic acid","g":"skin","src":"Azelaic acid page","sum":"Acne improvement may begin within 4–6 weeks. Pigmentation changes are slower, typically 8–16+ weeks. Consistency matters more than concentration.","doc":"See a doctor if rosacea affects your eyes, the skin thickens around your nose, or acne or rosacea isn't improving after 12 weeks.","rows":[{"a":0,"b":1,"k":"adj","l":"Mild tingling at first","r":"Some people feel mild tingling or stinging when they first apply it. This usually settles.","x":40,"w":20,"xc":60,"y":50,"ta":"start","tx":40},{"a":3,"b":6,"k":"imp","l":"Acne may improve","r":"Acne improvement may begin within 4 to 6 weeks.","x":100,"w":60,"xc":160,"y":106,"ta":"start","tx":100},{"a":7,"b":16,"k":"imp","l":"Dark marks fade (slower)","r":"Pigmentation changes are slower, typically 8 to 16 weeks or more. Consistency matters more than strength.","c":27,"x":180,"w":180,"xc":576,"y":162,"ta":"start","tx":180}],"top":50,"ax":226,"h":322,"h0":292},{"id":"niacinamide","n":"Niacinamide","g":"skin","src":"Niacinamide page","sum":"Visible improvements in texture (and, for some people, oiliness) may appear within 4–8 weeks. Pigmentation changes are typically slower, often 8–12+ weeks.","doc":"Generally very well tolerated. Mild flushing can happen at 10% or more; start with 4 to 5% if you are new to actives.","rows":[{"a":3,"b":8,"k":"imp","l":"Texture, oil may improve","r":"Visible improvements in texture, and for some people oiliness, may appear within 4 to 8 weeks.","x":100,"w":100,"xc":200,"y":50,"ta":"start","tx":100},{"a":7,"b":12,"k":"imp","l":"Dark spots (slower)","r":"Pigmentation changes are typically slower, often 8 to 12 weeks or more.","c":27,"x":180,"w":100,"xc":576,"y":106,"ta":"start","tx":180}],"top":50,"ax":170,"h":266,"h0":236},{"id":"vitamin-c","n":"Vitamin C serum","g":"skin","src":"Vitamin C page","sum":"Brightening effects may be noticeable within 4–8 weeks. Full antioxidant and collagen benefits develop over 3–6+ months of consistent AM use.","doc":"Pure vitamin C serums can sting, especially on sensitive skin. It is not a sunscreen: use SPF as well.","rows":[{"a":3,"b":8,"k":"imp","l":"Brightening may show","r":"Brightening effects may be noticeable within 4 to 8 weeks.","x":100,"w":100,"xc":200,"y":50,"ta":"start","tx":100},{"a":12,"b":27,"k":"keep","l":"Longer-term benefits build","r":"Full antioxidant and collagen benefits develop over 3 to 6 months or more of consistent morning use.","x":280,"w":296,"xc":580,"y":106,"ta":"start","tx":280}],"top":50,"ax":170,"h":266,"h0":236},{"id":"sunscreen","n":"Sunscreen","g":"skin","src":"Sunscreen page","sum":"Protection is immediate upon application. Photoageing prevention is cumulative: consistent daily use for years produces much less ageing than inconsistent use.","doc":"See a doctor if a mole or spot is new, changing in size, shape or colour, bleeding, itching or not healing.","rows":[{"a":0,"b":27,"k":"full","l":"Protects once it's on","r":"Protection starts as soon as it is applied, on every day you wear it.","x":40,"w":536,"xc":580,"y":50,"ta":"start","tx":40},{"a":0,"b":27,"k":"keep","l":"Less ageing, over years","r":"Prevention adds up. In a trial in Australia, adults who used sunscreen daily for four and a half years showed no detectable increase in skin ageing, unlike those who used it only when they chose to.","x":40,"w":536,"xc":580,"y":106,"ta":"start","tx":40}],"top":50,"ax":170,"h":266,"h0":236},{"id":"collagen-peptides","n":"Collagen peptides","g":"supp","src":"Collagen peptides page","sum":"Hydration improvements may be noticeable within 4–6 weeks. Elasticity and wrinkle depth changes typically require 8–12 weeks of consistent daily use. Benefits may diminish after discontinuation.","doc":"Evidence is moderate and mostly from industry-funded studies. If you have kidney disease or have been told to limit protein, check with your doctor first.","rows":[{"a":3,"b":6,"k":"imp","l":"Hydration may improve","r":"Skin hydration improvements may be noticeable within 4 to 6 weeks.","x":100,"w":60,"xc":160,"y":50,"ta":"start","tx":100},{"a":7,"b":12,"k":"full","l":"Elasticity, wrinkle depth","r":"Changes in elasticity and wrinkle depth typically need 8 to 12 weeks of daily use. Benefits may fade after you stop.","x":180,"w":100,"xc":280,"y":106,"ta":"start","tx":180}],"top":50,"ax":170,"h":266,"h0":236},{"id":"zinc","n":"Zinc","g":"supp","src":"Zinc page","sum":"Initial effects on inflammation may begin at 4–6 weeks. Acne studies typically show meaningful improvement at 8–12 weeks.","doc":"Evidence for acne is limited. Nausea is common on an empty stomach. Don't take more than 40 mg a day without medical supervision. Take acne antibiotics (doxycycline, minocycline) at least 2 hours before or 4 to 6 hours after zinc.","rows":[{"a":3,"b":6,"k":"imp","l":"Inflammation may ease","r":"Effects on inflammation may begin at 4 to 6 weeks.","x":100,"w":60,"xc":160,"y":50,"ta":"start","tx":100},{"a":7,"b":12,"k":"full","l":"Acne trials: clear change","r":"Acne studies typically show meaningful improvement at 8 to 12 weeks.","x":180,"w":100,"xc":280,"y":106,"ta":"start","tx":180}],"top":50,"ax":170,"h":266,"h0":236},{"id":"nicotinamide","n":"Nicotinamide (oral)","g":"supp","src":"Nicotinamide page","sum":"NAD+ level increases occur within days of starting. Protective effects on skin cancer and actinic keratoses are measured over 3–12 months in clinical trials.","doc":"If you have had skin cancer or many sun-damage patches, it is an add-on to regular skin checks with your doctor, not a replacement.","rows":[{"a":0,"b":1,"k":"imp","l":"NAD+ rises (days)","r":"Levels of NAD+, a molecule cells use for energy and DNA repair, rise within days. You won't see this.","x":40,"w":20,"xc":60,"y":50,"ta":"start","tx":40},{"a":12,"b":27,"k":"keep","l":"Protection, over months","r":"In trials, protective effects on skin cancers and sun-damage patches were measured over 3 to 12 months.","x":280,"w":296,"xc":580,"y":106,"ta":"start","tx":280}],"top":50,"ax":170,"h":266,"h0":236},{"id":"acne","n":"Acne routine (protocol)","g":"rout","src":"Acne protocol","sum":"Weeks 1–4: dryness and peeling are common, and with adapalene some spots may come to the surface in weeks 2–6. Weeks 4–8: fewer new breakouts for many people. Weeks 8–12: a fair test of whether the routine is working.","doc":"See a GP or dermatologist if acne is painful, deep (nodules or cysts), scarring, spreading quickly, affecting your mood, or not improving after 12 weeks. Seek urgent help if spots become hot, swollen and very painful, or you feel unwell. Adapalene is not for use in pregnancy.","rows":[{"a":0,"b":2,"k":"keep","l":"Basics + benzoyl peroxide","r":"Weeks 1 to 2: cleanser, moisturiser and sunscreen, plus a benzoyl peroxide wash in the morning.","x":40,"w":40,"xc":80,"y":50,"ta":"start","tx":40},{"a":2,"b":4,"k":"keep","l":"Add adapalene, alternate nights","r":"Weeks 3 to 4: add adapalene every other night. From week 5, every night if your skin is coping.","x":80,"w":40,"xc":120,"y":106,"ta":"start","tx":80},{"a":0,"b":4,"k":"adj","l":"Dryness, peeling","r":"Dryness and peeling are common in the first 4 weeks.","x":40,"w":80,"xc":120,"y":162,"ta":"start","tx":40},{"a":1,"b":6,"k":"purge","l":"Purging (adapalene)","r":"With adapalene, some spots may come to the surface in weeks 2 to 6, where you usually break out.","x":60,"w":100,"xc":160,"y":218,"ta":"start","tx":60},{"a":3,"b":8,"k":"imp","l":"Fewer new spots","r":"Fewer new breakouts for many people, and inflamed spots start to calm.","x":100,"w":100,"xc":200,"y":274,"ta":"start","tx":100},{"a":7,"b":12,"k":"full","l":"Fair test of the routine","r":"A fair test of whether the routine is working. No clear improvement by week 12? See a doctor or pharmacist.","x":180,"w":100,"xc":280,"y":330,"ta":"start","tx":180}],"top":50,"ax":394,"h":490,"h0":460}]
 ` | transform.Unmarshal }}
 {{ $f := .focus | default "" }}
 {{ $alias := dict "retinol-beginners-guide" "rsched" "azelaic-acid-vs-benzoyl-peroxide" "acne" "best-supplements-for-acne" "zinc" "retinol-vs-tretinoin" "tretinoin" "retinol-vs-tretinoin-guide" "tretinoin" "oral-collagen-vs-topical-collagen" "collagen-peptides" }}
@@ -11,43 +12,477 @@
 {{ $cur := index (where $items "id" $sel) 0 }}
 <div class="ex__head">
   <p class="ex__title">What to expect, week by week</p>
-  <p class="ex__lede">Choose a product, then drag the slider (or press play) to move through the weeks. Each bar is a stage described on that product's page.</p>
+  <p class="ex__lede">Choose a product, then drag the slider (or press play) to move through the weeks. Each highlighter stroke is a stage described on that product's page.</p>
 </div>
 <div class="ex__controls tl-ctl">
   <label class="tl-lab">Product <select class="tl-sel" data-tl-sel>
     {{ range $g := slice (slice "skin" "On the skin") (slice "supp" "Supplements") (slice "rout" "Routines") }}<optgroup label="{{ index $g 1 }}">{{ range where $items "g" (index $g 0) }}<option value="{{ .id }}"{{ if eq .id $sel }} selected{{ end }}>{{ .n }}</option>{{ end }}</optgroup>{{ end }}
   </select></label>
 </div>
-<svg viewBox="0 0 600 {{ $cur.h }}" role="img" aria-labelledby="tl-t tl-d" data-tl-svg data-tl="{{ $items | jsonify }}" data-sel="{{ $sel }}">
-  <title id="tl-t">Timeline of expected results</title>
-  <desc id="tl-d">A horizontal timeline from the start to week 26 and beyond. For the chosen product, coloured bars show when each stage happens, such as an early adjustment period with dryness, then improvement, then longer-term benefits. Stages are taken from the product's page on this site.</desc>
-  <defs><marker id="tl-hd" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" class="tl-ah"/></marker></defs>
-  <g class="tl-mk" data-tl-mk><path d="M0 34V{{ $cur.ax }}"/><text x="0" y="24" text-anchor="middle">Week 12</text></g>
-  {{ range $items }}{{ $it := . }}
-  <g class="tl-item{{ if eq .id $sel }} is-on{{ end }}" data-id="{{ .id }}">
-    {{ with .grid }}{{ range $i, $n := . }}{{ range $j := seq 0 6 }}<rect class="tl-sq{{ if lt $j $n }} on{{ end }}" x="{{ add 43 (mul $i 20) }}" y="{{ add 50 (mul $j 20) }}" width="14" height="16" style="animation-delay:{{ mul $i 0.08 }}s"/>{{ end }}{{ end }}
-    <text x="300" y="96">One square =</text><text x="300" y="124">one retinol night</text>{{ end }}
-    {{ range $i, $r := .rows }}
-    <g class="tl-row tl-{{ $r.k }}">
-      <text x="{{ $r.tx }}" y="{{ add $r.y 20 }}" text-anchor="{{ $r.ta }}">{{ $r.l }}</text>
-      {{ if $r.pt }}<path class="tl-bar" d="M{{ add $r.x 8 }} {{ add $r.y 26 }}l10 10l-10 10l-10-10z" style="animation-delay:{{ mul $i 0.15 }}s"/>
-      {{ else }}<rect class="tl-bar" x="{{ $r.x }}" y="{{ add $r.y 28 }}" width="{{ $r.w }}" height="16" style="animation-delay:{{ mul $i 0.15 }}s"/>{{ end }}
-      {{ if gt $r.xc (add $r.x $r.w) }}<path class="tl-tail" d="M{{ add $r.x $r.w }} {{ add $r.y 36 }}H{{ $r.xc }}"{{ if ge $r.xc 576 }} marker-end="url(#tl-hd)"{{ end }}/>{{ else if ge $r.b 27 }}<path class="tl-open" d="M576 {{ add $r.y 36 }}h8" marker-end="url(#tl-hd)"/>{{ end }}
+<svg viewBox="0 0 600 {{ $cur.h }}" role="img" aria-labelledby="results-timeline-t results-timeline-d" data-tl-svg data-tl="{{ $items | jsonify }}" data-sel="{{ $sel }}">
+  <title id="results-timeline-t">Timeline of expected results</title>
+  <desc id="results-timeline-d">A hand-sketched chart with a pencil axis from the start to week 26 and beyond, marked in weeks and months. For the chosen product, highlighter strokes show when each stage happens: orange for an early adjustment period such as dryness, pink for purging, yellow for improvement, green for best results or the time to judge it, and lilac for ongoing benefits. Dashed pencil lines show stages that can last longer. A pencil-hatched band marks the weeks when the first visible results are expected. A blue pen line marks the chosen week. Stages are taken from the product's page on this site.</desc>
+  <defs><marker id="results-timeline-hd" viewBox="0 0 12 12" refX="7" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1.5L8 6L1.5 10.5" class="tl-ah"/></marker>
+  <pattern id="results-timeline-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-38)"><path d="M0 4.5H9" class="tl-hl"/></pattern></defs>
+  <g class="tl-mk" data-tl-mk><path d="M0 34V{{ $cur.ax }}"/><text class="hand" x="0" y="24" text-anchor="middle">Week 12</text></g>
+  <g class="tl-item{{ if eq $sel "retinol" }} is-on{{ end }}" data-id="retinol">
+    <g class="tl-band"><rect class="tl-hatch" x="180" y="48" width="100" height="178"/><path class="tl-bedge" d="M180 48 C180 62.8 179.8 107.3 179.8 137 C179.8 166.7 180 211.2 180 226M280 48 C279.9 62.8 279.5 107.3 279.5 137 C279.5 166.7 279.9 211.2 280 226"/></g>
+    <text class="hand tl-blab" x="230" y="42" text-anchor="middle">first results: weeks 8–12</text>
+    <g class="tl-row tl-adj">
+      <text class="tl-l lab-wide" x="40" y="70" text-anchor="start">Dryness, peeling</text>
+      <text class="tl-l lab-narrow" x="40" y="69" text-anchor="start">Dryness, peeling</text>
+      <path class="tl-bar" d="M43 75 L82 75.3 L121 75.3 L117 97 L78 97.4 L39 97Z" style="animation-delay:0s"/>
+      <path class="tl-pass" d="M43 76 L57 75.6 L53 96 L39 96Z" style="animation-delay:0s"/>
     </g>
-    {{ end }}
-    <path class="tl-axis" d="M40 {{ .ax }}H584" marker-end="url(#tl-hd)"/>
-    {{ range $t := slice 0 4 8 12 16 20 24 }}<path class="tl-tick" d="M{{ add 40 (mul $t 20) }} {{ $it.ax }}v8"/><text class="mono" x="{{ add 40 (mul $t 20) }}" y="{{ add $it.ax 30 }}" text-anchor="middle">{{ $t }}</text>{{ end }}
-    <text x="300" y="{{ add .ax 58 }}" text-anchor="middle" class="tl-axl">weeks since starting</text>
+    <g class="tl-row tl-imp">
+      <text class="tl-l lab-wide" x="180" y="126" text-anchor="start">Texture improves</text>
+      <text class="tl-l lab-narrow" x="180" y="125" text-anchor="start">Texture improves</text>
+      <path class="tl-bar" d="M183 131 L232 130.4 L281 130.5 L277 153 L228 152.2 L179 153Z" style="animation-delay:0.1s"/>
+      <path class="tl-pass" d="M183 132 L197 132.2 L193 152 L179 152Z" style="animation-delay:0.1s"/>
+    </g>
+    <g class="tl-row tl-keep">
+      <text class="tl-l lab-wide" x="280" y="182" text-anchor="start">Anti-ageing benefits build</text>
+      <text class="tl-l lab-narrow" x="594" y="181" text-anchor="end">Anti-ageing benefits build</text>
+      <path class="tl-bar" d="M283 187 L319.8 187.3 L356.5 186.3 L393.2 187.7 L430 187.3 L466.8 187.9 L503.5 186.2 L540.2 186.7 L577 187 L573 209 L536.2 208.4 L499.5 209.7 L462.8 209.6 L426 208.6 L389.2 208.4 L352.5 209.3 L315.8 208.8 L279 209Z" style="animation-delay:0.3s"/>
+      <path class="tl-pass" d="M283 188 L297 188.2 L293 208 L279 208Z" style="animation-delay:0.3s"/>
+      <path class="tl-tail" d="M578 198L580 198" marker-end="url(#results-timeline-hd)"/>
+    </g>
   </g>
-  {{ end }}
+  <g class="tl-item{{ if eq $sel "rsched" }} is-on{{ end }}" data-id="rsched">
+    <path class="tl-sq" d="M42.9 50.4l14.1 0.7 0.3 15.7 -14.7 -0.8z"/>
+    <path class="tl-sq" d="M42.2 70.7l14.7 0.5 -0.7 16.3 -14.7 0.7z"/>
+    <path class="tl-sq" d="M43.3 90.4l14.2 -0.1 0.6 16.8 -14.5 -0.1z"/>
+    <path class="tl-sq" d="M43.4 110.3l13.8 -0.1 0.8 15.6 -14.5 0.3z"/>
+    <path class="tl-sq" d="M42.6 130.7l13.7 0.8 -0.2 16.7 -13.5 0.4z"/>
+    <path class="tl-sq" d="M42.5 149.4l13.2 -0.6 0.3 15.2 -14.5 0.1z"/>
+    <path class="tl-sq" d="M42.4 169.7l13.5 0.3 -0.7 16.9 -13.8 0.4z"/>
+    <path class="tl-sq" d="M63.1 50l14.8 0.7 0.6 15.2 -13.8 0.8z"/>
+    <path class="tl-sq" d="M63.2 70l14.3 -0.6 0.4 16.5 -14.8 0z"/>
+    <path class="tl-sq" d="M63.2 89.7l14.3 0.8 0.7 15.7 -14.6 0.6z"/>
+    <path class="tl-sq" d="M63.2 110.6l14.7 -0.4 0.2 15.6 -13.5 0.3z"/>
+    <path class="tl-sq" d="M62.5 130l14.2 -0.5 -0.6 16 -14.8 -0z"/>
+    <path class="tl-sq" d="M63.8 150.6l13.2 0.6 0.4 16.4 -14.9 0.5z"/>
+    <path class="tl-sq" d="M62.5 170.5l13.7 -0.2 -0.6 16.7 -14.5 0.7z"/>
+    <path class="tl-sq on" d="M83 49.4l14.3 0.1 -0.9 16.6 -14.4 -0.9z" style="animation-delay:0.2s"/>
+    <path class="tl-sq on" d="M83.5 70.4l13.8 -0.6 0 16.2 -13.7 -0z" style="animation-delay:0.2s"/>
+    <path class="tl-sq" d="M83.1 90.4l13.4 -0.6 -0 16.5 -13.5 0.6z"/>
+    <path class="tl-sq" d="M82.9 110.4l13.3 -0.2 -0.8 16.6 -13.1 0.3z"/>
+    <path class="tl-sq" d="M83.5 129.8l14.5 -0.7 -0.2 15.7 -13.3 -0.6z"/>
+    <path class="tl-sq" d="M82.4 149.3l14.6 -0.3 0.7 15.7 -13.4 -0.5z"/>
+    <path class="tl-sq" d="M83.7 170.9l14.7 0.3 0.7 16.7 -13.2 -0.4z"/>
+    <path class="tl-sq on" d="M103.6 50.5l13.7 -0.6 0.7 16 -13.9 0.7z" style="animation-delay:0.2s"/>
+    <path class="tl-sq on" d="M103 69.6l14.3 0.1 -0.4 16.3 -13.3 -0.5z" style="animation-delay:0.2s"/>
+    <path class="tl-sq" d="M103.6 90.5l14 -0.6 0.3 15.6 -14.4 0.6z"/>
+    <path class="tl-sq" d="M102.6 109.3l14.6 0.9 -0.4 15.8 -13.9 0.5z"/>
+    <path class="tl-sq" d="M102.1 130.3l13.5 0.8 -0.2 16.8 -14.1 0.3z"/>
+    <path class="tl-sq" d="M102.2 149.5l13.6 -0.2 -0.6 15.9 -14.7 0.1z"/>
+    <path class="tl-sq" d="M103.8 170.6l14.2 0.9 0.4 16.2 -14.1 -0.8z"/>
+    <path class="tl-sq on" d="M123.7 50.7l14.5 0.3 0.6 16.8 -13.2 0.5z" style="animation-delay:0.3s"/>
+    <path class="tl-sq on" d="M122.1 70.8l14.1 -0.1 -0.1 15.6 -14.8 0.2z" style="animation-delay:0.3s"/>
+    <path class="tl-sq on" d="M123.2 89.3l14.8 0.7 0.7 16.1 -14.2 -0.1z" style="animation-delay:0.3s"/>
+    <path class="tl-sq" d="M122.8 110.8l14.8 0.7 0 16 -13.7 -0.4z"/>
+    <path class="tl-sq" d="M122.4 130.9l13.6 -0.4 -0 15.3 -14 -0.6z"/>
+    <path class="tl-sq" d="M123.6 149.2l14.5 -0.4 0.5 16.5 -13.2 -0.6z"/>
+    <path class="tl-sq" d="M123.9 169.4l13.7 -0.9 -0 15.2 -13.9 0.8z"/>
+    <path class="tl-sq on" d="M143.5 50.3l13.3 0.9 -0.2 16.8 -14.6 -0.4z" style="animation-delay:0.4s"/>
+    <path class="tl-sq on" d="M143.8 70.4l13.4 -0.1 0.1 15.6 -14.5 -0.7z" style="animation-delay:0.4s"/>
+    <path class="tl-sq on" d="M143 89.8l13.7 -0 -0.3 15.8 -13.5 -0.6z" style="animation-delay:0.4s"/>
+    <path class="tl-sq" d="M142.3 109.9l13.6 -0 0.6 16.8 -13.4 0.8z"/>
+    <path class="tl-sq" d="M142.5 129.7l13.3 -0.4 -0.4 15.5 -14.3 0.8z"/>
+    <path class="tl-sq" d="M143 150.7l14 0.4 0.3 16.2 -13.2 0.2z"/>
+    <path class="tl-sq" d="M143 169.5l13.3 -0.1 -0.2 15.3 -13.2 -0.9z"/>
+    <path class="tl-sq on" d="M162.9 49.5l13.8 0.6 0.8 15.8 -13.6 0.7z" style="animation-delay:0.5s"/>
+    <path class="tl-sq on" d="M162.6 69.8l13.9 0.6 -0.4 16.7 -14.6 0.3z" style="animation-delay:0.5s"/>
+    <path class="tl-sq on" d="M163.2 89.2l13.7 0.6 -0.2 15.2 -14.1 0.1z" style="animation-delay:0.5s"/>
+    <path class="tl-sq" d="M162.9 109.9l14.8 0.3 -0.1 15.9 -13.5 -0.5z"/>
+    <path class="tl-sq" d="M163 130.5l13.3 -0.6 -0.8 16.3 -13.5 0.3z"/>
+    <path class="tl-sq" d="M163.2 149.2l13.8 -0.1 -0.3 15.6 -14.2 -0.5z"/>
+    <path class="tl-sq" d="M162.2 170.1l13.1 -0.1 -0.2 16.6 -13.6 -0.1z"/>
+    <path class="tl-sq on" d="M182.1 50.4l14.4 0.2 0.9 16 -14.2 0.1z" style="animation-delay:0.6s"/>
+    <path class="tl-sq on" d="M182.3 70.2l13.3 0.3 0.2 16.3 -14.6 0.4z" style="animation-delay:0.6s"/>
+    <path class="tl-sq on" d="M183.8 90.9l14.5 -0.6 0.5 15.4 -13.1 -0.8z" style="animation-delay:0.6s"/>
+    <path class="tl-sq" d="M182.1 109.8l13.2 0.8 0.8 15.6 -13.3 -0.3z"/>
+    <path class="tl-sq" d="M183.6 129.3l14.8 -0.1 -0.5 15.9 -14.9 -0.8z"/>
+    <path class="tl-sq" d="M183 150.2l14.9 0 -0.3 15.6 -14.9 0.7z"/>
+    <path class="tl-sq" d="M183.4 169.6l14.5 0.3 0.3 15.9 -13.3 0.8z"/>
+    <path class="tl-sq on" d="M203.5 49.4l13.9 0.3 0.8 16 -14 -0.8z" style="animation-delay:0.6s"/>
+    <path class="tl-sq on" d="M202.2 69.6l14.3 -0.5 0.5 16.3 -14.4 0z" style="animation-delay:0.6s"/>
+    <path class="tl-sq on" d="M203.6 89.2l14.2 0.5 0.8 15.7 -13.8 0.6z" style="animation-delay:0.6s"/>
+    <path class="tl-sq on" d="M202.6 110.5l14.4 0.8 -0.2 15.3 -14 0.3z" style="animation-delay:0.6s"/>
+    <path class="tl-sq" d="M203.7 130.5l14.1 0.6 0.6 16.2 -14.4 -0.9z"/>
+    <path class="tl-sq" d="M203.2 149.1l13.7 0.9 -0.4 16.3 -13.6 -0.3z"/>
+    <path class="tl-sq" d="M203.2 170.7l14.4 -0.3 0.9 16.3 -14.5 0.6z"/>
+    <path class="tl-sq on" d="M223.5 50.7l14.6 0.5 -0.2 16.5 -13.5 0.6z" style="animation-delay:0.7s"/>
+    <path class="tl-sq on" d="M222.5 70.9l14.1 0.7 0 16.5 -13.8 -0.4z" style="animation-delay:0.7s"/>
+    <path class="tl-sq on" d="M223 90.6l13.6 0.8 0.4 16.5 -14 0.4z" style="animation-delay:0.7s"/>
+    <path class="tl-sq" d="M223.2 109.8l13.1 0.1 0.3 16.1 -14.2 0.1z"/>
+    <path class="tl-sq" d="M222.3 130.3l13.2 -0.7 -0.8 16.8 -13.3 0.2z"/>
+    <path class="tl-sq" d="M223.8 149.5l14.3 -0 -0.7 16.1 -14.7 -0.4z"/>
+    <path class="tl-sq" d="M222.4 169.5l14.7 -0 0.1 15.4 -14.6 -0.7z"/>
+    <path class="tl-sq on" d="M243.4 50.1l14.4 0.2 -0.4 15.8 -14.2 0.8z" style="animation-delay:0.8s"/>
+    <path class="tl-sq on" d="M243.4 70.6l14.3 0.8 0.5 15.1 -14.8 -0.8z" style="animation-delay:0.8s"/>
+    <path class="tl-sq on" d="M243.7 89.5l13.9 0.2 -0.5 15.6 -13.3 -0.6z" style="animation-delay:0.8s"/>
+    <path class="tl-sq on" d="M243.6 109.9l14.3 -0.2 0.3 16.4 -14.1 -0.4z" style="animation-delay:0.8s"/>
+    <path class="tl-sq" d="M242.9 130.4l13.1 -0.5 -0.3 16.4 -14 -0.5z"/>
+    <path class="tl-sq" d="M243.7 150.1l14.7 -0.2 0.8 16.1 -14.3 -0.6z"/>
+    <path class="tl-sq" d="M243.5 169.4l14.6 0.6 -0.7 16.4 -13.6 -0.7z"/>
+    <path class="tl-sq on" d="M263.5 50.8l13.7 0.1 -0.2 15.5 -14.6 0.3z" style="animation-delay:0.9s"/>
+    <path class="tl-sq on" d="M263.8 69.3l13.1 0.1 -0.4 16.7 -14.4 -0.9z" style="animation-delay:0.9s"/>
+    <path class="tl-sq on" d="M262.7 89.8l13.9 -0.2 -0.4 16.8 -14.9 -0.5z" style="animation-delay:0.9s"/>
+    <path class="tl-sq" d="M263.6 109.5l13.5 -0.2 0.2 16.6 -13.5 -0.6z"/>
+    <path class="tl-sq" d="M263.8 129.4l14.6 0.6 -0.7 15.8 -14.5 -0.1z"/>
+    <path class="tl-sq" d="M263.5 150.5l14.5 -0.8 -0.4 16.8 -13.6 0.5z"/>
+    <path class="tl-sq" d="M262.4 169.4l14 0.2 -0.7 16.7 -13.9 0.8z"/>
+    <text class="hand tl-gn" x="300" y="98">one square =</text><text class="hand tl-gn" x="300" y="126">one retinol night</text>
+    <path class="hand-line" d="M296 104C284 108 278 112 272 116"/>
+    <g class="tl-row tl-keep">
+      <text class="tl-l lab-wide" x="40" y="230" text-anchor="start">Basics first</text>
+      <text class="tl-l lab-narrow" x="40" y="229" text-anchor="start">Basics first</text>
+      <path class="tl-bar" d="M43 235 L81 235 L77 257 L39 257Z" style="animation-delay:0s"/>
+      <path class="tl-pass" d="M43 236 L55 236 L51 256 L39 256Z" style="animation-delay:0s"/>
+    </g>
+    <g class="tl-row tl-adj">
+      <text class="tl-l lab-wide" x="80" y="286" text-anchor="start">2 nights a week</text>
+      <text class="tl-l lab-narrow" x="80" y="285" text-anchor="start">2 nights a week</text>
+      <path class="tl-bar" d="M83 291 L121 291.1 L117 313 L79 313Z" style="animation-delay:0.1s"/>
+      <path class="tl-pass" d="M83 292 L95 292.4 L91 312 L79 312Z" style="animation-delay:0.1s"/>
+    </g>
+    <g class="tl-row tl-imp">
+      <text class="tl-l lab-wide" x="120" y="342" text-anchor="start">3 nights a week</text>
+      <text class="tl-l lab-narrow" x="120" y="341" text-anchor="start">3 nights a week</text>
+      <path class="tl-bar" d="M123 347 L162 347.8 L201 347.1 L197 369 L158 368.4 L119 369Z" style="animation-delay:0.3s"/>
+      <path class="tl-pass" d="M123 348 L137 348.3 L133 368 L119 368Z" style="animation-delay:0.3s"/>
+    </g>
+    <g class="tl-row tl-full">
+      <text class="tl-l lab-wide" x="200" y="398" text-anchor="start">Every other night, if OK</text>
+      <text class="tl-l lab-narrow" x="200" y="397" text-anchor="start">Every other night, if OK</text>
+      <path class="tl-bar" d="M203 403 L242 402.7 L281 403 L277 425 L238 424.8 L199 425Z" style="animation-delay:0.4s"/>
+      <path class="tl-pass" d="M203 404 L217 404.4 L213 424 L199 424Z" style="animation-delay:0.4s"/>
+    </g>
+    <g class="tl-row tl-keep">
+      <text class="tl-l lab-wide" x="280" y="454" text-anchor="start">Month 4+: keep going</text>
+      <text class="tl-l lab-narrow" x="280" y="453" text-anchor="start">Month 4+: keep going</text>
+      <path class="tl-bar" d="M283 459 L319.8 458.8 L356.5 459.4 L393.2 458.7 L430 458.9 L466.8 459.1 L503.5 458.6 L540.2 458.8 L577 458.5 L573 481 L536.2 480.2 L499.5 481.7 L462.8 480.3 L426 481.3 L389.2 480.2 L352.5 481.1 L315.8 480.5 L279 481Z" style="animation-delay:0.6s"/>
+      <path class="tl-pass" d="M283 460 L297 460.1 L293 480 L279 480Z" style="animation-delay:0.6s"/>
+      <path class="tl-tail" d="M578 470L580 470" marker-end="url(#results-timeline-hd)"/>
+    </g>
+  </g>
+  <g class="tl-item{{ if eq $sel "tretinoin" }} is-on{{ end }}" data-id="tretinoin">
+    <g class="tl-band"><rect class="tl-hatch" x="180" y="48" width="100" height="234"/><path class="tl-bedge" d="M180 48 C180.1 61 180.5 100 180.5 126 C180.4 152 179.9 178 179.9 204 C179.8 230 180 269 180 282M280 48 C280.1 61 280.3 100 280.5 126 C280.6 152 280.8 178 280.7 204 C280.7 230 280.1 269 280 282"/></g>
+    <text class="hand tl-blab" x="230" y="42" text-anchor="middle">first results: weeks 8–12</text>
+    <g class="tl-row tl-adj">
+      <text class="tl-l lab-wide" x="40" y="70" text-anchor="start">Irritation (can last to week 12)</text>
+      <text class="tl-l lab-narrow" x="40" y="69" text-anchor="start">Irritation (can last to week 12)</text>
+      <path class="tl-bar" d="M43 75 L82 74.9 L121 75.3 L117 97 L78 96.6 L39 97Z" style="animation-delay:0s"/>
+      <path class="tl-pass" d="M43 76 L57 76.3 L53 96 L39 96Z" style="animation-delay:0s"/>
+      <path class="tl-tail" d="M122 86 C127.3 85.9 143.1 85.5 153.6 85.5 C164.1 85.5 174.7 85.7 185.2 85.9 C195.7 86 206.3 86.2 216.8 86.2 C227.3 86.2 237.9 86 248.4 85.9 C258.9 85.9 274.7 86 280 86"/>
+    </g>
+    <g class="tl-row tl-purge">
+      <text class="tl-l lab-wide" x="60" y="126" text-anchor="start">Acne: purging</text>
+      <text class="tl-l lab-narrow" x="60" y="125" text-anchor="start">Acne: purging</text>
+      <path class="tl-bar" d="M63 131 L112 131.1 L161 130.5 L157 153 L108 152.3 L59 153Z" style="animation-delay:0.1s"/>
+      <path class="tl-pass" d="M63 132 L77 131.5 L73 152 L59 152Z" style="animation-delay:0.1s"/>
+    </g>
+    <g class="tl-row tl-imp">
+      <text class="tl-l lab-wide" x="180" y="182" text-anchor="start">Clear improvement</text>
+      <text class="tl-l lab-narrow" x="180" y="181" text-anchor="start">Clear improvement</text>
+      <path class="tl-bar" d="M183 187 L232 186.7 L281 187.3 L277 209 L228 209.8 L179 209Z" style="animation-delay:0.3s"/>
+      <path class="tl-pass" d="M183 188 L197 187.8 L193 208 L179 208Z" style="animation-delay:0.3s"/>
+    </g>
+    <g class="tl-row tl-keep">
+      <text class="tl-l lab-wide" x="580" y="238" text-anchor="end">Best acne results; wrinkles later</text>
+      <text class="tl-l lab-narrow" x="580" y="237" text-anchor="end">Best acne results; wrinkles later</text>
+      <path class="tl-bar" d="M283 243 L319.8 242.4 L356.5 242.5 L393.2 243.2 L430 242.9 L466.8 243.1 L503.5 243.8 L540.2 243.4 L577 243 L573 265 L536.2 264.5 L499.5 264.2 L462.8 265.4 L426 264.4 L389.2 265.3 L352.5 264.3 L315.8 265.1 L279 265Z" style="animation-delay:0.4s"/>
+      <path class="tl-pass" d="M283 244 L297 243.9 L293 264 L279 264Z" style="animation-delay:0.4s"/>
+      <path class="tl-tail" d="M578 254L580 254" marker-end="url(#results-timeline-hd)"/>
+    </g>
+  </g>
+  <g class="tl-item{{ if eq $sel "adapalene" }} is-on{{ end }}" data-id="adapalene">
+    <g class="tl-band"><rect class="tl-hatch" x="100" y="48" width="100" height="234"/><path class="tl-bedge" d="M100 48 C100 61 99.9 100 99.8 126 C99.7 152 99.5 178 99.6 204 C99.6 230 99.9 269 100 282M200 48 C199.9 61 199.3 100 199.3 126 C199.3 152 199.9 178 200 204 C200.1 230 200 269 200 282"/></g>
+    <text class="hand tl-blab" x="150" y="42" text-anchor="middle">first results: weeks 4–8</text>
+    <g class="tl-row tl-adj">
+      <text class="tl-l lab-wide" x="40" y="70" text-anchor="start">Dryness, peeling</text>
+      <text class="tl-l lab-narrow" x="40" y="69" text-anchor="start">Dryness, peeling</text>
+      <path class="tl-bar" d="M43 75 L82 75.5 L121 75 L117 97 L78 96.4 L39 97Z" style="animation-delay:0s"/>
+      <path class="tl-pass" d="M43 76 L57 76.1 L53 96 L39 96Z" style="animation-delay:0s"/>
+    </g>
+    <g class="tl-row tl-purge">
+      <text class="tl-l lab-wide" x="60" y="126" text-anchor="start">Purging (settles by week 8)</text>
+      <text class="tl-l lab-narrow" x="60" y="125" text-anchor="start">Purging (settles by week 8)</text>
+      <path class="tl-bar" d="M63 131 L112 131.7 L161 131.1 L157 153 L108 153.7 L59 153Z" style="animation-delay:0.1s"/>
+      <path class="tl-pass" d="M63 132 L77 132.1 L73 152 L59 152Z" style="animation-delay:0.1s"/>
+      <path class="tl-tail" d="M162 142L200 142"/>
+    </g>
+    <g class="tl-row tl-imp">
+      <text class="tl-l lab-wide" x="100" y="182" text-anchor="start">Acne starts to improve</text>
+      <text class="tl-l lab-narrow" x="100" y="181" text-anchor="start">Acne starts to improve</text>
+      <path class="tl-bar" d="M103 187 L152 186.3 L201 187.2 L197 209 L148 209.8 L99 209Z" style="animation-delay:0.3s"/>
+      <path class="tl-pass" d="M103 188 L117 188.3 L113 208 L99 208Z" style="animation-delay:0.3s"/>
+    </g>
+    <g class="tl-row tl-full">
+      <text class="tl-l lab-wide" x="292" y="238" text-anchor="start">Judge it at week 12</text>
+      <text class="tl-l lab-narrow" x="292" y="237" text-anchor="start">Judge it at week 12</text>
+      <path class="tl-bar" d="M280.5 243 L290.9 253.8 L279.6 263.8 L269.4 253.9Z" style="animation-delay:0.4s"/>
+    </g>
+  </g>
+  <g class="tl-item{{ if eq $sel "benzoyl-peroxide" }} is-on{{ end }}" data-id="benzoyl-peroxide">
+    <g class="tl-band"><rect class="tl-hatch" x="60" y="48" width="60" height="290"/><path class="tl-bedge" d="M60 48 C60.1 60.1 60.5 96.3 60.5 120.5 C60.6 144.7 60.7 168.8 60.5 193 C60.4 217.2 60 241.3 59.9 265.5 C59.8 289.7 60 325.9 60 338M120 48 C119.9 60.1 119.6 96.3 119.4 120.5 C119.3 144.7 119.3 168.8 119.3 193 C119.3 217.2 119.2 241.3 119.4 265.5 C119.5 289.7 119.9 325.9 120 338"/></g>
+    <text class="hand tl-blab" x="138" y="42" text-anchor="middle">first results: weeks 2–4</text>
+    <g class="tl-row tl-imp">
+      <text class="tl-l lab-wide" x="40" y="70" text-anchor="start">Bacteria fall (days)</text>
+      <text class="tl-l lab-narrow" x="40" y="69" text-anchor="start">Bacteria fall (days)</text>
+      <path class="tl-bar" d="M43 75 L61 74.8 L57 97 L39 97Z" style="animation-delay:0s"/>
+      <path class="tl-pass" d="M43 76 L48 75.8 L44 96 L39 96Z" style="animation-delay:0s"/>
+    </g>
+    <g class="tl-row tl-adj">
+      <text class="tl-l lab-wide" x="40" y="126" text-anchor="start">Dryness, stinging</text>
+      <text class="tl-l lab-narrow" x="40" y="125" text-anchor="start">Dryness, stinging</text>
+      <path class="tl-bar" d="M43 131 L81 131.1 L77 153 L39 153Z" style="animation-delay:0.1s"/>
+      <path class="tl-pass" d="M43 132 L55 132.3 L51 152 L39 152Z" style="animation-delay:0.1s"/>
+    </g>
+    <g class="tl-row tl-imp">
+      <text class="tl-l lab-wide" x="60" y="182" text-anchor="start">Inflamed spots improve</text>
+      <text class="tl-l lab-narrow" x="60" y="181" text-anchor="start">Inflamed spots improve</text>
+      <path class="tl-bar" d="M63 187 L121 186.7 L117 209 L59 209Z" style="animation-delay:0.3s"/>
+      <path class="tl-pass" d="M63 188 L77 188.1 L73 208 L59 208Z" style="animation-delay:0.3s"/>
+    </g>
+    <g class="tl-row tl-full">
+      <text class="tl-l lab-wide" x="140" y="238" text-anchor="start">Best results</text>
+      <text class="tl-l lab-narrow" x="140" y="237" text-anchor="start">Best results</text>
+      <path class="tl-bar" d="M143 243 L201 243.1 L197 265 L139 265Z" style="animation-delay:0.4s"/>
+      <path class="tl-pass" d="M143 244 L157 243.6 L153 264 L139 264Z" style="animation-delay:0.4s"/>
+    </g>
+    <g class="tl-row tl-keep">
+      <text class="tl-l lab-wide" x="200" y="294" text-anchor="start">Keep using to maintain</text>
+      <text class="tl-l lab-narrow" x="200" y="293" text-anchor="start">Keep using to maintain</text>
+      <path class="tl-bar" d="M203 299 L240.4 298.7 L277.8 298.5 L315.2 299.2 L352.6 298.5 L390 298.5 L427.4 299.5 L464.8 299.2 L502.2 299.4 L539.6 298.4 L577 299.1 L573 321 L535.6 321 L498.2 320.5 L460.8 321.6 L423.4 321.6 L386 320.9 L348.6 320.8 L311.2 320.5 L273.8 321 L236.4 320.6 L199 321Z" style="animation-delay:0.6s"/>
+      <path class="tl-pass" d="M203 300 L217 299.9 L213 320 L199 320Z" style="animation-delay:0.6s"/>
+      <path class="tl-tail" d="M578 310L580 310" marker-end="url(#results-timeline-hd)"/>
+    </g>
+  </g>
+  <g class="tl-item{{ if eq $sel "azelaic-acid" }} is-on{{ end }}" data-id="azelaic-acid">
+    <g class="tl-band"><rect class="tl-hatch" x="100" y="48" width="60" height="178"/><path class="tl-bedge" d="M100 48 C99.9 62.8 99.4 107.3 99.4 137 C99.4 166.7 99.9 211.2 100 226M160 48 C160.1 62.8 160.6 107.3 160.6 137 C160.6 166.7 160.1 211.2 160 226"/></g>
+    <text class="hand tl-blab" x="138" y="42" text-anchor="middle">first results: weeks 4–6</text>
+    <g class="tl-row tl-adj">
+      <text class="tl-l lab-wide" x="40" y="70" text-anchor="start">Mild tingling at first</text>
+      <text class="tl-l lab-narrow" x="40" y="69" text-anchor="start">Mild tingling at first</text>
+      <path class="tl-bar" d="M43 75 L61 75.4 L57 97 L39 97Z" style="animation-delay:0s"/>
+      <path class="tl-pass" d="M43 76 L48 76.1 L44 96 L39 96Z" style="animation-delay:0s"/>
+    </g>
+    <g class="tl-row tl-imp">
+      <text class="tl-l lab-wide" x="100" y="126" text-anchor="start">Acne may improve</text>
+      <text class="tl-l lab-narrow" x="100" y="125" text-anchor="start">Acne may improve</text>
+      <path class="tl-bar" d="M103 131 L161 131.5 L157 153 L99 153Z" style="animation-delay:0.1s"/>
+      <path class="tl-pass" d="M103 132 L117 131.8 L113 152 L99 152Z" style="animation-delay:0.1s"/>
+    </g>
+    <g class="tl-row tl-imp">
+      <text class="tl-l lab-wide" x="180" y="182" text-anchor="start">Dark marks fade (slower)</text>
+      <text class="tl-l lab-narrow" x="180" y="181" text-anchor="start">Dark marks fade (slower)</text>
+      <path class="tl-bar" d="M183 187 L218.6 187 L254.2 186.6 L289.8 186.2 L325.4 186.6 L361 186.5 L357 209 L321.4 209.5 L285.8 209.6 L250.2 209.3 L214.6 208.9 L179 209Z" style="animation-delay:0.3s"/>
+      <path class="tl-pass" d="M183 188 L197 188.4 L193 208 L179 208Z" style="animation-delay:0.3s"/>
+      <path class="tl-tail" d="M362 198 C367.1 198 382.4 197.9 392.6 197.9 C402.8 197.9 413 198 423.1 198 C433.3 198 443.5 197.9 453.7 198 C463.9 198.1 474.1 198.6 484.3 198.5 C494.5 198.5 504.7 197.8 514.9 197.7 C525 197.5 535.2 197.5 545.4 197.6 C555.6 197.6 570.9 197.9 576 198" marker-end="url(#results-timeline-hd)"/>
+    </g>
+  </g>
+  <g class="tl-item{{ if eq $sel "niacinamide" }} is-on{{ end }}" data-id="niacinamide">
+    <g class="tl-band"><rect class="tl-hatch" x="100" y="48" width="100" height="122"/><path class="tl-bedge" d="M100 48L100 170M200 48L200 170"/></g>
+    <text class="hand tl-blab" x="150" y="42" text-anchor="middle">first results: weeks 4–8</text>
+    <g class="tl-row tl-imp">
+      <text class="tl-l lab-wide" x="100" y="70" text-anchor="start">Texture, oil may improve</text>
+      <text class="tl-l lab-narrow" x="100" y="69" text-anchor="start">Texture, oil may improve</text>
+      <path class="tl-bar" d="M103 75 L152 74.9 L201 75.1 L197 97 L148 97.6 L99 97Z" style="animation-delay:0s"/>
+      <path class="tl-pass" d="M103 76 L117 76.4 L113 96 L99 96Z" style="animation-delay:0s"/>
+    </g>
+    <g class="tl-row tl-imp">
+      <text class="tl-l lab-wide" x="180" y="126" text-anchor="start">Dark spots (slower)</text>
+      <text class="tl-l lab-narrow" x="180" y="125" text-anchor="start">Dark spots (slower)</text>
+      <path class="tl-bar" d="M183 131 L232 131.8 L281 130.9 L277 153 L228 153.4 L179 153Z" style="animation-delay:0.1s"/>
+      <path class="tl-pass" d="M183 132 L197 131.7 L193 152 L179 152Z" style="animation-delay:0.1s"/>
+      <path class="tl-tail" d="M282 142 C287.4 142 303.8 142.1 314.7 142 C325.6 141.9 336.4 141.4 347.3 141.5 C358.2 141.5 369.1 142.3 380 142.3 C390.9 142.3 401.8 141.5 412.7 141.4 C423.6 141.4 434.4 141.7 445.3 141.8 C456.2 142 467.1 142.4 478 142.5 C488.9 142.5 499.8 142.2 510.7 142.2 C521.6 142.1 532.4 142.2 543.3 142.1 C554.2 142.1 570.6 142 576 142" marker-end="url(#results-timeline-hd)"/>
+    </g>
+  </g>
+  <g class="tl-item{{ if eq $sel "vitamin-c" }} is-on{{ end }}" data-id="vitamin-c">
+    <g class="tl-band"><rect class="tl-hatch" x="100" y="48" width="100" height="122"/><path class="tl-bedge" d="M100 48L100 170M200 48L200 170"/></g>
+    <text class="hand tl-blab" x="150" y="42" text-anchor="middle">first results: weeks 4–8</text>
+    <g class="tl-row tl-imp">
+      <text class="tl-l lab-wide" x="100" y="70" text-anchor="start">Brightening may show</text>
+      <text class="tl-l lab-narrow" x="100" y="69" text-anchor="start">Brightening may show</text>
+      <path class="tl-bar" d="M103 75 L152 74.5 L201 75.1 L197 97 L148 96.4 L99 97Z" style="animation-delay:0s"/>
+      <path class="tl-pass" d="M103 76 L117 76.3 L113 96 L99 96Z" style="animation-delay:0s"/>
+    </g>
+    <g class="tl-row tl-keep">
+      <text class="tl-l lab-wide" x="280" y="126" text-anchor="start">Longer-term benefits build</text>
+      <text class="tl-l lab-narrow" x="594" y="125" text-anchor="end">Longer-term benefits build</text>
+      <path class="tl-bar" d="M283 131 L319.8 131.8 L356.5 131 L393.2 131 L430 131.2 L466.8 131.4 L503.5 131.3 L540.2 131.8 L577 131.2 L573 153 L536.2 152.8 L499.5 152.8 L462.8 152.5 L426 152.6 L389.2 152.8 L352.5 153.8 L315.8 153.7 L279 153Z" style="animation-delay:0.1s"/>
+      <path class="tl-pass" d="M283 132 L297 132.2 L293 152 L279 152Z" style="animation-delay:0.1s"/>
+      <path class="tl-tail" d="M578 142L580 142" marker-end="url(#results-timeline-hd)"/>
+    </g>
+  </g>
+  <g class="tl-item{{ if eq $sel "sunscreen" }} is-on{{ end }}" data-id="sunscreen">
+    <g class="tl-row tl-full">
+      <text class="tl-l lab-wide" x="40" y="70" text-anchor="start">Protects once it's on</text>
+      <text class="tl-l lab-narrow" x="40" y="69" text-anchor="start">Protects once it's on</text>
+      <path class="tl-bar" d="M43 75 L81.1 74.1 L119.3 75.4 L157.4 75.5 L195.6 75 L233.7 75.5 L271.9 75.6 L310 75.2 L348.1 74.7 L386.3 75.1 L424.4 75.7 L462.6 74.3 L500.7 75.6 L538.9 74.7 L577 75 L573 97 L534.9 96.9 L496.7 97.9 L458.6 97.2 L420.4 97 L382.3 96.7 L344.1 96.8 L306 97.3 L267.9 97.8 L229.7 96.3 L191.6 96.7 L153.4 96.8 L115.3 96.6 L77.1 97.8 L39 97Z" style="animation-delay:0s"/>
+      <path class="tl-pass" d="M43 76 L57 75.8 L53 96 L39 96Z" style="animation-delay:0s"/>
+      <path class="tl-tail" d="M578 86L580 86" marker-end="url(#results-timeline-hd)"/>
+    </g>
+    <g class="tl-row tl-keep">
+      <text class="tl-l lab-wide" x="40" y="126" text-anchor="start">Less ageing, over years</text>
+      <text class="tl-l lab-narrow" x="40" y="125" text-anchor="start">Less ageing, over years</text>
+      <path class="tl-bar" d="M43 131 L81.1 130.8 L119.3 130.8 L157.4 130.9 L195.6 131.9 L233.7 131.6 L271.9 130.2 L310 130.9 L348.1 130.4 L386.3 131 L424.4 130.9 L462.6 131.3 L500.7 131.6 L538.9 131 L577 131.4 L573 153 L534.9 152.7 L496.7 152.3 L458.6 153.6 L420.4 153.6 L382.3 153.2 L344.1 152.6 L306 152.7 L267.9 152.2 L229.7 153.2 L191.6 152.5 L153.4 152.5 L115.3 152.6 L77.1 153.5 L39 153Z" style="animation-delay:0.1s"/>
+      <path class="tl-pass" d="M43 132 L57 132 L53 152 L39 152Z" style="animation-delay:0.1s"/>
+      <path class="tl-tail" d="M578 142L580 142" marker-end="url(#results-timeline-hd)"/>
+    </g>
+  </g>
+  <g class="tl-item{{ if eq $sel "collagen-peptides" }} is-on{{ end }}" data-id="collagen-peptides">
+    <g class="tl-band"><rect class="tl-hatch" x="100" y="48" width="60" height="122"/><path class="tl-bedge" d="M100 48L100 170M160 48L160 170"/></g>
+    <text class="hand tl-blab" x="138" y="42" text-anchor="middle">first results: weeks 4–6</text>
+    <g class="tl-row tl-imp">
+      <text class="tl-l lab-wide" x="100" y="70" text-anchor="start">Hydration may improve</text>
+      <text class="tl-l lab-narrow" x="100" y="69" text-anchor="start">Hydration may improve</text>
+      <path class="tl-bar" d="M103 75 L161 74.5 L157 97 L99 97Z" style="animation-delay:0s"/>
+      <path class="tl-pass" d="M103 76 L117 76.1 L113 96 L99 96Z" style="animation-delay:0s"/>
+    </g>
+    <g class="tl-row tl-full">
+      <text class="tl-l lab-wide" x="180" y="126" text-anchor="start">Elasticity, wrinkle depth</text>
+      <text class="tl-l lab-narrow" x="180" y="125" text-anchor="start">Elasticity, wrinkle depth</text>
+      <path class="tl-bar" d="M183 131 L232 131.9 L281 131.1 L277 153 L228 153.2 L179 153Z" style="animation-delay:0.1s"/>
+      <path class="tl-pass" d="M183 132 L197 132.1 L193 152 L179 152Z" style="animation-delay:0.1s"/>
+    </g>
+  </g>
+  <g class="tl-item{{ if eq $sel "zinc" }} is-on{{ end }}" data-id="zinc">
+    <g class="tl-band"><rect class="tl-hatch" x="100" y="48" width="60" height="122"/><path class="tl-bedge" d="M100 48L100 170M160 48L160 170"/></g>
+    <text class="hand tl-blab" x="138" y="42" text-anchor="middle">first results: weeks 4–6</text>
+    <g class="tl-row tl-imp">
+      <text class="tl-l lab-wide" x="100" y="70" text-anchor="start">Inflammation may ease</text>
+      <text class="tl-l lab-narrow" x="100" y="69" text-anchor="start">Inflammation may ease</text>
+      <path class="tl-bar" d="M103 75 L161 75.4 L157 97 L99 97Z" style="animation-delay:0s"/>
+      <path class="tl-pass" d="M103 76 L117 75.8 L113 96 L99 96Z" style="animation-delay:0s"/>
+    </g>
+    <g class="tl-row tl-full">
+      <text class="tl-l lab-wide" x="180" y="126" text-anchor="start">Acne trials: clear change</text>
+      <text class="tl-l lab-narrow" x="180" y="125" text-anchor="start">Acne trials: clear change</text>
+      <path class="tl-bar" d="M183 131 L232 131.4 L281 131.5 L277 153 L228 153.3 L179 153Z" style="animation-delay:0.1s"/>
+      <path class="tl-pass" d="M183 132 L197 131.8 L193 152 L179 152Z" style="animation-delay:0.1s"/>
+    </g>
+  </g>
+  <g class="tl-item{{ if eq $sel "nicotinamide" }} is-on{{ end }}" data-id="nicotinamide">
+    <g class="tl-row tl-imp">
+      <text class="tl-l lab-wide" x="40" y="70" text-anchor="start">NAD+ rises (days)</text>
+      <text class="tl-l lab-narrow" x="40" y="69" text-anchor="start">NAD+ rises (days)</text>
+      <path class="tl-bar" d="M43 75 L61 74.8 L57 97 L39 97Z" style="animation-delay:0s"/>
+      <path class="tl-pass" d="M43 76 L48 75.6 L44 96 L39 96Z" style="animation-delay:0s"/>
+    </g>
+    <g class="tl-row tl-keep">
+      <text class="tl-l lab-wide" x="280" y="126" text-anchor="start">Protection, over months</text>
+      <text class="tl-l lab-narrow" x="594" y="125" text-anchor="end">Protection, over months</text>
+      <path class="tl-bar" d="M283 131 L319.8 130.3 L356.5 130.5 L393.2 131.3 L430 131.4 L466.8 130.9 L503.5 130.8 L540.2 130.7 L577 131.2 L573 153 L536.2 152.4 L499.5 152.9 L462.8 152.2 L426 153.1 L389.2 153 L352.5 152.2 L315.8 153.2 L279 153Z" style="animation-delay:0.1s"/>
+      <path class="tl-pass" d="M283 132 L297 132.4 L293 152 L279 152Z" style="animation-delay:0.1s"/>
+      <path class="tl-tail" d="M578 142L580 142" marker-end="url(#results-timeline-hd)"/>
+    </g>
+  </g>
+  <g class="tl-item{{ if eq $sel "acne" }} is-on{{ end }}" data-id="acne">
+    <g class="tl-band"><rect class="tl-hatch" x="100" y="48" width="100" height="346"/><path class="tl-bedge" d="M100 48 C100.1 62.4 100.7 105.7 100.7 134.5 C100.7 163.3 100.5 192.2 100.3 221 C100 249.8 99.4 278.7 99.3 307.5 C99.3 336.3 99.9 379.6 100 394M200 48 C199.9 62.4 199.3 105.7 199.2 134.5 C199.1 163.3 199.3 192.2 199.5 221 C199.7 249.8 200.2 278.7 200.3 307.5 C200.4 336.3 200 379.6 200 394"/></g>
+    <text class="hand tl-blab" x="150" y="42" text-anchor="middle">first results: weeks 4–8</text>
+    <g class="tl-row tl-keep">
+      <text class="tl-l lab-wide" x="40" y="70" text-anchor="start">Basics + benzoyl peroxide</text>
+      <text class="tl-l lab-narrow" x="40" y="69" text-anchor="start">Basics + benzoyl peroxide</text>
+      <path class="tl-bar" d="M43 75 L81 74.7 L77 97 L39 97Z" style="animation-delay:0s"/>
+      <path class="tl-pass" d="M43 76 L55 75.7 L51 96 L39 96Z" style="animation-delay:0s"/>
+    </g>
+    <g class="tl-row tl-keep">
+      <text class="tl-l lab-wide" x="80" y="126" text-anchor="start">Add adapalene, alternate nights</text>
+      <text class="tl-l lab-narrow" x="80" y="125" text-anchor="start">Add adapalene, alternate nights</text>
+      <path class="tl-bar" d="M83 131 L121 130.5 L117 153 L79 153Z" style="animation-delay:0.1s"/>
+      <path class="tl-pass" d="M83 132 L95 132 L91 152 L79 152Z" style="animation-delay:0.1s"/>
+    </g>
+    <g class="tl-row tl-adj">
+      <text class="tl-l lab-wide" x="40" y="182" text-anchor="start">Dryness, peeling</text>
+      <text class="tl-l lab-narrow" x="40" y="181" text-anchor="start">Dryness, peeling</text>
+      <path class="tl-bar" d="M43 187 L82 186.4 L121 186.7 L117 209 L78 209.8 L39 209Z" style="animation-delay:0.3s"/>
+      <path class="tl-pass" d="M43 188 L57 188.2 L53 208 L39 208Z" style="animation-delay:0.3s"/>
+    </g>
+    <g class="tl-row tl-purge">
+      <text class="tl-l lab-wide" x="60" y="238" text-anchor="start">Purging (adapalene)</text>
+      <text class="tl-l lab-narrow" x="60" y="237" text-anchor="start">Purging (adapalene)</text>
+      <path class="tl-bar" d="M63 243 L112 243.6 L161 242.6 L157 265 L108 265.7 L59 265Z" style="animation-delay:0.4s"/>
+      <path class="tl-pass" d="M63 244 L77 243.8 L73 264 L59 264Z" style="animation-delay:0.4s"/>
+    </g>
+    <g class="tl-row tl-imp">
+      <text class="tl-l lab-wide" x="100" y="294" text-anchor="start">Fewer new spots</text>
+      <text class="tl-l lab-narrow" x="100" y="293" text-anchor="start">Fewer new spots</text>
+      <path class="tl-bar" d="M103 299 L152 298.6 L201 298.6 L197 321 L148 321 L99 321Z" style="animation-delay:0.6s"/>
+      <path class="tl-pass" d="M103 300 L117 300.5 L113 320 L99 320Z" style="animation-delay:0.6s"/>
+    </g>
+    <g class="tl-row tl-full">
+      <text class="tl-l lab-wide" x="180" y="350" text-anchor="start">Fair test of the routine</text>
+      <text class="tl-l lab-narrow" x="180" y="349" text-anchor="start">Fair test of the routine</text>
+      <path class="tl-bar" d="M183 355 L232 354.3 L281 355.1 L277 377 L228 376.5 L179 377Z" style="animation-delay:0.8s"/>
+      <path class="tl-pass" d="M183 356 L197 356 L193 376 L179 376Z" style="animation-delay:0.8s"/>
+    </g>
+  </g>
+  <g class="tl-ax" data-tl-ax transform="translate(0 {{ $cur.ax }})" aria-hidden="true">
+    <path class="tl-axis" d="M36 0 C42.1 0.1 60.4 0.3 72.7 0.4 C84.9 0.5 97.1 0.6 109.3 0.6 C121.6 0.6 133.8 0.5 146 0.3 C158.2 0.1 170.4 -0.6 182.7 -0.6 C194.9 -0.6 207.1 0.4 219.3 0.5 C231.6 0.5 243.8 -0.4 256 -0.4 C268.2 -0.3 280.4 0.8 292.7 0.8 C304.9 0.8 317.1 -0.2 329.3 -0.4 C341.6 -0.6 353.8 -0.4 366 -0.4 C378.2 -0.4 390.4 -0.5 402.7 -0.5 C414.9 -0.6 427.1 -0.6 439.3 -0.5 C451.6 -0.5 463.8 -0.4 476 -0.2 C488.2 0.1 500.4 0.7 512.7 0.8 C524.9 1 537.1 0.9 549.3 0.7 C561.6 0.6 579.9 0.1 586 0" marker-end="url(#results-timeline-hd)"/>
+    <path class="tl-tick" d="M39.5 -3l-0.2 11.9M59.8 -3l-0.6 10.2M80.2 -3l0.2 11.3M100.4 -3l0.4 11.7M120.3 -3l-0.2 10.9M140.2 -3l-0.1 10.2M159.8 -3l-0.1 10.6M179.5 -3l0.1 10.5M200.1 -3l-0.2 11.3M220.4 -3l0 10.7M240.2 -3l-0.3 11.5M260.5 -3l0.4 11.2M280.5 -3l0.1 11.3M299.4 -3l-0.1 10.6M319.5 -3l-0.5 11.2M339.6 -3l-0.1 11.8M359.5 -3l-0.2 11.2M380.3 -3l-0.1 10.1M400 -3l-0.5 10.5M420.1 -3l-0.4 10.1M440.5 -3l-0.5 11.6M460.3 -3l0.4 10M479.5 -3l0.5 10.9M500 -3l-0.5 10.5M519.4 -3l-0 10.6M540.3 -3l0.4 10.6M560.6 -3l-0.2 10.2"/><path class="tl-tick tl-big" d="M40 -6v15M120 -6v15M200 -6v15M280 -6v15M360 -6v15M440 -6v15M520 -6v15"/>
+    <text class="hand tl-num" x="40" y="32" text-anchor="middle">0</text><text class="hand tl-num" x="120" y="32" text-anchor="middle">4</text><text class="hand tl-num" x="200" y="32" text-anchor="middle">8</text><text class="hand tl-num" x="280" y="32" text-anchor="middle">12</text><text class="hand tl-num" x="360" y="32" text-anchor="middle">16</text><text class="hand tl-num" x="440" y="32" text-anchor="middle">20</text><text class="hand tl-num" x="520" y="32" text-anchor="middle">24</text>
+    <text class="hand tl-mo" x="127" y="58" text-anchor="middle">~1 month</text><text class="hand tl-mo" x="300" y="58" text-anchor="middle">~3 months</text><text class="hand tl-mo" x="582" y="58" text-anchor="end">6 months +</text>
+    <text class="hand tl-axl" x="300" y="86" text-anchor="middle">weeks since starting</text>
+  </g>
 </svg>
 <div class="tl-play">
   <button type="button" class="ex__btn" data-tl-play aria-pressed="false">Play weeks</button>
   <label class="tl-rl"><span>Week <b data-tl-wk>12</b></span><input type="range" class="ex__range" min="1" max="26" step="1" value="12" data-tl-range aria-label="Week since starting"></label>
 </div>
+<div class="tl-renew">
+<svg class="tl-cyc" viewBox="0 0 120 150" aria-hidden="true" focusable="false">
+  <rect class="tl-cy-derm" x="4" y="122" width="112" height="26" rx="3"/>
+  <path class="tl-cy-epi" d="M4 44H116V125.3L116 125.3L108 121.9L100 120L92 121.1L84 124.4L76 127.3L68 127.8L60 125.5L52 122.1L44 120.1L36 121L28 124.1L20 127.2L12 127.9L4 125.7Z"/>
+  <ellipse class="tl-cy-cell" cx="10" cy="114" rx="6" ry="7"/>
+  <ellipse class="tl-cy-cell" cx="25" cy="114" rx="6" ry="7"/>
+  <ellipse class="tl-cy-cell" cx="40" cy="114" rx="6" ry="7"/>
+  <ellipse class="tl-cy-cell" cx="85" cy="114" rx="6" ry="7"/>
+  <ellipse class="tl-cy-cell" cx="100" cy="114" rx="6" ry="7"/>
+  <ellipse class="tl-cy-cell" cx="18" cy="100" rx="7.5" ry="6"/>
+  <ellipse class="tl-cy-cell" cx="36" cy="100" rx="7.5" ry="6"/>
+  <ellipse class="tl-cy-cell" cx="72" cy="100" rx="7.5" ry="6"/>
+  <ellipse class="tl-cy-cell" cx="90" cy="100" rx="7.5" ry="6"/>
+  <ellipse class="tl-cy-cell" cx="108" cy="100" rx="7.5" ry="6"/>
+  <ellipse class="tl-cy-cell" cx="10" cy="86" rx="8.5" ry="5.2"/>
+  <ellipse class="tl-cy-cell" cx="30" cy="86" rx="8.5" ry="5.2"/>
+  <ellipse class="tl-cy-cell" cx="90" cy="86" rx="8.5" ry="5.2"/>
+  <ellipse class="tl-cy-cell" cx="110" cy="86" rx="8.5" ry="5.2"/>
+  <ellipse class="tl-cy-cell" cx="18" cy="72" rx="9.5" ry="4.4"/>
+  <ellipse class="tl-cy-cell" cx="40" cy="72" rx="9.5" ry="4.4"/>
+  <ellipse class="tl-cy-cell" cx="84" cy="72" rx="9.5" ry="4.4"/>
+  <ellipse class="tl-cy-cell" cx="106" cy="72" rx="9.5" ry="4.4"/>
+  <ellipse class="tl-cy-cell" cx="10" cy="58" rx="10.5" ry="3.6"/>
+  <ellipse class="tl-cy-cell" cx="34" cy="58" rx="10.5" ry="3.6"/>
+  <ellipse class="tl-cy-cell" cx="82" cy="58" rx="10.5" ry="3.6"/>
+  <ellipse class="tl-cy-cell" cx="106" cy="58" rx="10.5" ry="3.6"/>
+  <rect class="tl-cy-brick" x="4" y="22" width="22" height="5.5" rx="2.5"/>
+  <rect class="tl-cy-brick" x="29" y="22" width="22" height="5.5" rx="2.5"/>
+  <rect class="tl-cy-brick" x="54" y="22" width="22" height="5.5" rx="2.5"/>
+  <rect class="tl-cy-brick" x="79" y="22" width="22" height="5.5" rx="2.5"/>
+  <rect class="tl-cy-brick" x="104" y="22" width="12" height="5.5" rx="2.5"/>
+  <rect class="tl-cy-brick" x="4" y="29" width="22" height="5.5" rx="2.5"/>
+  <rect class="tl-cy-brick" x="19" y="29" width="22" height="5.5" rx="2.5"/>
+  <rect class="tl-cy-brick" x="44" y="29" width="22" height="5.5" rx="2.5"/>
+  <rect class="tl-cy-brick" x="69" y="29" width="22" height="5.5" rx="2.5"/>
+  <rect class="tl-cy-brick" x="94" y="29" width="22" height="5.5" rx="2.5"/>
+  <rect class="tl-cy-brick" x="4" y="36" width="22" height="5.5" rx="2.5"/>
+  <rect class="tl-cy-brick" x="29" y="36" width="22" height="5.5" rx="2.5"/>
+  <rect class="tl-cy-brick" x="54" y="36" width="22" height="5.5" rx="2.5"/>
+  <rect class="tl-cy-brick" x="79" y="36" width="22" height="5.5" rx="2.5"/>
+  <rect class="tl-cy-brick" x="104" y="36" width="12" height="5.5" rx="2.5"/>
+  <path class="tl-cy-surf" d="M4 21H116"/>
+  <path class="tl-cy-path" d="M60 118V30"/>
+  <g class="tl-cy-mv" data-tl-cell><g class="tl-cy-sq"><ellipse class="tl-cy-me" cx="60" cy="118" rx="9" ry="8"/><circle class="tl-cy-nuc" cx="60" cy="118" r="2.6"/></g></g>
+  <text class="tl-cy-t" x="6" y="15">surface</text><text class="tl-cy-t" x="6" y="145">base</text>
+</svg>
+  <p class="tl-cyc-l"><span class="tl-cyc-h">Why it takes weeks:</span> new skin cells start at the base of the epidermis and take about 4 to 8 weeks to rise, flatten and reach the surface (studies differ, and it slows with age). This cell is <b data-tl-cyc>4 weeks</b> into its trip.</p>
+</div>
 <p class="ex__readout" aria-live="polite" data-tl-out>{{ $cur.src }}: {{ $cur.sum }}</p>
 <p class="tl-sum" data-tl-sum hidden></p>
 <p class="tl-doc"><b>Watch for:</b> <span data-tl-doc>{{ $cur.doc }}</span></p>
-<p class="tl-key" aria-hidden="true"><span class="tl-adj">adjusting</span> <span class="tl-purge">purging</span> <span class="tl-imp">improving</span> <span class="tl-full">best results / judge it</span> <span class="tl-keep">ongoing</span></p>
+<p class="tl-key" aria-hidden="true"><span class="tl-adj">adjusting</span> <span class="tl-purge">purging</span> <span class="tl-imp">improving</span> <span class="tl-full">best results / judge it</span> <span class="tl-keep">ongoing</span> <span class="tl-win">first results</span></p>
 <figcaption>Most changes take weeks, not days, and an early rough patch with retinoids is expected. Give a product the time its page suggests before judging it, and see a doctor sooner if the warning signs above appear.
-{{ partial "ex-sources.html" (slice "kafi2007" "weiss1988" "millikan2001" "reynolds2024" "bissett2005" "humbert2003" "hughes2013" "proksch2014" "dreno2001" "chen2015") }}</figcaption>
+{{ partial "ex-sources.html" (slice "weinstein1965" "hoath2003" "kafi2007" "weiss1988" "millikan2001" "reynolds2024" "bissett2005" "humbert2003" "hughes2013" "proksch2014" "dreno2001" "chen2015") }}</figcaption>

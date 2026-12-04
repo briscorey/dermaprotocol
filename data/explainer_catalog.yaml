@@ -1,8 +1,12 @@
 # Every explainer, grouped for the /how-skin-works/ hub. Order = order on the hub.
 - {name: skin-layers, group: "How skin works", title: "How far does it get in?"}
+- {name: cell-journey, group: "How skin works", title: "A skin cell's 4-week journey"}
+- {name: molecule-ruler, group: "How skin works", title: "Is it small enough to get in?"}
 - {name: skin-barrier, group: "How skin works", title: "The brick wall that keeps water in"}
 - {name: uv-sunscreen, group: "How skin works", title: "What sunlight does, and what SPF means"}
 - {name: ph-scale, group: "How skin works", title: "Why acidity matters"}
+- {name: photoageing, group: "How skin works", title: "How the sun ages skin"}
+- {name: itch-scratch, group: "How skin works", title: "The eczema itch–scratch cycle"}
 - {name: retinoid-pathway, group: "How the ingredients work", title: "From retinol to retinoic acid"}
 - {name: exfoliation, group: "How the ingredients work", title: "AHA on the surface, BHA in the pore"}
 - {name: acne-pathway, group: "How the ingredients work", title: "Four steps to a spot, and what blocks each"}

@@ -1,0 +1,115 @@
+/* How the sun ages skin (generated SVG: tools/gen_photoageing.py). Tissue palette from organic.css.
+   static/js/ex/photoageing.js sets --d --w --w2 --el --ros --mmp --pro and data-sun/ret/ao on the <svg>. */
+.ex--photoageing .pa-air{fill:var(--tx-air);opacity:.55}
+.ex--photoageing .pa-derm{fill:var(--tx-dermis)}
+.ex--photoageing .pa-pap{fill:var(--tx-dermis-up)}
+.ex--photoageing .pa-vessel{fill:none;stroke:var(--tx-vessel);stroke-width:11;stroke-linecap:round}
+.ex--photoageing .pa-cap{fill:none;stroke:var(--tx-vessel);stroke-width:3.5;stroke-linecap:round}
+.ex--photoageing .pa-epi{fill:var(--tx-epi);stroke:var(--tx-outline);stroke-width:2}
+.ex--photoageing .pa-kb,.ex--photoageing .pa-ks{fill:var(--tx-cell);stroke:var(--tx-outline);stroke-width:.8}
+.ex--photoageing .pa-ks{opacity:.85}
+.ex--photoageing .pa-kg{fill:var(--tx-corneum);stroke:var(--tx-outline);stroke-width:.8}
+.ex--photoageing .pa-nuc{fill:var(--tx-nucleus)}
+.ex--photoageing .pa-lipid{fill:var(--tx-lipid)}
+.ex--photoageing .pa-brick{fill:var(--tx-corneum);stroke:var(--tx-outline);stroke-width:1}
+.ex--photoageing .pa-surface{fill:none;stroke:var(--tx-outline);stroke-width:2.2}
+.ex--photoageing .pa-fb path,.ex--photoageing .pa-k-fb{fill:var(--tx-fibro);stroke:var(--tx-outline);stroke-width:1}
+.ex--photoageing .pa-sun path{fill:var(--tx-visible);stroke:var(--tx-outline);stroke-width:1.6}
+.ex--photoageing .pa-sun .pa-sunr{fill:none;stroke:var(--tx-visible);stroke-width:3;stroke-linecap:round}
+.ex--photoageing .pa-ah{fill:var(--f-retinoid)}
+.ex--photoageing .pa-nts{font-size:19px;opacity:.8}
+
+/* collagen: segments drift apart, shrink and fade as --d rises */
+.ex--photoageing .pa-seg{fill:none;stroke:var(--tx-collagen);stroke-width:7.5;stroke-linecap:round;
+  transform-box:fill-box;transform-origin:center;opacity:calc(.92 - var(--d)*.3);
+  transform:translate(calc(var(--d)*var(--x)),calc(var(--d)*var(--y))) rotate(calc(var(--d)*var(--r))) scale(calc(1 - var(--d)*.34),calc(1 - var(--d)*.2));
+  transition:transform .5s,opacity .5s}
+.ex--photoageing .pa-fray path{fill:none;stroke:var(--tx-collagen);stroke-width:1.6;stroke-linecap:round}
+.ex--photoageing .pa-fray{opacity:max(0,calc(var(--d)*1.5 - .2));transition:opacity .5s}
+.ex--photoageing .pa-ela path{fill:none;stroke:var(--tx-elastin);stroke-width:1.6}
+.ex--photoageing .pa-ela{opacity:calc(1 - var(--el)*.9);transition:opacity .5s}
+.ex--photoageing .pa-elc path,.ex--photoageing .pa-k-elc{fill:none;stroke:var(--tx-elastin);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.ex--photoageing .pa-elc{opacity:var(--el);transition:opacity .5s}
+.ex--photoageing .pa-pro path{fill:none;stroke:var(--tx-collagen);stroke-width:2.6;stroke-linecap:round}
+.ex--photoageing .pa-pro{opacity:var(--pro);transition:opacity .5s}
+.ex--photoageing .pa-new path{fill:none;stroke:var(--tx-collagen);stroke-width:6;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+.ex--photoageing .pa-new,.ex--photoageing .pa-retm,.ex--photoageing .pa-ao,.ex--photoageing .pa-film,.ex--photoageing .pa-nf,.ex--photoageing .pa-nn{opacity:0;transition:opacity .45s}
+.ex--photoageing .pa-retm circle{fill:var(--f-retinoid);stroke:var(--tx-outline);stroke-width:1}
+.ex--photoageing .pa-retsig{fill:none;stroke:var(--f-retinoid);stroke-width:2.2;stroke-dasharray:5 4}
+.ex--photoageing .pa-ao path{fill:var(--f-antioxidant);stroke:var(--tx-outline);stroke-width:1}
+.ex--photoageing .pa-film{fill:var(--f-sun);fill-opacity:.55}
+/* UV */
+.ex--photoageing .pa-uv path{fill:none;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:9 5}
+.ex--photoageing .pa-uvb{stroke:var(--tx-uvb)}
+.ex--photoageing .pa-uva{stroke:var(--tx-uva)}
+.ex--photoageing .pa-uv .pa-uvs{stroke-dasharray:none;stroke-width:4}
+.ex--photoageing .pa-uvsb{stroke:var(--tx-uvb)}.ex--photoageing .pa-uvsa{stroke:var(--tx-uva)}
+.ex--photoageing .pa-uv .pa-in,.ex--photoageing .pa-uvs{transition:opacity .45s}
+.ex--photoageing .pa-uval{fill:var(--tx-uva)}.ex--photoageing .pa-uvbl{fill:var(--tx-uvb)}
+.ex--photoageing .pa-lab .pa-uval,.ex--photoageing .pa-lab .pa-uvbl{font-size:24px}
+/* ROS and MMPs */
+.ex--photoageing .pa-ros path,.ex--photoageing .pa-k-ros{fill:var(--tx-visible);stroke:var(--tx-outline);stroke-width:1}
+.ex--photoageing .pa-ros{opacity:var(--ros);transition:opacity .5s}
+.ex--photoageing .pa-mb{fill:var(--tx-inflame);stroke:var(--tx-outline);stroke-width:1.1}
+.ex--photoageing .pa-mj{fill:var(--tx-inflame);stroke:var(--tx-outline);stroke-width:1.1;transform-origin:0 0}
+.ex--photoageing .pa-me{fill:var(--tx-outline)}
+.ex--photoageing .pa-mmp{opacity:var(--mmp);transition:opacity .5s}
+/* wrinkles */
+.ex--photoageing .pa-groove{fill:var(--tx-air)}
+.ex--photoageing .pa-gline{fill:none;stroke:var(--tx-outline);stroke-width:2;stroke-linejoin:round}
+.ex--photoageing .pa-crease,.ex--photoageing .pa-fine{transform-origin:0 96px;transition:transform .5s}
+.ex--photoageing .pa-crease{transform:scaleY(var(--w))}
+.ex--photoageing .pa-fine{transform:scaleY(var(--w2))}
+.ex--photoageing .pa-wl{opacity:max(0,calc(var(--w)*2 - .6));transition:opacity .5s}
+
+/* toggles */
+.ex--photoageing [data-sun="1"] .pa-film,.ex--photoageing [data-sun="1"] .pa-nf,
+.ex--photoageing [data-ret="1"] .pa-new,.ex--photoageing [data-ret="1"] .pa-retm,.ex--photoageing [data-ret="1"] .pa-nn,
+.ex--photoageing [data-ao="1"] .pa-ao{opacity:1}
+.ex--photoageing [data-sun="1"] .pa-uv .pa-in,.ex--photoageing [data-sun="1"] .pa-uvs{opacity:.14}
+.ex--photoageing [data-sun="1"] .pa-wl,.ex--photoageing [data-sun="1"] .pa-uva2{opacity:0}
+.ex--photoageing .pa-uva2{transition:opacity .45s}
+
+/* motion (paused off screen; none for reduced motion) */
+.ex--photoageing .pa-run .pa-uv path:not(.pa-uvs){animation:pa-flow .9s linear infinite}
+.ex--photoageing .pa-run .pa-ros path{transform-box:fill-box;transform-origin:center;animation:pa-flick 1.8s ease-in-out infinite}
+.ex--photoageing .pa-run .pa-mj{animation:pa-chomp .7s ease-in-out infinite}
+.ex--photoageing .pa-run[data-ret="1"] .pa-new path{animation:pa-grow 2.2s ease-out both}
+.ex--photoageing .pa-new .pa-newc{stroke:var(--tx-outline);stroke-width:9;opacity:.75}
+.ex--photoageing .pa-run[data-ret="1"] .pa-new path:nth-child(n+3){animation-delay:.5s}
+.ex--photoageing .pa-run[data-ret="1"] .pa-retm circle{animation:pa-soak 2.4s ease-out both}
+.ex--photoageing .pa-run[data-ret="1"] .pa-retsig{animation:pa-flow 1s linear infinite}
+.ex--photoageing .pa-run[data-ao="1"] .pa-ao path{animation:pa-bob 2.6s ease-in-out infinite}
+.ex--photoageing .pa-run .pa-fb{transform-box:fill-box;transform-origin:center;animation:dp-breathe 4.5s ease-in-out infinite}
+@keyframes pa-flow{to{stroke-dashoffset:-28}}
+@keyframes pa-flick{0%,100%{transform:scale(1)}50%{transform:scale(1.3) rotate(20deg)}}
+@keyframes pa-chomp{50%{transform:rotate(-24deg)}}
+@keyframes pa-grow{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes pa-soak{0%{transform:translateY(-70px);opacity:0}25%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes pa-bob{50%{transform:translate(2px,-3px)}}
+
+/* controls */
+.ex--photoageing .pa-ctl{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 16px;margin-top:10px}
+.ex--photoageing .pa-sl{flex:1 1 240px;display:flex;flex-direction:column;gap:4px;font-weight:700;color:var(--ink)}
+.ex--photoageing .pa-sl output{font-family:var(--font-hand);font-size:1.5rem;color:var(--hand-ink);line-height:1}
+.ex--photoageing .pa-sl input{min-height:40px;margin:0}
+.ex--photoageing .pa-play{border-style:dashed}
+.ex--photoageing .pa-tog--sun[aria-pressed="true"]{background:var(--f-sun);color:#fff;border-color:var(--f-sun)}
+.ex--photoageing .pa-tog--ret[aria-pressed="true"]{background:var(--f-retinoid);color:#fff;border-color:var(--f-retinoid)}
+.ex--photoageing .pa-tog--ao[aria-pressed="true"]{background:var(--f-antioxidant);color:#fff;border-color:var(--f-antioxidant)}
+[data-theme="dark"] .ex--photoageing .pa-tog[aria-pressed="true"]{color:#14213D}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .ex--photoageing .pa-tog[aria-pressed="true"]{color:#14213D}}
+.ex--photoageing .pa-key{list-style:none;display:flex;flex-wrap:wrap;gap:4px 16px;margin:10px 0 0;padding:0;font-size:.88rem;color:var(--text-secondary)}
+.ex--photoageing .pa-key li{display:flex;align-items:center;gap:5px;margin:0}
+.ex--photoageing .pa-key svg{width:24px;height:24px;flex:none;overflow:visible}
+.ex--photoageing .pa-k-col{fill:none;stroke:var(--tx-collagen);stroke-width:6;stroke-linecap:round}
+.ex--photoageing .ex__readout p{margin:0}
+.ex--photoageing .ex__readout p+p:not([hidden]){margin-top:6px}
+
+/* labels on phones */
+.ex--photoageing .lab-narrow{display:none;font-size:25px}
+@media(max-width:560px){
+  .ex--photoageing .lab-wide{display:none}.ex--photoageing .lab-narrow{display:inline}.ex--photoageing .pa-lab .leader{display:none}
+  .ex--photoageing .pa-lab text.hand{font-size:29px}.ex--photoageing .pa-lab .pa-uval,.ex--photoageing .pa-lab .pa-uvbl{font-size:30px}
+  .ex--photoageing .pa-lab .pa-nts{font-size:24px}
+}

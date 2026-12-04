@@ -186,7 +186,7 @@ a.preg-card:hover{transform:translate(-3px,-3px);box-shadow:4px 4px 0 var(--dn-s
 .mr-day.on{background:var(--f-c,var(--hl-moderate));transform:rotate(-4deg)}
 .mr-table tr.fam--retinoid{--f-c:var(--f-retinoid)}.mr-table tr.fam--exfoliant{--f-c:var(--f-exfoliant)}.mr-table tr.fam--antioxidant{--f-c:var(--f-antioxidant)}.mr-table tr.fam--brightener{--f-c:var(--f-brightener)}.mr-table tr.fam--antimicrobial{--f-c:var(--f-antimicrobial)}.mr-table tr.fam--barrier{--f-c:var(--f-barrier)}.mr-table tr.fam--sun{--f-c:var(--f-sun)}
 .mr-clear.confirm{background:var(--hl-against)}
-@media(max-width:860px){.mr-form{grid-template-columns:1fr 1fr}.mr-form button{grid-column:1/-1}.mr-grid{grid-template-columns:1fr}}
+@media(max-width:860px){.mr-form{grid-template-columns:repeat(2,minmax(0,1fr))}.mr-form select,.mr-form input{min-width:0;width:100%}.mr-form button{grid-column:1/-1}.mr-grid{grid-template-columns:1fr}}
 @media print{body *{visibility:hidden}.mr-grid,.mr-grid *,.mr-week,.mr-week *{visibility:visible}.mr-grid{position:absolute;left:0;top:0;width:100%}.mr-week{position:absolute;left:0;top:60%;width:100%}.mr-x,.mr-day{print-color-adjust:exact;-webkit-print-color-adjust:exact}.mr-x{display:none}}
 
 /* ═══ SUNSCREEN HELPER ═══ */

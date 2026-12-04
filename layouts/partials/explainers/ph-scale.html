@@ -12,40 +12,109 @@
 {{ $p := index (where $presets "id" $sel) 0 }}
 {{ $x := add 48 (mul 36 $p.ph) }}
 {{ $free := 0 }}{{ if gt $p.pka 0 }}{{ $free = math.Round (div 100 (add 1 (math.Pow 10 (sub $p.ph $p.pka)))) }}{{ end }}
+{{ $nfree := int (math.Round (div $free 10.0)) }}
 <div class="ex__head">
   <p class="ex__title">Acids work, and sting, at low pH</p>
   <p class="ex__lede">Tap a product to drop it on the indicator strip, or drag the slider to change its pH. The readout says what that pH means for your skin.</p>
 </div>
-<svg viewBox="0 0 600 350" role="img" aria-labelledby="ph-t ph-d">
-  <title id="ph-t">A pH indicator strip from 0 to 14</title>
-  <desc id="ph-d">Skin's surface sits at about pH 4.7. Vitamin C serums and acid exfoliants sit around pH 3 to 3.5, niacinamide near neutral, and most bar soap at pH 9 to 10. A meter shows how much of an acid is in its free, active form at the chosen pH.</desc>
+<svg viewBox="0 0 600 430" role="img" aria-labelledby="ph-scale-t ph-scale-d" data-ph-svg>
+  <title id="ph-scale-t">A pH indicator strip from 0 to 14</title>
+  <desc id="ph-scale-d">A hand-painted pH indicator strip from 0 to 14, red at the acid end through orange, yellow and green at neutral 7 to blue and purple at the alkaline end. A glass dropper above it drips the chosen product onto its pH. Under the strip: vitamin C serums and acid exfoliants sit around pH 3 to 3.5; skin's surface, its acid mantle, sits at about pH 4.7; niacinamide is near neutral at about 6; most bar soap is pH 9 to 10. Below, ten acid molecules show how much of an acid is in its free, uncharged form at the chosen pH: a free molecule still holds its hydrogen, a charged one has let it go. The lower the pH, the more molecules hold on to their hydrogen.</desc>
+  <defs><path id="ph-scale-dropp" d="M0 -6C2.4 -2.6 4.4 0 4.4 2.4A4.4 4.4 0 0 1 -4.4 2.4C-4.4 0 -2.4 -2.6 0 -6Z"/></defs>
   <g class="ph-strip">
-    {{ range $i := seq 0 14 }}<rect class="ph-cell ph-c{{ $i }}" x="{{ add 30 (mul 36 $i) }}" y="130" width="36" height="50" style="--i:{{ $i }}"/><text class="ph-num" x="{{ add 48 (mul 36 $i) }}" y="162" text-anchor="middle">{{ $i }}</text>{{ end }}
-    <rect class="ph-frame" x="30" y="130" width="540" height="50"/>
+   <g class="wash">
+    <path class="ph-cell" style="--i:0;fill:var(--ph0)" d="M34.5 129.1C37.4 126 44.4 128.7 49.2 128.3C54.1 128 60.7 123.8 63.4 126.9C66 130 64.7 140.7 65.1 147C65.5 153.2 66.3 159.2 65.6 164.4C65 169.6 64.2 175.7 61.1 178.2C58.1 180.6 51.8 179.2 47.3 179C42.8 178.8 36.9 179.6 34 176.9C31.1 174.2 30.3 167.7 30 162.6C29.7 157.6 31.2 152.1 32 146.5C32.7 140.9 31.6 132.1 34.5 129.1Z"/>
+    <path class="ph-cell" style="--i:1;fill:var(--ph1)" d="M70.6 126.3C73.4 123.2 80 125.3 84.3 125.7C88.7 126 94.1 125.3 96.8 128.4C99.5 131.4 99.4 138.2 100.4 144C101.3 149.9 103 157.6 102.6 163.4C102.1 169.1 100.7 176.1 97.6 178.6C94.5 181.1 88.9 178.4 84.1 178.4C79.3 178.4 71.8 181 69 178.6C66.2 176.1 67.5 169.3 67.3 163.6C67.2 157.9 67.4 150.5 67.9 144.3C68.5 138 67.9 129.4 70.6 126.3Z"/>
+    <path class="ph-cell" style="--i:2;fill:var(--ph2)" d="M104.9 126.7C107.4 123.8 113.8 126.6 118.8 126.6C123.7 126.5 131.3 123.3 134.5 126.3C137.6 129.4 137.3 138.6 137.7 144.8C138.1 151 137.3 158.2 136.7 163.6C136.1 169 136.9 174.7 134.1 177.2C131.4 179.8 124.9 178.6 119.9 178.9C115 179.2 107.6 181.6 104.6 179.1C101.5 176.5 101.6 169.3 101.5 163.4C101.3 157.6 103.2 150 103.8 143.9C104.3 137.8 102.4 129.6 104.9 126.7Z"/>
+    <path class="ph-cell" style="--i:3;fill:var(--ph3)" d="M141.4 128.8C144.3 125.4 150 126.5 154.6 126.7C159.3 126.9 166.4 126.5 169.3 129.8C172.3 133.2 171.5 141 172.4 146.8C173.2 152.6 174.8 159.6 174.4 164.8C174 170 172.8 175.6 169.8 178.2C166.7 180.7 160.9 179.8 156.1 179.9C151.2 180.1 143.4 181.8 140.7 179.3C138 176.7 140.2 169.9 139.6 164.6C139.1 159.3 137.2 153.3 137.5 147.3C137.8 141.4 138.6 132.2 141.4 128.8Z"/>
+    <path class="ph-cell" style="--i:4;fill:var(--ph4)" d="M177.4 127.5C180.5 124.4 188.2 126.2 193.2 126.1C198.2 126.1 204.8 124.3 207.4 127.3C210 130.3 208.5 138.6 208.7 144.2C208.8 149.8 208.9 155.4 208.3 161C207.7 166.6 207.7 175.1 205.2 177.7C202.7 180.4 198.2 176.7 193.4 176.8C188.6 177 179.6 181 176.5 178.5C173.5 176.1 175.3 167.5 174.9 161.9C174.5 156.3 173.7 150.7 174.1 144.9C174.5 139.2 174.2 130.6 177.4 127.5Z"/>
+    <path class="ph-cell" style="--i:5;fill:var(--ph5)" d="M213.7 128.4C216.1 125.4 222.2 129.2 226.8 129.2C231.3 129.3 237.7 126 240.9 128.6C244.1 131.3 245.3 139.1 246.1 145.1C247 151.2 246.4 159.2 245.8 164.9C245.3 170.6 245.7 177.1 242.6 179.5C239.4 181.8 231.9 179 226.9 179.1C221.9 179.1 215.6 182.2 212.8 179.6C210 177 210.3 168.9 210.2 163.5C210.1 158.1 211.6 153 212.2 147.1C212.8 141.3 211.2 131.4 213.7 128.4Z"/>
+    <path class="ph-cell" style="--i:6;fill:var(--ph6)" d="M249.7 128.9C252.5 125.8 260 128.3 264.6 128.3C269.3 128.3 275 125.7 277.6 128.7C280.2 131.7 279.4 140 280.2 146.1C281 152.2 282.8 159.8 282.6 165.2C282.3 170.7 281.7 176.8 278.6 179C275.4 181.1 268.4 178.3 263.5 178.4C258.6 178.5 251.8 182.2 249.2 179.7C246.5 177.3 248.1 169 247.8 163.6C247.6 158.1 247.3 153 247.6 147.2C247.9 141.4 246.8 132.1 249.7 128.9Z"/>
+    <path class="ph-cell" style="--i:7;fill:var(--ph7)" d="M286.3 129.1C289 126.1 295.1 128.5 299.6 128.4C304.2 128.2 310.5 125.3 313.6 128.3C316.6 131.4 317.4 140.4 318 146.4C318.5 152.5 317.2 159.3 316.6 164.6C316.1 170 317.6 176.2 314.6 178.6C311.6 181 303.6 179.1 298.6 179.1C293.7 179.2 287.8 181.3 285.1 178.9C282.4 176.4 283 169.6 282.7 164.3C282.4 158.9 282.6 152.6 283.2 146.7C283.8 140.9 283.5 132.2 286.3 129.1Z"/>
+    <path class="ph-cell" style="--i:8;fill:var(--ph8)" d="M322.2 128.4C325.4 125.1 332.1 126.6 336.9 126.7C341.7 126.7 348.4 125.4 351.2 128.7C354 132 353.2 140.9 353.7 146.5C354.3 152.2 355.1 157.7 354.5 162.7C353.9 167.8 353.2 174 350.3 176.8C347.4 179.6 341.7 179.3 336.9 179.5C332.2 179.8 324.7 180.9 321.7 178.2C318.8 175.5 320.1 168.7 319.4 163.3C318.8 158 317.4 151.8 317.9 146C318.3 140.2 319 131.6 322.2 128.4Z"/>
+    <path class="ph-cell" style="--i:9;fill:var(--ph9)" d="M358.3 127.9C361.3 125.2 367.6 128.2 372.3 128.3C377.1 128.5 384 126 386.6 128.8C389.2 131.5 387.5 138.9 387.9 144.7C388.3 150.5 389.4 157.9 389 163.6C388.6 169.2 388.2 176.4 385.4 178.7C382.6 181 377 177.7 372.4 177.5C367.8 177.3 360.9 180 357.7 177.4C354.6 174.8 354.1 167.6 353.6 162.1C353 156.7 353.5 150.5 354.3 144.8C355.1 139.1 355.3 130.7 358.3 127.9Z"/>
+    <path class="ph-cell" style="--i:10;fill:var(--ph10)" d="M392.5 127.3C395.4 124.3 402.7 127.2 407.7 127.1C412.7 127 419.3 123.9 422.5 126.7C425.6 129.4 425.9 137.6 426.3 143.5C426.7 149.3 425.7 156.3 424.9 161.8C424.2 167.2 424.6 173.7 421.9 176.3C419.3 179 413.8 177.4 408.9 177.6C404 177.9 395.7 180.2 392.5 177.7C389.3 175.2 390 167.9 389.7 162.5C389.3 157.1 389.9 151 390.4 145.1C390.8 139.2 389.6 130.3 392.5 127.3Z"/>
+    <path class="ph-cell" style="--i:11;fill:var(--ph11)" d="M430.7 128.7C433.6 125.6 440.4 128.8 444.9 128.7C449.4 128.6 455.1 124.9 457.8 127.9C460.6 130.9 460.7 140.4 461.5 146.6C462.2 152.8 463 159.9 462.5 165.2C462 170.5 461.4 176.4 458.5 178.5C455.6 180.6 450.1 178 445.1 178.1C440.1 178.2 431.7 181.6 428.7 179.1C425.7 176.6 427.4 168.2 427.1 162.9C426.9 157.6 426.6 153.2 427.2 147.5C427.8 141.8 427.7 131.8 430.7 128.7Z"/>
+    <path class="ph-cell" style="--i:12;fill:var(--ph12)" d="M465.6 127C468.3 124.2 474.7 128.1 479.4 128.5C484.1 128.8 490.7 126.2 493.9 129C497 131.9 497.9 139.7 498.4 145.5C498.8 151.4 497.2 158.8 496.5 164.1C495.8 169.4 497 174.9 494.2 177.5C491.4 180.1 484.2 179.8 479.5 179.7C474.8 179.6 468.6 180.2 465.8 177.2C463 174.2 463.2 167 462.7 161.7C462.3 156.3 462.7 150.9 463.1 145.1C463.6 139.3 462.9 129.8 465.6 127Z"/>
+    <path class="ph-cell" style="--i:13;fill:var(--ph13)" d="M502.6 128.5C505.1 125.6 510.1 127 514.6 127.1C519.1 127.1 526.3 125.9 529.6 128.8C532.8 131.7 533.5 138.9 534 144.4C534.5 149.8 533 156.2 532.5 161.6C532.1 167.1 534.3 174.3 531.6 177C528.9 179.8 521.2 178 516.3 178.1C511.4 178.3 505 180.6 502.2 177.9C499.4 175.1 499.9 167.1 499.5 161.5C499 156 499 150 499.5 144.5C500 139 500.1 131.4 502.6 128.5Z"/>
+    <path class="ph-cell" style="--i:14;fill:var(--ph14)" d="M537.3 127.5C540.2 124.5 547.3 127.2 552.1 127.4C556.8 127.6 562.9 125.9 565.8 128.8C568.7 131.6 569 138.6 569.5 144.3C569.9 150 568.9 157.1 568.5 162.9C568.2 168.8 570.1 176.8 567.4 179.2C564.6 181.5 556.9 177.5 552.1 177.3C547.3 177.1 541.4 180.1 538.6 177.9C535.7 175.6 535.6 169 535 163.6C534.4 158.3 534.8 151.5 535.2 145.5C535.6 139.5 534.5 130.5 537.3 127.5Z"/>
+   </g>
+   <path class="ph-frame" d="M28 126 C150 124.5 420 127.5 572 125.5 C573 146 572 164 572.5 180 C420 181.5 160 179 28.5 180 C27.5 162 28.5 144 28 126Z"/>
+   <text class="ph-num" x="48" y="161" text-anchor="middle">0</text>
+   <text class="ph-num" x="84" y="161" text-anchor="middle">1</text>
+   <text class="ph-num" x="120" y="161" text-anchor="middle">2</text>
+   <text class="ph-num" x="156" y="161" text-anchor="middle">3</text>
+   <text class="ph-num" x="192" y="161" text-anchor="middle">4</text>
+   <text class="ph-num" x="228" y="161" text-anchor="middle">5</text>
+   <text class="ph-num" x="264" y="161" text-anchor="middle">6</text>
+   <text class="ph-num" x="300" y="161" text-anchor="middle">7</text>
+   <text class="ph-num" x="336" y="161" text-anchor="middle">8</text>
+   <text class="ph-num" x="372" y="161" text-anchor="middle">9</text>
+   <text class="ph-num" x="408" y="161" text-anchor="middle">10</text>
+   <text class="ph-num" x="444" y="161" text-anchor="middle">11</text>
+   <text class="ph-num" x="480" y="161" text-anchor="middle">12</text>
+   <text class="ph-num" x="516" y="161" text-anchor="middle">13</text>
+   <text class="ph-num" x="552" y="161" text-anchor="middle">14</text>
+   <path class="hand-line draw ph-loop" pathLength="1" d="M221.2 121 C267.2 122 265.2 186 217.2 186 C168.2 186 169.2 122 229.2 118"/>
   </g>
-  <g class="ph-skin" aria-hidden="true">
-    <path class="ph-tri" d="M217 186l-9 14h18z"/>
-    <text x="217" y="222" text-anchor="middle">skin ≈ 4.7</text>
+  <g class="ph-notes" aria-hidden="true">
+   <path class="ph-brk ph-acid" d="M153 184 q1 7 4 7 h16.0 q3 0 4 -7"/>
+   <path class="ph-lead" d="M165 192 C165.0 198 140 198 128 204"/>
+   <path class="ph-tri" d="M217.2 184l-8 13h16z"/>
+   <path class="ph-lead" d="M217.2 198 V222"/>
+   <path class="ph-brk" d="M264 184 v8"/><path class="ph-lead" d="M264 193 V200"/>
+   <path class="ph-brk" d="M372 184 q1 7 5 7 h26 q4 0 5 -7"/>
+   <g class="lab-wide">
+    <text class="ph-l" x="100" y="218" text-anchor="middle">acid serums 3–3.5</text>
+    <text class="ph-l" x="274" y="218">niacinamide ≈ 6</text>
+    <text class="ph-skin" x="217.2" y="246" text-anchor="middle">skin ≈ 4.7</text>
+    <text class="hand ph-mantle" x="277.2" y="246">the acid mantle</text>
+    <text class="ph-l" x="570" y="246" text-anchor="end">most soap 9–10</text>
+   </g>
+   <g class="lab-narrow">
+    <text class="ph-l" x="96" y="222" text-anchor="middle">acids 3–3.5</text>
+    <text class="ph-l" x="274" y="222">niacinamide 6</text>
+    <text class="ph-skin" x="217.2" y="254" text-anchor="middle">skin 4.7</text>
+    <text class="hand ph-mantle" x="279.2" y="254">acid mantle</text>
+    <text class="ph-l" x="570" y="254" text-anchor="end">soap 9–10</text>
+   </g>
+   <path class="ph-lead" d="M406 192 C438 198 474 210 488 226"/>
+   <text class="ph-zone" x="30" y="282">← more acidic</text>
+   <text class="ph-zone" x="300" y="282" text-anchor="middle">neutral</text>
+   <text class="ph-zone" x="570" y="282" text-anchor="end">more alkaline →</text>
   </g>
-  <g class="ph-soap" aria-hidden="true">
-    <path class="ph-brk" d="M372 190v8h72v-8"/>
-    <text x="408" y="222" text-anchor="middle">most soap 9–10</text>
-  </g>
-  <g class="ph-zones" aria-hidden="true">
-    <text x="30" y="254">← more acidic</text>
-    <text x="570" y="254" text-anchor="end">more alkaline →</text>
-  </g>
-  <g class="ph-mark" data-ph-mark style="transform:translateX({{ $x }}px)">
-    <rect class="ph-bulb" x="-11" y="40" width="22" height="18"/>
-    <rect class="ph-tube" x="-6" y="58" width="12" height="44"/>
-    <path class="ph-tip" d="M-6 102h12l-6 14z"/>
-    <circle class="ph-drop" cx="0" cy="118" r="5"/>
-    <text class="ph-val" x="14" y="86" data-ph-val>pH {{ $p.ph }}</text>
+  <g class="ph-mark" data-ph-mark style="transform:translateX({{ $x }}px);--dc:var(--ph{{ int (math.Round $p.ph) }})">
+   <g class="ph-dropper">
+    <path class="ph-bulb" d="M-10 44C-14 30 -13 16 -6 12C-2 9.5 2 9.5 6 12C13 16 14 30 10 44Z"/>
+    <path class="ph-collar" d="M-11 43.5C-4 42.5 4 42.5 11 43.5L10.5 50C4 49 -4 49 -10.5 50Z"/>
+    <path class="ph-glass" d="M-6.5 50L-6 94C-6 98 -2.5 102 -1.6 112H1.6C2.5 102 6 98 6 94L6.5 50Z"/>
+    <path class="ph-liquid" d="M-4.2 74L-4 94C-4 97.5 -1.2 101 -.9 109H.9C1.2 101 4 97.5 4 94L4.2 74Z"/>
+    <path class="ph-shine" d="M-3 56V88"/>
+   </g>
+   <use class="ph-drop" href="#ph-scale-dropp" y="118"/>
+   <ellipse class="ph-ripple" cx="0" cy="130" rx="12" ry="3.5"/>
+   <text class="ph-val" x="16" y="74" data-ph-val>pH {{ $p.ph }}</text>
   </g>
   <g class="ph-meter">
-    <text x="30" y="290" data-ph-mtxt>{{ if $p.acid }}Free (uncharged) {{ $p.acid }}: about {{ $free }}%{{ else }}{{ $p.mnote }}{{ end }}</text>
-    <rect class="ph-mbox" x="30" y="302" width="540" height="26"/>
-    <rect class="ph-mfill" data-ph-mfill x="30" y="302" width="{{ mul 5.4 $free }}" height="26"/>
+   <text class="ph-mtxt" x="30" y="312" data-ph-mtxt>{{ if $p.acid }}Free (uncharged) {{ $p.acid }}: about {{ $free }}%{{ else }}{{ $p.mnote }}{{ end }}</text>
+   <g class="ph-mols{{ if not $p.acid }} is-off{{ end }}" data-ph-mols>
+    <g class="ph-mol{{ if ge 0 $nfree }} is-ion{{ end }}" transform="translate(52 362)"><path class="ph-body" d="M0 -13L11.3 -6.5V6.5L0 13-11.3 6.5V-6.5Z"/><text class="ph-minus" y="6" text-anchor="middle">−</text><g class="ph-h"><g class="ph-hb"><circle cx="15" cy="-14" r="7"/><text x="15" y="-10" text-anchor="middle">H</text><text class="ph-plus" x="24" y="-18">+</text></g></g></g>
+    <g class="ph-mol{{ if ge 1 $nfree }} is-ion{{ end }}" transform="translate(106 359)"><path class="ph-body" d="M0 -13L11.3 -6.5V6.5L0 13-11.3 6.5V-6.5Z"/><text class="ph-minus" y="6" text-anchor="middle">−</text><g class="ph-h"><g class="ph-hb"><circle cx="15" cy="-14" r="7"/><text x="15" y="-10" text-anchor="middle">H</text><text class="ph-plus" x="24" y="-18">+</text></g></g></g>
+    <g class="ph-mol{{ if ge 2 $nfree }} is-ion{{ end }}" transform="translate(160 359)"><path class="ph-body" d="M0 -13L11.3 -6.5V6.5L0 13-11.3 6.5V-6.5Z"/><text class="ph-minus" y="6" text-anchor="middle">−</text><g class="ph-h"><g class="ph-hb"><circle cx="15" cy="-14" r="7"/><text x="15" y="-10" text-anchor="middle">H</text><text class="ph-plus" x="24" y="-18">+</text></g></g></g>
+    <g class="ph-mol{{ if ge 3 $nfree }} is-ion{{ end }}" transform="translate(214 362)"><path class="ph-body" d="M0 -13L11.3 -6.5V6.5L0 13-11.3 6.5V-6.5Z"/><text class="ph-minus" y="6" text-anchor="middle">−</text><g class="ph-h"><g class="ph-hb"><circle cx="15" cy="-14" r="7"/><text x="15" y="-10" text-anchor="middle">H</text><text class="ph-plus" x="24" y="-18">+</text></g></g></g>
+    <g class="ph-mol{{ if ge 4 $nfree }} is-ion{{ end }}" transform="translate(268 358)"><path class="ph-body" d="M0 -13L11.3 -6.5V6.5L0 13-11.3 6.5V-6.5Z"/><text class="ph-minus" y="6" text-anchor="middle">−</text><g class="ph-h"><g class="ph-hb"><circle cx="15" cy="-14" r="7"/><text x="15" y="-10" text-anchor="middle">H</text><text class="ph-plus" x="24" y="-18">+</text></g></g></g>
+    <g class="ph-mol{{ if ge 5 $nfree }} is-ion{{ end }}" transform="translate(322 359)"><path class="ph-body" d="M0 -13L11.3 -6.5V6.5L0 13-11.3 6.5V-6.5Z"/><text class="ph-minus" y="6" text-anchor="middle">−</text><g class="ph-h"><g class="ph-hb"><circle cx="15" cy="-14" r="7"/><text x="15" y="-10" text-anchor="middle">H</text><text class="ph-plus" x="24" y="-18">+</text></g></g></g>
+    <g class="ph-mol{{ if ge 6 $nfree }} is-ion{{ end }}" transform="translate(376 362)"><path class="ph-body" d="M0 -13L11.3 -6.5V6.5L0 13-11.3 6.5V-6.5Z"/><text class="ph-minus" y="6" text-anchor="middle">−</text><g class="ph-h"><g class="ph-hb"><circle cx="15" cy="-14" r="7"/><text x="15" y="-10" text-anchor="middle">H</text><text class="ph-plus" x="24" y="-18">+</text></g></g></g>
+    <g class="ph-mol{{ if ge 7 $nfree }} is-ion{{ end }}" transform="translate(430 357)"><path class="ph-body" d="M0 -13L11.3 -6.5V6.5L0 13-11.3 6.5V-6.5Z"/><text class="ph-minus" y="6" text-anchor="middle">−</text><g class="ph-h"><g class="ph-hb"><circle cx="15" cy="-14" r="7"/><text x="15" y="-10" text-anchor="middle">H</text><text class="ph-plus" x="24" y="-18">+</text></g></g></g>
+    <g class="ph-mol{{ if ge 8 $nfree }} is-ion{{ end }}" transform="translate(484 362)"><path class="ph-body" d="M0 -13L11.3 -6.5V6.5L0 13-11.3 6.5V-6.5Z"/><text class="ph-minus" y="6" text-anchor="middle">−</text><g class="ph-h"><g class="ph-hb"><circle cx="15" cy="-14" r="7"/><text x="15" y="-10" text-anchor="middle">H</text><text class="ph-plus" x="24" y="-18">+</text></g></g></g>
+    <g class="ph-mol{{ if ge 9 $nfree }} is-ion{{ end }}" transform="translate(538 361)"><path class="ph-body" d="M0 -13L11.3 -6.5V6.5L0 13-11.3 6.5V-6.5Z"/><text class="ph-minus" y="6" text-anchor="middle">−</text><g class="ph-h"><g class="ph-hb"><circle cx="15" cy="-14" r="7"/><text x="15" y="-10" text-anchor="middle">H</text><text class="ph-plus" x="24" y="-18">+</text></g></g></g>
+   </g>
+   <g class="ph-key">
+    <g class="ph-mol" transform="translate(44 410) scale(.62)"><path class="ph-body" d="M0 -13L11.3 -6.5V6.5L0 13-11.3 6.5V-6.5Z"/><text class="ph-minus" y="6" text-anchor="middle">−</text><g class="ph-h"><g class="ph-hb"><circle cx="15" cy="-14" r="7"/><text x="15" y="-10" text-anchor="middle">H</text><text class="ph-plus" x="24" y="-18">+</text></g></g></g><text class="ph-k" x="66" y="416"><tspan class="lab-wide">free acid: holds its H, crosses into skin, can sting</tspan><tspan class="lab-narrow">free acid</tspan></text>
+   </g>
+   <g class="ph-key ph-key2">
+    <g class="ph-mol is-ion" transform="translate(500 410) scale(.62)"><path class="ph-body" d="M0 -13L11.3 -6.5V6.5L0 13-11.3 6.5V-6.5Z"/><text class="ph-minus" y="6" text-anchor="middle">−</text><g class="ph-h"><g class="ph-hb"><circle cx="15" cy="-14" r="7"/><text x="15" y="-10" text-anchor="middle">H</text><text class="ph-plus" x="24" y="-18">+</text></g></g></g><text class="ph-k" x="522" y="416"><tspan class="lab-wide">charged</tspan><tspan class="lab-narrow">charged</tspan></text>
+   </g>
   </g>
 </svg>
 <div class="ex__controls" role="group" aria-label="Choose a product">

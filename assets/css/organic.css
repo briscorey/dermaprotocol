@@ -1,0 +1,90 @@
+/* ─── Organic layer: the hand-drawn visual language shared by every diagram and page ───
+   Read docs/organic-style.md before changing this file. */
+
+/* Handwriting for annotations only (body text stays Atkinson). Caveat, SIL OFL, subset to Latin at weight 600.
+   If static/fonts/corey-hand.woff2 exists, baseof swaps in Corey's own hand instead. */
+@font-face{font-family:'Caveat Hand';font-style:normal;font-weight:600;font-display:swap;src:url('/fonts/caveat-600.woff2') format('woff2')}
+
+:root{
+  --font-hand:'Caveat Hand','Atkinson Next',system-ui,sans-serif;
+  /* Tissue palette: warm, watercolour-like colours for drawing skin. Use these, never ad-hoc hex, in diagrams. */
+  --tx-outline:#5B3A2E;      /* warm sepia ink for anatomy outlines (navy --ink stays for text and UI) */
+  --tx-air:#EAF4FB;          /* above the skin */
+  --tx-lipid:#F7E6C4;        /* lipid "mortar" between dead cells, sebum */
+  --tx-corneum:#E8C3A6;      /* dead, flattened corneocytes ("bricks") */
+  --tx-epi:#F4CDB8;          /* living epidermis */
+  --tx-cell:#EAAA90;         /* keratinocytes */
+  --tx-nucleus:#9C5A4A;
+  --tx-dermis:#F8DDD3;       /* dermis ground */
+  --tx-dermis-up:#FBE8E0;    /* looser papillary dermis */
+  --tx-collagen:#E39C86;     /* collagen bundles */
+  --tx-elastin:#C7889C;      /* elastic fibres */
+  --tx-fibro:#B9695A;        /* fibroblasts */
+  --tx-vessel:#D9534F;       /* blood */
+  --tx-vessel-wall:#A63A37;
+  --tx-fat:#FBEDC0;          /* fat cells */
+  --tx-fat-line:#DDB866;
+  --tx-melanin:#6E4128;      /* melanin, melanocytes */
+  --tx-hair:#3B2A20;
+  --tx-sebum:#F3D98A;        /* oil gland */
+  --tx-bacteria:#8B6BB8;     /* C. acnes and other microbes */
+  --tx-inflame:#E8574A;      /* inflammation, redness */
+  --tx-uva:#7E6BD6;--tx-uvb:#E0704D;--tx-visible:#E8B730;
+  --tx-water:#5AA9E6;        /* water, hydration */
+  --hand-ink:var(--pen);     /* colour of handwritten notes */
+  --paper-grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23g)'/%3E%3C/svg%3E");
+}
+[data-theme="dark"]{
+  --tx-outline:#F1D9C7;--tx-air:#14233F;--tx-lipid:#4E4232;--tx-corneum:#7A5E4C;--tx-epi:#6B4A40;--tx-cell:#8E5D4E;--tx-nucleus:#E0B3A2;
+  --tx-dermis:#4A3036;--tx-dermis-up:#55383D;--tx-collagen:#B66F60;--tx-elastin:#A27088;--tx-fibro:#E39C86;--tx-vessel:#EE6B66;--tx-vessel-wall:#FF9A94;
+  --tx-fat:#5E5432;--tx-fat-line:#A88D45;--tx-melanin:#D9A27A;--tx-hair:#E8D2C0;--tx-sebum:#9E8A45;--tx-bacteria:#B9A2E6;--tx-inflame:#FF7B6E;
+  --tx-uva:#A99BFF;--tx-uvb:#FF9A78;--tx-visible:#F2CC5A;--tx-water:#7EC2F5;
+  --paper-grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23g)'/%3E%3C/svg%3E");
+}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --tx-outline:#F1D9C7;--tx-air:#14233F;--tx-lipid:#4E4232;--tx-corneum:#7A5E4C;--tx-epi:#6B4A40;--tx-cell:#8E5D4E;--tx-nucleus:#E0B3A2;
+  --tx-dermis:#4A3036;--tx-dermis-up:#55383D;--tx-collagen:#B66F60;--tx-elastin:#A27088;--tx-fibro:#E39C86;--tx-vessel:#EE6B66;--tx-vessel-wall:#FF9A94;
+  --tx-fat:#5E5432;--tx-fat-line:#A88D45;--tx-melanin:#D9A27A;--tx-hair:#E8D2C0;--tx-sebum:#9E8A45;--tx-bacteria:#B9A2E6;--tx-inflame:#FF7B6E;
+  --tx-uva:#A99BFF;--tx-uvb:#FF9A78;--tx-visible:#F2CC5A;--tx-water:#7EC2F5;
+  --paper-grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23g)'/%3E%3C/svg%3E");
+}}
+
+/* ── The diagram card: paper with grain, a slightly irregular hand-ruled frame ── */
+.ex{background:var(--paper-grain),var(--paper);border-radius:3px 7px 4px 6px/6px 3px 7px 4px;box-shadow:3px 4px 0 -1px var(--rule)}
+.ex::before{font-family:var(--font-hand);font-size:1.15rem;line-height:1;top:-12px;color:var(--hand-ink);transform:rotate(-1.2deg);background:var(--paper)}
+
+/* ── SVG utilities (see docs/organic-style.md) ── */
+.ex svg .ink{filter:url(#dp-ink)}            /* inked wobble + grain: static artwork groups only */
+.ex svg .ink-soft{filter:url(#dp-ink-soft)}  /* gentler wobble for small details */
+.ex svg .wash{filter:url(#dp-wash)}          /* watercolour edge bleed for large fills */
+.ex svg .tx-line{fill:none;stroke:var(--tx-outline);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ex svg .tx-fine{fill:none;stroke:var(--tx-outline);stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.75}
+.ex svg text.hand,.ex svg .hand text{font-family:var(--font-hand);font-weight:600;fill:var(--hand-ink);font-size:22px;letter-spacing:.01em}
+.ex svg .hand-line{fill:none;stroke:var(--hand-ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ex svg .halo{paint-order:stroke;stroke:var(--paper);stroke-width:6px;stroke-linejoin:round}
+.ex svg .lab{font-size:19px;font-weight:700;fill:var(--ink)}
+.ex svg .lab-sub{font-size:15px;font-weight:400;fill:var(--text-muted)}
+.ex svg .leader{fill:none;stroke:var(--ink);stroke-width:1.2;stroke-dasharray:2 3;opacity:.7}
+/* Draw-on: give a path pathLength="1" and class "draw"; it inks itself in once the figure is on screen. */
+.ex svg .draw{stroke-dasharray:1;stroke-dashoffset:1}
+.ex.ex--live svg .draw{animation:dp-draw 1.4s cubic-bezier(.6,.1,.3,1) forwards}
+.ex svg .draw.d2{animation-delay:.35s!important}.ex svg .draw.d3{animation-delay:.7s!important}.ex svg .draw.d4{animation-delay:1.05s!important}
+@keyframes dp-draw{to{stroke-dashoffset:0}}
+/* Gentle life: slow breathing for cells, drifting for particles. Transform/opacity only. */
+.ex svg .breathe{transform-box:fill-box;transform-origin:center;animation:dp-breathe 4.5s ease-in-out infinite}
+.ex svg .drift{animation:dp-drift 6s ease-in-out infinite}
+@keyframes dp-breathe{50%{transform:scale(1.04)}}
+@keyframes dp-drift{50%{transform:translate(2px,-3px)}}
+/* Reduced motion: show the finished drawing, no movement */
+@media(prefers-reduced-motion:reduce){.ex svg .draw{stroke-dashoffset:0!important;animation:none!important}}
+
+/* ── Handwritten margin notes and highlighter swipes for prose (site-wide) ── */
+.hand-note{font-family:var(--font-hand);font-weight:600;font-size:1.35rem;line-height:1.15;color:var(--hand-ink)}
+.margin-note,.ex__note{font-family:var(--font-hand);font-style:normal;font-weight:600;font-size:1.3rem}
+/* [data-reveal] elements get .is-in when scrolled into view (static/js/organic.js) */
+mark.swipe,.swipe{background:linear-gradient(100deg,transparent 0 2%,var(--hl-moderate) 3% 97%,transparent 98%) no-repeat 0 60%/0% 78%;color:inherit;transition:background-size .9s cubic-bezier(.6,.1,.3,1);padding:0 .1em}
+mark.swipe.is-in,.swipe.is-in{background-size:100% 78%}
+@media(prefers-reduced-motion:reduce){mark.swipe,.swipe{background-size:100% 78%;transition:none}}
+
+/* Performance: skip rendering diagrams until they are near the viewport (they are big, filtered SVGs). */
+.ex{content-visibility:auto;contain-intrinsic-size:auto 820px}

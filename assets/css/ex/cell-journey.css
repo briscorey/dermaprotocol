@@ -1,0 +1,97 @@
+/* A skin cell's journey (generated SVG: tools/gen_cell_journey.py). Tissue palette from organic.css; stage colours = ingredient family colours. */
+.ex--cell-journey .cj-air{fill:var(--tx-air);opacity:.45}
+.ex--cell-journey .cj-derm{fill:var(--tx-dermis)}
+.ex--cell-journey .cj-col{fill:none;stroke:var(--tx-collagen);stroke-width:7;stroke-linecap:round;opacity:.8}
+.ex--cell-journey .cj-fb path{fill:var(--tx-fibro);stroke:var(--tx-outline);stroke-width:1}
+.ex--cell-journey .cj-nuc{fill:var(--tx-nucleus)}
+.ex--cell-journey .cj-cap{fill:none;stroke:var(--tx-vessel);stroke-width:4;stroke-linecap:round}
+.ex--cell-journey .cj-epi{fill:var(--tx-epi);stroke:var(--tx-outline);stroke-width:2}
+.ex--cell-journey .cj-kb{fill:var(--tx-cell);stroke:var(--tx-outline);stroke-width:.9}
+.ex--cell-journey .cj-ks{fill:var(--tx-cell);stroke:var(--tx-outline);stroke-width:.9;opacity:.85}
+.ex--cell-journey .cj-kg{fill:var(--tx-corneum);stroke:var(--tx-outline);stroke-width:.9}
+.ex--cell-journey .cj-gran{fill:var(--tx-melanin)}
+.ex--cell-journey .cj-den{fill:none;stroke:var(--tx-melanin);stroke-width:2.2;stroke-linecap:round}
+.ex--cell-journey .cj-mel{fill:var(--tx-melanin)}
+.ex--cell-journey .cj-lipid{fill:var(--tx-lipid)}
+.ex--cell-journey .cj-brick{fill:var(--tx-corneum);stroke:var(--tx-outline);stroke-width:1}
+.ex--cell-journey .cj-flakes{opacity:.8}
+.ex--cell-journey .cj-surface{fill:none;stroke:var(--tx-outline);stroke-width:2.2}
+/* route + ghost */
+.ex--cell-journey .cj-trail{fill:none;stroke:var(--hand-ink);stroke-width:2;stroke-dasharray:5 6;stroke-linecap:round;opacity:.7}
+.ex--cell-journey .cj-ah{fill:var(--hand-ink)}
+.ex--cell-journey .cj-stem ellipse{fill:var(--f-supplement);fill-opacity:.45;stroke:var(--ink);stroke-width:1.6}
+/* the travelling cell */
+.ex--cell-journey .cj-cell{transition:transform .32s linear}
+.ex--cell-journey .cj-cell-in{transition:transform .32s linear,opacity .32s linear}
+.ex--cell-journey .cj-glow{fill:var(--cj-c);opacity:.3}
+.ex--cell-journey .cj-hb{fill:var(--cj-c);fill:color-mix(in srgb,var(--cj-c) 58%,var(--paper));stroke:var(--ink);stroke-width:2}
+.ex--cell-journey .cj-hnuc{fill:var(--ink);opacity:.8}
+.ex--cell-journey .cj-hgran{fill:var(--ink)}
+.ex--cell-journey .cj-spine{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round}
+.ex--cell-journey .cj-ker{fill:none;stroke:var(--ink);stroke-width:1;opacity:.45}
+.ex--cell-journey .cj-sh{opacity:0;transition:opacity .3s}
+.ex--cell-journey [data-stage="born"] .cj-sh-basal,.ex--cell-journey [data-stage="rise"] .cj-sh-sp,.ex--cell-journey [data-stage="gran"] .cj-sh-gr,
+.ex--cell-journey [data-stage="die"] .cj-sh-br,.ex--cell-journey [data-stage="brick"] .cj-sh-br,.ex--cell-journey [data-stage="shed"] .cj-sh-br,.ex--cell-journey [data-stage="gone"] .cj-sh-br{opacity:1}
+.ex--cell-journey [data-stage="gone"] .cj-cell-in{opacity:0}
+.ex--cell-journey .cj-svg{--cj-c:var(--f-antioxidant)}
+.ex--cell-journey [data-stage="born"]{--cj-c:var(--f-supplement)}
+.ex--cell-journey [data-stage="rise"]{--cj-c:var(--f-barrier)}
+.ex--cell-journey [data-stage="gran"]{--cj-c:var(--f-retinoid)}
+.ex--cell-journey [data-stage="shed"],.ex--cell-journey [data-stage="gone"]{--cj-c:var(--f-exfoliant)}
+/* the moment of cornification: the nucleus "pops" (a ring that fades) */
+.ex--cell-journey [data-stage="die"] .cj-sh-br .cj-hb{stroke-dasharray:4 2.5}
+/* modes */
+.ex--cell-journey .cj-aha,.ex--cell-journey .cj-ret{display:none}
+.ex--cell-journey [data-mode="aha"] .cj-aha,.ex--cell-journey [data-mode="ret"] .cj-ret{display:inline}
+.ex--cell-journey .cj-acid{fill:var(--f-exfoliant);stroke:var(--ink);stroke-width:1.2}
+.ex--cell-journey .cj-rmol{fill:var(--f-retinoid);stroke:var(--ink);stroke-width:1.2}
+.ex--cell-journey .cj-loose{animation:cj-loose 3.4s ease-in-out infinite alternate}
+.ex--cell-journey .cj-loose:nth-child(2n){animation-delay:-1.2s}
+.ex--cell-journey .cj-acid,.ex--cell-journey .cj-rmol{animation:dp-drift 5s ease-in-out infinite}
+.ex--cell-journey .cj-rmol:nth-child(3n){animation-delay:-2s}
+@keyframes cj-loose{to{transform:translateY(-5px)}}
+/* labels */
+.ex--cell-journey svg text.cj-daybig{font-size:34px}
+.ex--cell-journey svg text.cj-mode{font-size:20px;opacity:.9}
+.ex--cell-journey svg text.cj-nts{font-size:19px}
+.ex--cell-journey svg .lab-narrow{display:none;font-size:27px}
+/* ruler */
+.ex--cell-journey .cj-band{opacity:.9;stroke:var(--ink);stroke-width:1.2}
+.ex--cell-journey .cj-f-supplement{fill:var(--f-supplement)}.ex--cell-journey .cj-f-barrier{fill:var(--f-barrier)}.ex--cell-journey .cj-f-retinoid{fill:var(--f-retinoid)}
+.ex--cell-journey .cj-f-antioxidant{fill:var(--f-antioxidant)}.ex--cell-journey .cj-f-exfoliant{fill:var(--f-exfoliant)}
+.ex--cell-journey .cj-axis{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+.ex--cell-journey .cj-tick{fill:none;stroke:var(--ink);stroke-width:1.3}
+.ex--cell-journey .cj-tl{font-size:16px;font-family:var(--font-mono)}
+.ex--cell-journey svg text.cj-tw{font-size:19px}
+.ex--cell-journey .cj-mk{transition:transform .32s linear}
+.ex--cell-journey .cj-mk path{fill:none;stroke:var(--ink);stroke-width:2.4}
+.ex--cell-journey .cj-mk .cj-mk-h{fill:var(--ink);stroke:none}
+/* controls */
+.ex--cell-journey .cj-play{display:flex;align-items:center;gap:14px;margin:6px 0 2px}
+.ex--cell-journey .cj-play .ex__btn{min-width:84px}
+.ex--cell-journey .cj-rl{flex:1;display:flex;align-items:center;gap:10px;font-weight:700}
+.ex--cell-journey .cj-rl span{white-space:nowrap;min-width:4.6em}
+.ex--cell-journey .cj-mnote{display:block;margin-top:6px;color:var(--text-secondary);font-size:.94rem}
+.ex--cell-journey .cj-mnote[hidden]{display:none}
+@media(max-width:560px){
+  .ex--cell-journey .lab-wide{display:none}.ex--cell-journey svg .lab-narrow{display:inline}.ex--cell-journey .cj-lab .leader{display:none}
+  .ex--cell-journey .cj-tl{font-size:22px}.ex--cell-journey svg text.cj-wk{display:none}.ex--cell-journey svg text.cj-tw{font-size:26px}.ex--cell-journey svg text.cj-daybig{font-size:44px}.ex--cell-journey svg text.cj-mode{font-size:26px}
+  .ex--cell-journey svg .cj-lab text.hand:not(.cj-daybig):not(.cj-mode){font-size:26px}.ex--cell-journey svg text.cj-nts{display:none}
+}
+@media(prefers-reduced-motion:reduce){.ex--cell-journey .cj-cell,.ex--cell-journey .cj-cell-in,.ex--cell-journey .cj-mk,.ex--cell-journey .cj-sh{transition:none}}
+/* lane ghosts, layer "you are here" washes, label highlighter swatches */
+.ex--cell-journey .cj-ghost{fill:none;stroke:var(--tx-outline);stroke-width:1;stroke-dasharray:3 3;opacity:.45}
+.ex--cell-journey .cj-L{opacity:0;transition:opacity .4s;mix-blend-mode:multiply}
+.ex--cell-journey .cj-sw{opacity:.28;transition:opacity .4s}
+.ex--cell-journey [data-l="born"]{fill:var(--f-supplement)}.ex--cell-journey [data-l="rise"]{fill:var(--f-barrier)}.ex--cell-journey [data-l="gran"]{fill:var(--f-retinoid)}
+.ex--cell-journey [data-l="brick"]{fill:var(--f-antioxidant)}.ex--cell-journey [data-l="shed"]{fill:var(--f-exfoliant)}
+.ex--cell-journey [data-stage="born"] .cj-L[data-l="born"],.ex--cell-journey [data-stage="rise"] .cj-L[data-l="rise"],.ex--cell-journey [data-stage="gran"] .cj-L[data-l="gran"],
+.ex--cell-journey [data-stage="die"] .cj-L[data-l="brick"],.ex--cell-journey [data-stage="brick"] .cj-L[data-l="brick"],.ex--cell-journey [data-stage="shed"] .cj-L[data-l="shed"]{opacity:.22}
+.ex--cell-journey [data-stage="born"] .cj-sw[data-l="born"],.ex--cell-journey [data-stage="rise"] .cj-sw[data-l="rise"],.ex--cell-journey [data-stage="gran"] .cj-sw[data-l="gran"],
+.ex--cell-journey [data-stage="die"] .cj-sw[data-l="brick"],.ex--cell-journey [data-stage="brick"] .cj-sw[data-l="brick"],.ex--cell-journey [data-stage="shed"] .cj-sw[data-l="brick"]{opacity:.75}
+[data-theme="dark"] .ex--cell-journey .cj-L{mix-blend-mode:screen}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .ex--cell-journey .cj-L{mix-blend-mode:screen}}
+.ex--cell-journey .cj-ghostnuc{fill:none;stroke:var(--ink);stroke-width:1.2;stroke-dasharray:2 1.6;opacity:0}
+.ex--cell-journey [data-stage="die"] .cj-ghostnuc{opacity:.9}
+.ex--cell-journey .cj-dotnuc{fill:none;stroke:var(--tx-nucleus);stroke-width:7.2;stroke-linecap:round}
+.ex--cell-journey .cj-gdot{fill:none;stroke:var(--tx-melanin);stroke-width:3;stroke-linecap:round}

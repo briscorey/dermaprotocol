@@ -29,7 +29,8 @@
     <div class="detail-section verdict--{{ $p.verdict }}" style="border:none;background:none;padding:0;display:block">
       <h2 class="detail-section__title">How to use them</h2>
       <ol class="steps">
-        {{ range $p.how_to }}<li>{{ . | replaceRE `^\[AM\]\s*` `<span class="slot slot--am">☀ AM</span>` | replaceRE `^\[PM\]\s*` `<span class="slot slot--pm">☾ PM</span>` | replaceRE `^\[AM or PM\]\s*` `<span class="slot slot--am">☀ AM</span><span class="slot slot--pm">☾ PM</span>` | replaceRE `^\[AM and/or PM\]\s*` `<span class="slot slot--am">☀ AM</span><span class="slot slot--pm">☾ PM</span>` | markdownify }}</li>{{ end }}
+        {{ $am := printf `<span class="slot slot--am">%s AM</span>` (partial "doodle.html" (dict "n" "sun" "size" 14)) }}{{ $pm := printf `<span class="slot slot--pm">%s PM</span>` (partial "doodle.html" (dict "n" "moon" "size" 14)) }}
+        {{ range $p.how_to }}<li>{{ . | replaceRE `^\[AM\]\s*` $am | replaceRE `^\[PM\]\s*` $pm | replaceRE `^\[AM or PM\]\s*` (print $am $pm) | replaceRE `^\[AM and/or PM\]\s*` (print $am $pm) | markdownify }}</li>{{ end }}
       </ol>
     </div>
 
@@ -42,7 +43,7 @@
     {{ with $p.watch_out }}
     <div class="detail-section">
       <h2 class="detail-section__title">Watch out for</h2>
-      <div class="alert alert--caution">{{ range . }}<p style="margin:0 0 6px">⚠ {{ . }}</p>{{ end }}</div>
+      <div class="alert alert--caution">{{ range . }}<p class="alert__row">{{ partial "doodle.html" (dict "n" "warning" "size" 18) }} {{ . }}</p>{{ end }}</div>
     </div>
     {{ end }}
 

@@ -6,7 +6,7 @@
 <div class="hero-v3 bf-hero" style="--c:{{ .Params.emoji_color | safeCSS }}">
   <div class="container--narrow">
     <a class="fam-tab" href="/best-for/"><span class="fam-tab__ico">{{ partial "icon.html" "research" }}</span>Ingredient finder</a>
-    <h1 class="display display--lg">{{ .Title }}, <span class="bf-hl">ranked by evidence</span></h1>
+    <h1 class="display display--lg">{{ .Title }}, <span class="bf-hl" data-reveal>ranked by evidence</span></h1>
     {{ with .Description }}<p class="body body--lg" style="margin-top:var(--sp-4)">{{ . }}</p>{{ end }}
     <div class="bf-podium" aria-hidden="true">{{ range first 3 $picks }}<span class="bf-podium__chip" style="--g:var(--hl-{{ .grade }})">{{ .page.Title }}</span>{{ end }}</div>
     {{ partial "last-reviewed.html" . }}

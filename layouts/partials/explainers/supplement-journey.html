@@ -3,17 +3,18 @@
 {{ $f := .focus | default "" }}
 {{ $sel := "zinc" }}
 {{ if in $f "collagen" }}{{ $sel = "collagen" }}{{ else if in $f "zinc" }}{{ $sel = "zinc" }}{{ else if in $f "vitamin-d" }}{{ $sel = "vitd" }}{{ else if in $f "magnesium" }}{{ $sel = "mg" }}{{ else if in $f "omega-3" }}{{ $sel = "o3" }}{{ else if in $f "astaxanthin" }}{{ $sel = "astax" }}{{ else if in $f "vitamin-a" }}{{ $sel = "vita" }}{{ else if in $f "vitamin-c" }}{{ $sel = "vitc" }}{{ else if in $f "nicotinamide" }}{{ $sel = "nico" }}{{ end }}
-{{ $gut := "M330 196 L262 252" }}{{ $stom := "M330 196 L182 150" }}{{ $blood := "M340 196 L340 344" }}{{ $cap := "M294 138 L100 50" }}
+{{/* Arrow paths from the handwritten note (x 330, y 424) to each stage; coordinates match tools/gen_supplement_journey.py */}}
+{{ $gut := "M378 404 C368 384 372 330 390 296" }}{{ $stom := "M324 414 C288 402 262 300 240 218" }}{{ $blood := "M450 440 C490 440 512 418 518 366" }}{{ $cap := "M324 410 C250 384 248 120 168 64" }}{{ $liver := "M324 420 C236 432 150 330 122 212" }}
 {{ $sups := slice
   (dict "id" "collagen" "label" "Collagen" "kind" "pep" "n1" "small" "n2" "peptides" "arrow" $blood "text" "Collagen is a protein, so digestion breaks it into pieces. Small collagen fragments, mostly two or three building blocks long, show up in the blood an hour or two after a dose, and trials found modest gains in skin elasticity and hydration. Your body also needs vitamin C to build collagen; a diet with fruit and vegetables usually covers it.")
   (dict "id" "zinc" "label" "Zinc" "kind" "fe" "n1" "iron" "n2" "competes" "arrow" $gut "text" "Zinc is absorbed in the small intestine. Large doses of iron taken at the same time without food can cut how much zinc gets in, so take them at different times. Zinc can also stop tetracycline antibiotics being absorbed (see the clock). Long-term high doses can lower copper: stay at or below 40 mg a day unless a doctor advises more.")
-  (dict "id" "mg" "label" "Magnesium" "kind" "fe" "n1" "binds some" "n2" "antibiotics" "arrow" $gut "text" "Magnesium, like zinc, iron and calcium, can bind tetracycline antibiotics in the gut so less of the medicine is absorbed. Keep them at least 2 hours apart (see the clock). With kidney disease, don't take magnesium unless your doctor advises it.")
+  (dict "id" "mg" "label" "Magnesium" "kind" "abx" "n1" "binds some" "n2" "antibiotics" "arrow" $gut "text" "Magnesium, like zinc, iron and calcium, can bind tetracycline antibiotics in the gut so less of the medicine is absorbed. Keep them at least 2 hours apart (see the clock). With kidney disease, don't take magnesium unless your doctor advises it.")
   (dict "id" "vitd" "label" "Vitamin D" "kind" "fat" "n1" "+ a meal" "n2" "with fat" "arrow" $stom "text" "Vitamin D is fat-soluble. In a trial, taking it with a meal containing fat gave about a third more vitamin D in the blood afterwards than a fat-free meal. So: take it with your main meal, and stay at or below 4,000 IU a day unless a doctor advises more.")
   (dict "id" "o3" "label" "Omega-3" "kind" "fat" "n1" "+ a meal" "n2" "with fat" "arrow" $stom "text" "Omega-3 oils are absorbed along with the fat in your meal. In a small study, fish oil, especially the ethyl-ester form, was absorbed much better with a high-fat meal. So: take it with food. Higher doses may raise bleeding risk if you take blood thinners.")
   (dict "id" "astax" "label" "Astaxanthin" "kind" "fat" "n1" "+ a meal" "n2" "with fat" "arrow" $stom "text" "Astaxanthin is very fat-loving and poorly absorbed on its own: oil-based formulas raised absorption 1.7 to 3.7 times in volunteers. So: take it with a meal containing fat. Avoid it in pregnancy and breastfeeding, as there isn't enough safety data.")
-  (dict "id" "vita" "label" "Vitamin A" "kind" "fat" "n1" "stored:" "n2" "excess builds up" "arrow" $blood "text" "Vitamin A is fat-soluble and the body stores it, so excess builds up. High intakes of preformed vitamin A in early pregnancy were linked to birth defects. Most people get enough from food; never combine a supplement with isotretinoin or other oral retinoids.")
-  (dict "id" "vitc" "label" "Vitamin C tablets" "kind" "none" "n1" "big doses:" "n2" "less absorbed" "arrow" $gut "text" "The gut absorbs vitamin C with a carrier that can be saturated. A 200 mg dose was fully absorbed, but from 500 mg up the share absorbed fell and the extra was lost in urine. So: mega-doses are mostly wasted; food or a modest supplement covers most people.")
-  (dict "id" "nico" "label" "Nicotinamide" "kind" "none" "n1" "trial dose:" "n2" "500 mg × 2" "arrow" $cap "text" "Nicotinamide (vitamin B3) dissolves in water and is easily absorbed. In a trial of people at high risk, 500 mg twice a day for a year cut new non-melanoma skin cancers by 23%, and the benefit stopped when they stopped. Don't confuse it with niacin (nicotinic acid), which causes flushing.")
+  (dict "id" "vita" "label" "Vitamin A" "kind" "fat" "n1" "stored:" "n2" "excess builds up" "arrow" $liver "text" "Vitamin A is fat-soluble and the body stores it, so excess builds up. High intakes of preformed vitamin A in early pregnancy were linked to birth defects. Most people get enough from food; never combine a supplement with isotretinoin or other oral retinoids.")
+  (dict "id" "vitc" "label" "Vitamin C tablets" "kind" "sat" "n1" "big doses:" "n2" "less absorbed" "arrow" $gut "text" "The gut absorbs vitamin C with a carrier that can be saturated. A 200 mg dose was fully absorbed, but from 500 mg up the share absorbed fell and the extra was lost in urine. So: mega-doses are mostly wasted; food or a modest supplement covers most people.")
+  (dict "id" "nico" "label" "Nicotinamide" "kind" "easy" "n1" "trial dose:" "n2" "500 mg × 2" "arrow" $cap "text" "Nicotinamide (vitamin B3) dissolves in water and is easily absorbed. In a trial of people at high risk, 500 mg twice a day for a year cut new non-melanoma skin cancers by 23%, and the benefit stopped when they stopped. Don't confuse it with niacin (nicotinic acid), which causes flushing.")
 }}
 {{ $s := index (where $sups "id" $sel) 0 }}
 {{ $clock := or (eq $sel "zinc") (eq $sel "mg") }}
@@ -21,46 +22,209 @@
   <p class="ex__title">A supplement has to survive the gut before it reaches skin</p>
   <p class="ex__lede">Watch a capsule travel from stomach to skin. Tap a supplement to see the step that matters for it, and how to take it.</p>
 </div>
-<svg viewBox="0 0 600 {{ cond $clock 700 420 }}" role="img" aria-labelledby="sj-t sj-d" data-sj-svg data-kind="{{ $s.kind }}" data-clock="{{ cond $clock 1 0 }}">
-  <title id="sj-t">The route from capsule to skin</title>
-  <desc id="sj-d">A capsule is swallowed, breaks down in the stomach, is absorbed in the small intestine, travels in the blood and reaches the skin. A note marks the step that matters for the chosen supplement. For zinc and magnesium, a 24-hour clock shows the antibiotic taken first and minerals at least 2 hours later.</desc>
-  <defs><marker id="sj-head" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" class="sj-ah"/></marker></defs>
-  <rect class="sj-cap" x="40" y="30" width="52" height="24" rx="12"/>
-  <path class="sj-org" d="M60 112c40-26 112-20 112 26 0 40-52 58-92 44-28-10-22-38 2-34 26 4 34-18-22-36z"/>
-  <text x="182" y="120" class="sj-lbl">1 Stomach</text>
-  <text x="40" y="214" class="sj-lbl">2 Small intestine</text>
-  <path class="sj-gut" d="M50 232h190a17 17 0 0 1 0 34H60a17 17 0 0 0 0 34h190"/>
-  <rect class="sj-vein" x="40" y="344" width="430" height="34"/>
-  <text x="54" y="369" class="sj-lbl">3 Blood</text>
-  <rect class="sj-epi" x="470" y="150" width="120" height="48"/>
-  <rect class="sj-der" x="470" y="198" width="120" height="180"/>
-  <text x="530" y="140" text-anchor="middle" class="sj-lbl">4 Skin</text>
-  <g class="sj-x sj-x-fat"><ellipse cx="96" cy="150" rx="12" ry="8"/><ellipse cx="130" cy="164" rx="9" ry="6"/><ellipse cx="200" cy="249" rx="9" ry="6"/></g>
-  <g class="sj-x sj-x-fe"><circle cx="150" cy="283" r="16"/><text x="150" y="290" text-anchor="middle">Fe</text></g>
-  <g class="sj-x sj-x-pep"><circle cx="230" cy="361" r="5"/><circle cx="270" cy="356" r="5"/><circle cx="310" cy="366" r="5"/><circle cx="380" cy="358" r="5"/><circle cx="420" cy="366" r="5"/><circle cx="500" cy="260" r="5"/><circle cx="540" cy="300" r="5"/></g>
-  <g class="sj-note">
-    <text x="300" y="150" data-sj-n1>{{ $s.n1 }}</text>
-    <text x="300" y="178" data-sj-n2>{{ $s.n2 }}</text>
-    <path class="sj-arrow" d="{{ $s.arrow }}" marker-end="url(#sj-head)" data-sj-arrow/>
+<svg viewBox="0 0 600 {{ cond $clock 770 470 }}" role="img" aria-labelledby="supplement-journey-t supplement-journey-d" data-sj-svg data-kind="{{ $s.kind }}" data-id="{{ $s.id }}" data-clock="{{ cond $clock 1 0 }}">
+  <title id="supplement-journey-t">The route from capsule to skin</title>
+  <desc id="supplement-journey-d">A hand-drawn body. A capsule is swallowed at the mouth, travels down the gullet and opens in the stomach, then passes into the coiled small intestine, framed by the large intestine; the liver sits beside the stomach. A magnifying circle shows the small-intestine wall: finger-like villi, each with a red capillary and a pale lymph vessel (lacteal), where the dose crosses into the body. A blood vessel then carries it up to a patch of skin, into the dermis. The chosen supplement adds its own detail: collagen broken into small peptides; fat-soluble vitamins riding with fat droplets from a meal into the lacteals; iron crowding out zinc at the gut wall; magnesium clumping with an antibiotic; vitamin C carriers filling up so extra is lost; vitamin A stored in the liver. A handwritten note and arrow mark the step that matters. For zinc and magnesium, a 24-hour clock shows the antibiotic taken first and minerals at least 2 hours later. Not to scale.</desc>
+  <defs><marker id="supplement-journey-head" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" class="sj-ah"/></marker><clipPath id="supplement-journey-zoom"><circle cx="410" cy="300" r="86"/></clipPath></defs>
+  <g class="sj-body" aria-hidden="true">
+    <path class="sj-skin wash" d="M150 96 C165 96 182 100 196 104 C210 108 228 109 236 120 C244 131 245 150 246 170 C247 190 242 218 240 240 C238 262 233 278 234 300 C235 322 241 347 244 372 C247 397 282 439 250 452 C218 465 84 465 52 452 C20 439 56 397 58 372 C60 347 66 322 66 300 C66 278 62 262 60 240 C58 218 53 190 54 170 C55 150 56 131 64 120 C72 109 90 108 104 104 C118 100 135 96 150 96Z"/>
+    <path class="sj-skin" d="M182 44 C182 51 180 61 176 67 C172 73 166 78 160 80 C154 82 147 80 141 78 C135 76 128 72 125 66 C121 60 119 51 119 44 C119 37 121 28 125 22 C128 17 135 12 141 10 C147 8 154 8 159 10 C165 12 171 17 175 22 C179 28 182 37 182 44Z"/>
+    <path class="sj-neck" d="M137 76 C138 86 137 94 134 102 M163 76 C162 86 163 94 166 102"/>
+   <g class="ink">
+    <path class="sj-outline" d="M196 104 C203 107 228 109 236 120 C244 131 245 150 246 170 C247 190 242 218 240 240 C238 262 233 278 234 300 C235 322 241 347 244 372 C247 397 249 439 250 452 M52 452 C53 439 56 397 58 372 C60 347 66 322 66 300 C66 278 62 262 60 240 C58 218 53 190 54 170 C55 150 56 131 64 120 C72 109 97 107 104 104"/>
+    <path class="sj-lips" d="M140 60 C146 64 154 64 160 60 C154 58 146 58 140 60Z"/>
+    <path class="sj-liver" d="M66 152 C73 143 95 139 112 138 C129 137 158 143 170 146 C182 149 187 153 186 158 C185 163 174 169 164 176 C154 183 139 193 126 198 C113 203 97 207 88 206 C79 205 74 199 70 190 C66 181 59 161 66 152Z"/>
+    <path class="sj-colon" d="M92 412 C91 403 86 379 84 360 C82 341 81 316 82 300 C83 284 82 270 88 262 C94 254 108 254 120 252 C132 250 146 250 160 250 C174 250 193 249 204 252 C215 255 222 255 226 266 C230 277 228 302 228 320 C228 338 230 359 226 372 C222 385 213 392 204 398 C195 404 180 403 172 410 C164 417 159 435 156 440"/>
+    <path class="sj-haustra" d="M92 412 C91 403 86 379 84 360 C82 341 81 316 82 300 C83 284 82 270 88 262 C94 254 108 254 120 252 C132 250 146 250 160 250 C174 250 193 249 204 252 C215 255 222 255 226 266 C230 277 228 302 228 320 C228 338 230 359 226 372 C222 385 213 392 204 398 C195 404 180 403 172 410 C164 417 159 435 156 440"/>
+    <path class="sj-oes" d="M150 66 C150 71 150 86 150 96 C151 106 151 119 153 128 C155 137 159 146 164 152 C169 158 179 162 182 164"/><path class="sj-oesin" d="M150 66 C150 71 150 86 150 96 C151 106 151 119 153 128 C155 137 159 146 164 152 C169 158 179 162 182 164"/>
+    <path class="sj-stom" d="M180 160 C181 154 189 148 196 146 C203 144 215 145 222 150 C229 155 236 165 238 174 C240 183 239 197 236 206 C233 215 227 223 220 228 C213 233 202 237 194 238 C186 239 175 238 170 236 C165 234 162 229 164 226 C166 223 177 222 182 218 C187 214 194 210 196 204 C198 198 195 187 192 180 C189 173 179 166 180 160Z"/>
+    <path class="sj-rugae" d="M200 166 C210 176 206 190 216 200 M212 160 C224 172 220 188 228 198 M188 222 C198 216 210 220 220 212"/>
+    <path class="sj-si" d="M166 232 C163 234 156 241 150 246 C144 251 137 258 130 262 C123 266 111 266 108 270 C105 274 103 286 110 288 C117 290 136 286 150 284 C164 282 186 276 196 278 C206 280 210 291 208 296 C206 301 197 305 184 306 C171 307 145 303 132 304 C119 305 108 307 104 312 C100 317 100 329 108 332 C116 335 135 331 150 330 C165 329 188 324 198 326 C208 328 213 339 210 344 C207 349 193 354 180 356 C167 358 142 352 130 354 C118 356 107 361 106 366 C105 371 115 381 126 384 C137 387 158 384 170 386 C182 388 192 394 196 396"/><path class="sj-siin" d="M166 232 C163 234 156 241 150 246 C144 251 137 258 130 262 C123 266 111 266 108 270 C105 274 103 286 110 288 C117 290 136 286 150 284 C164 282 186 276 196 278 C206 280 210 291 208 296 C206 301 197 305 184 306 C171 307 145 303 132 304 C119 305 108 307 104 312 C100 317 100 329 108 332 C116 335 135 331 150 330 C165 329 188 324 198 326 C208 328 213 339 210 344 C207 349 193 354 180 356 C167 358 142 352 130 354 C118 356 107 361 106 366 C105 371 115 381 126 384 C137 387 158 384 170 386 C182 388 192 394 196 396"/>
+   </g>
+    <text class="hand halo sj-hn" x="112" y="182" text-anchor="middle">liver</text>
+    <text class="hand halo sj-hn" x="186" y="34">mouth</text>
   </g>
-  <circle class="sj-dose" cx="0" cy="0" r="9"/>
+  <g class="sj-liv" aria-hidden="true">
+    <circle cx="90" cy="168" r="4"/>
+    <circle cx="106" cy="160" r="4"/>
+    <circle cx="128" cy="158" r="4"/>
+    <circle cx="146" cy="164" r="4"/>
+    <circle cx="98" cy="188" r="4"/>
+    <circle cx="140" cy="178" r="4"/>
+    <circle cx="118" cy="196" r="4"/>
+  </g>
+  <g class="sj-zoomlines" aria-hidden="true"><path d="M206 296 L336 254 M206 322 L340 350"/><circle class="sj-zring0" cx="206" cy="309" r="16"/></g>
+  <g class="sj-zoom" clip-path="url(#supplement-journey-zoom)" aria-hidden="true">
+    <rect class="sj-lumen" x="320" y="210" width="180" height="180"/>
+   <g class="ink">
+    <path class="sj-wall" d="M320 334 C360 330 380 338 410 334 S470 330 500 336 V390 H320Z"/>
+    <path class="sj-villus" d="M337 336 C337 330 336 311 336 300 C337 289 337 278 340 272 C343 266 348 262 352 262 C356 262 361 266 364 272 C367 278 368 289 368 300 C369 311 367 330 367 336"/>
+    <path class="sj-vcap" d="M344 340 C342 310 345 276 352 270 C359 276 362 310 360 340"/>
+    <path class="sj-lac" d="M352 340 V280"/>
+    <path class="sj-epc" d="M337 330 l5 -1 M367 330 l-5 -1"/>
+    <path class="sj-epc" d="M337 319 l5 -1 M367 319 l-5 -1"/>
+    <path class="sj-epc" d="M337 308 l5 -1 M367 308 l-5 -1"/>
+    <path class="sj-epc" d="M337 297 l5 -1 M367 297 l-5 -1"/>
+    <path class="sj-epc" d="M337 286 l5 -1 M367 286 l-5 -1"/>
+    <path class="sj-epc" d="M337 275 l5 -1 M367 275 l-5 -1"/>
+    <path class="sj-villus" d="M376 336 C376 330 375 309 375 300 C376 291 376 285 379 280 C382 275 387 270 391 270 C395 270 400 275 403 280 C406 285 407 291 407 300 C408 309 406 330 406 336"/>
+    <path class="sj-vcap" d="M383 340 C381 310 384 284 391 278 C398 284 401 310 399 340"/>
+    <path class="sj-lac" d="M391 340 V288"/>
+    <path class="sj-epc" d="M376 330 l5 -1 M406 330 l-5 -1"/>
+    <path class="sj-epc" d="M376 319 l5 -1 M406 319 l-5 -1"/>
+    <path class="sj-epc" d="M376 308 l5 -1 M406 308 l-5 -1"/>
+    <path class="sj-epc" d="M376 297 l5 -1 M406 297 l-5 -1"/>
+    <path class="sj-epc" d="M376 286 l5 -1 M406 286 l-5 -1"/>
+    <path class="sj-epc" d="M376 275 l5 -1 M406 275 l-5 -1"/>
+    <path class="sj-villus" d="M415 336 C415 330 414 311 414 300 C415 289 415 278 418 272 C421 266 426 262 430 262 C434 262 439 266 442 272 C445 278 446 289 446 300 C447 311 445 330 445 336"/>
+    <path class="sj-vcap" d="M422 340 C420 310 423 276 430 270 C437 276 440 310 438 340"/>
+    <path class="sj-lac" d="M430 340 V280"/>
+    <path class="sj-epc" d="M415 330 l5 -1 M445 330 l-5 -1"/>
+    <path class="sj-epc" d="M415 319 l5 -1 M445 319 l-5 -1"/>
+    <path class="sj-epc" d="M415 308 l5 -1 M445 308 l-5 -1"/>
+    <path class="sj-epc" d="M415 297 l5 -1 M445 297 l-5 -1"/>
+    <path class="sj-epc" d="M415 286 l5 -1 M445 286 l-5 -1"/>
+    <path class="sj-epc" d="M415 275 l5 -1 M445 275 l-5 -1"/>
+    <path class="sj-villus" d="M454 336 C454 330 453 309 453 300 C454 291 454 285 457 280 C460 275 465 270 469 270 C473 270 478 275 481 280 C484 285 485 291 485 300 C486 309 484 330 484 336"/>
+    <path class="sj-vcap" d="M461 340 C459 310 462 284 469 278 C476 284 479 310 477 340"/>
+    <path class="sj-lac" d="M469 340 V288"/>
+    <path class="sj-epc" d="M454 330 l5 -1 M484 330 l-5 -1"/>
+    <path class="sj-epc" d="M454 319 l5 -1 M484 319 l-5 -1"/>
+    <path class="sj-epc" d="M454 308 l5 -1 M484 308 l-5 -1"/>
+    <path class="sj-epc" d="M454 297 l5 -1 M484 297 l-5 -1"/>
+    <path class="sj-epc" d="M454 286 l5 -1 M484 286 l-5 -1"/>
+    <path class="sj-epc" d="M454 275 l5 -1 M484 275 l-5 -1"/>
+    <path class="sj-zves" d="M320 364 C360 358 400 368 440 362 S490 358 500 360"/>
+    <path class="sj-zlym" d="M320 350 C370 346 420 352 500 348"/>
+   </g>
+    <path class="sj-chyme" d="M344 232 C344 233 343 234 342 235 C341 235 339 235 338 234 C338 234 337 233 337 232 C337 231 337 230 338 229 C339 229 341 229 342 230 C343 230 344 231 344 232Z"/>
+    <path class="sj-chyme" d="M376 222 C376 223 375 224 374 225 C373 225 371 225 370 225 C369 224 369 223 369 222 C369 221 369 220 370 219 C371 219 373 219 374 219 C375 220 376 221 376 222Z"/>
+    <path class="sj-chyme" d="M424 228 C424 229 423 230 422 231 C421 231 419 232 418 231 C417 231 416 229 416 228 C416 227 417 226 418 225 C419 225 421 225 422 226 C423 226 424 227 424 228Z"/>
+    <path class="sj-chyme" d="M456 238 C456 239 455 240 454 241 C453 241 451 241 450 240 C449 240 449 239 449 238 C449 237 449 236 450 235 C451 235 453 235 454 235 C455 236 456 237 456 238Z"/>
+    <path class="sj-chyme" d="M400 246 C400 247 399 248 398 249 C397 249 395 249 394 249 C393 248 392 247 393 246 C393 245 393 244 394 244 C395 243 397 243 398 244 C399 244 400 245 400 246Z"/>
+  </g>
+  <circle class="sj-zring" cx="410" cy="300" r="86"/>
+  <text class="hand halo sj-hn" x="412" y="324" text-anchor="middle">villi</text>
+  <g class="sj-vein" aria-hidden="true">
+    <path class="sj-ves" d="M478 352 C485 351 508 350 520 346 C532 342 545 341 552 330 C559 319 561 298 562 280 C563 262 562 237 560 220 C558 203 555 188 552 176 C549 164 542 153 540 148"/><path class="sj-vesin" d="M478 352 C485 351 508 350 520 346 C532 342 545 341 552 330 C559 319 561 298 562 280 C563 262 562 237 560 220 C558 203 555 188 552 176 C549 164 542 153 540 148"/>
+  </g>
+  <g class="sj-skinpatch" aria-hidden="true">
+    <path class="sj-derm" d="M470 60 H592 V168 C560 172 500 166 470 170Z"/>
+   <g class="ink">
+    <path class="sj-epi" d="M470 40 H592 V74 C580 72 572 86 560 86 C548 86 540 70 528 70 C516 70 508 86 496 86 C484 86 478 74 470 74Z"/>
+    <rect class="sj-brick" x="476" y="41" width="10" height="5" rx="2"/>
+    <rect class="sj-brick" x="488" y="40" width="10" height="5" rx="2"/>
+    <rect class="sj-brick" x="500" y="41" width="10" height="5" rx="2"/>
+    <rect class="sj-brick" x="512" y="40" width="10" height="5" rx="2"/>
+    <rect class="sj-brick" x="524" y="41" width="10" height="5" rx="2"/>
+    <rect class="sj-brick" x="536" y="40" width="10" height="5" rx="2"/>
+    <rect class="sj-brick" x="548" y="41" width="10" height="5" rx="2"/>
+    <rect class="sj-brick" x="560" y="40" width="10" height="5" rx="2"/>
+    <rect class="sj-brick" x="572" y="41" width="10" height="5" rx="2"/>
+    <rect class="sj-brick" x="584" y="40" width="10" height="5" rx="2"/>
+    <path class="sj-scap" d="M532 160 C530 130 532 100 540 92 C548 100 552 130 548 156"/>
+    <path class="sj-col" d="M470 120 C500 112 520 128 550 118 S580 112 592 118 M470 146 C500 140 530 152 560 144 S584 140 592 144"/>
+   </g>
+  </g>
+  <g class="sj-x sj-x-pep" aria-hidden="true">
+    <circle cx="186" cy="188" r="5"/><circle cx="196" cy="180" r="5"/><circle cx="206" cy="188" r="5"/><circle cx="216" cy="180" r="5"/><circle cx="226" cy="188" r="5"/><circle cx="214" cy="200" r="5"/>
+    <path class="sj-snip" d="M201 178 l0 14 M221 178 l0 14"/>
+    <circle cx="350" cy="238" r="5"/><circle cx="359" cy="235" r="5"/>
+    <circle cx="408" cy="230" r="5"/><circle cx="417" cy="227" r="5"/>
+    <circle cx="444" cy="246" r="5"/><circle cx="453" cy="243" r="5"/>
+    <circle cx="522" cy="346" r="4"/><circle cx="528" cy="341" r="4"/>
+    <circle cx="558" cy="300" r="4"/><circle cx="564" cy="295" r="4"/>
+    <circle cx="561" cy="240" r="4"/><circle cx="567" cy="235" r="4"/>
+    <text class="hand halo sj-xt" x="406" y="204" text-anchor="middle">digested to small pieces</text>
+  </g>
+  <g class="sj-x sj-x-fat" aria-hidden="true">
+    <circle class="sj-oil" cx="206" cy="194" r="8"/><circle class="sj-shine" cx="203" cy="191" r="2"/>
+    <circle class="sj-oil" cx="220" cy="214" r="6"/><circle class="sj-shine" cx="218" cy="212" r="2"/>
+    <circle class="sj-oil" cx="192" cy="214" r="5"/><circle class="sj-shine" cx="190" cy="212" r="2"/>
+    <circle class="sj-mic" cx="346" cy="236" r="7"/><circle class="sj-micc" cx="346" cy="236" r="3"/>
+    <circle class="sj-mic" cx="382" cy="226" r="7"/><circle class="sj-micc" cx="382" cy="226" r="3"/>
+    <circle class="sj-mic" cx="426" cy="236" r="7"/><circle class="sj-micc" cx="426" cy="236" r="3"/>
+    <circle class="sj-mic" cx="458" cy="230" r="7"/><circle class="sj-micc" cx="458" cy="230" r="3"/>
+    <text class="hand halo sj-xt" x="406" y="204" text-anchor="middle">rides in with fat, into the lymph</text>
+  </g>
+  <g class="sj-x sj-x-fe" aria-hidden="true">
+    <g class="sj-fe"><circle cx="338" cy="262" r="9"/><text x="338" y="266.5" text-anchor="middle">Fe</text></g>
+    <g class="sj-fe"><circle cx="376" cy="250" r="9"/><text x="376" y="254.5" text-anchor="middle">Fe</text></g>
+    <g class="sj-fe"><circle cx="414" cy="242" r="9"/><text x="414" y="246.5" text-anchor="middle">Fe</text></g>
+    <g class="sj-fe"><circle cx="446" cy="258" r="9"/><text x="446" y="262.5" text-anchor="middle">Fe</text></g>
+    <g class="sj-fe"><circle cx="482" cy="270" r="9"/><text x="482" y="274.5" text-anchor="middle">Fe</text></g>
+    <g class="sj-fe"><circle cx="396" cy="228" r="9"/><text x="396" y="232.5" text-anchor="middle">Fe</text></g>
+    <g class="sj-zn"><circle cx="356" cy="232" r="9"/><text x="356" y="236.5" text-anchor="middle">Zn</text></g>
+    <text class="hand halo sj-xt" x="406" y="204" text-anchor="middle">iron crowds out zinc</text>
+  </g>
+  <g class="sj-x sj-x-abx" aria-hidden="true">
+    <path class="sj-pill" d="M380 232 h30 a9 9 0 0 1 0 18 h-30 a9 9 0 0 1 0 -18Z"/><path class="sj-pillh" d="M395 232 v18"/>
+    <circle class="sj-mg" cx="372" cy="226" r="5"/>
+    <circle class="sj-mg" cx="420" cy="226" r="5"/>
+    <circle class="sj-mg" cx="368" cy="254" r="5"/>
+    <circle class="sj-mg" cx="424" cy="256" r="5"/>
+    <circle class="sj-mg" cx="396" cy="224" r="5"/>
+    <circle class="sj-mg" cx="396" cy="258" r="5"/>
+    <text class="hand halo sj-xt" x="406" y="204" text-anchor="middle">magnesium grabs the antibiotic</text>
+  </g>
+  <g class="sj-x sj-x-sat" aria-hidden="true">
+    <path class="sj-gate" d="M346 268 a6 6 0 0 0 12 0"/><circle class="sj-c" cx="352" cy="264" r="4"/>
+    <path class="sj-gate" d="M385 276 a6 6 0 0 0 12 0"/><circle class="sj-c" cx="391" cy="272" r="4"/>
+    <path class="sj-gate" d="M424 268 a6 6 0 0 0 12 0"/><circle class="sj-c" cx="430" cy="264" r="4"/>
+    <path class="sj-gate" d="M463 276 a6 6 0 0 0 12 0"/><circle class="sj-c" cx="469" cy="272" r="4"/>
+    <circle class="sj-c sj-cx" cx="340" cy="236" r="4"/>
+    <circle class="sj-c sj-cx" cx="366" cy="228" r="4"/>
+    <circle class="sj-c sj-cx" cx="392" cy="238" r="4"/>
+    <circle class="sj-c sj-cx" cx="418" cy="230" r="4"/>
+    <circle class="sj-c sj-cx" cx="444" cy="240" r="4"/>
+    <circle class="sj-c sj-cx" cx="470" cy="232" r="4"/>
+    <path class="sj-lost" d="M440 222 C470 214 488 220 498 230" marker-end="url(#supplement-journey-head)"/>
+    <text class="hand halo sj-xt" x="406" y="204" text-anchor="middle">carriers full: the extra is lost</text>
+  </g>
+  <g class="sj-x sj-x-easy" aria-hidden="true">
+    <circle class="sj-n" cx="350" cy="250" r="4"/>
+    <circle class="sj-n" cx="392" cy="244" r="4"/>
+    <circle class="sj-n" cx="432" cy="252" r="4"/>
+    <circle class="sj-n" cx="470" cy="258" r="4"/>
+    <circle class="sj-n" cx="372" cy="290" r="4"/>
+    <circle class="sj-n" cx="412" cy="300" r="4"/>
+    <circle class="sj-n" cx="452" cy="296" r="4"/>
+    <text class="hand halo sj-xt" x="406" y="204" text-anchor="middle">dissolves in water, easily absorbed</text>
+  </g>
+  <g class="sj-labs">
+    <text class="lab halo" x="250" y="150">1 Stomach</text>
+    <path class="leader" d="M248 156 L232 168"/>
+    <text class="lab halo" x="410" y="186" text-anchor="middle">2 Small intestine</text>
+    <text class="lab halo" x="592" y="404" text-anchor="end">3 Blood</text>
+    <text class="lab halo" x="531" y="28" text-anchor="middle">4 Skin</text>
+  </g>
+  <g class="sj-note">
+    <text class="hand halo" x="330" y="424" data-sj-n1>{{ $s.n1 }}</text>
+    <text class="hand halo" x="330" y="452" data-sj-n2>{{ $s.n2 }}</text>
+    <path class="sj-arrow" d="{{ $s.arrow }}" marker-end="url(#supplement-journey-head)" data-sj-arrow/>
+  </g>
+  <text class="hand sj-nts" x="592" y="462" text-anchor="end">not to scale</text>
+  <g class="sj-dose" aria-hidden="true">
+    <g class="sj-dcap"><path class="sj-dcap1" d="M-13 -6 h13 v12 h-13 a6 6 0 0 1 0 -12Z"/><path class="sj-dcap2" d="M0 -6 h13 a6 6 0 0 1 0 12 h-13Z"/></g>
+    <g class="sj-ddot"><circle class="sj-dglow" r="11"/><circle class="sj-dcore" r="6"/><circle class="sj-dpep" cx="7" cy="-3" r="5"/><circle class="sj-dring" r="9"/></g>
+  </g>
   <g class="sj-clock">
-    <path class="sj-rule" d="M20 430H580"/>
-    <circle class="sj-face" cx="140" cy="575" r="105"/>
-    <path class="sj-gap" d="M140 575L230.9 627.5A105 105 0 0 1 192.5 665.9z"/>
-    {{ range $h := seq 0 23 }}{{ $a := mul $h 0.2618 }}<path class="sj-tick" d="M{{ add 140 (mul 97 (math.Sin $a)) }} {{ sub 575 (mul 97 (math.Cos $a)) }}L{{ add 140 (mul 105 (math.Sin $a)) }} {{ sub 575 (mul 105 (math.Cos $a)) }}"/>{{ end }}
-    <text x="140" y="514" text-anchor="middle">0</text><text x="204" y="583" text-anchor="middle">6</text><text x="140" y="652" text-anchor="middle">12</text><text x="76" y="583" text-anchor="middle">18</text>
-    <line class="sj-hand" x1="140" y1="575" x2="140" y2="490"/>
-    <circle class="sj-pin" cx="140" cy="575" r="5"/>
-    <circle class="sj-mA" cx="230.9" cy="627.5" r="16"/><text x="230.9" y="634" text-anchor="middle" class="sj-mt">A</text>
-    <circle class="sj-mZ" cx="112.8" cy="676.4" r="16"/><text x="112.8" y="683" text-anchor="middle" class="sj-mt">M</text>
-    <text x="270" y="474" class="sj-lbl">Antibiotic + minerals</text>
-    <text x="270" y="512"><tspan class="sj-lbl">A</tspan>&#160;&#160;antibiotic first,</text>
-    <text x="300" y="540">e.g. 08:00</text>
-    <text x="270" y="578">then wait at least 2 h</text>
-    <text x="270" y="616"><tspan class="sj-lbl">M</tspan>&#160;&#160;zinc, iron, calcium,</text>
-    <text x="300" y="644">magnesium: later,</text>
-    <text x="300" y="672">e.g. with lunch</text>
+    <path class="sj-rule" d="M20 482 C200 478 400 484 580 480"/>
+    <path class="sj-face" d="M246 625 C246 640 241 657 234 670 C227 684 217 697 205 706 C193 716 178 723 163 726 C149 729 132 729 117 726 C102 723 87 716 75 707 C63 697 52 684 45 671 C38 657 34 640 34 625 C34 610 39 593 46 580 C53 566 63 553 75 543 C87 534 102 527 117 523 C132 520 148 520 163 523 C178 526 194 533 206 542 C218 552 228 566 235 579 C241 593 246 610 246 625Z"/>
+    <path class="sj-gap" d="M140 625 L231 678 A105 105 0 0 1 193 716Z"/>
+    <path class="sj-tick ink-soft" d="M140 537 L140 521 M165 533 L167 525 M188 543 L192 535 M207 558 L214 552 M222 578 L230 573 M232 600 L241 598 M228 625 L244 625 M232 650 L241 652 M222 673 L230 677 M207 692 L214 699 M188 707 L192 715 M165 717 L167 726 M140 713 L140 729 M115 717 L113 726 M93 707 L88 715 M73 692 L67 699 M58 673 L50 677 M48 650 L40 652 M52 625 L36 625 M48 600 L40 598 M58 578 L50 573 M73 558 L67 552 M93 543 L88 535 M115 533 L113 525"/>
+    <text x="140" y="563" text-anchor="middle" class="sj-num">0</text><text x="206" y="633" text-anchor="middle" class="sj-num">6</text><text x="140" y="703" text-anchor="middle" class="sj-num">12</text><text x="74" y="633" text-anchor="middle" class="sj-num">18</text>
+    <line class="sj-hand" x1="140" y1="625" x2="140" y2="541"/>
+    <circle class="sj-pin" cx="140" cy="625" r="5"/>
+    <circle class="sj-mA" cx="230.9" cy="677.5" r="16"/><text x="230.9" y="684" text-anchor="middle" class="sj-mt">A</text>
+    <circle class="sj-mZ" cx="112.8" cy="726.4" r="16"/><text x="112.8" y="733" text-anchor="middle" class="sj-mt">M</text>
+    <text x="270" y="524" class="sj-lbl">Antibiotic + minerals</text>
+    <text x="270" y="562"><tspan class="sj-lbl">A</tspan>&#160;&#160;antibiotic first,</text>
+    <text x="300" y="590">e.g. 08:00</text>
+    <text x="270" y="628">then wait at least 2 h</text>
+    <text x="270" y="666"><tspan class="sj-lbl">M</tspan>&#160;&#160;zinc, iron, calcium,</text>
+    <text x="300" y="694">magnesium: later,</text>
+    <text x="300" y="722">e.g. with lunch</text>
   </g>
 </svg>
 <div class="ex__controls" role="group" aria-label="Choose a supplement">

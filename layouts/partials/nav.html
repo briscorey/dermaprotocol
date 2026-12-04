@@ -10,21 +10,21 @@
 {{- $fams := slice "retinoid" "exfoliant" "antimicrobial" "brightener" "antioxidant" "barrier" "sun" -}}
 {{- $famLabel := dict "retinoid" "Retinoids" "exfoliant" "Exfoliating acids" "antioxidant" "Antioxidants" "barrier" "Barrier & hydration" "brightener" "Brighteners" "antimicrobial" "Acne fighters" "sun" "Sun protection" -}}
 {{- $tools := slice
-  (dict "u" "/best-for/" "n" "Ingredient Finder" "d" "Best ingredients for your concern, ranked" "i" "M4 6h16M7 12h10M10 18h4")
-  (dict "u" "/pregnancy-safe-skincare/" "n" "Pregnancy-Safe List" "d" "Every ingredient: fine, ask first or avoid" "i" "M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 11c0 5.5-7 10-7 10z")
-  (dict "u" "/ingredient-decoder/" "n" "Ingredient Checker" "d" "Is this product OK for me? Paste or snap a label" "i" "M9 3h6v3H9zM6 5H5v16h14V5h-1M8 11h8M8 15h5")
-  (dict "u" "/my-routine/" "n" "My Routine" "d" "Order, clashes and a weekly plan, saved" "i" "M5 5h14M5 12h14M5 19h9M17 17l2 2 3-4")
-  (dict "u" "/how-skin-works/" "n" "How Skin Works" "d" "13 animated science diagrams" "i" "M4 18c3-8 13-8 16 0M8 14v6M12 12v8M16 14v6")
-  (dict "u" "/routine-builder/" "n" "Routine Builder" "d" "A simple AM and PM routine for your goal" "i" "M5 5h14M5 12h14M5 19h9")
-  (dict "u" "/stack-checker/" "n" "Stack Checker" "d" "Spot overlaps and irritation risk" "i" "M4 7l8-4 8 4-8 4zM4 12l8 4 8-4M4 17l8 4 8-4")
-  (dict "u" "/protocol-generator/" "n" "Protocol Generator" "d" "10 questions, one personal plan" "i" "M9 4h6v4H9zM6 6H5v15h14V6h-1M9 13l2 2 4-4")
-  (dict "u" "/interaction-matrix/" "n" "Interaction Matrix" "d" "Which actives clash, at a glance" "i" "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z")
-  (dict "u" "/timeline-tracker/" "n" "Timeline Tracker" "d" "When to expect results" "i" "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2")
-  (dict "u" "/sunscreen-helper/" "n" "Sunscreen Helper" "d" "How much to use, plus today's UV" "i" "M12 4v2M12 18v2M4 12h2M18 12h2M6.3 6.3l1.4 1.4M16.3 16.3l1.4 1.4M6.3 17.7l1.4-1.4M16.3 7.7l1.4-1.4M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z")
-  (dict "u" "/skin-diary/" "n" "Skin Diary" "d" "Private weekly photos, before and after" "i" "M4 7h4l2-3h4l2 3h4v12H4zM12 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6z")
-  (dict "u" "/cost-per-active/" "n" "Cost Calculator" "d" "What a product really costs per month" "i" "M12 3v18M16 7H10a3 3 0 0 0 0 6h4a3 3 0 0 1 0 6H8")
-  (dict "u" "/nutrition-scorer/" "n" "Nutrition Scorer" "d" "Score your diet for skin nutrients" "i" "M12 21c-5-3-8-7-8-11a8 8 0 0 1 16 0c0 4-3 8-8 11z")
-  (dict "u" "/meal-guide/" "n" "Meal Guide" "d" "A day of meals for your skin goal" "i" "M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 0-3 3-3 6s1 4 3 4v8")
+  (dict "u" "/best-for/" "n" "Ingredient Finder" "d" "Best ingredients for your concern, ranked" "i" "sparkle")
+  (dict "u" "/pregnancy-safe-skincare/" "n" "Pregnancy-Safe List" "d" "Every ingredient: fine, ask first or avoid" "i" "heart")
+  (dict "u" "/ingredient-decoder/" "n" "Ingredient Checker" "d" "Is this product OK for me? Paste or snap a label" "i" "list")
+  (dict "u" "/my-routine/" "n" "My Routine" "d" "Order, clashes and a weekly plan, saved" "i" "check")
+  (dict "u" "/how-skin-works/" "n" "How Skin Works" "d" "13 animated science diagrams" "i" "layers")
+  (dict "u" "/routine-builder/" "n" "Routine Builder" "d" "A simple AM and PM routine for your goal" "i" "sun")
+  (dict "u" "/stack-checker/" "n" "Stack Checker" "d" "Spot overlaps and irritation risk" "i" "flasks")
+  (dict "u" "/protocol-generator/" "n" "Protocol Generator" "d" "10 questions, one personal plan" "i" "flask")
+  (dict "u" "/interaction-matrix/" "n" "Interaction Matrix" "d" "Which actives clash, at a glance" "i" "grid")
+  (dict "u" "/timeline-tracker/" "n" "Timeline Tracker" "d" "When to expect results" "i" "clock")
+  (dict "u" "/sunscreen-helper/" "n" "Sunscreen Helper" "d" "How much to use, plus today's UV" "i" "shield")
+  (dict "u" "/skin-diary/" "n" "Skin Diary" "d" "Private weekly photos, before and after" "i" "camera")
+  (dict "u" "/cost-per-active/" "n" "Cost Calculator" "d" "What a product really costs per month" "i" "coin")
+  (dict "u" "/nutrition-scorer/" "n" "Nutrition Scorer" "d" "Score your diet for skin nutrients" "i" "leaf")
+  (dict "u" "/meal-guide/" "n" "Meal Guide" "d" "A day of meals for your skin goal" "i" "citrus")
 -}}
 {{- $items := slice
   (dict "k" "ing" "n" "Ingredients" "u" "/ingredients/" "c" "var(--hl-strong)" "panel" true)
@@ -86,7 +86,7 @@
               </div>
               {{- else if eq $it.k "tools" }}
               <div class="dn__head"><span class="dn__no">05</span><div><p class="dn__kicker">Tools · try it yourself</p><p class="dn__lede">Finders, checkers and animated explainers. Nothing you type leaves your browser.</p></div></div>
-              <ul class="dn__grid dn__grid--tools">{{ range $j, $t := $tools }}<li style="--j:{{ $j }}"><a href="{{ $t.u }}"{{ if eq $t.u $here }} aria-current="page"{{ end }}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ $t.i }}"/></svg><span><b>{{ $t.n }}</b><small>{{ $t.d }}</small></span></a></li>{{ end }}</ul>
+              <ul class="dn__grid dn__grid--tools">{{ range $j, $t := $tools }}<li style="--j:{{ $j }}"><a href="{{ $t.u }}"{{ if eq $t.u $here }} aria-current="page"{{ end }}>{{ partial "doodle.html" $t.i }}<span><b>{{ $t.n }}</b><small>{{ $t.d }}</small></span></a></li>{{ end }}</ul>
               {{- end }}
               <div class="dn__foot">
                 <span class="dn__legend" aria-hidden="true">{{ if in (slice "ing" "sup") $it.k }}<i class="dn__g g--strong"></i>Strong <i class="dn__g g--moderate"></i>Moderate <i class="dn__g g--limited"></i>Limited <i class="dn__g g--emerging"></i>Emerging{{ end }}</span>
@@ -100,7 +100,7 @@
       </ul>
     </nav>
     <div class="dn__acts">
-      <button class="dn__find" type="button" id="dnFind" aria-haspopup="dialog" aria-label="Search the site"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span>Find</span><kbd>/</kbd></button>
+      <button class="dn__find" type="button" id="dnFind" aria-haspopup="dialog" aria-label="Search the site">{{ partial "doodle.html" "magnifier" }}<span>Find</span><kbd>/</kbd></button>
       <button class="theme-toggle dn__theme" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
         <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
@@ -113,7 +113,7 @@
 
 <div class="dm" id="mobileNav" aria-label="Menu" role="dialog" aria-modal="true" aria-hidden="true" inert>
   <div class="dm__sheet">
-    <button class="dm__find" type="button" data-find><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>Find an ingredient, pairing or guide…</button>
+    <button class="dm__find" type="button" data-find>{{ partial "doodle.html" "magnifier" }}Find an ingredient, pairing or guide…</button>
     <ul class="dm__list">
       {{- range $i, $it := $items }}
       <li style="--c:{{ $it.c | safeCSS }};--i:{{ $i }}">
@@ -143,7 +143,7 @@
   <div class="dk__scrim" data-close></div>
   <div class="dk__box">
     <span class="dn__tape" aria-hidden="true"></span>
-    <label class="dk__field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span class="sr-only">Search</span>
+    <label class="dk__field">{{ partial "doodle.html" "magnifier" }}<span class="sr-only">Search</span>
       <input id="dkInput" type="search" autocomplete="off" spellcheck="false" placeholder="Try “retinol”, “mix vitamin c”, “acne”…" role="combobox" aria-expanded="true" aria-controls="dkList" aria-autocomplete="list"></label>
     <ul class="dk__list" id="dkList" role="listbox" aria-label="Results"></ul>
     <p class="dk__hint"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></p>
