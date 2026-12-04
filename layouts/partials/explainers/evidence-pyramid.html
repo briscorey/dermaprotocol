@@ -1,0 +1,37 @@
+{{/* Evidence pyramid: which kinds of study count most. Reference explainer: copy its structure. */}}
+<div class="ex__head">
+  <p class="ex__title">Not all studies count the same</p>
+  <p class="ex__lede">Higher up the pyramid, a study is less likely to be fooled by chance or bias. Tap a level to see what it is and how it affects a grade here.</p>
+</div>
+<svg viewBox="0 0 640 330" role="img" aria-labelledby="ep-t ep-d">
+  <title id="ep-t">The evidence pyramid</title>
+  <desc id="ep-d">Six levels, from lab and animal studies at the base to clinical guidelines and systematic reviews at the top.</desc>
+  <g class="ep-tiers">
+    <polygon class="ep-tier" data-i="0" points="20,310 620,310 572,262 68,262"/>
+    <polygon class="ep-tier" data-i="1" points="68,256 572,256 524,208 116,208"/>
+    <polygon class="ep-tier" data-i="2" points="116,202 524,202 476,154 164,154"/>
+    <polygon class="ep-tier" data-i="3" points="164,148 476,148 428,100 212,100"/>
+    <polygon class="ep-tier" data-i="4" points="212,94 428,94 380,46 260,46"/>
+    <polygon class="ep-tier" data-i="5" points="260,40 380,40 336,6 304,6"/>
+  </g>
+  <g class="ep-labels" aria-hidden="true">
+    <text x="320" y="291" text-anchor="middle">Lab and animal studies</text>
+    <text x="320" y="237" text-anchor="middle">Case reports and expert opinion</text>
+    <text x="320" y="183" text-anchor="middle">Observational studies</text>
+    <text x="320" y="129" text-anchor="middle">Randomised controlled trials</text>
+    <text x="320" y="75" text-anchor="middle" font-size="13">Systematic reviews</text>
+    <text x="320" y="31" text-anchor="middle" font-size="11">Guidelines</text>
+  </g>
+  <path class="ep-arrow" d="M630 300 V 20" marker-end="url(#ep-head)"/>
+  <defs><marker id="ep-head" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="ep-arrowhead"/></marker></defs>
+</svg>
+<div class="ex__controls" role="group" aria-label="Choose a level">
+  <button type="button" class="ex__btn" data-ep="5">Guidelines</button>
+  <button type="button" class="ex__btn" data-ep="4">Systematic reviews</button>
+  <button type="button" class="ex__btn" data-ep="3" aria-pressed="true">Randomised trials</button>
+  <button type="button" class="ex__btn" data-ep="2">Observational</button>
+  <button type="button" class="ex__btn" data-ep="1">Case reports</button>
+  <button type="button" class="ex__btn" data-ep="0">Lab and animal</button>
+</div>
+<p class="ex__readout" aria-live="polite" data-ep-out>Randomised controlled trial: people are split at random between the treatment and a comparison, so the groups differ only by chance. Good trials of the same outcome can earn a moderate or strong grade here.</p>
+<figcaption>How the grades on this site use these levels is set out below. Strong usually needs a guideline or a systematic review of good trials that agree.</figcaption>

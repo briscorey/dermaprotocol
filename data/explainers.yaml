@@ -1,2 +1,3 @@
 # Which explainers appear on which page. Keys: "<section>/<file name>". Values: list of explainer names, in order.
 # Filled in after the explainers are built.
+pages/methodology: [evidence-pyramid]

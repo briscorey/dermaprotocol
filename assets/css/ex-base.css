@@ -10,7 +10,7 @@
 .ex__btn{min-height:40px;padding:0 14px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font:inherit;font-weight:700;font-size:.9rem;cursor:pointer;border-radius:2px}
 .ex__btn[aria-pressed="true"],.ex__btn:hover{background:var(--hl-moderate);color:#14213D}
 .ex__range{width:100%;accent-color:var(--pen)}
-.ex__readout{font-family:var(--font-mono);font-size:.95rem;color:var(--ink)}
+.ex__readout{font-size:1rem;color:var(--ink);border-left:4px solid var(--pen);padding:6px 12px;margin:8px 0 0;min-height:3.2em}
 .ex figcaption,.ex__cap{font-size:.88rem;color:var(--text-muted);margin-top:10px;border-top:1px dashed var(--rule);padding-top:8px}
 .ex__src a{color:var(--pen)}
 .ex__note{font-family:var(--font-hand);font-style:italic;color:var(--pen)}
