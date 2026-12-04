@@ -1,0 +1,53 @@
+.ex--skin-barrier .sb-ctl{align-self:center;font-weight:700;font-size:.9rem;color:var(--text-secondary);margin-right:2px}
+.ex--skin-barrier .sb-live{fill:var(--f-supplement-w);stroke:var(--ink);stroke-width:2;stroke-dasharray:6 5}
+.ex--skin-barrier .sb-mortar{fill:var(--f-barrier-w);stroke:var(--f-barrier);stroke-width:2}
+.ex--skin-barrier .sb-brick rect,.ex--skin-barrier .sb-k-brick{fill:var(--paper);stroke:var(--ink);stroke-width:2}
+.ex--skin-barrier svg text{font-size:19px;font-weight:700}
+.ex--skin-barrier .sb-lab text{paint-order:stroke;stroke:var(--paper);stroke-width:6px;stroke-linejoin:round}
+.ex--skin-barrier .sb-water circle,.ex--skin-barrier .sb-held circle,.ex--skin-barrier .sb-k-water{fill:var(--pen);stroke:var(--ink);stroke-width:1}
+.ex--skin-barrier .sb-irr path,.ex--skin-barrier .sb-k-irr{fill:var(--redpen)}
+.ex--skin-barrier .sb-gap,.ex--skin-barrier .sb-held,.ex--skin-barrier .sb-film,.ex--skin-barrier .sb-film-t{display:none}
+.ex--skin-barrier .sb-gap polyline{fill:none;stroke-linejoin:miter}
+.ex--skin-barrier .sb-gap__hole{stroke:var(--paper);stroke-width:10}
+.ex--skin-barrier .sb-gap__line{stroke:var(--redpen);stroke-width:2;stroke-dasharray:5 4}
+.ex--skin-barrier .sb-film{fill:var(--hl-emerging);stroke:var(--ink);stroke-width:2}
+.ex--skin-barrier .sb-film-t{font-size:18.5px}
+/* which parts show in each state */
+.ex--skin-barrier svg:not([data-sb="ok"]) .sb-gap{display:inline}
+.ex--skin-barrier [data-sb="emo"] .sb-gap__hole{stroke:var(--hl-moderate)}
+.ex--skin-barrier [data-sb="cer"] .sb-gap__hole{stroke:var(--f-barrier);opacity:.55}
+.ex--skin-barrier [data-sb="emo"] .sb-gap__line,.ex--skin-barrier [data-sb="cer"] .sb-gap__line{display:none}
+.ex--skin-barrier [data-sb="hum"] .sb-held{display:inline}
+.ex--skin-barrier [data-sb="occ"] .sb-film,.ex--skin-barrier [data-sb="occ"] .sb-film-t{display:inline}
+/* static end states (also what reduced-motion users see) */
+.ex--skin-barrier [data-sb="bad"] .sb-wa,.ex--skin-barrier [data-sb="hum"] .sb-wa{translate:0 -262px}
+.ex--skin-barrier [data-sb="bad"] .sb-wb,.ex--skin-barrier [data-sb="hum"] .sb-wb{translate:-130px -262px}
+.ex--skin-barrier [data-sb="occ"] .sb-wa{translate:0 -200px}
+.ex--skin-barrier [data-sb="occ"] .sb-wb{translate:-130px -200px}
+.ex--skin-barrier .sb-irr path{translate:0 58px}
+.ex--skin-barrier [data-sb="occ"] .sb-irr path{translate:0 34px}
+.ex--skin-barrier [data-sb="bad"] .sb-ia,.ex--skin-barrier [data-sb="hum"] .sb-ia{translate:0 270px}
+.ex--skin-barrier [data-sb="bad"] .sb-ib,.ex--skin-barrier [data-sb="hum"] .sb-ib{translate:130px 270px}
+/* animation */
+.ex--skin-barrier .sb-run .sb-water circle{animation:sb-up 1.4s ease-out both}
+.ex--skin-barrier .sb-run .sb-irr path{animation:sb-dn 1.4s ease-in both}
+.ex--skin-barrier .sb-run[data-sb="occ"] .sb-irr path{animation-name:sb-dn2}
+.ex--skin-barrier .sb-run[data-sb="bad"] .sb-wa,.ex--skin-barrier .sb-run[data-sb="hum"] .sb-wa{animation:sb-wa 6s linear infinite}
+.ex--skin-barrier .sb-run[data-sb="bad"] .sb-wb,.ex--skin-barrier .sb-run[data-sb="hum"] .sb-wb{animation:sb-wb 6s linear infinite}
+.ex--skin-barrier .sb-run[data-sb="occ"] .sb-wa{animation:sb-wao 4s linear both}
+.ex--skin-barrier .sb-run[data-sb="occ"] .sb-wb{animation:sb-wbo 4s linear both}
+.ex--skin-barrier .sb-run[data-sb="bad"] .sb-ia,.ex--skin-barrier .sb-run[data-sb="hum"] .sb-ia{animation:sb-ia 6s linear 1.5s infinite both}
+.ex--skin-barrier .sb-run[data-sb="bad"] .sb-ib,.ex--skin-barrier .sb-run[data-sb="hum"] .sb-ib{animation:sb-ib 6s linear 2s infinite both}
+.ex--skin-barrier .sb-run .sb-late{animation-delay:3s!important}
+.ex--skin-barrier .sb-run[data-sb="hum"] .sb-held circle{animation:sb-pop .6s ease-out both}
+.ex--skin-barrier .sb-held circle{transform-box:fill-box;transform-origin:center}.ex--skin-barrier .sb-held circle:nth-child(even){animation-delay:.3s}
+@keyframes sb-up{from{translate:0 24px;opacity:0}}
+@keyframes sb-dn{from{translate:none;opacity:0}to{translate:0 58px;opacity:1}}
+@keyframes sb-dn2{from{translate:none;opacity:0}to{translate:0 34px;opacity:1}}
+@keyframes sb-pop{from{transform:scale(0);opacity:0}}
+@keyframes sb-wa{0%{translate:none;opacity:0}4%{opacity:1}10%{translate:0 -56px}17%{translate:-65px -56px}24%{translate:-65px -92px}31%{translate:0 -92px}38%{translate:0 -128px}45%{translate:65px -128px}52%{translate:65px -164px}59%{translate:0 -164px}66%{translate:0 -210px}80%{translate:0 -262px;opacity:1}92%,100%{translate:0 -280px;opacity:0}}
+@keyframes sb-wb{0%{translate:none;opacity:0}4%{opacity:1}10%{translate:0 -56px}17%{translate:-65px -56px}24%{translate:-65px -92px}31%{translate:0 -92px}38%{translate:0 -128px}45%{translate:-65px -128px}52%{translate:-65px -164px}59%{translate:-130px -164px}66%{translate:-130px -210px}80%{translate:-130px -262px;opacity:1}92%,100%{translate:-130px -280px;opacity:0}}
+@keyframes sb-wao{0%{translate:none;opacity:0}4%{opacity:1}12%{translate:0 -56px}21%{translate:-65px -56px}30%{translate:-65px -92px}39%{translate:0 -92px}48%{translate:0 -128px}57%{translate:65px -128px}66%{translate:65px -164px}75%{translate:0 -164px}84%,100%{translate:0 -200px;opacity:1}}
+@keyframes sb-wbo{0%{translate:none;opacity:0}4%{opacity:1}12%{translate:0 -56px}21%{translate:-65px -56px}30%{translate:-65px -92px}39%{translate:0 -92px}48%{translate:0 -128px}57%{translate:-65px -128px}66%{translate:-65px -164px}75%{translate:-130px -164px}84%,100%{translate:-130px -200px;opacity:1}}
+@keyframes sb-ia{0%{translate:none;opacity:0}5%{opacity:1}12%{translate:0 60px}20%{translate:0 106px}27%{translate:65px 106px}34%{translate:65px 142px}41%{translate:0 142px}48%{translate:0 178px}55%{translate:-65px 178px}62%{translate:-65px 214px}69%{translate:0 214px}80%,100%{translate:0 270px}}
+@keyframes sb-ib{0%{translate:none;opacity:0}5%{opacity:1}12%{translate:0 60px}20%{translate:0 106px}27%{translate:65px 106px}34%{translate:65px 142px}41%{translate:130px 142px}48%{translate:130px 178px}55%{translate:65px 178px}62%{translate:65px 214px}69%{translate:130px 214px}80%,100%{translate:130px 270px}}
