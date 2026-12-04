@@ -1,0 +1,41 @@
+.ex--antioxidant-relay svg text{font-size:22px}
+.ex--antioxidant-relay .ar-ah{fill:var(--pen)}
+.ex--antioxidant-relay .ar-sun{fill:var(--hl-moderate);stroke:var(--ink);stroke-width:2}
+.ex--antioxidant-relay .ar-rays{stroke:var(--ink);stroke-width:2;fill:none}
+.ex--antioxidant-relay .ar-uv text{font-weight:800}
+.ex--antioxidant-relay .ar-wave,.ex--antioxidant-relay .ar-arc{stroke:var(--pen);stroke-width:2.5;fill:none}
+.ex--antioxidant-relay .ar-mem circle{fill:var(--hl-limited);stroke:var(--ink);stroke-width:1.5}
+.ex--antioxidant-relay .ar-mem path{stroke:var(--ink);stroke-width:1.5;fill:none}
+.ex--antioxidant-relay .ar-zone{fill:var(--text-muted)}
+.ex--antioxidant-relay .ar-lbl{font-weight:700}
+.ex--antioxidant-relay .ar-tok{stroke:var(--ink);stroke-width:2.5}
+.ex--antioxidant-relay .ar-efresh,.ex--antioxidant-relay .ar-cfresh{fill:var(--hl-strong)}
+.ex--antioxidant-relay .ar-eox{fill:var(--hl-against);opacity:0}
+.ex--antioxidant-relay .ar-cused{fill:var(--hl-emerging);opacity:0}
+.ex--antioxidant-relay .ar-tt{font-weight:800;font-size:24px}
+.ex--antioxidant-relay .ar-used{font-weight:700;fill:var(--redpen);opacity:0;paint-order:stroke;stroke:var(--paper);stroke-width:6px}
+.ex--antioxidant-relay .ar-star{fill:var(--hl-against);stroke:var(--redpen);stroke-width:2}
+.ex--antioxidant-relay .ar-rad{transform:translate(150px,110px)}
+.ex--antioxidant-relay .ar-baton{fill:var(--pen);opacity:0}
+.ex--antioxidant-relay .ar-spfband{fill:var(--hl-moderate);stroke:var(--ink);stroke-width:2}
+.ex--antioxidant-relay .ar-spft{font-weight:700}
+.ex--antioxidant-relay .ar-spf{display:none}
+.ex--antioxidant-relay[data-step="5"] .ar-spf{display:inline}
+.ex--antioxidant-relay .ar-bar{stroke:var(--ink);stroke-width:2}
+.ex--antioxidant-relay .ar-b1{fill:var(--hl-moderate)}
+.ex--antioxidant-relay .ar-b2{fill:var(--hl-strong)}
+.ex--antioxidant-relay .ar-glass{fill:none;stroke:var(--ink);stroke-width:2.5}
+.ex--antioxidant-relay .ar-liq{fill:var(--hl-moderate)}
+.ex--antioxidant-relay .ar-g{transition:opacity .3s}
+.ex--antioxidant-relay[data-step] .ar-g{opacity:.4}
+.ex--antioxidant-relay[data-step] .ar-g.is-hi{opacity:1}
+.ex--live.ex--antioxidant-relay .ar-rad{animation:ar-rad 6s linear infinite}
+.ex--live.ex--antioxidant-relay .ar-eox,.ex--live.ex--antioxidant-relay .ar-eused{animation:ar-eox 6s linear infinite}
+.ex--live.ex--antioxidant-relay .ar-baton{animation:ar-bat 6s linear infinite}
+.ex--live.ex--antioxidant-relay .ar-cused{animation:ar-cu 6s linear infinite}
+.ex--live.ex--antioxidant-relay[data-step="6"] .ar-liq{animation:ar-brown 4s ease-in infinite alternate}
+@keyframes ar-rad{0%{transform:translate(150px,110px);opacity:1}33%{transform:translate(218px,196px);opacity:1}38%,100%{transform:translate(218px,196px);opacity:0}}
+@keyframes ar-eox{0%,36%{opacity:0}40%,64%{opacity:1}68%,100%{opacity:0}}
+@keyframes ar-bat{0%,44%{opacity:0;transform:none}48%{opacity:1;transform:none}64%{opacity:1;transform:translateY(-48px)}68%,100%{opacity:0;transform:translateY(-48px)}}
+@keyframes ar-cu{0%,62%{opacity:0}66%,96%{opacity:1}100%{opacity:0}}
+@keyframes ar-brown{0%{fill:var(--paper)}50%{fill:var(--hl-moderate)}100%{fill:var(--hl-limited)}}

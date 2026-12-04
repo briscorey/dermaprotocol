@@ -1,0 +1,35 @@
+.ex--supplement-journey svg text{font-size:22px}
+.ex--supplement-journey .sj-lbl{font-weight:800}
+.ex--supplement-journey .sj-ah{fill:var(--pen)}
+.ex--supplement-journey .sj-cap{fill:var(--f-supplement-w);stroke:var(--ink);stroke-width:2.5}
+.ex--supplement-journey .sj-org{fill:var(--hl-limited);stroke:var(--ink);stroke-width:2.5}
+.ex--supplement-journey .sj-gut{fill:none;stroke:var(--hl-moderate);stroke-width:22}
+.ex--supplement-journey .sj-vein{fill:var(--hl-against);stroke:var(--ink);stroke-width:2.5}
+.ex--supplement-journey .sj-epi{fill:var(--hl-limited);stroke:var(--ink);stroke-width:2.5}
+.ex--supplement-journey .sj-der{fill:var(--paper);stroke:var(--ink);stroke-width:2.5}
+.ex--supplement-journey .sj-x{display:none}
+.ex--supplement-journey .sj-x ellipse{fill:var(--hl-moderate);stroke:var(--ink);stroke-width:2}
+.ex--supplement-journey .sj-x-fe circle{fill:var(--paper);stroke:var(--redpen);stroke-width:2.5}
+.ex--supplement-journey .sj-x-fe text{font-size:20px;font-weight:800;fill:var(--redpen)}
+.ex--supplement-journey .sj-x-pep circle{fill:var(--pen)}
+.ex--supplement-journey [data-kind="fat"] .sj-x-fat,.ex--supplement-journey [data-kind="fe"] .sj-x-fe,.ex--supplement-journey [data-kind="pep"] .sj-x-pep{display:inline}
+.ex--supplement-journey .sj-note text{font-weight:700;fill:var(--pen)}
+.ex--supplement-journey .sj-arrow{stroke:var(--pen);stroke-width:2.5;fill:none;stroke-dasharray:6 5}
+.ex--supplement-journey .sj-dose{fill:var(--f-supplement);opacity:0}
+.ex--supplement-journey [data-clock="0"] .sj-clock{display:none}
+.ex--supplement-journey .sj-rule{stroke:var(--rule);stroke-width:2;stroke-dasharray:6 6}
+.ex--supplement-journey .sj-face{fill:var(--paper);stroke:var(--ink);stroke-width:2.5}
+.ex--supplement-journey .sj-gap{fill:var(--hl-moderate);stroke:var(--ink);stroke-width:1.5}
+.ex--supplement-journey .sj-tick{stroke:var(--ink);stroke-width:2}
+.ex--supplement-journey .sj-hand{stroke:var(--pen);stroke-width:4;transform-origin:140px 575px;transform:rotate(120deg)}
+.ex--supplement-journey .sj-pin{fill:var(--pen)}
+.ex--supplement-journey .sj-mA{fill:var(--hl-strong);stroke:var(--ink);stroke-width:2}
+.ex--supplement-journey .sj-mZ{fill:var(--f-supplement-w);stroke:var(--ink);stroke-width:2}
+.ex--supplement-journey .sj-mt{font-size:20px;font-weight:800}
+.ex--supplement-journey .sj-clocknote{margin:8px 0 0}
+.ex--live.ex--supplement-journey .sj-dose{animation:sj-go 7s linear infinite}
+.ex--live.ex--supplement-journey .sj-cap{animation:sj-cap 7s linear infinite}
+.ex--live.ex--supplement-journey .sj-hand{animation:sj-hand 5s ease-in-out infinite}
+@keyframes sj-go{0%{opacity:0;transform:translate(66px,42px)}3%{opacity:1}12%{transform:translate(110px,145px)}22%{transform:translate(50px,232px)}32%{transform:translate(240px,232px)}37%{transform:translate(240px,266px)}47%{transform:translate(60px,266px)}52%{transform:translate(60px,300px)}62%{transform:translate(250px,300px)}70%{transform:translate(250px,361px)}85%{transform:translate(470px,361px)}95%{opacity:1;transform:translate(530px,262px)}100%{opacity:0;transform:translate(530px,262px)}}
+@keyframes sj-cap{0%,4%{opacity:1}12%,96%{opacity:.25}100%{opacity:1}}
+@keyframes sj-hand{0%,15%{transform:rotate(120deg)}60%,100%{transform:rotate(195deg)}}
