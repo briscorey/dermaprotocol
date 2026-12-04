@@ -45,12 +45,14 @@
   {{ else if and .IsPage (or (in (slice "ingredients" "supplements" "protocols" "comparisons" "mix" "best-for") .Section) .Params.medical) }}
   {{ $ld := dict "@context" "https://schema.org" "@type" "MedicalWebPage" "name" .Title "description" $desc "url" .Permalink "image" $og "dateModified" (.Lastmod.Format "2006-01-02") "author" $author "publisher" $publisher "isPartOf" $site }}
   {{ with .Params.reviewed }}{{ $ld = merge $ld (dict "lastReviewed" ((time .).Format "2006-01-02")) }}{{ end }}
+  {{ with .Params.reviewed_by }}{{ with index site.Data.reviewers . }}{{ if $.Params.medically_reviewed }}{{ $ld = merge $ld (dict "reviewedBy" (dict "@type" "Person" "name" .name "jobTitle" .role "url" (.url | default (absURL "/about/#reviewers")))) }}{{ end }}{{ end }}{{ end }}
   {{/* No Product-type "about" (Google treated DietarySupplement as a product and flagged missing offers) */}}
   {{ with .Params.references }}{{ $cites := slice }}{{ range . }}{{ with index site.Data.references . }}{{ $u := cond (isset . "doi") (printf "https://doi.org/%s" .doi) (printf "https://pubmed.ncbi.nlm.nih.gov/%s/" .pmid) }}{{ $cites = $cites | append (dict "@type" "ScholarlyArticle" "name" .title "url" $u) }}{{ end }}{{ end }}{{ $ld = merge $ld (dict "citation" $cites) }}{{ end }}
   <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
   {{ else if and .IsPage (eq .Section "blog") }}
   <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Article" "headline" .Title "description" $desc "image" $og "url" .Permalink "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink) "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "author" $author "publisher" $publisher "isPartOf" $site | jsonify | safeJS }}</script>
   {{ end }}
+  {{ if .Params.tool }}<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebApplication" "name" .Title "description" $desc "url" .Permalink "applicationCategory" "HealthApplication" "operatingSystem" "Any (runs in the browser)" "browserRequirements" "Requires JavaScript" "isAccessibleForFree" true "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "USD") "author" $author "publisher" $publisher | jsonify | safeJS }}</script>{{ end }}
   {{ if .IsPage }}{{ with .Params.faq }}{{ $qs := slice }}{{ range . }}{{ $qs = $qs | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" (.a | plainify))) }}{{ end }}
   <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $qs | jsonify | safeJS }}</script>
   {{ end }}{{ end }}

@@ -1,0 +1,10 @@
+# Clinical reviewers. Add a real, consenting reviewer here, then set `reviewed_by: <key>` and
+# `medically_reviewed: YYYY-MM-DD` in a page's front matter. Nothing shows until both exist.
+# Example (do not uncomment without a real person's permission):
+# jsmith:
+#   name: "Dr Jane Smith"
+#   credentials: "MBBS, MRCP (Dermatology)"
+#   role: "Consultant dermatologist"
+#   url: "https://example.org/profile"   # a public profile that confirms their registration
+#   bio: "One or two sentences about their experience."
+{}

@@ -1,0 +1,18 @@
+{{ define "main" }}
+<div class="hero-v3 bf-hero cor-hero">
+  <div class="container--narrow">
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "research" }}</span>Transparency</span>
+    <h1 class="display display--lg">Corrections log</h1>
+    <p class="body body--lg" style="margin-top:var(--sp-3)">Every time a fact, figure or evidence grade changes, it's listed here with the date and the reason. Mistakes happen; hiding them shouldn't.</p>
+  </div>
+</div>
+<div class="section--sm"><div class="container--narrow">
+  <ol class="cor-list">
+  {{ range site.Data.corrections }}{{ $p := site.GetPage .page }}
+    <li class="cor"><time datetime="{{ .date }}">{{ (time .date).Format "2 Jan 2006" }}</time><div><a href="{{ .page }}">{{ with $p }}{{ .Title }}{{ else }}{{ .page }}{{ end }}</a><p>{{ .what }}</p></div></li>
+  {{ end }}
+  </ol>
+  <div class="detail-section"><h2 class="detail-section__title">Found something wrong?</h2><div class="detail-section__body"><p>Email <a href="mailto:corrections@dermaprotocol.org">corrections@dermaprotocol.org</a> with the page, what you think is wrong, and a study or guideline if you have one. See <a href="/methodology/">how evidence is graded</a>.</p></div></div>
+  {{ partial "author-box.html" . }}
+</div></div>
+{{ end }}

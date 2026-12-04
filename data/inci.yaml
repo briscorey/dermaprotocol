@@ -1,0 +1,1123 @@
+# Ingredient database for the label checker (/ingredient-decoder/).
+# name name, a aliases, c category, r role, p page, i irritation 0-4, preg avoid|caution, x exfoliant class,
+# fa possible fungal-acne trigger, fr fragrance allergen, ess essential oil, cm commonly cited pore-clogger, g grade on site, nt note
+- name: Retinol
+  c: Retinoid
+  r: active
+  p: /ingredients/retinol/
+  i: 3
+  preg: avoid
+  x: retinoid
+  g: moderate
+- name: Retinal
+  c: Retinoid
+  r: active
+  a:
+  - retinaldehyde
+  p: /ingredients/retinal/
+  i: 2
+  preg: avoid
+  x: retinoid
+  g: limited
+- name: Retinyl palmitate
+  c: Retinoid (ester)
+  r: active
+  a:
+  - retinyl acetate
+  - retinyl propionate
+  - retinyl linoleate
+  i: 1
+  preg: avoid
+  x: retinoid
+  nt: The weakest retinoid form; most guidance still avoids all retinoids in pregnancy.
+- name: Hydroxypinacolone retinoate
+  c: Retinoid (ester)
+  r: active
+  a:
+  - granactive retinoid
+  i: 1
+  preg: avoid
+  x: retinoid
+- name: Adapalene
+  c: Retinoid
+  r: active
+  p: /ingredients/adapalene/
+  i: 3
+  preg: avoid
+  x: retinoid
+  g: strong
+- name: Tretinoin
+  c: Retinoid (prescription)
+  r: active
+  a:
+  - retinoic acid
+  - all-trans retinoic acid
+  p: /ingredients/tretinoin/
+  i: 4
+  preg: avoid
+  x: retinoid
+  g: strong
+- name: Tazarotene
+  c: Retinoid (prescription)
+  r: active
+  i: 4
+  preg: avoid
+  x: retinoid
+- name: Bakuchiol
+  c: Retinol alternative
+  r: active
+  i: 1
+  nt: Plant-derived; a few small trials suggest retinol-like effects.
+- name: Glycolic acid
+  c: Exfoliating acid (AHA)
+  r: active
+  p: /ingredients/glycolic-acid/
+  i: 3
+  preg: caution
+  x: aha
+  g: moderate
+- name: Lactic acid
+  c: Exfoliating acid (AHA)
+  r: active
+  p: /ingredients/lactic-acid/
+  i: 2
+  preg: caution
+  x: aha
+  g: moderate
+  nt: Low amounts near the end of a list are often just pH adjusters.
+- name: Mandelic acid
+  c: Exfoliating acid (AHA)
+  r: active
+  p: /ingredients/mandelic-acid/
+  i: 1
+  preg: caution
+  x: aha
+  g: limited
+- name: Malic acid
+  c: Exfoliating acid (AHA)
+  r: functional
+  i: 1
+  x: aha
+  nt: Usually a pH adjuster unless near the top of the list.
+- name: Tartaric acid
+  c: Exfoliating acid (AHA)
+  r: functional
+  i: 1
+- name: Citric acid
+  c: pH adjuster
+  r: functional
+  nt: Almost always present in tiny amounts to adjust pH.
+- name: Salicylic acid
+  c: Exfoliating acid (BHA)
+  r: active
+  a:
+  - beta hydroxy acid
+  - bha
+  p: /ingredients/salicylic-acid/
+  i: 2
+  preg: caution
+  x: bha
+  g: moderate
+- name: Betaine salicylate
+  c: Exfoliating acid (BHA-like)
+  r: active
+  i: 1
+  preg: caution
+  x: bha
+- name: Willow bark extract
+  c: Plant source of salicylates
+  r: active
+  a:
+  - salix alba bark extract
+  - salix nigra bark extract
+  i: 1
+  x: bha
+- name: Gluconolactone
+  c: Exfoliating acid (PHA)
+  r: active
+  i: 1
+  x: pha
+- name: Lactobionic acid
+  c: Exfoliating acid (PHA)
+  r: active
+  i: 1
+  x: pha
+- name: Azelaic acid
+  c: Acne and redness fighter
+  r: active
+  p: /ingredients/azelaic-acid/
+  i: 1
+  g: strong
+  nt: Fungal-acne friendly and usually suitable in pregnancy.
+- name: Potassium azeloyl diglycinate
+  c: Azelaic acid derivative
+  r: active
+  i: 1
+- name: Niacinamide
+  c: Vitamin B3
+  r: active
+  a:
+  - nicotinamide
+  p: /ingredients/niacinamide/
+  g: moderate
+- name: Tranexamic acid
+  c: Brightener
+  r: active
+  p: /ingredients/tranexamic-acid/
+  preg: caution
+  g: limited
+- name: Alpha-arbutin
+  c: Brightener
+  r: active
+  a:
+  - alpha arbutin
+  p: /ingredients/alpha-arbutin/
+  preg: caution
+  g: limited
+- name: Arbutin
+  c: Brightener
+  r: active
+  a:
+  - beta-arbutin
+  preg: caution
+- name: Kojic acid
+  c: Brightener
+  r: active
+  i: 2
+  preg: caution
+- name: Hydroquinone
+  c: Brightener (prescription in many countries)
+  r: active
+  i: 3
+  preg: avoid
+  nt: More is absorbed through skin than most ingredients; avoided in pregnancy.
+- name: Licorice root extract
+  c: Brightener
+  r: active
+  a:
+  - glycyrrhiza glabra root extract
+  - dipotassium glycyrrhizate
+  - glycyrrhiza glabra (licorice) root extract
+- name: Cysteamine
+  c: Brightener
+  r: active
+  i: 2
+- name: Ascorbic acid
+  c: Vitamin C
+  r: active
+  a:
+  - l-ascorbic acid
+  p: /ingredients/vitamin-c/
+  i: 2
+  x: vitc
+  g: moderate
+- name: Sodium ascorbyl phosphate
+  c: Vitamin C derivative
+  r: active
+  p: /ingredients/vitamin-c/
+- name: Magnesium ascorbyl phosphate
+  c: Vitamin C derivative
+  r: active
+  p: /ingredients/vitamin-c/
+- name: Ascorbyl glucoside
+  c: Vitamin C derivative
+  r: active
+  p: /ingredients/vitamin-c/
+- name: 3-O-ethyl ascorbic acid
+  c: Vitamin C derivative
+  r: active
+  a:
+  - ethyl ascorbic acid
+  p: /ingredients/vitamin-c/
+- name: Tetrahexyldecyl ascorbate
+  c: Vitamin C derivative (oil-soluble)
+  r: active
+  a:
+  - ascorbyl tetraisopalmitate
+  p: /ingredients/vitamin-c/
+  fa: 1
+- name: Ascorbyl palmitate
+  c: Vitamin C derivative
+  r: functional
+  fa: 1
+- name: Benzoyl peroxide
+  c: Acne fighter
+  r: active
+  p: /ingredients/benzoyl-peroxide/
+  i: 3
+  x: bp
+  g: strong
+  nt: Bleaches fabric.
+- name: Sulfur
+  c: Acne fighter
+  r: active
+  a:
+  - sulphur
+  i: 2
+- name: Zinc PCA
+  c: Oil-control ingredient
+  r: active
+- name: Tea tree oil
+  c: Essential oil
+  r: active
+  a:
+  - melaleuca alternifolia leaf oil
+  - melaleuca alternifolia (tea tree) leaf oil
+  i: 2
+  fr: 1
+  ess: 1
+- name: Tocopherol
+  c: Vitamin E
+  r: functional
+  a:
+  - vitamin e
+  p: /ingredients/vitamin-e/
+- name: Tocopheryl acetate
+  c: Vitamin E derivative
+  r: functional
+  p: /ingredients/vitamin-e/
+- name: Ferulic acid
+  c: Antioxidant
+  r: active
+- name: Resveratrol
+  c: Antioxidant
+  r: active
+- name: Green tea extract
+  c: Antioxidant
+  r: active
+  a:
+  - camellia sinensis leaf extract
+- name: Ubiquinone
+  c: Antioxidant (CoQ10)
+  r: active
+- name: Palmitoyl tripeptide-1
+  c: Peptide
+  r: active
+  p: /ingredients/peptides/
+- name: Palmitoyl tetrapeptide-7
+  c: Peptide
+  r: active
+  p: /ingredients/peptides/
+- name: Palmitoyl pentapeptide-4
+  c: Peptide (Matrixyl)
+  r: active
+  p: /ingredients/peptides/
+- name: Acetyl hexapeptide-8
+  c: Peptide (Argireline)
+  r: active
+  a:
+  - acetyl hexapeptide-3
+  p: /ingredients/peptides/
+- name: Copper tripeptide-1
+  c: Peptide (copper)
+  r: active
+  a:
+  - copper peptides
+  - ghk-cu
+  p: /ingredients/peptides/
+- name: Sodium DNA
+  c: PDRN (DNA fragments)
+  r: active
+  a:
+  - pdrn
+  - polydeoxyribonucleotide
+  - sodium dna
+  p: /blog/pdrn-skincare-hype-check/
+- name: Ectoin
+  c: Barrier ingredient
+  r: active
+  a:
+  - ectoine
+  p: /blog/ectoin-skincare-hype-check/
+- name: Beta-glucan
+  c: Soothing humectant
+  r: humectant
+  a:
+  - oat beta glucan
+  - sodium carboxymethyl beta-glucan
+  p: /blog/beta-glucan-skincare-hype-check/
+- name: Ceramide NP
+  c: Ceramide
+  r: active
+  a:
+  - ceramide 3
+  p: /ingredients/ceramides/
+- name: Cholesterol
+  c: Barrier lipid
+  r: emollient
+  p: /ingredients/ceramides/
+- name: Phytosphingosine
+  c: Barrier lipid
+  r: emollient
+  p: /ingredients/ceramides/
+- name: Hyaluronic acid
+  c: Humectant
+  r: humectant
+  a:
+  - sodium hyaluronate
+  - hydrolyzed hyaluronic acid
+  - sodium acetylated hyaluronate
+  - hydrolyzed sodium hyaluronate
+  p: /ingredients/hyaluronic-acid/
+- name: Glycerin
+  c: Humectant
+  r: humectant
+  a:
+  - glycerol
+- name: Urea
+  c: Humectant and softener
+  r: humectant
+  nt: Can sting on broken skin.
+- name: Panthenol
+  c: Pro-vitamin B5
+  r: humectant
+  a:
+  - d-panthenol
+  - dexpanthenol
+- name: Allantoin
+  c: Soothing agent
+  r: functional
+- name: Squalane
+  c: Emollient
+  r: emollient
+  p: /ingredients/squalane/
+  nt: Considered fungal-acne safe.
+- name: Squalene
+  c: Emollient
+  r: emollient
+  p: /ingredients/squalane/
+- name: Petrolatum
+  c: Occlusive
+  r: emollient
+  a:
+  - petroleum jelly
+  - white petrolatum
+- name: Dimethicone
+  c: Silicone
+  r: base
+- name: Cyclopentasiloxane
+  c: Silicone
+  r: base
+- name: Centella asiatica extract
+  c: Soothing botanical
+  r: active
+  a:
+  - centella asiatica leaf extract
+  - centella asiatica (gotu kola) extract
+  p: /ingredients/centella-asiatica/
+- name: Madecassoside
+  c: Centella compound
+  r: active
+  p: /ingredients/centella-asiatica/
+- name: Asiaticoside
+  c: Centella compound
+  r: active
+  p: /ingredients/centella-asiatica/
+- name: Colloidal oatmeal
+  c: Soothing agent
+  r: active
+  a:
+  - avena sativa kernel flour
+- name: Aloe vera
+  c: Soothing botanical
+  r: base
+  a:
+  - aloe barbadensis leaf juice
+  - aloe barbadensis leaf extract
+- name: Butylene glycol
+  c: Humectant and solvent
+  r: humectant
+- name: Propanediol
+  c: Humectant and solvent
+  r: humectant
+- name: Pentylene glycol
+  c: Humectant and preservative booster
+  r: humectant
+- name: Propylene glycol
+  c: Humectant and solvent
+  r: humectant
+  nt: An occasional allergen.
+- name: Sodium PCA
+  c: Humectant
+  r: humectant
+- name: Caprylic/capric triglyceride
+  c: Emollient (MCT)
+  r: emollient
+  a:
+  - caprylic capric triglyceride
+  nt: Usually considered fungal-acne safe.
+- name: Mineral oil
+  c: Emollient
+  r: emollient
+  a:
+  - paraffinum liquidum
+- name: Shea butter
+  c: Emollient
+  r: emollient
+  a:
+  - butyrospermum parkii butter
+  - butyrospermum parkii (shea) butter
+  fa: 1
+- name: Cocoa butter
+  c: Emollient
+  r: emollient
+  a:
+  - theobroma cacao seed butter
+  fa: 1
+  cm: 1
+- name: Coconut oil
+  c: Plant oil
+  r: emollient
+  a:
+  - cocos nucifera oil
+  - cocos nucifera (coconut) oil
+  fa: 1
+  cm: 1
+- name: Lanolin
+  c: Emollient
+  r: emollient
+  i: 1
+  nt: An occasional allergen.
+- name: Acetylated lanolin
+  c: Emollient
+  r: emollient
+  cm: 1
+- name: Isopropyl myristate
+  c: Emollient (ester)
+  r: emollient
+  fa: 1
+  cm: 1
+- name: Isopropyl palmitate
+  c: Emollient (ester)
+  r: emollient
+  fa: 1
+  cm: 1
+- name: Ethylhexyl palmitate
+  c: Emollient (ester)
+  r: emollient
+  fa: 1
+  cm: 1
+- name: Myristyl myristate
+  c: Emollient (ester)
+  r: emollient
+  fa: 1
+  cm: 1
+- name: Isocetyl stearate
+  c: Emollient (ester)
+  r: emollient
+  fa: 1
+- name: Cetyl ethylhexanoate
+  c: Emollient (ester)
+  r: emollient
+  fa: 1
+- name: Ethylhexyl stearate
+  c: Emollient (ester)
+  r: emollient
+  fa: 1
+- name: Isopropyl isostearate
+  c: Emollient (ester)
+  r: emollient
+  fa: 1
+  cm: 1
+- name: Octyldodecanol
+  c: Emollient (ester)
+  r: emollient
+  fa: 1
+- name: C12-15 alkyl benzoate
+  c: Emollient (ester)
+  r: emollient
+- name: Glyceryl stearate
+  c: Emulsifier or fatty acid
+  r: functional
+  fa: 1
+- name: Glyceryl stearate SE
+  c: Emulsifier or fatty acid
+  r: functional
+  fa: 1
+- name: PEG-100 stearate
+  c: Emulsifier or fatty acid
+  r: functional
+  fa: 1
+- name: Sorbitan stearate
+  c: Emulsifier or fatty acid
+  r: functional
+  fa: 1
+- name: Sorbitan olivate
+  c: Emulsifier or fatty acid
+  r: functional
+  fa: 1
+- name: Cetearyl olivate
+  c: Emulsifier or fatty acid
+  r: functional
+  fa: 1
+- name: Polysorbate 20
+  c: Emulsifier or fatty acid
+  r: functional
+  fa: 1
+- name: Polysorbate 60
+  c: Emulsifier or fatty acid
+  r: functional
+  fa: 1
+- name: Polysorbate 80
+  c: Emulsifier or fatty acid
+  r: functional
+  fa: 1
+- name: Stearic acid
+  c: Emulsifier or fatty acid
+  r: functional
+  fa: 1
+- name: Palmitic acid
+  c: Emulsifier or fatty acid
+  r: functional
+  fa: 1
+- name: Myristic acid
+  c: Emulsifier or fatty acid
+  r: functional
+  fa: 1
+- name: Lauric acid
+  c: Emulsifier or fatty acid
+  r: functional
+  fa: 1
+- name: Oleic acid
+  c: Emulsifier or fatty acid
+  r: functional
+  fa: 1
+- name: Isostearic acid
+  c: Emulsifier or fatty acid
+  r: functional
+  fa: 1
+- name: Cetearyl alcohol
+  c: Fatty alcohol (not drying)
+  r: base
+  nt: A waxy thickener, not the drying kind of alcohol.
+- name: Cetyl alcohol
+  c: Fatty alcohol (not drying)
+  r: base
+  nt: A waxy thickener, not the drying kind of alcohol.
+- name: Stearyl alcohol
+  c: Fatty alcohol (not drying)
+  r: base
+  nt: A waxy thickener, not the drying kind of alcohol.
+- name: Behenyl alcohol
+  c: Fatty alcohol (not drying)
+  r: base
+  nt: A waxy thickener, not the drying kind of alcohol.
+- name: Alcohol denat.
+  c: Drying alcohol
+  r: functional
+  a:
+  - alcohol denat
+  - denatured alcohol
+  - sd alcohol
+  - alcohol
+  - ethanol
+  i: 2
+  nt: Drying and stinging in high amounts, especially near the top of the list.
+- name: Zinc oxide
+  c: Mineral UV filter
+  r: uv
+  p: /ingredients/sunscreen/
+- name: Titanium dioxide
+  c: Mineral UV filter
+  r: uv
+  a:
+  - ci 77891
+  p: /ingredients/sunscreen/
+- name: Avobenzone
+  c: Chemical UV filter
+  r: uv
+  a:
+  - butyl methoxydibenzoylmethane
+  p: /ingredients/sunscreen/
+- name: Homosalate
+  c: Chemical UV filter
+  r: uv
+  p: /ingredients/sunscreen/
+- name: Octisalate
+  c: Chemical UV filter
+  r: uv
+  a:
+  - ethylhexyl salicylate
+  p: /ingredients/sunscreen/
+- name: Octocrylene
+  c: Chemical UV filter
+  r: uv
+  p: /ingredients/sunscreen/
+- name: Octinoxate
+  c: Chemical UV filter
+  r: uv
+  a:
+  - ethylhexyl methoxycinnamate
+  p: /ingredients/sunscreen/
+- name: Oxybenzone
+  c: Chemical UV filter
+  r: uv
+  a:
+  - benzophenone-3
+  p: /ingredients/sunscreen/
+- name: Bemotrizinol
+  c: Chemical UV filter
+  r: uv
+  a:
+  - bis-ethylhexyloxyphenol methoxyphenyl triazine
+  - tinosorb s
+  p: /ingredients/sunscreen/
+- name: Bisoctrizole
+  c: Chemical UV filter
+  r: uv
+  a:
+  - methylene bis-benzotriazolyl tetramethylbutylphenol
+  - tinosorb m
+  p: /ingredients/sunscreen/
+- name: Ethylhexyl triazone
+  c: Chemical UV filter
+  r: uv
+  a:
+  - uvinul t 150
+  p: /ingredients/sunscreen/
+- name: Diethylamino hydroxybenzoyl hexyl benzoate
+  c: Chemical UV filter
+  r: uv
+  a:
+  - uvinul a plus
+  p: /ingredients/sunscreen/
+- name: Ecamsule
+  c: Chemical UV filter
+  r: uv
+  a:
+  - terephthalylidene dicamphor sulfonic acid
+  - mexoryl sx
+  p: /ingredients/sunscreen/
+- name: Drometrizole trisiloxane
+  c: Chemical UV filter
+  r: uv
+  a:
+  - mexoryl xl
+  p: /ingredients/sunscreen/
+- name: Sodium lauryl sulfate
+  c: Strong cleanser (surfactant)
+  r: surfactant
+  a:
+  - sls
+  i: 3
+  nt: Can strip and irritate in leave-on contact.
+- name: Sodium laureth sulfate
+  c: Cleanser (surfactant)
+  r: surfactant
+  a:
+  - sles
+  i: 1
+- name: Cocamidopropyl betaine
+  c: Mild cleanser (surfactant)
+  r: surfactant
+  nt: An occasional allergen.
+- name: Sodium cocoyl isethionate
+  c: Mild cleanser (surfactant)
+  r: surfactant
+- name: Decyl glucoside
+  c: Mild cleanser (surfactant)
+  r: surfactant
+- name: Coco-glucoside
+  c: Mild cleanser (surfactant)
+  r: surfactant
+- name: Phenoxyethanol
+  c: Preservative
+  r: preservative
+- name: Ethylhexylglycerin
+  c: Preservative booster
+  r: preservative
+- name: Sodium benzoate
+  c: Preservative
+  r: preservative
+- name: Potassium sorbate
+  c: Preservative
+  r: preservative
+- name: Methylparaben
+  c: Preservative
+  r: preservative
+- name: Propylparaben
+  c: Preservative
+  r: preservative
+- name: Methylisothiazolinone
+  c: Preservative
+  r: preservative
+  i: 2
+  nt: A common contact allergen; banned in EU leave-on products.
+- name: Methylchloroisothiazolinone
+  c: Preservative
+  r: preservative
+  i: 2
+  nt: A common contact allergen.
+- name: DMDM hydantoin
+  c: Preservative (formaldehyde releaser)
+  r: preservative
+  i: 1
+  preg: caution
+- name: Imidazolidinyl urea
+  c: Preservative (formaldehyde releaser)
+  r: preservative
+  i: 1
+- name: Benzyl alcohol
+  c: Preservative and fragrance allergen
+  r: preservative
+  fr: 1
+- name: Caprylyl glycol
+  c: Humectant and preservative booster
+  r: humectant
+- name: 1,2-hexanediol
+  c: Humectant and preservative booster
+  r: humectant
+- name: Chlorphenesin
+  c: Preservative
+  r: preservative
+- name: Xanthan gum
+  c: Thickener
+  r: base
+- name: Carbomer
+  c: Thickener
+  r: base
+- name: Hydroxyethylcellulose
+  c: Thickener
+  r: base
+- name: Acrylates/C10-30 alkyl acrylate crosspolymer
+  c: Thickener
+  r: base
+- name: Sodium polyacrylate
+  c: Thickener
+  r: base
+- name: Ammonium acryloyldimethyltaurate/VP copolymer
+  c: Thickener
+  r: base
+- name: Sclerotium gum
+  c: Thickener
+  r: base
+- name: Polyacrylate crosspolymer-6
+  c: Thickener
+  r: base
+- name: Disodium EDTA
+  c: Chelator
+  r: functional
+- name: Tetrasodium EDTA
+  c: Chelator
+  r: functional
+- name: Sodium phytate
+  c: Chelator
+  r: functional
+- name: Trisodium ethylenediamine disuccinate
+  c: Chelator
+  r: functional
+- name: Sodium hydroxide
+  c: pH adjuster
+  r: functional
+- name: Tromethamine
+  c: pH adjuster
+  r: functional
+- name: Arginine
+  c: pH adjuster and amino acid
+  r: functional
+- name: Water
+  c: Base
+  r: base
+  a:
+  - aqua
+  - eau
+  - aqua/water/eau
+  - purified water
+- name: Fragrance
+  c: Fragrance
+  r: fragrance
+  a:
+  - parfum
+  - perfume
+  - aroma
+  - fragrance (parfum)
+  - parfum (fragrance)
+  i: 2
+  fr: 1
+  nt: A blend that doesn't have to be listed in full; a leading cause of skin allergy.
+- name: Amyl cinnamal
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Amylcinnamyl alcohol
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Anise alcohol
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Benzyl benzoate
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Benzyl cinnamate
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Benzyl salicylate
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Cinnamal
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Cinnamyl alcohol
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Citral
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Citronellol
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Coumarin
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Eugenol
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Farnesol
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Geraniol
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Hexyl cinnamal
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Hydroxycitronellal
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Hydroxyisohexyl 3-cyclohexene carboxaldehyde
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Isoeugenol
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Limonene
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Linalool
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Methyl 2-octynoate
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Alpha-isomethyl ionone
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Butylphenyl methylpropional
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Evernia prunastri extract
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Evernia furfuracea extract
+  c: Fragrance allergen (EU-listed)
+  r: fragrance
+  i: 1
+  fr: 1
+- name: Lavender oil
+  c: Essential oil or fragrant extract
+  r: fragrance
+  a:
+  - lavandula angustifolia oil
+  - lavandula angustifolia (lavender) oil
+  i: 2
+  fr: 1
+  ess: 1
+- name: Peppermint oil
+  c: Essential oil or fragrant extract
+  r: fragrance
+  a:
+  - mentha piperita oil
+  - mentha piperita (peppermint) oil
+  i: 2
+  fr: 1
+  ess: 1
+- name: Eucalyptus oil
+  c: Essential oil or fragrant extract
+  r: fragrance
+  a:
+  - eucalyptus globulus leaf oil
+  i: 2
+  fr: 1
+  ess: 1
+- name: Rosemary oil
+  c: Essential oil or fragrant extract
+  r: fragrance
+  a:
+  - rosmarinus officinalis leaf oil
+  i: 2
+  fr: 1
+  ess: 1
+- name: Orange peel oil
+  c: Essential oil or fragrant extract
+  r: fragrance
+  a:
+  - citrus aurantium dulcis peel oil
+  - citrus sinensis peel oil
+  i: 2
+  fr: 1
+  ess: 1
+- name: Lemon peel oil
+  c: Essential oil or fragrant extract
+  r: fragrance
+  a:
+  - citrus limon peel oil
+  - citrus medica limonum peel oil
+  i: 2
+  fr: 1
+  ess: 1
+- name: Bergamot oil
+  c: Essential oil or fragrant extract
+  r: fragrance
+  a:
+  - citrus aurantium bergamia fruit oil
+  i: 2
+  fr: 1
+  ess: 1
+- name: Geranium oil
+  c: Essential oil or fragrant extract
+  r: fragrance
+  a:
+  - pelargonium graveolens oil
+  - pelargonium graveolens flower oil
+  i: 2
+  fr: 1
+  ess: 1
+- name: Ylang ylang oil
+  c: Essential oil or fragrant extract
+  r: fragrance
+  a:
+  - cananga odorata flower oil
+  i: 2
+  fr: 1
+  ess: 1
+- name: Menthol
+  c: Essential oil or fragrant extract
+  r: fragrance
+  i: 2
+  fr: 1
+  ess: 1
+- name: Olive oil
+  c: Plant oil
+  r: emollient
+  a:
+  - olea europaea fruit oil
+  - olea europaea (olive) fruit oil
+  fa: 1
+- name: Argan oil
+  c: Plant oil
+  r: emollient
+  a:
+  - argania spinosa kernel oil
+  fa: 1
+- name: Jojoba oil
+  c: Plant oil
+  r: emollient
+  a:
+  - simmondsia chinensis seed oil
+  - simmondsia chinensis (jojoba) seed oil
+  fa: 1
+- name: Sunflower seed oil
+  c: Plant oil
+  r: emollient
+  a:
+  - helianthus annuus seed oil
+  - helianthus annuus (sunflower) seed oil
+  fa: 1
+- name: Rosehip oil
+  c: Plant oil
+  r: emollient
+  a:
+  - rosa canina fruit oil
+  - rosa rubiginosa seed oil
+  fa: 1
+- name: Sweet almond oil
+  c: Plant oil
+  r: emollient
+  a:
+  - prunus amygdalus dulcis oil
+  - prunus amygdalus dulcis (sweet almond) oil
+  fa: 1
+- name: Avocado oil
+  c: Plant oil
+  r: emollient
+  a:
+  - persea gratissima oil
+  fa: 1
+- name: Marula oil
+  c: Plant oil
+  r: emollient
+  a:
+  - sclerocarya birrea seed oil
+  fa: 1
+- name: Grapeseed oil
+  c: Plant oil
+  r: emollient
+  a:
+  - vitis vinifera seed oil
+  fa: 1
+- name: Castor oil
+  c: Plant oil
+  r: emollient
+  a:
+  - ricinus communis seed oil
+  fa: 1
+- name: Galactomyces ferment filtrate
+  c: Ferment
+  r: active
+  fa: 1
+  nt: Yeast ferments are avoided by some people with fungal acne.
+- name: Saccharomyces ferment filtrate
+  c: Ferment
+  r: active
+  fa: 1
+- name: Bifida ferment lysate
+  c: Ferment
+  r: active
+  fa: 1

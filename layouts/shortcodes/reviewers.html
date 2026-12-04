@@ -1,0 +1,3 @@
+{{ with site.Data.reviewers }}{{ range $k, $r := . }}
+<div class="rv-card"><b>{{ $r.name }}</b>, {{ $r.credentials }}<br><span>{{ $r.role }}</span>{{ with $r.bio }}<p>{{ . }}</p>{{ end }}{{ with $r.url }}<a href="{{ . }}" rel="noopener">Public profile</a>{{ end }}</div>
+{{ end }}{{ else }}<p>None yet. Until a clinician has checked a page, it says "Not medically reviewed" at the top.</p>{{ end }}

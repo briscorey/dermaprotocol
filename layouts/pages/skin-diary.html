@@ -1,0 +1,48 @@
+{{ define "main" }}
+<div class="hero-v3 bf-hero sd-hero">
+  <div class="container--narrow">
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "research" }}</span>Free tool · photos stay on your device</span>
+    <h1 class="display display--lg">Your skin, <span class="bf-hl">week by week</span></h1>
+    <p class="body body--lg" style="margin-top:var(--sp-3)">Skin changes too slowly to see in the mirror. Take a weekly photo, score how your skin feels, then compare any two days side by side.</p>
+  </div>
+</div>
+<div class="section--sm">
+  <div class="container">
+    <div class="sd" id="skinDiary">
+      <div class="lc-card sd-add">
+        <h2 class="lc-label"><span class="bf-step__n">1</span> Add today's entry</h2>
+        <div class="sd-form">
+          <label class="sd-photo"><input type="file" id="sdFile" accept="image/*" capture="user" hidden><span id="sdPrev">Tap to take or choose a photo</span></label>
+          <div class="sd-fields">
+            <label>Date<input type="date" id="sdDate"></label>
+            <fieldset class="sd-score"><legend>How's your skin today?</legend>
+              <label><input type="radio" name="sdS" value="1"><span>Bad</span></label><label><input type="radio" name="sdS" value="2"><span>Meh</span></label><label><input type="radio" name="sdS" value="3" checked><span>OK</span></label><label><input type="radio" name="sdS" value="4"><span>Good</span></label><label><input type="radio" name="sdS" value="5"><span>Great</span></label>
+            </fieldset>
+            <label>Notes <small>(new product, breakout, period, stress…)</small><input type="text" id="sdNote" maxlength="140" placeholder="Started azelaic acid"></label>
+            <button type="button" class="tl-btn tl-btn--main" id="sdSave">Save entry</button>
+          </div>
+        </div>
+        <p class="lc-status" id="sdMsg" aria-live="polite">Saved only in this browser. Clearing site data deletes it.</p>
+      </div>
+      <section class="sd-compare lc-card" id="sdCompare" hidden aria-labelledby="sdCmpH">
+        <h2 class="lc-label" id="sdCmpH"><span class="bf-step__n">2</span> Compare</h2>
+        <div class="sd-pick"><label>Before<select id="sdA"></select></label><label>After<select id="sdB"></select></label></div>
+        <div class="sd-slider" id="sdSlider"><img id="sdImgA" alt="Before photo"><div class="sd-after" id="sdAfter"><img id="sdImgB" alt="After photo"></div><input type="range" min="0" max="100" value="50" id="sdRange" aria-label="Slide to compare before and after"><span class="sd-tag sd-tag--a">Before</span><span class="sd-tag sd-tag--b">After</span></div>
+      </section>
+      <section aria-labelledby="sdTlH"><h2 class="lc-h" id="sdTlH"><span class="bf-step__n">3</span> Your timeline</h2><div class="sd-trend" id="sdTrend"></div><div class="sd-grid" id="sdGrid"></div></section>
+    </div>
+    <div class="container--narrow" style="padding:0;margin-top:var(--sp-10)">
+      <div class="detail-section"><h2 class="detail-section__title">Taking photos you can compare</h2><div class="detail-section__body"><ol>
+        <li><strong>Same light:</strong> face a window in daylight; no flash, no overhead bulbs.</li>
+        <li><strong>Same place and time:</strong> for example, Sunday morning in the bathroom.</li>
+        <li><strong>Same angle:</strong> phone at eye level, about an arm's length away; front, then each side.</li>
+        <li><strong>Bare skin, neutral face,</strong> hair pulled back.</li>
+        <li><strong>Weekly is enough.</strong> Most treatments need 8 to 12 weeks; add check-in reminders with the <a href="/timeline-tracker/">Timeline Tracker</a>.</li>
+      </ol></div></div>
+      {{ partial "faq.html" . }}
+      {{ partial "author-box.html" . }}
+    </div>
+  </div>
+</div>
+{{ end }}
+{{ define "scripts" }}<script src="/js/skin-diary.js" defer></script>{{ end }}

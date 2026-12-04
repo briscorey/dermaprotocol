@@ -1,0 +1,56 @@
+{{ define "main" }}
+<div class="hero-v3 bf-hero uv-hero">
+  <div class="container--narrow">
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "research" }}</span>Free tool</span>
+    <h1 class="display display--lg">How much sunscreen <span class="bf-hl">do you really need?</span></h1>
+    <p class="body body--lg" style="margin-top:var(--sp-3)">SPF is tested at a thick 2 mg per square centimetre. In real life people apply about 0.4 to 1 mg, which lowers protection considerably.<sup class="cite"><a href="#ref-1">1</a></sup> Here's the right amount for you, and today's UV.</p>
+  </div>
+</div>
+<div class="section--sm">
+  <div class="container--narrow">
+    <div class="uv" id="uvApp">
+      <div class="lc-card">
+        <h2 class="lc-label"><span class="bf-step__n">1</span> Where are you putting it?</h2>
+        <div class="uv-areas" role="group" aria-label="Body areas">
+          <label class="uv-area"><input type="checkbox" value="face" checked><span>Face</span></label>
+          <label class="uv-area"><input type="checkbox" value="neck" checked><span>Neck and ears</span></label>
+          <label class="uv-area"><input type="checkbox" value="arms"><span>Both arms</span></label>
+          <label class="uv-area"><input type="checkbox" value="legs"><span>Both legs</span></label>
+          <label class="uv-area"><input type="checkbox" value="chest"><span>Chest and tummy</span></label>
+          <label class="uv-area"><input type="checkbox" value="back"><span>Back</span></label>
+        </div>
+        <div class="uv-result" aria-live="polite">
+          <div class="uv-spoon" aria-hidden="true"><svg viewBox="0 0 120 60"><path d="M8 30c0-14 18-22 40-22s32 10 32 22-10 22-32 22S8 44 8 30z" fill="var(--paper)" stroke="var(--ink)" stroke-width="3"/><path id="uvFill" d="M14 30c0-10 15-16 34-16s26 7 26 16-8 16-26 16S14 40 14 30z" fill="var(--hl-moderate)"/><path d="M80 30h34" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/></svg></div>
+          <div><p class="uv-big"><b id="uvMl">1.4 ml</b></p><p id="uvTsp" class="uv-tsp">about ¼ teaspoon</p><p class="uv-real" id="uvReal"></p></div>
+        </div>
+      </div>
+
+      <div class="lc-card">
+        <h2 class="lc-label"><span class="bf-step__n">2</span> Today's UV where you are</h2>
+        <div class="uv-loc"><button type="button" class="tl-btn tl-btn--main" id="uvGeo">Use my location</button><form id="uvForm" class="uv-search"><label class="sr-only" for="uvCity">Town or city</label><input id="uvCity" type="search" placeholder="Or type a town or city" autocomplete="address-level2"><button class="tl-btn" type="submit">Check UV</button></form></div>
+        <p class="lc-status" id="uvNote">UV forecasts come from Open-Meteo. Only your rough location is sent to them; nothing is sent to us.</p>
+        <div id="uvOut" aria-live="polite"></div>
+      </div>
+
+      <div class="lc-card">
+        <h2 class="lc-label"><span class="bf-step__n">3</span> Reapply reminder</h2>
+        <p>Thin application is so common that one review suggests a simple rule: apply before you go out, then <strong>reapply once within the first hour</strong>.<sup class="cite"><a href="#ref-1">1</a></sup> After that, about every two hours outdoors, and after swimming or sweating.</p>
+        <div class="lc-actions"><button type="button" class="tl-btn tl-btn--main" data-min="60">Remind me in 1 hour</button><button type="button" class="tl-btn" data-min="120">In 2 hours</button></div>
+        <p class="lc-status" id="uvTimer" aria-live="polite">Keep this tab open for the reminder.</p>
+      </div>
+    </div>
+
+    <div class="detail-section" style="margin-top:var(--sp-10)">
+      <h2 class="detail-section__title">Why bother getting the amount right</h2>
+      <div class="detail-section__body">
+        <p>Daily sunscreen is one of the few anti-ageing steps with strong evidence: in a four-and-a-half-year trial, adults who used it every day showed no detectable increase in skin ageing, unlike those who used it when they felt like it.<sup class="cite"><a href="#ref-2">2</a></sup> But an SPF 50 applied at a quarter of the tested thickness behaves more like a much lower SPF. Using enough, and reapplying, matters as much as the number on the bottle.</p>
+        <p>More on choosing one: <a href="/ingredients/sunscreen/">Sunscreen, graded by the evidence</a>.</p>
+      </div>
+    </div>
+    {{ partial "faq.html" . }}
+    {{ partial "author-box.html" . }}
+    {{ partial "references.html" . }}
+  </div>
+</div>
+{{ end }}
+{{ define "scripts" }}<script src="/js/sunscreen-helper.js" defer></script>{{ end }}

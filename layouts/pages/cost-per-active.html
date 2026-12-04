@@ -1,0 +1,26 @@
+{{ define "main" }}
+<div class="hero-v3 bf-hero cpa-hero">
+  <div class="container--narrow">
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "research" }}</span>Free tool</span>
+    <h1 class="display display--lg">What does it <span class="bf-hl">really cost?</span></h1>
+    <p class="body body--lg" style="margin-top:var(--sp-3)">Price tags hide how much you use and how strong the product is. Compare up to three products by monthly cost, how long they last, and cost per percent of active.</p>
+  </div>
+</div>
+<div class="section--sm">
+  <div class="container">
+    <div class="cpa" id="cpaApp">
+      <div class="cpa-rows" id="cpaRows"></div>
+      <div class="cpa-out" id="cpaOut" aria-live="polite"></div>
+      <p class="lc-status">Currency doesn't matter as long as you use the same one for every product. Nothing you type leaves your device.</p>
+    </div>
+    <div class="container--narrow" style="padding:0;margin-top:var(--sp-10)">
+      <div class="detail-section"><h2 class="detail-section__title">Before you buy the strongest one</h2><div class="detail-section__body">
+        <p>Stronger isn't automatically better. Niacinamide trials mostly used 4 to 5%; retinol is best started at 0.25 to 0.3%; vitamin C works at 10 to 20%. Higher strengths often add irritation more than results. Check the strength the evidence supports on each ingredient's page, then use this calculator to find the cheapest way to get it. <a href="/best-for/">Find the right ingredient first →</a></p>
+      </div></div>
+      {{ partial "faq.html" . }}
+      {{ partial "author-box.html" . }}
+    </div>
+  </div>
+</div>
+{{ end }}
+{{ define "scripts" }}<script src="/js/cost-per-active.js" defer></script>{{ end }}

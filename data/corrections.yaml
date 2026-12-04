@@ -1,0 +1,37 @@
+# Public corrections log, newest first. Add an entry whenever a fact, figure or grade changes.
+- date: '2026-12-04'
+  page: /timeline-tracker/
+  what: 'Evidence labels corrected to match the site''s grades: vitamin C, niacinamide, AHAs, omega-3 and zinc had been labelled "strong". Retinol''s adjustment phase now matches the retinol page (weeks 1 to 4).'
+- date: '2026-12-04'
+  page: /supplements/vitamin-d/
+  what: 'Maintenance dose made consistent across the site: 400–1,000 IU a day is common, some take up to 2,000 IU; upper limit 4,000 IU. The page previously said 1,000–2,000 IU.'
+- date: '2026-12-04'
+  page: /supplements/zinc/
+  what: Adult upper limit given as 40 mg a day everywhere (one page said 30 mg). Removed a suggested 30–50 mg acne range that exceeded the upper limit.
+- date: '2026-12-04'
+  page: /protocols/pigmentation/
+  what: Quick answer changed from "8–12 weeks" to "8–16 weeks or more", matching the timeline on the same page.
+- date: '2026-12-04'
+  page: /blog/retinol-beginners-guide/
+  what: Retinisation weeks now counted from the first retinol night, matching the retinol page (weeks 1 to 4) instead of the plan start.
+- date: '2026-12-04'
+  page: /supplements/zinc/
+  what: 'Corrected the zinc and doxycycline advice: the cited 1975 study found no significant effect of zinc on doxycycline absorption. Spacing advice kept as a precaution.'
+- date: '2026-12-04'
+  page: /supplements/vitamin-c-oral/
+  what: Absorption figures rewritten to follow the Levine 1996 pharmacokinetic study.
+- date: '2026-12-04'
+  page: /ingredients/ceramides/
+  what: Removed an unsupported claim that ceramides, cholesterol and fatty acids work best in a 3:1:1 ratio.
+- date: '2026-12-04'
+  page: /ingredients/hyaluronic-acid/
+  what: Hedged a claim about how deeply low-molecular-weight hyaluronic acid penetrates the skin.
+- date: '2026-12-04'
+  page: /comparisons/retinol-vs-tretinoin/
+  what: Potency wording corrected and the evidence grade for the comparison set to moderate.
+- date: '2026-12-04'
+  page: /ingredients/benzoyl-peroxide/
+  what: '"Common mistakes" corrected: adapalene is stable with benzoyl peroxide (unlike tretinoin), and the two are sold combined.'
+- date: '2026-12-03'
+  page: /about/
+  what: 'Site-wide review: citations checked against PubMed, safety sections and "see a doctor" advice added to every profile.'
