@@ -2,74 +2,103 @@
 (function(){
 var TL={
 retinol:{name:"Retinol (0.25–0.5%)",cat:"Retinoid",phases:[
-{w:0,e:2,l:"Adjustment",d:"Possible mild dryness, flaking, tightness. Normal — your skin is adapting.",c:"#B86420",i:"🔄"},
-{w:2,e:6,l:"Retinisation",d:"Peeling, sensitivity, possible purging. The hardest phase — it passes.",c:"#A84040",i:"⚡"},
-{w:6,e:12,l:"Texture improvement",d:"Skin begins feeling smoother. Pores may appear smaller.",c:"#A68A30",i:"✨"},
+{w:0,e:1,l:"Adjustment",d:"Possible mild dryness, flaking, tightness. Normal — your skin is adapting.",c:"#B86420",i:"🔄"},
+{w:1,e:4,l:"Retinisation",d:"Peeling, sensitivity, possible purging. The hardest phase — it passes.",c:"#A84040",i:"⚡"},
+{w:4,e:12,l:"Texture improvement",d:"Skin begins feeling smoother. Pores may appear smaller.",c:"#A68A30",i:"✨"},
 {w:12,e:24,l:"Visible results",d:"Fine lines soften. Tone evens out. Pigmentation fades.",c:"#3D7A52",i:"🎯"},
 {w:24,e:52,l:"Collagen remodelling",d:"Deeper wrinkle reduction. Firmer skin. 3-12 months for structural change.",c:"#3D7A52",i:"💎"}
-],ev:"Strong — decades of RCTs",tip:"Don't increase frequency until retinisation passes. More is not better during adaptation."},
+],ev:"Moderate (fine wrinkles and texture)",tip:"Don't increase frequency until retinisation passes. More is not better during adaptation."},
 
 tretinoin:{name:"Tretinoin (Rx)",cat:"Retinoid",phases:[
 {w:0,e:4,l:"Retinisation (intense)",d:"Peeling, redness, dryness. More intense than OTC retinol. Buffer with moisturiser.",c:"#A84040",i:"⚡"},
 {w:4,e:8,l:"Adaptation",d:"Irritation subsides. Skin adjusts to new turnover rate.",c:"#B86420",i:"🔄"},
 {w:8,e:16,l:"Texture + tone",d:"Smoother skin, reduced fine lines, improved pigmentation.",c:"#A68A30",i:"✨"},
 {w:16,e:52,l:"Full remodelling",d:"Progressive collagen rebuilding. Peak results at 6-12 months.",c:"#3D7A52",i:"💎"}
-],ev:"Strong",tip:"Tretinoin improves skin for up to 2 years of consistent use. Long-term investment."},
+],ev:"Strong (photoageing and acne)",tip:"Tretinoin improves skin for up to 2 years of consistent use. Long-term investment."},
 
 vitamin_c:{name:"Vitamin C Serum (L-AA)",cat:"Antioxidant",phases:[
 {w:0,e:2,l:"Antioxidant protection",d:"UV free radical scavenging is immediate. Photoprotection from day one.",c:"#3D7A52",i:"🛡️"},
 {w:2,e:8,l:"Brightness boost",d:"Skin appears brighter. Tyrosinase inhibition starts evening tone.",c:"#A68A30",i:"✨"},
 {w:8,e:16,l:"Pigmentation fading",d:"Dark spots and PIH visibly lighten with consistent AM use.",c:"#3D7A52",i:"🎯"},
 {w:16,e:24,l:"Collagen stimulation",d:"Measurable collagen density increase. Skin feels firmer.",c:"#3D7A52",i:"💎"}
-],ev:"Strong",tip:"Store in cool, dark place. If serum turns brown/orange, it's oxidised — replace it."},
+],ev:"Moderate for fine lines; limited for dark spots",tip:"Store in cool, dark place. If serum turns brown/orange, it's oxidised — replace it."},
 
 niacinamide:{name:"Niacinamide (4-5%)",cat:"Vitamin B3",phases:[
 {w:0,e:2,l:"Barrier support begins",d:"Ceramide synthesis stimulation starts. Skin may feel more comfortable.",c:"#A68A30",i:"🛡️"},
 {w:2,e:8,l:"Oil control + pores",d:"Sebum normalises. Pores less congested. Mild brightening.",c:"#3D7A52",i:"✨"},
 {w:8,e:16,l:"Full benefits",d:"Barrier noticeably stronger. Pigmentation fading. Oil control established.",c:"#3D7A52",i:"🎯"}
-],ev:"Strong",tip:"One of the most well-tolerated actives. Can use AM and PM. Works with nearly everything."},
+],ev:"Moderate (ageing signs and dark spots)",tip:"One of the most well-tolerated actives. Can use AM and PM. Works with nearly everything."},
 
 azelaic:{name:"Azelaic Acid (10-15%)",cat:"Multi-functional",phases:[
 {w:0,e:4,l:"Anti-bacterial action",d:"Reducing C. acnes and calming inflammation. Mild tingling normal.",c:"#A68A30",i:"🔄"},
 {w:4,e:12,l:"Acne + pigmentation",d:"Inflammatory lesions reduce. Post-acne marks start fading.",c:"#3D7A52",i:"✨"},
 {w:12,e:24,l:"Sustained improvement",d:"Significant reduction in lesions and hyperpigmentation.",c:"#3D7A52",i:"🎯"}
-],ev:"Strong",tip:"More effective at Rx strength (15-20%). Suitable for rosacea and pregnancy."},
+],ev:"Strong for rosacea; moderate for acne and dark marks",tip:"More effective at Rx strength (15-20%). Suitable for rosacea and pregnancy."},
 
 aha:{name:"AHAs (Glycolic/Lactic)",cat:"Exfoliant",phases:[
 {w:0,e:2,l:"Surface exfoliation",d:"Dead cells shed faster. Smoother feel almost immediately.",c:"#A68A30",i:"⚡"},
 {w:2,e:6,l:"Texture refinement",d:"Rough patches smooth. Skin reflects light more evenly — the 'glow'.",c:"#3D7A52",i:"✨"},
 {w:6,e:12,l:"Pigmentation + tone",d:"Sun damage and PIH begin to fade. Tone evens significantly.",c:"#3D7A52",i:"🎯"},
 {w:12,e:24,l:"Collagen stimulation",d:"At adequate concentration/pH, glycolic acid stimulates collagen.",c:"#3D7A52",i:"💎"}
-],ev:"Strong",tip:"SPF is non-negotiable with AHAs. Start 2x/week and increase slowly."},
+],ev:"Moderate (texture and fine lines)",tip:"SPF is non-negotiable with AHAs. Start 2x/week and increase slowly."},
 
 collagen_supp:{name:"Collagen Peptides (5-10g oral)",cat:"Supplement",phases:[
 {w:0,e:4,l:"Absorption phase",d:"Peptides absorbed and reaching dermis. No visible change yet.",c:"#7A7D76",i:"🔄"},
 {w:4,e:8,l:"Hydration improvement",d:"Some studies show measurable hydration increase at 4-8 weeks.",c:"#A68A30",i:"💧"},
 {w:8,e:16,l:"Elasticity improvement",d:"RCTs show improved elasticity at 8-12 weeks. Skin feels firmer.",c:"#3D7A52",i:"✨"},
 {w:16,e:24,l:"Wrinkle reduction",d:"Some studies show measurable wrinkle depth reduction at 12-24 weeks.",c:"#3D7A52",i:"🎯"}
-],ev:"Moderate — growing RCT support",tip:"Take with vitamin C for optimal collagen hydroxylation. Consistency over months matters."},
+],ev:"Moderate (hydration and elasticity)",tip:"Take with vitamin C for optimal collagen hydroxylation. Consistency over months matters."},
 
 omega3_supp:{name:"Omega-3 (1-2g EPA+DHA oral)",cat:"Supplement",phases:[
 {w:0,e:4,l:"Membrane incorporation",d:"EPA/DHA incorporating into cell membranes. Anti-inflammatory shift begins.",c:"#7A7D76",i:"🔄"},
 {w:4,e:8,l:"Inflammation reduction",d:"Systemic markers decreasing. Skin may appear less red/irritated.",c:"#A68A30",i:"✨"},
 {w:8,e:16,l:"Barrier improvement",d:"Barrier lipid composition improves. Skin feels less dry.",c:"#3D7A52",i:"🛡️"},
 {w:16,e:24,l:"Full benefit",d:"Optimal anti-inflammatory and barrier benefits established.",c:"#3D7A52",i:"🎯"}
-],ev:"Moderate",tip:"Take with a fat-containing meal. Higher EPA ratio better for inflammatory conditions."},
+],ev:"Limited",tip:"Take with a fat-containing meal. Higher EPA ratio better for inflammatory conditions."},
 
 zinc_supp:{name:"Zinc (30mg oral)",cat:"Supplement",phases:[
 {w:0,e:4,l:"Zinc levels rising",d:"Serum zinc normalises. Immune function improving.",c:"#A68A30",i:"🔄"},
 {w:4,e:12,l:"Acne improvement",d:"Meta-analyses show significant inflammatory acne reduction by 8-12 weeks.",c:"#3D7A52",i:"🎯"}
-],ev:"Moderate",tip:"Picolinate or bisglycinate absorb best. Take with food. Don't exceed 40mg long-term."},
+],ev:"Limited (inflamed acne)",tip:"Picolinate or bisglycinate absorb best. Take with food. Don't exceed 40mg long-term."},
 
 spf:{name:"Daily Sunscreen (SPF 30+)",cat:"Photoprotection",phases:[
 {w:0,e:1,l:"Immediate UV protection",d:"UV damage prevention is instant. Every day prevents future damage.",c:"#3D7A52",i:"🛡️"},
 {w:4,e:12,l:"Pigmentation fading",d:"Without ongoing UV stimulus, existing melanin sheds through turnover.",c:"#A68A30",i:"✨"},
 {w:12,e:52,l:"Visible reversal",d:"Consistent daily SPF is the single highest-ROI anti-ageing step.",c:"#3D7A52",i:"💎"}
-],ev:"Strong — highest of any skincare",tip:"Reapply every 2 hours during sun exposure. No other product has this evidence level."}
+],ev:"Strong (prevents photoageing and skin cancer)",tip:"Reapply every 2 hours during sun exposure. No other product has this evidence level."}
 };
 
 var ITEMS=Object.keys(TL).map(function(id){return {id:id,name:TL[id].name,cat:TL[id].cat}});
-var root=document.getElementById("timelineApp"),selId=null,startDate="";
+var PAGE={retinol:"/ingredients/retinol/",tretinoin:"/ingredients/tretinoin/",vitamin_c:"/ingredients/vitamin-c/",niacinamide:"/ingredients/niacinamide/",azelaic:"/ingredients/azelaic-acid/",aha:"/ingredients/glycolic-acid/",collagen_supp:"/supplements/collagen-peptides/",omega3_supp:"/supplements/omega-3/",zinc_supp:"/supplements/zinc/",spf:"/ingredients/sunscreen/"};
+var root=document.getElementById("timelineApp"),selId=null,startDate="",KEY="dp-timeline";
+(function(){var q=new URLSearchParams(location.search),i=q.get("i"),d=q.get("d");
+  if(i&&TL[i]&&/^\d{4}-\d{2}-\d{2}$/.test(d||"")){selId=i;startDate=d;}
+  else{try{var sv=JSON.parse(localStorage.getItem(KEY)||"null");if(sv&&TL[sv.i]){selId=sv.i;startDate=sv.d||"";}}catch(e){}}})();
+function save(){try{if(selId)localStorage.setItem(KEY,JSON.stringify({i:selId,d:startDate}));else localStorage.removeItem(KEY);}catch(e){}}
+function shareUrl(){return location.origin+"/timeline-tracker/?i="+selId+"&d="+startDate;}
+function ymd(dt){return dt.getFullYear()+String(dt.getMonth()+1).padStart(2,"0")+String(dt.getDate()).padStart(2,"0");}
+function icsEsc(t){return String(t).replace(/\\/g,"\\\\").replace(/[,;]/g,function(c){return "\\"+c}).replace(/\n/g,"\\n");}
+function phaseAt(tl,w){var r=tl.phases[0];tl.phases.forEach(function(p){if(w>=p.w)r=p});return r;}
+function buildIcs(){
+  var tl=TL[selId],start=new Date(startDate+"T12:00:00"),url=shareUrl(),now=new Date(),stamp=now.toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";
+  var L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//DermaProtocol//Timeline Tracker//EN","CALSCALE:GREGORIAN","METHOD:PUBLISH"];
+  [4,8,12].forEach(function(w){
+    var d=new Date(start);d.setDate(d.getDate()+w*7);var e=new Date(d);e.setDate(e.getDate()+1);var p=phaseAt(tl,w);
+    var desc="Week "+w+" of "+tl.name+".\nWhere you should be: "+p.l+". "+p.d+"\n\nTip: "+tl.tip+(w===12?"\n\nWeek 12 is a fair point to judge whether it is working. Not improving? Ask a pharmacist or doctor.":"")+"\n\nYour timeline: "+url;
+    L.push("BEGIN:VEVENT","UID:dp-"+selId+"-"+startDate+"-w"+w+"@dermaprotocol.org","DTSTAMP:"+stamp,"DTSTART;VALUE=DATE:"+ymd(d),"DTEND;VALUE=DATE:"+ymd(e),
+      "SUMMARY:"+icsEsc("Skin check-in: week "+w+" of "+tl.name),"DESCRIPTION:"+icsEsc(desc),"URL:"+url,
+      "BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+icsEsc("Skin check-in: week "+w),"TRIGGER:PT9H","END:VALARM","END:VEVENT");
+  });
+  L.push("END:VCALENDAR");
+  function fold(l){var o="";while(l.length>70){o+=l.slice(0,70)+"\r\n ";l=l.slice(70);}return o+l;}
+  var blob=new Blob([L.map(fold).join("\r\n")+"\r\n"],{type:"text/calendar;charset=utf-8"}),a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);a.download="skin-check-ins-"+selId.replace(/_/g,"-")+".ics";document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
+  var m=document.getElementById("tlIcsMsg");if(m)m.textContent="Downloaded. Open the file to add 3 check-ins (weeks 4, 8 and 12) to your calendar.";
+}
+window._tlIcs=buildIcs;
+window._tlCopy=function(){var u=shareUrl(),m=document.getElementById("tlIcsMsg");
+  (navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){if(m)m.textContent="Link copied. Bookmark it to come back to this timeline.";},function(){if(m)m.textContent=u;});};
 
 function fmt(d){return d.toLocaleDateString("en-GB",{day:"numeric",month:"short"})}
 
@@ -129,6 +158,9 @@ function renderSelect(){
     });
     h+='</div>';
 
+    h+='<div class="tl-remind"><h3 class="tl-remind__t">Don\'t give up at week 3</h3><p>Most people quit before results show. Add three check-ins to your calendar and we\'ll tell you what should be happening at weeks 4, 8 and 12.</p>';
+    h+='<div class="tl-remind__btns"><button type="button" class="tl-btn tl-btn--main" onclick="window._tlIcs()">Add check-ins to my calendar</button><button type="button" class="tl-btn" onclick="window._tlCopy()">Copy link to this timeline</button>'+(PAGE[selId]?'<a class="tl-btn" href="'+PAGE[selId]+'">Read the evidence</a>':'')+'</div>';
+    h+='<p class="tl-remind__msg" id="tlIcsMsg" aria-live="polite">Works with Google, Apple and Outlook calendars. Nothing is sent to us: the file is made in your browser.</p></div>';
     h+='<div style="padding:16px;background:var(--accent-wash);border:1.5px solid rgba(61,122,82,0.15);border-radius:14px;margin-top:8px;margin-bottom:16px">';
     h+='<h3 style="font-size:12px;font-weight:600;color:var(--accent);margin-bottom:4px">Key Insight</h3>';
     h+='<p style="font-size:12px;color:var(--text-secondary);line-height:1.6">'+tl.tip+'</p></div>';
@@ -138,8 +170,8 @@ function renderSelect(){
   root.innerHTML=h;
 }
 
-window._tlSelect=function(id){selId=id;renderSelect()};
-window._tlDate=function(d){startDate=d;renderSelect()};
-window._tlReset=function(){selId=null;startDate="";renderSelect()};
+window._tlSelect=function(id){selId=id;save();renderSelect()};
+window._tlDate=function(d){startDate=d;save();renderSelect()};
+window._tlReset=function(){selId=null;startDate="";save();if(location.search)history.replaceState(null,"",location.pathname);renderSelect()};
 renderSelect();
 })();

@@ -1,0 +1,13 @@
+{{/* Returns a ranked slice of picks for a best-for page: dicts {page, ev, grade, rank, how, n}. Grades come live from each ingredient page. */}}
+{{- $rankOf := dict "strong" 1 "moderate" 2 "limited" 3 "emerging" 4 "against" 5 -}}
+{{- $out := slice -}}
+{{- range $i, $p := .Params.picks -}}
+  {{- $pg := site.GetPage $p.i -}}
+  {{- if not $pg }}{{ errorf "best-for: unknown page %q in %s" $p.i $.File.Path }}{{ end -}}
+  {{- $ev := index (where ($pg.Params.evidence | default slice) "outcome" $p.o) 0 -}}
+  {{- if not $ev }}{{ errorf "best-for: outcome %q not found on %s" $p.o $p.i }}{{ end -}}
+  {{- $r := index $rankOf $ev.grade -}}
+  {{- $meta := index site.Data.meta $pg.File.ContentBaseName -}}
+  {{- $out = $out | append (dict "page" $pg "ev" $ev "grade" $ev.grade "rank" (add (mul $r 100) $i) "how" $p.how "preg" ($meta.preg | default "caution") "family" (partial "family.html" $pg).key) -}}
+{{- end -}}
+{{- return (sort $out "rank") -}}

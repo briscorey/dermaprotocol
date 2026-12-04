@@ -654,3 +654,205 @@ whittaker1998:
   title: Iron and zinc interactions in humans
   type: Review
   year: 1998
+sidbury2023:
+  authors: Sidbury R, et al.
+  doi: 10.1016/j.jaad.2022.12.029
+  journal: J Am Acad Dermatol
+  pmid: '36641009'
+  title: Guidelines of care for the management of atopic dermatitis in adults with topical therapies
+  type: Guideline
+  year: 2023
+vanzuuren2017:
+  authors: van Zuuren EJ, et al.
+  doi: 10.1002/14651858.CD012119.pub2
+  journal: Cochrane Database Syst Rev
+  pmid: '28166390'
+  title: Emollients and moisturisers for eczema
+  type: Systematic Review
+  year: 2017
+hall2010:
+  authors: Hall CS, Reichenberg J
+  journal: G Ital Dermatol Venereol
+  pmid: '20823788'
+  title: Evidence based review of perioral dermatitis therapy
+  type: Review
+  year: 2010
+mokos2015:
+  authors: Mokos ZB, et al.
+  journal: Acta Clin Croat
+  pmid: '26415314'
+  title: 'Perioral dermatitis: still a therapeutic challenge'
+  type: Review
+  year: 2015
+patel2022:
+  authors: Patel K, Nixon R
+  doi: 10.1007/s13671-021-00351-4
+  journal: Curr Dermatol Rep
+  pmid: '35433115'
+  title: Irritant contact dermatitis - a review
+  type: Review
+  year: 2022
+li2021cd:
+  authors: Li Y, Li L
+  doi: 10.1007/s12016-021-08875-0
+  journal: Clin Rev Allergy Immunol
+  pmid: '34264448'
+  title: 'Contact dermatitis: classifications and management'
+  type: Review
+  year: 2021
+poelhekken2026:
+  authors: Poelhekken M, van der Bent SAS
+  doi: 10.2147/CCID.S603986
+  journal: Clin Cosmet Investig Dermatol
+  pmid: '42116932'
+  title: Dermatologists' perspectives on skincare routine trends
+  type: Survey
+  year: 2026
+mukherjee2006:
+  authors: Mukherjee S, et al.
+  doi: 10.2147/ciia.2006.1.4.327
+  journal: Clin Interv Aging
+  pmid: '18046911'
+  title: 'Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety'
+  type: Review
+  year: 2006
+mambwe2025:
+  authors: Mambwe B, et al.
+  doi: 10.1111/ics.13013
+  journal: Int J Cosmet Sci
+  pmid: '39128883'
+  title: 'Cosmetic retinoid use in photoaged skin: a review of the compounds, their use and mechanisms of action'
+  type: Review
+  year: 2025
+sorg2006:
+  authors: Sorg O, et al.
+  doi: 10.1111/j.1529-8019.2006.00086.x
+  journal: Dermatol Ther
+  pmid: '17014484'
+  title: Retinoids in cosmeceuticals
+  type: Review
+  year: 2006
+creidi1999:
+  authors: Creidi P, et al.
+  doi: 10.1159/000051379
+  journal: Dermatology
+  pmid: '10473961'
+  title: Clinical use of topical retinaldehyde on photoaged skin
+  type: Randomized Controlled Trial
+  year: 1999
+galeano2021:
+  authors: Galeano M, et al.
+  doi: 10.3390/ph14111103
+  journal: Pharmaceuticals (Basel)
+  pmid: '34832885'
+  title: 'Polydeoxyribonucleotide: a promising biological platform to accelerate impaired skin wound healing'
+  type: Review
+  year: 2021
+lampridou2025:
+  authors: Lampridou S, et al.
+  doi: 10.1111/jocd.16721
+  journal: J Cosmet Dermatol
+  pmid: '39645667'
+  title: 'The effectiveness of polynucleotides in esthetic medicine: a systematic review'
+  type: Systematic Review
+  year: 2025
+ye2026pdrn:
+  authors: Ye R, et al.
+  doi: 10.1371/journal.pone.0350905
+  journal: PLoS One
+  pmid: '42430369'
+  title: Topical medium-length PDRN enhances dermal extracellular matrix repair in photodamaged skin via PI3K-Akt/TGF-beta-regulated pathways
+  year: 2026
+haykal2025:
+  authors: Haykal D, et al.
+  doi: 10.36849/JDD.8872
+  journal: J Drugs Dermatol
+  pmid: '39761139'
+  title: 'Exosomes in cosmetic dermatology: a review of benefits and challenges'
+  type: Review
+  year: 2025
+nahm2025:
+  authors: Nahm WJ, et al.
+  doi: 10.1111/ijd.17903
+  journal: Int J Dermatol
+  pmid: '40533901'
+  title: 'Exosomes in dermatology: a comprehensive review of current applications, clinical evidence, and future directions'
+  type: Review
+  year: 2025
+heinrich2007:
+  authors: Heinrich U, et al.
+  doi: 10.1159/000103204
+  journal: Skin Pharmacol Physiol
+  pmid: '17519560'
+  title: 'In vivo assessment of Ectoin: a randomized, vehicle-controlled clinical trial'
+  type: Randomized Controlled Trial
+  year: 2007
+hon2019:
+  authors: Hon KL, et al.
+  doi: 10.2174/1573396315666190415144244
+  journal: Curr Pediatr Rev
+  pmid: '30987568'
+  title: Testing an ectoin containing emollient for atopic dermatitis
+  type: Clinical Trial
+  year: 2019
+cao2022:
+  authors: Cao Y, et al.
+  doi: 10.1111/1346-8138.16417
+  journal: J Dermatol
+  pmid: '35570397'
+  title: 'Improving the outcome of treating striae gravidarum by combined therapies using topical beta-glucan and 1565-nm non-ablative fractional laser: a prospective randomized vehicle-controlled parallel group study'
+  type: Randomized Controlled Trial
+  year: 2022
+bozzo2011:
+  authors: Bozzo P, et al.
+  journal: Can Fam Physician
+  pmid: '21673209'
+  title: Safety of skin care products during pregnancy
+  year: 2011
+murase2014:
+  authors: Murase JE, et al.
+  doi: 10.1016/j.jaad.2013.09.010
+  journal: J Am Acad Dermatol
+  pmid: '24528911'
+  title: 'Safety of dermatologic medications in pregnancy and lactation: Part I. Pregnancy'
+  type: Review
+  year: 2014
+putra2022:
+  authors: Putra IB, et al.
+  journal: J Clin Aesthet Dermatol
+  pmid: '35309882'
+  title: Skin changes and safety profile of topical products during pregnancy
+  type: Review
+  year: 2022
+okokon2015:
+  authors: Okokon EO, et al.
+  doi: 10.1002/14651858.CD008138.pub3
+  journal: Cochrane Database Syst Rev
+  pmid: '25933684'
+  title: Topical antifungals for seborrhoeic dermatitis
+  type: Systematic Review
+  year: 2015
+polaskey2024:
+  authors: Polaskey MT, et al.
+  doi: 10.1001/jamadermatol.2024.1987
+  journal: JAMA Dermatol
+  pmid: '38958996'
+  title: 'The global prevalence of seborrheic dermatitis: a systematic review and meta-analysis'
+  type: Systematic Review
+  year: 2024
+fuste2019:
+  authors: Fusté NP, et al.
+  doi: 10.1016/j.carbpol.2019.01.090
+  journal: Carbohydr Polym
+  pmid: '30732776'
+  title: Barley beta-glucan accelerates wound healing by favoring migration versus proliferation of human dermal fibroblasts
+  type: Laboratory study
+  year: 2019
+geissler2003:
+  authors: Geissler SE, et al.
+  doi: 10.1046/j.1365-2303.2003.00108.x-i1
+  journal: J Dtsch Dermatol Ges
+  pmid: '16285647'
+  title: Very low dose isotretinoin is effective in controlling seborrhea
+  type: Comparative Study
+  year: 2003

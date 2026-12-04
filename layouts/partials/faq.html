@@ -1,0 +1,6 @@
+{{ with .Params.faq }}
+<div class="detail-section" id="faq">
+  <h2 class="detail-section__title">Common questions</h2>
+  {{ range . }}<details class="faq"><summary>{{ .q }}</summary><p class="faq-a">{{ .a | markdownify }}</p></details>{{ end }}
+</div>
+{{ end }}

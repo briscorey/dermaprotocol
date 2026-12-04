@@ -10,6 +10,8 @@
 {{- $fams := slice "retinoid" "exfoliant" "antimicrobial" "brightener" "antioxidant" "barrier" "sun" -}}
 {{- $famLabel := dict "retinoid" "Retinoids" "exfoliant" "Exfoliating acids" "antioxidant" "Antioxidants" "barrier" "Barrier & hydration" "brightener" "Brighteners" "antimicrobial" "Acne fighters" "sun" "Sun protection" -}}
 {{- $tools := slice
+  (dict "u" "/best-for/" "n" "Ingredient Finder" "d" "Best ingredients for your concern, ranked" "i" "M4 6h16M7 12h10M10 18h4")
+  (dict "u" "/pregnancy-safe-skincare/" "n" "Pregnancy-Safe List" "d" "Every ingredient: fine, ask first or avoid" "i" "M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 11c0 5.5-7 10-7 10z")
   (dict "u" "/how-skin-works/" "n" "How Skin Works" "d" "13 animated science diagrams" "i" "M4 18c3-8 13-8 16 0M8 14v6M12 12v8M16 14v6")
   (dict "u" "/routine-builder/" "n" "Routine Builder" "d" "A simple AM and PM routine for your goal" "i" "M5 5h14M5 12h14M5 19h9")
   (dict "u" "/stack-checker/" "n" "Stack Checker" "d" "Spot overlaps and irritation risk" "i" "M4 7l8-4 8 4-8 4zM4 12l8 4 8-4M4 17l8 4 8-4")
@@ -25,7 +27,7 @@
   (dict "k" "sup" "n" "Supplements" "u" "/supplements/" "c" "var(--hl-moderate)" "panel" true)
   (dict "k" "pro" "n" "Protocols" "u" "/protocols/" "c" "var(--hl-limited)" "panel" true)
   (dict "k" "cmp" "n" "Compare" "u" "/comparisons/" "c" "var(--dn-blue)" "panel" true "also" (slice "/mix/" "/evidence-scorecard/"))
-  (dict "k" "tools" "n" "Tools" "u" "/how-skin-works/" "c" "var(--dn-lilac)" "panel" true "also" (slice "/routine-builder/" "/stack-checker/" "/protocol-generator/" "/ingredient-decoder/" "/interaction-matrix/" "/timeline-tracker/" "/nutrition-scorer/" "/meal-guide/"))
+  (dict "k" "tools" "n" "Tools" "u" "/best-for/" "c" "var(--dn-lilac)" "panel" true "also" (slice "/how-skin-works/" "/pregnancy-safe-skincare/" "/routine-builder/" "/stack-checker/" "/protocol-generator/" "/ingredient-decoder/" "/interaction-matrix/" "/timeline-tracker/" "/nutrition-scorer/" "/meal-guide/"))
   (dict "k" "blog" "n" "Blog" "u" "/blog/" "c" "var(--dn-teal)")
   (dict "k" "about" "n" "About" "u" "/about/" "c" "var(--hl-against)" "also" (slice "/methodology/" "/contact/"))
 -}}
@@ -62,6 +64,7 @@
                 </div>
                 {{- end }}{{ end }}
               </div>
+              <div class="dn__concerns"><span>Best for:</span>{{ range sort (where site.RegularPages "Section" "best-for") "Weight" }}<a href="{{ .RelPermalink }}" style="--c:{{ .Params.emoji_color | safeCSS }}">{{ replace .Title "Best Ingredients for " "" }}</a>{{ end }}</div>
               {{- else if eq $it.k "sup" }}
               <div class="dn__head"><span class="dn__no">02</span><div><p class="dn__kicker">Supplements · {{ len $sup }} graded</p><p class="dn__lede">What taking it by mouth can and can't do for skin.</p></div></div>
               <ul class="dn__grid dn__grid--sup">{{ range sort $sup "Title" }}<li><a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $here }} aria-current="page"{{ end }}><i class="dn__g g--{{ .Params.evidence_strength }}"></i><span>{{ .Title }}<small>{{ index $grades (.Params.evidence_strength | default "emerging") }} evidence</small></span></a></li>{{ end }}</ul>
@@ -78,12 +81,12 @@
                 </div>
               </div>
               {{- else if eq $it.k "tools" }}
-              <div class="dn__head"><span class="dn__no">05</span><div><p class="dn__kicker">Tools · try it yourself</p><p class="dn__lede">Interactive helpers and animated explainers. Nothing you type leaves your browser.</p></div></div>
+              <div class="dn__head"><span class="dn__no">05</span><div><p class="dn__kicker">Tools · try it yourself</p><p class="dn__lede">Finders, checkers and animated explainers. Nothing you type leaves your browser.</p></div></div>
               <ul class="dn__grid dn__grid--tools">{{ range $j, $t := $tools }}<li style="--j:{{ $j }}"><a href="{{ $t.u }}"{{ if eq $t.u $here }} aria-current="page"{{ end }}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ $t.i }}"/></svg><span><b>{{ $t.n }}</b><small>{{ $t.d }}</small></span></a></li>{{ end }}</ul>
               {{- end }}
               <div class="dn__foot">
                 <span class="dn__legend" aria-hidden="true">{{ if in (slice "ing" "sup") $it.k }}<i class="dn__g g--strong"></i>Strong <i class="dn__g g--moderate"></i>Moderate <i class="dn__g g--limited"></i>Limited <i class="dn__g g--emerging"></i>Emerging{{ end }}</span>
-                <a class="dn__all" href="{{ $it.u }}">{{ if eq $it.k "tools" }}Open How Skin Works{{ else if eq $it.k "cmp" }}See all comparisons{{ else }}See all {{ lower $it.n }}{{ end }} <span aria-hidden="true">→</span></a>
+                <a class="dn__all" href="{{ $it.u }}">{{ if eq $it.k "tools" }}Open the Ingredient Finder{{ else if eq $it.k "cmp" }}See all comparisons{{ else }}See all {{ lower $it.n }}{{ end }} <span aria-hidden="true">→</span></a>
               </div>
             </div>
           </div>
@@ -119,7 +122,7 @@
             {{- else if eq $it.k "pro" }}{{ range sort $pro "Title" }}<li><a href="{{ .RelPermalink }}">{{ replace .Title " Protocol" "" }}</a></li>{{ end }}
             {{- else if eq $it.k "cmp" }}<li class="dm__wide"><a href="/mix/"><b>Can I mix…?</b> {{ len $mix }} pairings</a></li><li class="dm__wide"><a href="/evidence-scorecard/"><b>Evidence Scorecard</b></a></li>{{ range sort $cmp "Title" }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
             {{- else if eq $it.k "tools" }}{{ range $tools }}<li><a href="{{ .u }}">{{ .n }}</a></li>{{ end }}{{ end }}
-            <li class="dm__wide"><a class="dm__all" href="{{ $it.u }}">{{ if eq $it.k "tools" }}How Skin Works{{ else if eq $it.k "cmp" }}All comparisons{{ else }}All {{ lower $it.n }}{{ end }} →</a></li>
+            <li class="dm__wide"><a class="dm__all" href="{{ $it.u }}">{{ if eq $it.k "tools" }}Ingredient Finder{{ else if eq $it.k "cmp" }}All comparisons{{ else }}All {{ lower $it.n }}{{ end }} →</a></li>
           </ul>
         </details>
         {{- else }}

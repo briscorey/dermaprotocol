@@ -15,8 +15,19 @@
 <div class="detail-content">
   <div class="container--narrow prose fam--retinoid">
     {{ partial "quick-answer.html" . }}
+    {{ with .Params.hype }}{{ $names := dict "strong" "Strong" "moderate" "Moderate" "limited" "Limited" "emerging" "Emerging" "against" "Evidence against" }}{{ $lv := index (dict "strong" 4 "moderate" 3 "limited" 2 "emerging" 1 "against" 0) .grade }}
+    <div class="hype" style="--g:var(--hl-{{ .grade }})">
+      <span class="hype__stamp">Hype check</span>
+      <div class="hype__grade"><span class="ev-chip ev-chip--{{ .grade }}">{{ index $names .grade }} evidence</span><span class="bf-meter" role="img" aria-label="{{ index $names .grade }}: {{ $lv }} of 4">{{ range seq 4 }}<i{{ if le . $lv }} class="on"{{ end }}></i>{{ end }}</span></div>
+      <p class="hype__v">{{ .verdict }}</p>
+      <a class="hype__more" href="/blog/#hype-check">More hype checks →</a>
+    </div>
+    {{ end }}
     {{ partial "page-explainers.html" . }}
     {{ .Content }}
+
+    {{ partial "faq.html" . }}
+    {{ partial "related.html" . }}
 
     <div class="disclaimer reveal" style="margin-top:var(--sp-12)">
       <div class="disclaimer__title">Disclaimer</div>

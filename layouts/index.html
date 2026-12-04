@@ -82,7 +82,10 @@
         <li><a href="/protocols/rosacea/" class="fam--exfoliant">{{ partial "icon.html" "rosacea" }}<span><b>Rosacea</b>Fewer products, azelaic acid</span></a></li>
         <li><a href="/protocols/barrier-repair/" class="fam--barrier">{{ partial "icon.html" "barrier" }}<span><b>Damaged, stinging skin</b>Strip back and rebuild</span></a></li>
         <li><a href="/protocols/sensitive-skin/" class="fam--supplement">{{ partial "icon.html" "sensitive" }}<span><b>Sensitive skin</b>Low-irritation basics</span></a></li>
+        <li><a href="/protocols/eczema/" class="fam--sun">{{ partial "icon.html" "barrier" }}<span><b>Eczema</b>Moisturise like it's medicine</span></a></li>
+        <li><a href="/protocols/perioral-dermatitis/" class="fam--antioxidant">{{ partial "icon.html" "rosacea" }}<span><b>Bumps around the mouth</b>Perioral dermatitis: less is more</span></a></li>
       </ul>
+      <div class="nb-concerns"><span class="nb-concerns__k">Best ingredient for:</span>{{ range sort (where .Site.RegularPages "Section" "best-for") "Weight" }}<a href="{{ .RelPermalink }}" style="--c:{{ .Params.emoji_color | safeCSS }}">{{ replace .Title "Best Ingredients for " "" }}</a>{{ end }}<a href="/pregnancy-safe-skincare/" style="--c:var(--hl-against)">Pregnancy-safe list</a></div>
       <p class="nb-note-intro">No particular goal? <a class="nb-link" href="/protocols/general-maintenance/">Start with the three-step basics →</a></p>
     </div>
     <div>

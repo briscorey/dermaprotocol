@@ -5,6 +5,7 @@
 {{- else if eq .Section "mix" -}}{{- $theme = .Params.verdict | default "default" -}}{{- $label = "Can you mix them?" -}}
 {{- else if eq .Section "protocols" -}}{{- $theme = "barrier" -}}{{- $label = "Protocol" -}}
 {{- else if eq .Section "comparisons" -}}{{- $theme = "brightener" -}}{{- $label = "Comparison" -}}
+{{- else if eq .Section "best-for" -}}{{- $theme = "antioxidant" -}}{{- $label = "Ranked by evidence" -}}
 {{- else if eq .Section "blog" -}}{{- $theme = "retinoid" -}}{{- $label = "Guide" -}}
 {{- else if .IsHome -}}{{- $label = "Evidence-graded skincare" -}}
 {{- end -}}

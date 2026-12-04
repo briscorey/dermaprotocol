@@ -42,18 +42,18 @@
   {{ $site := dict "@type" "WebSite" "name" .Site.Title "url" .Site.BaseURL }}
   {{ if .IsHome }}
   <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" .Site.Title "url" .Site.BaseURL "description" .Site.Params.description "publisher" $publisher | jsonify | safeJS }}</script>
-  {{ else if and .IsPage (in (slice "ingredients" "supplements" "protocols" "comparisons" "mix") .Section) }}
+  {{ else if and .IsPage (or (in (slice "ingredients" "supplements" "protocols" "comparisons" "mix" "best-for") .Section) .Params.medical) }}
   {{ $ld := dict "@context" "https://schema.org" "@type" "MedicalWebPage" "name" .Title "description" $desc "url" .Permalink "image" $og "dateModified" (.Lastmod.Format "2006-01-02") "author" $author "publisher" $publisher "isPartOf" $site }}
   {{ with .Params.reviewed }}{{ $ld = merge $ld (dict "lastReviewed" ((time .).Format "2006-01-02")) }}{{ end }}
   {{/* No Product-type "about" (Google treated DietarySupplement as a product and flagged missing offers) */}}
   {{ with .Params.references }}{{ $cites := slice }}{{ range . }}{{ with index site.Data.references . }}{{ $u := cond (isset . "doi") (printf "https://doi.org/%s" .doi) (printf "https://pubmed.ncbi.nlm.nih.gov/%s/" .pmid) }}{{ $cites = $cites | append (dict "@type" "ScholarlyArticle" "name" .title "url" $u) }}{{ end }}{{ end }}{{ $ld = merge $ld (dict "citation" $cites) }}{{ end }}
   <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
-  {{ with .Params.faq }}{{ $qs := slice }}{{ range . }}{{ $qs = $qs | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" .a)) }}{{ end }}
-  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $qs | jsonify | safeJS }}</script>
-  {{ end }}
   {{ else if and .IsPage (eq .Section "blog") }}
   <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Article" "headline" .Title "description" $desc "image" $og "url" .Permalink "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink) "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "author" $author "publisher" $publisher "isPartOf" $site | jsonify | safeJS }}</script>
   {{ end }}
+  {{ if .IsPage }}{{ with .Params.faq }}{{ $qs := slice }}{{ range . }}{{ $qs = $qs | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" (.a | plainify))) }}{{ end }}
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $qs | jsonify | safeJS }}</script>
+  {{ end }}{{ end }}
   {{ if not .IsHome }}
   {{ $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" .Site.BaseURL) }}
   {{ if and .IsPage .Section (ne .Section "pages") }}{{ $crumbs = $crumbs | append (dict "@type" "ListItem" "position" 2 "name" (.Section | humanize) "item" (absURL (printf "/%s/" .Section))) }}{{ end }}
@@ -66,7 +66,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/ahn-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   {{/* All CSS inlined and minified: no render-blocking stylesheet requests */}}
-  {{ $css := slice (resources.Get "css/fonts.css") (resources.Get "css/dp.css") (resources.Get "css/v3.css") (resources.Get "css/notebook.css") (resources.Get "css/ex-base.css") (resources.Get "css/nav.css") | resources.Concat "css/site.css" | minify }}
+  {{ $css := slice (resources.Get "css/fonts.css") (resources.Get "css/dp.css") (resources.Get "css/v3.css") (resources.Get "css/notebook.css") (resources.Get "css/ex-base.css") (resources.Get "css/nav.css") (resources.Get "css/bestfor.css") | resources.Concat "css/site.css" | minify }}
   <style>{{ $css.Content | safeCSS }}</style>
   {{ $ex := partial "explainer-list.html" . }}
   {{ with $ex }}{{ $exCss := slice }}{{ range . }}{{ with resources.Get (printf "css/ex/%s.css" .) }}{{ $exCss = $exCss | append . }}{{ end }}{{ end }}{{ with $exCss }}<style>{{ (. | resources.Concat (printf "css/ex-%s.css" (md5 $.RelPermalink)) | minify).Content | safeCSS }}</style>{{ end }}{{ end }}

@@ -1,0 +1,68 @@
+{{ define "main" }}
+{{ $all := sort (union (where site.RegularPages "Section" "ingredients") (where site.RegularPages "Section" "supplements")) "Title" }}
+{{ $groups := slice
+  (dict "k" "ok" "t" "Usually fine" "d" "Considered low risk in pregnancy and breastfeeding. Still mention them to your midwife or doctor." "c" "var(--hl-strong)")
+  (dict "k" "caution" "t" "Ask first" "d" "Limited safety data, or fine only at low strengths or doses. Check before using." "c" "var(--hl-moderate)")
+  (dict "k" "avoid" "t" "Avoid" "d" "Not used in pregnancy, as a precaution or because of known risk." "c" "var(--hl-against)") }}
+<div class="hero-v3 bf-hero preg-hero">
+  <div class="container--narrow">
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "research" }}</span>Pregnancy and breastfeeding</span>
+    <h1 class="display display--lg">Pregnancy-safe skincare: <span class="bf-hl">every ingredient checked</span></h1>
+    <p class="body body--lg" style="margin-top:var(--sp-4)">{{ .Description }}</p>
+    <div class="preg-key" aria-hidden="true">{{ range $groups }}{{ $k := .k }}{{ $n := 0 }}{{ range $all }}{{ $m := index site.Data.meta .File.ContentBaseName }}{{ if eq ($m.preg | default "caution") $k }}{{ $n = add $n 1 }}{{ end }}{{ end }}{{ if eq $k "avoid" }}{{ $n = add $n 1 }}{{ end }}<span style="--c:{{ .c | safeCSS }}"><b>{{ $n }}</b>{{ .t }}</span>{{ end }}</div>
+    {{ partial "last-reviewed.html" . }}
+  </div>
+</div>
+<div class="detail-content">
+  <div class="container--narrow">
+    {{ partial "quick-answer.html" . }}
+
+    <div class="alert alert--caution" style="margin:var(--sp-6) 0">
+      <div class="alert__title">Check with your own clinician</div>
+      This page summarises published guidance to help you prepare questions. It can't account for your health, medicines or stage of pregnancy. Your midwife, doctor or pharmacist has the final word.
+    </div>
+
+    <nav class="preg-jump" aria-label="Jump to">{{ range $groups }}<a href="#{{ .k }}" style="--c:{{ .c | safeCSS }}">{{ .t }}</a>{{ end }}<a href="#routines">Routines</a></nav>
+
+    {{ range $groups }}{{ $g := . }}
+    <div class="detail-section preg-group" id="{{ $g.k }}" style="--c:{{ $g.c | safeCSS }}">
+      <h2 class="detail-section__title"><span class="preg-dot"></span>{{ $g.t }}</h2>
+      <p class="preg-group__d">{{ $g.d }}</p>
+      <div class="preg-grid">
+      {{ range $all }}{{ $m := index site.Data.meta .File.ContentBaseName }}{{ if eq ($m.preg | default "caution") $g.k }}
+        <a class="preg-card" href="{{ .RelPermalink }}#safety">
+          <span class="preg-card__t">{{ .Title }}{{ if eq .Section "supplements" }} <span class="bf-tag">Supplement</span>{{ end }}</span>
+          <span class="preg-card__d">{{ with .Params.safety.pregnancy }}{{ . | truncate 170 }}{{ end }}</span>
+        </a>
+      {{ end }}{{ end }}
+      {{ if eq $g.k "avoid" }}
+        <div class="preg-card preg-card--static"><span class="preg-card__t">Hydroquinone</span><span class="preg-card__d">A prescription skin lightener. More of it is absorbed through the skin than most products, so it is avoided in pregnancy.</span></div>
+      {{ end }}
+      </div>
+    </div>
+    {{ end }}
+
+    <div class="detail-section" id="routines">
+      <h2 class="detail-section__title">A pregnancy-friendly routine for common concerns</h2>
+      <div class="preg-routines">
+        <div class="preg-routine" style="--c:var(--hl-strong)"><h3>Acne</h3><ul><li><a href="/ingredients/azelaic-acid/">Azelaic acid</a> 10–15%, once or twice a day</li><li><a href="/ingredients/benzoyl-peroxide/">Benzoyl peroxide</a> wash, if your doctor agrees</li><li>Gentle cleanser, light moisturiser, SPF 30+</li><li><b>Stop:</b> adapalene, retinol, tretinoin</li></ul></div>
+        <div class="preg-routine" style="--c:var(--hl-moderate)"><h3>Melasma and dark patches</h3><ul><li>Tinted <a href="/ingredients/sunscreen/">sunscreen</a> SPF 30+ every day</li><li><a href="/ingredients/azelaic-acid/">Azelaic acid</a> or <a href="/ingredients/niacinamide/">niacinamide</a></li><li><a href="/ingredients/vitamin-c/">Vitamin C</a> in the morning</li><li><b>Stop:</b> hydroquinone, tranexamic acid tablets</li></ul></div>
+        <div class="preg-routine" style="--c:var(--dn-lilac)"><h3>Fine lines and dullness</h3><ul><li><a href="/ingredients/niacinamide/">Niacinamide</a> 4–5%</li><li><a href="/ingredients/vitamin-c/">Vitamin C</a> serum</li><li><a href="/ingredients/hyaluronic-acid/">Hyaluronic acid</a> and <a href="/ingredients/ceramides/">ceramide</a> moisturiser</li><li><b>Pause:</b> all retinoids until after pregnancy (and ask about breastfeeding)</li></ul></div>
+      </div>
+      <p style="margin-top:var(--sp-5)">Use the <a href="/best-for/">Ingredient Finder</a> with the pregnancy switch on to see every concern ranked with pregnancy flags.</p>
+    </div>
+
+    <div class="detail-section">
+      <h2 class="detail-section__title">Why most skincare is low risk</h2>
+      <div class="detail-section__body">
+        <p>Most skincare ingredients act on the surface of the skin and very little reaches the bloodstream. A review by Canada's Motherisk programme concluded that, with the exceptions of hydroquinone (relatively high absorption) and tretinoin (where the evidence is debated), products for common skin problems in pregnancy produce minimal levels in the body.<sup class="cite"><a href="#ref-1">1</a></sup> Dermatology references take a cautious line on all retinoids, because oral forms are known to cause birth defects.<sup class="cite"><a href="#ref-2">2</a></sup></p>
+        <p>Supplements are different: they are swallowed and absorbed. Vitamin A supplements (and cod liver oil) are avoided because high doses cause birth defects, and anything beyond a standard pregnancy supplement should be checked first.</p>
+      </div>
+    </div>
+
+    {{ partial "faq.html" . }}
+    {{ partial "author-box.html" . }}
+    {{ partial "references.html" . }}
+  </div>
+</div>
+{{ end }}

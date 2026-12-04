@@ -3,6 +3,7 @@
 pages/methodology: [evidence-pyramid]
 
 ingredients/retinol: [retinoid-pathway, skin-layers, results-timeline]
+ingredients/retinal: [retinoid-pathway, skin-layers, results-timeline]
 ingredients/tretinoin: [retinoid-pathway, skin-layers, acne-pathway]
 ingredients/adapalene: [retinoid-pathway, acne-pathway, results-timeline]
 ingredients/benzoyl-peroxide: [acne-pathway, results-timeline]
@@ -49,6 +50,9 @@ protocols/pigmentation: [melanin-pathway, uv-sunscreen]
 protocols/barrier-repair: [skin-barrier]
 protocols/sensitive-skin: [skin-barrier]
 protocols/rosacea: [skin-barrier]
+protocols/eczema: [skin-barrier, skin-layers]
+protocols/perioral-dermatitis: [skin-barrier]
+protocols/seborrheic-dermatitis: [skin-barrier]
 
 blog/retinol-beginners-guide: [retinoid-pathway, results-timeline]
 blog/retinol-vs-tretinoin-guide: [retinoid-pathway]
