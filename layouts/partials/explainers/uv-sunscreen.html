@@ -1,0 +1,70 @@
+{{/* UV and sunscreen: UVB vs UVA depth, window glass, SPF as 1/SPF transmission, practical notes.
+     .focus highlights the most relevant note (vitamin D, anti-ageing, vitamin C, retinoids, sunscreen). */}}
+{{ $f := .focus | default "" }}
+<div class="ex__head">
+  <p class="ex__title">SPF 30 lets about 1 in 30 sunburn rays through, if you put enough on</p>
+  <p class="ex__lede">UVB burns the surface; UVA reaches deeper and ages skin. Drag the slider to add sunscreen and see how much gets through.</p>
+</div>
+<svg viewBox="0 0 640 420" role="img" aria-labelledby="uv-t uv-d">
+  <title id="uv-t">How far UVB and UVA reach into skin, and what sunscreen does</title>
+  <desc id="uv-d">UVB, the shorter wavelength, is mostly stopped in the epidermis, where it causes sunburn and makes vitamin D. UVA, the longer wavelength, reaches the dermis and drives photoageing. A sunscreen film on the surface lets through only a small share of the rays. On the right, window glass stops most UVB but lets some UVA through. Not to scale.</desc>
+  <defs><marker id="uv-head" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="uv-ah"/></marker></defs>
+  <g class="uv-sun" aria-hidden="true">
+    <circle cx="240" cy="40" r="20" class="uv-sunc"/>
+    <path class="uv-rays" d="M240 10v-8M240 70v8M210 40h-8M270 40h8M219 19l-6-6M261 61l6 6M261 19l6-6M219 61l-6 6"/>
+  </g>
+  <text x="154" y="96" text-anchor="end" class="uv-lab uv-b">UVB</text>
+  <text x="154" y="120" text-anchor="end" class="uv-lab">280–315 nm</text>
+  <text x="306" y="96" class="uv-lab uv-b">UVA</text>
+  <text x="306" y="120" class="uv-lab">315–400 nm</text>
+
+  <rect x="20" y="166" width="420" height="70" class="uv-epi"/>
+  <rect x="20" y="236" width="420" height="124" class="uv-der"/>
+  <path class="uv-bm" d="M20 236 q 15 -7 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0"/>
+  <text x="430" y="210" text-anchor="end" class="uv-lab">epidermis</text>
+  <text x="430" y="300" text-anchor="end" class="uv-lab">dermis</text>
+  <rect x="20" y="148" width="420" height="18" class="uv-film" data-uv-film/>
+  <text x="430" y="142" text-anchor="end" class="uv-lab uv-filmlab" data-uv-filmlab>sunscreen</text>
+
+  <path class="uv-wave uv-wave--b" d="M170 70 L178 77 L162 91 L178 105 L162 119 L178 133 L162 147 L170 150"/>
+  <path class="uv-wave uv-wave--b uv-in" data-uv-in="b" d="M170 166 L178 173 L162 187 L178 201 L162 215 L170 226"/>
+  <path class="uv-wave uv-wave--a" d="M290 70 L300 86 L280 118 L290 150"/>
+  <path class="uv-wave uv-wave--a uv-in" data-uv-in="a" d="M290 166 L300 182 L280 214 L300 246 L280 278 L300 310 L290 338"/>
+  <path class="uv-stop" d="M156 230 H 184"/>
+  <path class="uv-stop" d="M276 342 H 304"/>
+  <text x="150" y="196" text-anchor="end" class="uv-lab">vitamin D</text>
+  <text x="150" y="224" text-anchor="end" class="uv-lab uv-eff" data-uv-eff="b">sunburn</text>
+  <text x="270" y="336" text-anchor="end" class="uv-lab uv-eff" data-uv-eff="a">photoageing</text>
+
+  <path class="uv-div" d="M452 20 V 380"/>
+  <text x="541" y="40" text-anchor="middle" class="uv-lab uv-b">window glass</text>
+  <rect x="520" y="60" width="14" height="300" class="uv-glass"/>
+  <text x="462" y="172" class="uv-lab">UVB</text>
+  <path class="uv-wave uv-wave--b" d="M462 136 L469 128 L483 144 L497 128 L511 144 L518 136"/>
+  <text x="544" y="132" class="uv-lab">mostly</text>
+  <text x="544" y="156" class="uv-lab">stopped</text>
+  <text x="462" y="272" class="uv-lab">UVA</text>
+  <path class="uv-wave uv-wave--a" d="M462 236 L478 226 L510 246 L518 236"/>
+  <path class="uv-wave uv-wave--a" d="M536 236 L552 226 L584 246 L616 226 L620 236"/>
+  <text x="544" y="276" class="uv-lab">some</text>
+  <text x="544" y="300" class="uv-lab">gets in</text>
+  <text x="630" y="410" text-anchor="end" class="uv-lab uv-nts">not to scale</text>
+</svg>
+<div class="uv-ctl">
+  <label class="uv-sl"><span>Sunscreen: <strong data-uv-val>none</strong></span>
+    <input type="range" class="ex__range" min="0" max="3" step="1" value="0" data-uv-spf aria-valuetext="No sunscreen"></label>
+  <div class="ex__controls"><button type="button" class="ex__btn" data-uv-bs aria-pressed="true">Broad-spectrum (UVA): on</button></div>
+</div>
+<div class="uv-meter" aria-hidden="true"><span class="uv-meter__bar" data-uv-bar style="width:100%"></span><span class="uv-meter__txt" data-uv-bartxt>Sunburn UV getting in: 100%</span></div>
+<p class="ex__readout" aria-live="polite" data-uv-out>No sunscreen: all the sunburn-causing UV that reaches your skin gets in. UVB is mostly stopped in the epidermis, where it burns; UVA reaches the dermis and drives photoageing. SPF 30 would let through about 1 in 30 of the burning rays (1 ÷ 30 ≈ 3.3%), so about 97% are blocked.</p>
+<ul class="uv-notes">
+  <li{{ if in $f "sunscreen" }}{{ if not (in $f "vitamin-d") }} class="is-focus"{{ end }}{{ end }}><strong>Amount.</strong> SPF is tested at 2 mg/cm²; in real life people apply about 0.4–1 mg/cm², which gives much less protection. Apply generously.</li>
+  <li><strong>Reapply.</strong> A second layer soon after the first makes up for a thin first coat. Reapply after swimming or sweating, and about every two hours outdoors.</li>
+  <li><strong>Broad-spectrum.</strong> SPF rates sunburn protection. For UVA, which passes through window glass and drives ageing, choose a broad-spectrum product.</li>
+  <li{{ if in $f "anti-ageing" }} class="is-focus"{{ end }}><strong>Ageing.</strong> In a 4½-year trial, adults who used broad-spectrum sunscreen daily showed no detectable increase in skin ageing.</li>
+  <li{{ if in $f "vitamin-d" }} class="is-focus"{{ end }}><strong>Vitamin D.</strong> Sunscreen blocks vitamin D production under lab lamps, but in real-life use studies have found little effect on vitamin D levels.</li>
+  {{ if in $f "vitamin-c" }}<li class="is-focus"><strong>Vitamin C.</strong> It is not a sunscreen: it does not absorb UV, but it may mop up some of the free radicals UV makes. Wear it under sunscreen, not instead of it.</li>{{ end }}
+  {{ if in $f "retin" }}<li class="is-focus"><strong>Retinoids.</strong> They can make skin more sun-sensitive, so use SPF 30+ every morning while you use them.</li>{{ end }}
+</ul>
+<figcaption>Sunscreen only reaches its label SPF at a thick test layer, so put plenty on, reapply, and choose broad-spectrum to cover UVA. Daily use slowed visible skin ageing and was linked to fewer melanomas in a long-running Australian trial.
+{{ partial "ex-sources.html" (slice "telang2013" "petersen2014" "almutawa2013" "hughes2013" "green2011" "neale2019") }}</figcaption>
