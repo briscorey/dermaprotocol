@@ -29,11 +29,11 @@ references: [kafi2007, weiss1988, milosheska2022, reynolds2024]
 <tbody>
 <tr><td>Status</td><td>Available over the counter</td><td>Prescription required</td></tr>
 <tr><td>Active form</td><td>Requires 2 conversion steps to retinoic acid</td><td>IS retinoic acid — no conversion needed</td></tr>
-<tr><td>Potency</td><td>Approximately 10–20x less potent than equivalent tretinoin</td><td>The most potent topical retinoid available</td></tr>
+<tr><td>Potency</td><td>Much weaker than tretinoin (it has to be converted first; reviews estimate roughly tenfold)</td><td>The most potent topical retinoid available</td></tr>
 <tr><td>Evidence</td><td><span class="badge badge--evidence-moderate">Moderate</span></td><td><span class="badge badge--evidence-strong">Strong</span> (the most studied topical for photoageing)</td></tr>
 <tr><td>Speed of results</td><td>Gradual; 8–12+ weeks for visible changes</td><td>Faster; may see texture changes at 4–8 weeks</td></tr>
 <tr><td>Irritation</td><td>Moderate (manageable for most people)</td><td>High during retinisation (dryness, peeling, redness for 4–12 weeks)</td></tr>
-<tr><td>Anti-ageing evidence</td><td>Strong for fine lines, texture, mild pigmentation</td><td>Strong for wrinkles, deep texture, photoageing reversal</td></tr>
+<tr><td>Anti-ageing evidence</td><td>Moderate for fine lines and texture</td><td>Strong for wrinkles, deep texture, photoageing reversal</td></tr>
 <tr><td>Acne evidence</td><td>Moderate (mild comedonal acne)</td><td>Strong (first-line treatment for acne)</td></tr>
 <tr><td>Cost</td><td>Low-high depending on brand</td><td>Varies by country; can be very affordable as generic</td></tr>
 <tr><td>Beginner friendly</td><td>Yes — the standard starting point</td><td>No — start with retinol first in most cases</td></tr>

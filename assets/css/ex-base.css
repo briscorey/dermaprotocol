@@ -21,3 +21,4 @@
 [data-theme="dark"] .ex__btn[aria-pressed="true"],[data-theme="dark"] .ex__btn:hover{background:#FFE94E;color:#14213D;border-color:#FFE94E}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .ex__btn[aria-pressed="true"],:root:not([data-theme="light"]) .ex__btn:hover{background:#FFE94E;color:#14213D;border-color:#FFE94E}}
 @media(max-width:600px){.ex{padding:14px 8px 10px;margin-left:-8px;margin-right:-8px}}
+.ex__src a,.ex figcaption a,.ex__readout a{text-decoration:underline;text-underline-offset:2px}
