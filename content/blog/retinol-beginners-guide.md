@@ -56,13 +56,13 @@ After 3–4 months of consistent use, you can consider moving to a higher concen
 
 ## What to expect during retinisation
 
-Retinisation is the adjustment period where your skin acclimates to retinol. It is not damage — it is adaptation. Common experiences:
+Retinisation is the adjustment period where your skin acclimates to retinol. It is not damage — it is adaptation. Counting from your first retinol night (week 3 of the plan above), common experiences are:
 
-**Weeks 1–3:** Mild dryness, slight flaking, possible increase in sensitivity. This is normal.
+**Weeks 1–2:** Mild dryness, slight flaking, possible increase in sensitivity. This is normal.
 
-**Weeks 3–6:** Retinisation peaks. Some people experience a "purge" — a temporary increase in breakouts as cell turnover accelerates and previously-forming spots come to the surface faster. Purging is temporary (2–4 weeks) and distinct from a genuine adverse reaction.
+**Weeks 2–4:** Retinisation peaks. Some people experience a "purge" — a temporary increase in breakouts as cell turnover accelerates and previously-forming spots come to the surface faster. Purging is temporary (2–4 weeks) and distinct from a genuine adverse reaction.
 
-**Weeks 6–12:** Retinisation subsides. Skin texture begins improving. The first visible benefits emerge — smoother texture, more even tone.
+**After week 4:** Retinisation subsides for most people. Skin texture begins improving. The first visible benefits emerge — smoother texture, more even tone.
 
 **Months 3–6+:** Anti-ageing benefits (fine line reduction, improved firmness) build progressively. These are cumulative and continue improving with consistent use.
 

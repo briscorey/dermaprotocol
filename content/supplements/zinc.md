@@ -18,13 +18,13 @@ skin_benefits:
   - "Mild antibacterial activity against acne-causing bacteria"
   - "Possible sebum regulation through anti-androgen effects"
 dosing: |
-  **Effective range for acne:** 30–50mg elemental zinc daily, typically for 8–12 weeks. Studies showing benefit most commonly use 30mg elemental zinc.
+  **Dose used in acne studies:** about 30mg elemental zinc daily, typically for 8–12 weeks. Higher doses have been used in some trials, but only under medical supervision.
 
   **Upper limit:** The tolerable upper intake level is 40mg/day for adults (including dietary intake). Doses above this may be used therapeutically short-term but carry higher risk of side effects, particularly copper depletion.
 
   **Timing:** Take with food to minimise nausea. Do not take at the same time as iron, calcium, or phytate-rich foods, as these inhibit zinc absorption.
 
-  **Copper consideration:** Chronic zinc supplementation above 30mg/day can deplete copper over time. If supplementing zinc for more than 8 weeks, consider a supplement that includes 1–2mg copper, or monitor copper status.
+  **Copper consideration:** Long-term zinc above the 40mg/day upper limit can deplete copper. If supplementing zinc for more than 8 weeks, consider a supplement that includes 1–2mg copper, or monitor copper status.
 forms: |
   **Preferred for bioavailability:** Zinc picolinate and zinc bisglycinate (chelated forms) have the best absorption data. Zinc gluconate is also well-absorbed and widely available.
 
@@ -43,7 +43,7 @@ topical_interaction: |
   **Oral zinc and topical benzoyl peroxide:** Both have antibacterial properties against *C. acnes*. Using both may provide additive bacterial reduction. No interaction concerns.
 
   **Oral zinc and oral antibiotics for acne:** Some studies suggest oral zinc may be an alternative to antibiotics for mild-moderate inflammatory acne, avoiding antibiotic resistance concerns. Discuss with your dermatologist if considering this substitution.
-caution_profile: "Nausea is the most common side effect, especially on an empty stomach or with zinc sulfate. Long-term supplementation above 30mg/day may deplete copper (symptoms include fatigue, anaemia, neurological changes). Do not exceed 40mg elemental zinc daily without medical supervision. Zinc can interact with certain antibiotics (tetracyclines, quinolones) — separate by at least 2 hours."
+caution_profile: "Nausea is the most common side effect, especially on an empty stomach or with zinc sulfate. Long-term intake above 40mg/day can deplete copper (symptoms include fatigue, anaemia, neurological changes). Do not exceed 40mg elemental zinc daily without medical supervision. Zinc can interact with certain antibiotics (tetracyclines, quinolones) — separate by at least 2 hours."
 who_benefits: "People with inflammatory acne (especially if dietary zinc intake is low), those with slow wound healing, and anyone with confirmed or suspected zinc deficiency. Vegetarians and vegans are at higher risk of low zinc status due to phytate-rich diets reducing absorption."
 common_mistakes:
   - "Not checking elemental zinc content on the label"
