@@ -1,0 +1,57 @@
+{{/* Retinoid pathway: retinyl esters -> retinol -> retinal -> retinoic acid -> receptors in the nucleus. Adapalene binds directly.
+     Focus: retinol / tretinoin / adapalene pre-select that product; retinal-vs-retinol selects retinal. */}}
+{{ $f := .focus | default "" }}
+{{ $map := dict "retinol" "rol" "retinol-beginners-guide" "rol" "retinol-vs-tretinoin" "rol" "tretinoin" "tre" "retinol-vs-tretinoin-guide" "tre" "adapalene" "ada" "retinal-vs-retinol" "ral" }}
+{{ $sel := index $map $f | default "rol" }}
+{{ $P := `{"rp":{"n":[0,1,2,3],"s":[1,2,3,4],"steps":"3","sv":1,"iv":1,"sw":"Weakest","iw":"Mildest","rx":"Over the counter","t":"Retinyl palmitate is a stored form of vitamin A (a retinyl ester). The skin has to turn it into retinol, then retinal, then retinoic acid, so it is the weakest and the gentlest. Reviews find little good trial evidence that it reduces wrinkles. So: gentle, but don’t expect much."},"rol":{"n":[1,2,3],"s":[2,3,4],"steps":"2","sv":2,"iv":3,"sw":"Moderate","iw":"Moderate, mostly in the first weeks","rx":"Over the counter","t":"Retinol is converted twice in the skin: to retinal, then to retinoic acid. Because it has to be converted first, it works more gently and more slowly than tretinoin; texture changes often take 8 to 12 weeks. So: start at a low strength (0.25 to 0.3%) two or three nights a week, with sunscreen every morning."},"ral":{"n":[2,3],"s":[3,4],"steps":"1","sv":2,"sm":3,"iv":3,"sw":"A little more than retinol (may act faster)","iw":"About the same as retinol","rx":"Over the counter","t":"Retinal (retinaldehyde) is one step from retinoic acid, so it may act a little faster than retinol. Irritation is about the same as retinol, though some people tolerate it better. There are fewer independent trials. So: worth trying if retinol irritates you."},"tre":{"n":[3],"s":[4],"steps":"None","sv":5,"iv":5,"sw":"Strongest","iw":"Highest, often for 4 to 12 weeks","rx":"Prescription in most countries","t":"Tretinoin is retinoic acid itself, so nothing needs converting: it goes straight to the receptors. That makes it the strongest and best-studied retinoid for wrinkles and acne, and the most irritating. It is a prescription medicine. So: see a doctor, and start at the lowest strength every other night."},"ada":{"n":[5],"s":[6],"steps":"None (binds directly)","sv":4,"iv":3,"im":4,"sw":"Strong, for acne","iw":"Less than tretinoin","rx":"Over the counter in some countries, prescription in others","t":"Adapalene is made in the lab to fit the receptors directly, with no conversion. It binds only some receptor types, which may be why it is gentler than tretinoin. Evidence is strong for acne but limited for ageing. So: a good first retinoid for acne."}}` | transform.Unmarshal }}
+{{ $d := index $P $sel }}
+<div class="ex__head">
+  <p class="ex__title">Retinol has to be converted before it works</p>
+  <p class="ex__lede">Only retinoic acid (tretinoin) switches on the skin's retinoid receptors. Tap a product to watch the steps it has to go through first.</p>
+</div>
+<svg viewBox="0 0 600 560" role="img" aria-labelledby="rp-t rp-d" data-rp-svg data-sel="{{ $sel }}" data-rp="{{ $P | jsonify }}">
+  <title id="rp-t">How retinoids are converted in the skin</title>
+  <desc id="rp-d">A chain of boxes: retinyl palmitate is converted to retinol, retinol to retinal, and retinal to retinoic acid, also called tretinoin. Retinoic acid enters the nucleus of a skin cell and binds a retinoic acid receptor, which changes which genes are active. Adapalene, a lab-made retinoid, binds the receptor directly. The results are faster cell turnover in the epidermis and more collagen made in the dermis.</desc>
+  <defs><marker id="rp-head" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="rp-ah"/></marker></defs>
+  <rect class="rp-cell" x="300" y="186" width="292" height="222"/>
+  <text class="rp-cap" x="310" y="212">Skin cell</text>
+  <g class="rp-node" data-n="0"><rect x="12" y="16" width="272" height="58"/><text x="28" y="52">Retinyl palmitate</text></g>
+  <g class="rp-node" data-n="1"><rect x="12" y="112" width="272" height="58"/><text x="28" y="148">Retinol</text></g>
+  <g class="rp-node" data-n="2"><rect x="12" y="208" width="272" height="58"/><text x="28" y="244">Retinal</text></g>
+  <g class="rp-node" data-n="3"><rect x="12" y="304" width="272" height="80"/><text x="28" y="336">Retinoic acid</text><text x="28" y="368" class="rp-sub">= tretinoin</text></g>
+  <g class="rp-node" data-n="5"><rect x="316" y="16" width="268" height="58"/><text x="332" y="52">Adapalene</text></g>
+  <g class="rp-step" data-s="1"><path d="M150 74V108" marker-end="url(#rp-head)"/><text x="164" y="98" class="mono">step</text></g>
+  <g class="rp-step" data-s="2"><path d="M150 170V204" marker-end="url(#rp-head)"/><text x="164" y="194" class="mono">step</text></g>
+  <g class="rp-step" data-s="3"><path d="M150 266V300" marker-end="url(#rp-head)"/><text x="164" y="290" class="mono">step</text></g>
+  <g class="rp-step" data-s="4"><path d="M284 340L372 318" marker-end="url(#rp-head)"/></g>
+  <g class="rp-step" data-s="6"><path d="M450 74V226" marker-end="url(#rp-head)"/><text x="462" y="120" class="mono">direct</text></g>
+  <g class="rp-nuc">
+    <circle cx="460" cy="306" r="86"/>
+    <text x="460" y="256" text-anchor="middle">Nucleus</text>
+    <path class="rp-rar" d="M402 282v22h30v-22"/>
+    <text x="442" y="302">Receptor</text>
+    <path class="rp-dna" d="M396 342q12-14 24 0t24 0t24 0t24 0t24 0"/>
+    <text x="460" y="378" text-anchor="middle" class="rp-sub">genes</text>
+  </g>
+  <g class="rp-out" data-o="0"><path d="M410 380L180 440" marker-end="url(#rp-head)"/><rect x="12" y="446" width="280" height="96"/><text x="28" y="482">Epidermis:</text><text x="28" y="518">faster cell turnover</text></g>
+  <g class="rp-out" data-o="1"><path d="M470 392V440" marker-end="url(#rp-head)"/><rect x="308" y="446" width="284" height="96"/><text x="324" y="482">Dermis:</text><text x="324" y="518">more collagen made</text></g>
+  <circle class="rp-dot" r="11" cx="0" cy="0"/>
+</svg>
+<div class="ex__controls" role="group" aria-label="Choose a product">
+  <button type="button" class="ex__btn" data-rp="rp"{{ if eq $sel "rp" }} aria-pressed="true"{{ end }}>Retinyl palmitate</button>
+  <button type="button" class="ex__btn" data-rp="rol"{{ if eq $sel "rol" }} aria-pressed="true"{{ end }}>Retinol</button>
+  <button type="button" class="ex__btn" data-rp="ral"{{ if eq $sel "ral" }} aria-pressed="true"{{ end }}>Retinal</button>
+  <button type="button" class="ex__btn" data-rp="tre"{{ if eq $sel "tre" }} aria-pressed="true"{{ end }}>Tretinoin</button>
+  <button type="button" class="ex__btn" data-rp="ada"{{ if eq $sel "ada" }} aria-pressed="true"{{ end }}>Adapalene</button>
+</div>
+<p class="ex__readout" aria-live="polite" data-rp-out>{{ $d.t }}</p>
+<div class="rp-cmp" data-rp-cmp>
+  <p class="rp-cmp__h">Compared with other retinoids <span>(a rough order from reviews, not a measurement)</span></p>
+  <div class="rp-row"><span class="rp-k">Conversion steps</span><b data-rp-steps>{{ $d.steps }}</b></div>
+  <div class="rp-row"><span class="rp-k">Strength</span><span class="rp-m" data-rp-m="s" data-v="{{ $d.sv }}"><i></i><i></i><i></i><i></i><i></i></span><b data-rp-sw>{{ $d.sw }}</b></div>
+  <div class="rp-row"><span class="rp-k">Irritation</span><span class="rp-m" data-rp-m="i" data-v="{{ $d.iv }}"><i></i><i></i><i></i><i></i><i></i></span><b data-rp-iw>{{ $d.iw }}</b></div>
+  <div class="rp-row"><span class="rp-k">How you get it</span><b data-rp-rx>{{ $d.rx }}</b></div>
+</div>
+<p class="rp-warn"><b>Pregnancy:</b> do not use tretinoin, and retinol, retinal and adapalene are not recommended either. Retinoids taken by mouth cause birth defects; skin products are avoided as a precaution because their safety has not been proven.</p>
+<figcaption>All of these end at the same receptors. The fewer steps a product needs, the stronger and more irritating it tends to be, so start with the gentlest one that does the job, and use sunscreen every morning.
+{{ partial "ex-sources.html" (slice "milosheska2022" "kafi2007" "weiss1988" "millikan2001" "cunliffe1998" "reynolds2024" "rau2024") }}</figcaption>
