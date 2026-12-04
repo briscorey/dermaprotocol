@@ -1,0 +1,43 @@
+.ex--acne-pathway svg text{font-size:19px}
+.ex--acne-pathway .ap-infl ellipse{fill:var(--hl-against);transition:opacity .6s}
+.ex--acne-pathway .ap-surface,.ex--acne-pathway .ap-fol{fill:none;stroke:var(--ink);stroke-width:2.5;stroke-linecap:round}
+.ex--acne-pathway .ap-fol{fill:var(--paper)}
+.ex--acne-pathway .ap-rule{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-dasharray:6 5;opacity:.6}
+.ex--acne-pathway .ap-hair{stroke:var(--ink);stroke-width:2.5;stroke-linecap:round}
+.ex--acne-pathway .ap-gland circle{fill:var(--hl-moderate);stroke:var(--ink);stroke-width:2}
+.ex--acne-pathway .ap-duct{fill:var(--hl-moderate);stroke:var(--ink);stroke-width:1.5}
+.ex--acne-pathway .ap-gland{transform-origin:220px 240px;transition:transform .8s}
+.ex--acne-pathway .ap-oil{fill:var(--hl-moderate);stroke:var(--ink);stroke-width:1.5;transition:opacity .6s}
+.ex--acne-pathway .ap-bac{fill:var(--hl-limited);stroke:var(--ink);stroke-width:1.5;rx:3.5;transform-box:fill-box;transform-origin:center}
+.ex--acne-pathway .ap-bacs,.ex--acne-pathway .ap-oils,.ex--acne-pathway .ap-plug{transition:opacity .6s,transform .8s}
+.ex--acne-pathway .ap-plug rect{fill:var(--paper);stroke:var(--ink);stroke-width:1.5}
+.ex--acne-pathway .ap-plug rect:nth-child(-n+2){fill:var(--ink)}
+.ex--acne-pathway .ap-num circle{fill:var(--paper);stroke:var(--pen);stroke-width:2}
+.ex--acne-pathway .ap-num text,.ex--acne-pathway .ap-n{fill:var(--pen);font-weight:800}
+.ex--acne-pathway .ap-tags>text{font-weight:700}
+.ex--acne-pathway .ap-step rect{fill:var(--paper);stroke:var(--ink);stroke-width:2;transition:fill .3s}
+.ex--acne-pathway .ap-lab{font-weight:800;font-size:22px!important}
+.ex--acne-pathway .ap-n{font-size:22px!important}
+.ex--acne-pathway .ap-st{font-size:20px!important}
+.ex--acne-pathway .ap-tags text{font-size:20px!important}
+.ex--acne-pathway .ap-st{fill:var(--text-muted)!important}
+.ex--acne-pathway .ap-step.is-main rect{fill:var(--hl-strong)}
+.ex--acne-pathway .ap-step.is-some rect{fill:var(--hl-moderate)}
+.ex--acne-pathway .ap-step.is-none rect{stroke-dasharray:6 5}
+.ex--acne-pathway .ap-step.is-none text{opacity:.6}
+.ex--acne-pathway .ap-step.is-main .ap-st,.ex--acne-pathway .ap-step.is-some .ap-st{fill:var(--ink)!important;font-weight:700}
+/* What a treatment does to the drawing: blocked steps fade */
+.ex--acne-pathway [data-m1="main"] .ap-oils{opacity:.12}.ex--acne-pathway [data-m1="some"] .ap-oils{opacity:.5}
+.ex--acne-pathway [data-t="iso"] .ap-gland{transform:scale(.72)}
+.ex--acne-pathway [data-m2="main"] .ap-plug{opacity:.15;transform:translateY(-16px)}.ex--acne-pathway [data-m2="some"] .ap-plug{opacity:.55;transform:translateY(-6px)}
+.ex--acne-pathway [data-m3="main"] .ap-bacs{opacity:.1}.ex--acne-pathway [data-m3="some"] .ap-bacs{opacity:.5}
+.ex--acne-pathway [data-m4="main"] .ap-infl ellipse{opacity:.12}.ex--acne-pathway [data-m4="some"] .ap-infl ellipse{opacity:.5}
+/* Animation: oil rises, bacteria multiply, the swelling throbs */
+.ex--live.ex--acne-pathway .ap-oil{animation:ap-rise 3.2s ease-in-out infinite}
+.ex--acne-pathway .ap-oil:nth-child(2){animation-delay:.8s}.ex--acne-pathway .ap-oil:nth-child(3){animation-delay:1.6s}.ex--acne-pathway .ap-oil:nth-child(4){animation-delay:2.4s}
+.ex--live.ex--acne-pathway .ap-bac{animation:ap-grow 2.6s ease-in-out infinite}
+.ex--acne-pathway .ap-bac:nth-child(2n){animation-delay:.9s}.ex--acne-pathway .ap-bac:nth-child(3n){animation-delay:1.7s}
+.ex--live.ex--acne-pathway .ap-infl{animation:ap-throb 3s ease-in-out infinite}
+@keyframes ap-rise{0%{transform:translateY(12px);opacity:0}30%{opacity:1}100%{transform:translateY(-22px);opacity:.2}}
+@keyframes ap-grow{0%,100%{transform:scale(.55)}50%{transform:scale(1.1)}}
+@keyframes ap-throb{0%,100%{opacity:.6}50%{opacity:1}}
