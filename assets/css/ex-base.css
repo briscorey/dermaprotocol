@@ -18,3 +18,5 @@
 /* Animations run only once the figure is on screen (.ex--live) and never for reduced-motion users */
 .ex:not(.ex--live) *{animation-play-state:paused!important}
 @media(prefers-reduced-motion:reduce){.ex *{animation:none!important;transition:none!important}}
+[data-theme="dark"] .ex__btn[aria-pressed="true"],[data-theme="dark"] .ex__btn:hover{background:#FFE94E;color:#14213D;border-color:#FFE94E}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .ex__btn[aria-pressed="true"],:root:not([data-theme="light"]) .ex__btn:hover{background:#FFE94E;color:#14213D;border-color:#FFE94E}}
