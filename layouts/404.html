@@ -1,0 +1,45 @@
+{{ define "main" }}
+<div class="detail-hero nf">
+  <div class="container--narrow">
+    <span class="label">Error 404</span>
+    <h1 class="display display--lg">This page has flaked off</h1>
+    <p class="body body--lg">Like a dead skin cell, it’s gone. The address may be mistyped, or the page has moved. Here are the places most readers are heading.</p>
+  </div>
+</div>
+<div class="detail-content">
+  <div class="container--narrow prose nf__body">
+    <svg class="nf__art" viewBox="0 0 520 170" role="img" aria-label="A skin cell drifting off the surface of the skin, with a question mark">
+      <g class="ink wash">
+        <path d="M10 120 C 90 108, 150 132, 230 118 S 380 110, 510 124" fill="none" stroke="var(--tx-epi, #e7b48f)" stroke-width="10" stroke-linecap="round"/>
+        <path d="M10 146 C 110 138, 170 156, 260 144 S 400 138, 510 150" fill="none" stroke="var(--tx-dermis, #f0c9b4)" stroke-width="14" stroke-linecap="round" opacity=".7"/>
+        <path class="draw" pathLength="1" d="M300 112 C 318 84, 350 74, 372 52" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray=".02 .03" opacity=".55"/>
+        <path d="M368 40 q 18 -14 36 -2 q 10 16 -6 26 q -18 8 -30 -6 q -8 -10 0 -18z" fill="var(--tx-corneum, #f4dcb8)" stroke="currentColor" stroke-width="1.6"/>
+      </g>
+      <text class="hand" x="420" y="44" font-size="34" fill="currentColor">?</text>
+      <text class="hand" x="150" y="80" font-size="22" fill="currentColor" opacity=".8">bye for now…</text>
+    </svg>
+
+    <p><button type="button" class="nf__find" onclick="var b=document.getElementById('dnFind');if(b)b.click();">{{ partial "doodle.html" "magnifier" }} Search the site</button></p>
+
+    <h2>Popular starting points</h2>
+    <ul class="nf__links">
+      <li style="color:#2f7dd1">{{ partial "doodle.html" "flask" }} <span><a href="/ingredients/">Ingredient guides</a>: retinoids, acids, niacinamide and more</span></li>
+      <li style="color:#1aa36f">{{ partial "doodle.html" "pill" }} <span><a href="/supplements/">Supplement guides</a>: zinc, omega-3, oral vitamin C, collagen</span></li>
+      <li style="color:#e0702f">{{ partial "doodle.html" "scales" }} <span><a href="/comparisons/">Head-to-head comparisons</a></span></li>
+      <li style="color:#d94a6a">{{ partial "doodle.html" "warning" }} <span><a href="/mix/">What not to mix</a></span></li>
+      <li style="color:#8a5cd6">{{ partial "doodle.html" "layers" }} <span><a href="/protocols/">Skin protocols</a> for acne, rosacea, sensitive skin and more</span></li>
+      <li style="color:#d9a21b">{{ partial "doodle.html" "sparkle" }} <span><a href="/best-for/">Best ingredients for each concern</a></span></li>
+    </ul>
+    <p>Found a broken link on our site? <a href="/">Head home</a>, or tell us through the <a href="/contact/">contact page</a> and we’ll fix it.</p>
+  </div>
+</div>
+<style>
+.nf__art{width:100%;max-width:520px;height:auto;display:block;margin:0 auto 1.5rem;color:var(--tx-outline,#333)}
+.nf__find{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.1rem;border-radius:999px;border:1.5px solid currentColor;background:var(--tx-corneum,#fdf3e6);font:inherit;cursor:pointer}
+.nf__find .dd{width:22px;height:22px}
+.nf__links{list-style:none;padding:0}
+.nf__links li{display:flex;align-items:center;gap:.6rem;margin:.55rem 0}
+.nf__links li span{color:var(--tx-outline,#333)}
+.nf__links .dd{flex:none;width:24px;height:24px}
+</style>
+{{ end }}
