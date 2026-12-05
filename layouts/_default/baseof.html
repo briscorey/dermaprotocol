@@ -14,7 +14,7 @@
   <title>{{ $pageTitle }}</title>
   <meta name="description" content="{{ $desc }}">
   <meta name="author" content="{{ .Site.Params.author_name }}">
-  {{ if or (in (slice "taxonomy" "term") .Kind) (and (eq .Kind "section") (eq .Section "pages")) }}<meta name="robots" content="noindex, follow">{{ else }}<meta name="robots" content="max-image-preview:large, max-snippet:-1">{{ end }}
+  {{ if or (in (slice "taxonomy" "term" "404") .Kind) (and (eq .Kind "section") (eq .Section "pages")) }}<meta name="robots" content="noindex, follow">{{ else }}<meta name="robots" content="max-image-preview:large, max-snippet:-1">{{ end }}
   <link rel="canonical" href="{{ .Permalink }}">
   <link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }} updates" href="/index.xml">
 
