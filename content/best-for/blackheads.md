@@ -44,6 +44,7 @@ related:
 - /ingredients/adapalene/
 - /protocols/acne/
 - /comparisons/glycolic-acid-vs-salicylic-acid/
+- /comparisons/salicylic-acid-vs-benzoyl-peroxide/
 ---
 
 <div class="detail-section"><h2 class="detail-section__title">How to put it together</h2><div class="detail-section__body">
