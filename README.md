@@ -73,3 +73,11 @@ Pushing to `main` triggers the hosting build (`hugo --minify`, output in `public
 **Your handwriting:** make a font with Calligraphr, convert it to WOFF2, and save it as `static/fonts/corey-hand.woff2`. The site picks it up automatically for `.margin-note` text; until then notes use Atkinson italic.
 
 **Your photos:** add them under `static/img/` and reference them in page content; keep the same table and window light for every product shot.
+
+## SEO and answer engines
+
+- **Structured data** is built in `layouts/_default/baseof.html` (MedicalWebPage / Article / FAQPage / BreadcrumbList). Breadcrumbs, visible and JSON-LD, come from `layouts/partials/crumbs.html`.
+- **`seo_title`** sets the `<title>`; **`seo_description`** (optional) sets the meta description without changing the visible intro. Keep titles ≤ 60 characters and descriptions 120–160.
+- **"Related reading"** (`layouts/partials/related.html`) picks 3–6 links: hand-picked `related:` first, then pages about the same ingredient, then shared tags.
+- **Checks:** `python3 tools/seo_check.py <build dir> --lengths` (see `docs/seo-audit.md`).
+- **IndexNow (Bing):** `python3 tools/indexnow.py --changed-since HEAD~1` after a deploy (see `docs/indexnow.md`).

@@ -1,5 +1,6 @@
 ---
 title: "Retinol vs Tretinoin: Everything You Need to Know Before Choosing"
+seo_title: "Retinol vs Tretinoin: What to Know Before Choosing"
 description: "The OTC retinoid vs the best-studied prescription retinoid. When is retinol enough? When do you need tretinoin? A practical decision framework."
 short_answer: "Retinol is enough for many people with early signs of ageing. Tretinoin, by prescription, is stronger and has more evidence, so it's the step up if retinol isn't working after about three months or for more than mild acne."
 date: 2026-03-17

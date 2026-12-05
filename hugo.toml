@@ -2,13 +2,27 @@ baseURL = "https://dermaprotocol.org"
 languageCode = "en-gb"
 title = "DermaProtocol"
 
+# Top-level keys must come before the first [table], or TOML puts them inside it.
+# (They used to sit under [pagination], so git-based lastmod was silently off.)
+summaryLength = 40
+enableRobotsTXT = true
+enableGitInfo = true
+
 [pagination]
   pagerSize = 20
 
-summaryLength = 40
+[frontmatter]
+  # An explicit `lastmod:` wins; otherwise the last git commit that touched the file.
+  lastmod = ["lastmod", ":git", "date", "publishDate"]
 
-enableRobotsTXT = true
-enableGitInfo = true
+[related]
+  # Used by the "Related reading" block (layouts/partials/related.html).
+  includeNewer = true
+  threshold = 10
+  toLower = true
+  [[related.indices]]
+    name = "tags"
+    weight = 100
 
 [sitemap]
   changefreq = "weekly"

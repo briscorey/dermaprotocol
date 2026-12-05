@@ -2,6 +2,7 @@
 title: Can You Use Ceramides and Glycolic acid Together?
 seo_title: Can You Mix Ceramides and Glycolic acid?
 description: Yes. A ceramide moisturiser after glycolic acid helps protect the skin barrier.
+seo_description: "Yes. Use glycolic acid 2–3 nights a week, then a ceramide moisturiser on top to protect the skin barrier. Ceramide creams have strong evidence for dryness."
 date: '2026-12-04'
 a: ceramides
 b: glycolic-acid
