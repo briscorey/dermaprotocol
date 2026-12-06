@@ -17,7 +17,7 @@
       </div>
       {{ with $m }}{{ with .molecule }}{{ with resources.Get (printf "molecules/%s.svg" .) }}
       <div class="hero-v3__mol">{{ .Content | safeHTML }}</div>
-      {{ end }}{{ else }}<div class="hero-v3__mol hero-v3__mol--icon">{{ partial "icon.html" $f.key }}</div>{{ end }}{{ else }}<div class="hero-v3__mol hero-v3__mol--icon">{{ partial "icon.html" $f.key }}</div>{{ end }}
+      {{ end }}{{ else }}{{ $pic := partial "polish/pic.html" $ }}<div class="hero-v3__mol hero-v3__mol--icon"{{ with $pic.tone }} style="--fc:var(--tx-{{ . }})"{{ end }}>{{ partial "doodle.html" $pic.icon }}</div>{{ end }}{{ else }}{{ $pic := partial "polish/pic.html" $ }}<div class="hero-v3__mol hero-v3__mol--icon"{{ with $pic.tone }} style="--fc:var(--tx-{{ . }})"{{ end }}>{{ partial "doodle.html" $pic.icon }}</div>{{ end }}
     </div>
     {{ with $m }}{{ with .facts }}
     <div class="facts">

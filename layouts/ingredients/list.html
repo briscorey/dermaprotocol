@@ -4,34 +4,22 @@
     <span class="label">Ingredient Library</span>
     <h1 class="display display--lg">Ingredients</h1>
     <p class="body body--lg" style="margin-top:var(--sp-3)">Concise, evidence-aware explainers for the ingredients and interventions that matter most.</p>
-    <div class="fam-legend">{{ range slice "retinoid" "exfoliant" "antioxidant" "barrier" "brightener" "antimicrobial" "sun" }}<span class="fam--{{ . }}"><span class="fam-tab__ico">{{ partial "icon.html" . }}</span>{{ index (dict "retinoid" "Retinoids" "exfoliant" "Exfoliating acids" "antioxidant" "Antioxidants" "barrier" "Barrier and hydration" "brightener" "Brighteners" "antimicrobial" "Acne fighters" "sun" "Sun protection") . }}</span>{{ end }}</div>
+    <div class="fam-legend">{{ range slice "retinoid" "exfoliant" "antioxidant" "barrier" "brightener" "antimicrobial" "sun" }}<a href="#fam-{{ . }}" class="fam--{{ . }}"><span class="fam-tab__ico">{{ partial "icon.html" . }}</span>{{ index (dict "retinoid" "Retinoids" "exfoliant" "Exfoliating acids" "antioxidant" "Antioxidants" "barrier" "Barrier and hydration" "brightener" "Brighteners" "antimicrobial" "Acne fighters" "sun" "Sun protection") . }}</a>{{ end }}</div>
   </div>
 </div>
 <div class="section">
   <div class="container">
-    <div class="grid grid--3">
-      {{ range .Pages }}
-      {{ $f := partial "family.html" . }}<a href="{{ .RelPermalink }}" class="ingredient-card ingredient-card--v3 fam--{{ $f.key }} reveal">
-        <div class="ingredient-card__body">
-          <div class="ingredient-card__category" style="color:var(--fc);display:flex;align-items:center;gap:8px"><span class="fam-tab__ico" style="background:var(--fw);color:var(--fc)">{{ partial "icon.html" $f.key }}</span>{{ $f.label }}</div>
-          <h2 class="ingredient-card__name">{{ .Title }}</h2>
-          <p class="ingredient-card__summary">{{ .Params.summary }}</p>
-          <div class="ingredient-card__meta">
-            {{ with .Params.evidence_strength }}
-            <div class="evidence-bar evidence-bar--compact {{ if eq . "strong" }}evidence-bar--strong{{ else if eq . "moderate" }}evidence-bar--moderate{{ else if eq . "limited" }}evidence-bar--limited{{ else }}evidence-bar--emerging{{ end }}">
-              <div class="evidence-bar__blocks">
-                {{ $filled := 1 }}
-                {{ if eq . "strong" }}{{ $filled = 8 }}{{ else if eq . "moderate" }}{{ $filled = 6 }}{{ else if eq . "limited" }}{{ $filled = 3 }}{{ else }}{{ $filled = 1 }}{{ end }}
-                {{ range seq 10 }}{{ if le . $filled }}<span class="evidence-bar__block evidence-bar__block--filled"></span>{{ else }}<span class="evidence-bar__block"></span>{{ end }}{{ end }}
-              </div>
-              <span class="evidence-bar__label">{{ if eq . "strong" }}Strong{{ else if eq . "moderate" }}Moderate{{ else if eq . "limited" }}Limited{{ else }}Emerging{{ end }}</span>
-            </div>
-            {{ end }}
-          </div>
-        </div>
-      </a>
-      {{ end }}
-    </div>
+    {{ $labels := dict "retinoid" "Retinoids" "exfoliant" "Exfoliating acids" "antioxidant" "Antioxidants" "barrier" "Barrier and hydration" "brightener" "Brighteners" "antimicrobial" "Acne fighters" "sun" "Sun protection" }}
+    {{ $notes := dict "retinoid" "vitamin A, from gentle to prescription" "exfoliant" "loosen dead cells" "antioxidant" "mop up UV damage" "barrier" "seal, soothe and hold water" "brightener" "fade dark marks" "antimicrobial" "calm spots and bacteria" "sun" "the one everyone needs" }}
+    {{ $pages := .Pages }}
+    {{ range slice "retinoid" "exfoliant" "antioxidant" "barrier" "brightener" "antimicrobial" "sun" }}{{ $k := . }}
+    {{ $group := slice }}{{ range $pages }}{{ if eq (partial "family.html" .).key $k }}{{ $group = $group | append . }}{{ end }}{{ end }}
+    {{ with $group }}
+    <section class="pc-group fam--{{ $k }}" id="fam-{{ $k }}" aria-labelledby="famh-{{ $k }}">
+      <h2 class="pc-group__h" id="famh-{{ $k }}"><span class="pc-group__ico" aria-hidden="true">{{ partial "icon.html" $k }}</span>{{ index $labels $k }} <span class="pc-group__n">{{ len . }}</span><span class="pc-group__note" aria-hidden="true">{{ index $notes $k }}</span></h2>
+      <div class="pc-grid">{{ range sort . "Title" }}{{ partial "polish/profile-card.html" . }}{{ end }}</div>
+    </section>
+    {{ end }}{{ end }}
   </div>
 </div>
 {{ end }}

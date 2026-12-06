@@ -1,0 +1,11 @@
+{{- /* Picture for a profile page (ingredient or supplement): returns dict {icon, fam, label}.
+  Ingredients use their family doodle; supplements get a doodle (and a tissue-palette tone) that hints at what they are, so the
+  supplements index is not twelve identical pills. Usage: partial "polish/pic.html" $page */ -}}
+{{- $f := partial "family.html" . -}}
+{{- $fam := dict "retinoid" "moon" "exfoliant" "sparkle" "antioxidant" "citrus" "barrier" "bricks" "brightener" "gem" "antimicrobial" "microbe" "sun" "sun" "supplement" "pill" -}}
+{{- $sup := dict "astaxanthin" "shield" "collagen-peptides" "layers" "magnesium" "leaf" "nicotinamide" "sun" "omega-3" "droplet" "probiotics" "microbe" "selenium" "flask" "vitamin-a" "moon" "vitamin-c-oral" "citrus" "vitamin-d" "sun" "zinc" "scales" -}}
+{{- $tones := dict "astaxanthin" "inflame" "collagen-peptides" "collagen" "magnesium" "fat-line" "nicotinamide" "visible" "omega-3" "water" "probiotics" "bacteria" "selenium" "fibro" "vitamin-a" "uva" "vitamin-c-oral" "uvb" "vitamin-d" "visible" "zinc" "vessel" -}}
+{{- $icon := index $fam $f.key | default "magnifier" -}}{{- $tone := "" -}}
+{{- with index $tones .File.ContentBaseName }}{{ $tone = . }}{{ end -}}
+{{- with index $sup .File.ContentBaseName }}{{ $icon = . }}{{ end -}}
+{{- return (dict "icon" $icon "fam" $f.key "label" $f.label "tone" $tone) -}}
