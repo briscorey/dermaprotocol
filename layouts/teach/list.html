@@ -1,0 +1,108 @@
+{{ define "head" }}
+{{ $items := slice }}
+{{ range $i, $l := sort .Pages "Params.lesson" }}{{ $items = $items | append (dict "@type" "ListItem" "position" (add $i 1) "url" $l.Permalink "name" $l.Title) }}{{ end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "CollectionPage" "name" .Title "description" .Description "url" .Permalink "inLanguage" "en-GB" "license" "https://creativecommons.org/licenses/by-nc/4.0/" "isAccessibleForFree" true "audience" (dict "@type" "EducationalAudience" "educationalRole" "teacher") "mainEntity" (dict "@type" "ItemList" "itemListElement" $items) | jsonify | safeJS }}</script>
+{{ end }}
+
+{{ define "main" }}
+{{ $lessons := sort .Pages "Params.lesson" }}
+<div class="th">
+  <header class="hero-v3 th-hero" style="--fc:var(--f-barrier);--fw:var(--f-barrier-w)">
+    <div class="container th-hero__grid">
+      <div>
+        <span class="fam-tab"><span class="fam-tab__ico">{{ partial "doodle.html" "book" }}</span>Free teaching resources · ages 11 to 16</span>
+        <h1 class="display display--lg">Skin science for the <span class="th-hl">classroom</span></h1>
+        <p class="body body--lg">{{ .Params.lede }}</p>
+        <ul class="th-facts">
+          <li><b>{{ len $lessons }}</b> ready-to-teach lessons</li>
+          <li><b>50 to 60</b> minutes each</li>
+          <li><b>Printable</b> student sheets</li>
+          <li><b>Free</b> for classroom use</li>
+        </ul>
+      </div>
+      <svg class="th-hero__art" viewBox="0 0 240 220" aria-hidden="true">
+        <g class="ink">
+          <path d="M18 92c30-14 58 8 92-4s62-14 112 2v110H18z" fill="var(--tx-dermis)" stroke="var(--tx-outline)" stroke-width="2"/>
+          <path d="M18 70c32-8 62 6 96-2s70-8 108 4v22c-40-14-78-8-112 4s-62-10-92 4z" fill="var(--tx-epi)" stroke="var(--tx-outline)" stroke-width="2"/>
+          <path d="M18 58c34-6 64 4 98-2s68-4 106 4v12c-38-10-72-6-106 0s-66-6-98 0z" fill="var(--tx-corneum)" stroke="var(--tx-outline)" stroke-width="1.6"/>
+          <path d="M40 140c20 8 30-10 50-2s30 12 50 2 30-8 60 4" fill="none" stroke="var(--tx-collagen)" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+          <path d="M30 176c24-6 40 10 64 2s40-12 70-2 34 6 52-2" fill="none" stroke="var(--tx-collagen)" stroke-width="6" stroke-linecap="round" opacity=".65"/>
+          <circle cx="196" cy="24" r="14" fill="var(--tx-visible)" stroke="var(--tx-outline)" stroke-width="1.6"/>
+        </g>
+        <path class="hand-line" d="M178 36c-10 8-18 14-24 24" fill="none" stroke-width="2.2" stroke-dasharray="5 5" stroke="var(--tx-uvb)"/>
+        <path class="hand-line" d="M186 40c-6 16-10 40-12 70" fill="none" stroke-width="2.2" stroke-dasharray="7 6" stroke="var(--tx-uva)"/>
+        <text class="hand" x="12" y="30" font-size="20" fill="var(--hand-ink,currentColor)">today's lab:</text>
+        <text class="hand" x="12" y="50" font-size="20" fill="var(--hand-ink,currentColor)">your own skin</text>
+      </svg>
+    </div>
+  </header>
+
+  <div class="container th-body">
+    <section class="th-intro">
+      <div class="th-note th-note--who">
+        <h2 class="th-h">Who it's for</h2>
+        {{ .Content }}
+      </div>
+      <div class="th-note th-note--how">
+        <h2 class="th-h">How to use a lesson</h2>
+        <ol class="th-steps">
+          <li>{{ partial "doodle.html" (dict "n" "layers" "size" 30) }}<span><b>Show the diagram.</b> Every lesson embeds one of the site's animated explainers. Put it on the board and let students choose what to try.</span></li>
+          <li>{{ partial "doodle.html" (dict "n" "list" "size" 30) }}<span><b>Print the student sheet.</b> The button on each lesson prints just the sheet: word bank, method, results table and questions.</span></li>
+          <li>{{ partial "doodle.html" (dict "n" "flasks" "size" 30) }}<span><b>Run the activity.</b> Equipment, safety notes, expected results and a mark scheme are in the teacher notes.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <h2 class="th-h th-h--big">The lessons</h2>
+    <ul class="th-cards">
+      {{ range $i, $l := $lessons }}{{ $c := $l.Params.colour | default "barrier" }}
+      <li class="th-card" style="--fc:var(--f-{{ $c }});--fw:var(--f-{{ $c }}-w);--i:{{ $i }}">
+        <a href="{{ $l.RelPermalink }}">
+          <span class="th-card__no">{{ $l.Params.lesson }}</span>
+          <span class="th-card__ico">{{ partial "doodle.html" (dict "n" ($l.Params.icon | default "flask") "size" 56) }}</span>
+          <span class="th-card__k">{{ $l.Params.topic }}</span>
+          <b class="th-card__t">{{ $l.Title }}</b>
+          <span class="th-card__q">{{ $l.Params.big_question }}</span>
+          <span class="th-card__chips"><i>Ages {{ $l.Params.ages_label | default "11 to 14" }}</i><i>{{ $l.Params.minutes | default 55 }} min</i><i>{{ $l.Params.practical.short }}</i></span>
+          <span class="th-card__go">Open lesson <span aria-hidden="true">→</span></span>
+        </a>
+      </li>
+      {{ end }}
+    </ul>
+
+    <section class="th-grid2">
+      <div class="th-note th-note--inside">
+        <h2 class="th-h">In every lesson</h2>
+        <ul class="tl-ticks">
+          <li>Age range, timing and a minute-by-minute plan</li>
+          <li>Learning objectives and curriculum links</li>
+          <li>Key vocabulary with picture icons (helpful for EAL learners)</li>
+          <li>Teacher notes that explain the science, with references</li>
+          <li>A practical or data activity: equipment, method, safety, results table</li>
+          <li>Support and stretch ideas</li>
+          <li>Assessment questions with a mark scheme</li>
+        </ul>
+      </div>
+      <div class="th-note th-note--safe">
+        <h2 class="th-h">{{ partial "doodle.html" "warning" }} Safety first</h2>
+        <ul>
+          <li>Never look directly at the sun, even through glasses or the beads' bag.</li>
+          <li>Don't use UV lamps or UV torches unless your school's risk assessment covers them.</li>
+          <li>Wear eye protection with any indicator. Red cabbage indicator is the gentlest option.</li>
+          <li>Test products in tubes, never on skin. Skip strong exfoliating acids and peels.</li>
+          <li>Follow your school's own risk assessment and your technician's advice.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="th-licence">
+      <span class="th-licence__badge" aria-hidden="true">CC<br>BY-NC</span>
+      <div>
+        <h2 class="th-h">Free for classroom use</h2>
+        <p>All lessons and sheets are licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)</a>. Print them, copy them, edit them for your class and share them with colleagues. Please credit “DermaProtocol (dermaprotocol.org)” and don't sell them.</p>
+        <p class="th-small">Written by a science teacher. Ideas, corrections or photos of your class's results are very welcome via the <a href="/contact/">contact page</a>.</p>
+      </div>
+    </section>
+  </div>
+</div>
+{{ end }}

@@ -1,7 +1,7 @@
 ---
 date: 2026-03-18
 title: "Anti-Ageing Protocol"
-seo_title: "Anti-Ageing Protocol: Retinoids, Collagen & Evidence-Based Routine"
+seo_title: "Anti-Ageing Protocol: Retinoids, Collagen and the Evidence"
 description: "A complete evidence-based protocol integrating topical skincare, supplements, and nutrition for skin ageing prevention and improvement."
 short_answer: "Daily SPF 30+ does the most. Add a retinoid at night (retinol, or tretinoin by prescription) and vitamin C in the morning. Expect texture to improve from about 8\u201312 weeks; wrinkle changes take months."
 goal: "Anti-Ageing"

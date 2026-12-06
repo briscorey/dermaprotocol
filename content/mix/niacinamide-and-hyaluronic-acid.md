@@ -2,6 +2,7 @@
 title: Can You Use Niacinamide and Hyaluronic acid Together?
 seo_title: Can You Mix Niacinamide and Hyaluronic acid?
 description: Yes. Two of the gentlest ingredients, and very often found in the same product.
+seo_description: "Yes. Niacinamide and hyaluronic acid are two of the gentlest ingredients, often sold in the same product. No interaction is known; follow with moisturiser."
 date: '2026-12-04'
 a: niacinamide
 b: hyaluronic-acid

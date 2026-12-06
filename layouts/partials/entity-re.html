@@ -1,0 +1,6 @@
+{{/* Regex matching an ingredient/supplement page's name in lower-case text:
+     its title without the bracketed part, plus its file name ("omega-3", "benzoyl peroxide"). */}}
+{{- $names := slice (replaceRE `\s*\(.*\)\s*$` "" .Title | lower) .File.ContentBaseName (replace .File.ContentBaseName "-" " ") -}}
+{{- $alts := slice -}}
+{{- range uniq $names }}{{ $alts = $alts | append (replaceRE `([.+*?()\[\]|])` `\$1` .) }}{{ end -}}
+{{- return printf `\b(%s)\b` (delimit $alts "|") -}}

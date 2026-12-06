@@ -985,3 +985,375 @@ gollnick2003:
   title: 'Topical treatment in acne: current status and future aspects'
   type: Review
   year: 2003
+# --- added by teach-section ---
+fitzpatrick1988:
+  authors: Fitzpatrick TB
+  doi: 10.1001/archderm.124.6.869
+  journal: Arch Dermatol
+  pmid: '3377516'
+  title: The validity and practicality of sun-reactive skin types I through VI
+  year: 1988
+brenner2008:
+  authors: Brenner M, Hearing VJ
+  doi: 10.1111/j.1751-1097.2007.00226.x
+  journal: Photochem Photobiol
+  pmid: '18435612'
+  title: The protective role of melanin against UV damage in human skin
+  type: Review
+  year: 2008
+fioletov2010:
+  authors: Fioletov V, Kerr JB, Fergusson A
+  doi: 10.1007/BF03405303
+  journal: Can J Public Health
+  pmid: '21033538'
+  title: 'The UV index: definition, distribution and factors affecting it'
+  year: 2010
+murad2016:
+  authors: Murad MH, et al.
+  doi: 10.1136/ebmed-2016-110401
+  journal: Evid Based Med
+  pmid: '27339128'
+  title: New evidence pyramid
+  year: 2016
+# --- added by new-supplements ---
+patel2017:
+  authors: Patel DP, Swink SM, Castelo-Soccio L
+  doi: 10.1159/000462981
+  journal: Skin Appendage Disord
+  pmid: '28879195'
+  title: A Review of the Use of Biotin for Hair Loss
+  type: Review
+  year: 2017
+soleymani2017:
+  authors: Soleymani T, Lo Sicco K, Shapiro J
+  journal: J Drugs Dermatol
+  pmid: '28628687'
+  title: 'The Infatuation With Biotin Supplementation: Is There Truth Behind Its Rising Popularity? A Comparative Analysis of Clinical Efficacy versus Social Popularity'
+  type: Review
+  year: 2017
+fda2019biotin:
+  authors: US Food and Drug Administration
+  journal: FDA Safety Communication (first issued 28 November 2017; updated 5 November 2019)
+  title: 'UPDATE: The FDA Warns that Biotin May Interfere with Lab Tests'
+  type: Regulatory safety communication
+  url: https://www.fda.gov/medical-devices/safety-communications/update-fda-warns-biotin-may-interfere-lab-tests-fda-safety-communication
+  year: 2019
+odsbiotin:
+  authors: NIH Office of Dietary Supplements
+  journal: National Institutes of Health (accessed 5 December 2026)
+  title: 'Biotin: Fact Sheet for Health Professionals'
+  type: Fact sheet
+  url: https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional/
+  year: 2026
+middelkamphup2004:
+  authors: Middelkamp-Hup MA, et al.
+  doi: 10.1016/j.jaad.2004.06.027
+  journal: J Am Acad Dermatol
+  pmid: '15583582'
+  title: Oral Polypodium leucotomos extract decreases ultraviolet-induced damage of human skin
+  type: Clinical Trial
+  year: 2004
+nestor2015:
+  authors: Nestor MS, Berman B, Swenson N
+  journal: J Clin Aesthet Dermatol
+  pmid: '25741399'
+  title: Safety and Efficacy of Oral Polypodium leucotomos Extract in Healthy Adult Subjects
+  type: Randomized Controlled Trial
+  year: 2015
+kohli2017:
+  authors: Kohli I, et al.
+  doi: 10.1016/j.jaad.2017.01.044
+  journal: J Am Acad Dermatol
+  pmid: '28341348'
+  title: 'The impact of oral Polypodium leucotomos extract on ultraviolet B response: A human clinical study'
+  type: Clinical Study
+  year: 2017
+tanew2012:
+  authors: Tanew A, et al.
+  doi: 10.1016/j.jaad.2010.09.773
+  journal: J Am Acad Dermatol
+  pmid: '21696853'
+  title: Oral administration of a hydrophilic extract of Polypodium leucotomos for the prevention of polymorphic light eruption
+  year: 2012
+caccialanza2007:
+  authors: Caccialanza M, et al.
+  doi: 10.1111/j.1600-0781.2007.00274.x
+  journal: Photodermatol Photoimmunol Photomed
+  pmid: '17254039'
+  title: Photoprotective activity of oral polypodium leucotomos extract in 25 patients with idiopathic photodermatoses
+  year: 2007
+goh2018:
+  authors: Goh CL, et al.
+  journal: J Clin Aesthet Dermatol
+  pmid: '29606995'
+  title: 'Double-blind, Placebo-controlled Trial to Evaluate the Effectiveness of Polypodium Leucotomos Extract in the Treatment of Melasma in Asian Skin: A Pilot Study'
+  type: Randomized Controlled Trial
+  year: 2018
+middelkamphup2007:
+  authors: Middelkamp-Hup MA, et al.
+  doi: 10.1111/j.1468-3083.2006.02132.x
+  journal: J Eur Acad Dermatol Venereol
+  pmid: '17659004'
+  title: 'Treatment of vitiligo vulgaris with narrow-band UVB and oral Polypodium leucotomos extract: a randomized double-blind placebo-controlled study'
+  type: Randomized Controlled Trial
+  year: 2007
+zundell2025:
+  authors: Zundell MP, et al.
+  doi: 10.36849/JDD.8410
+  journal: J Drugs Dermatol
+  pmid: '40196953'
+  title: 'The Utility of Oral Polypodium Leucotomos Extract for Dermatologic Diseases: A Systematic Review'
+  type: Systematic Review
+  year: 2025
+natarelli2025:
+  authors: Natarelli N, et al.
+  doi: 10.1089/jmf.2024.0023
+  journal: J Med Food
+  pmid: '39804624'
+  title: 'Oral Supplements and Photoprotection: A Systematic Review'
+  type: Systematic Review
+  year: 2025
+arjinpathana2012:
+  authors: Arjinpathana N, Asawanonda P
+  doi: 10.3109/09546631003801619
+  journal: J Dermatolog Treat
+  pmid: '20524875'
+  title: 'Glutathione as an oral whitening agent: a randomized, double-blind, placebo-controlled study'
+  type: Randomized Controlled Trial
+  year: 2012
+weschawalit2017:
+  authors: Weschawalit S, et al.
+  doi: 10.2147/CCID.S128339
+  journal: Clin Cosmet Investig Dermatol
+  pmid: '28490897'
+  title: Glutathione and its antiaging and antimelanogenic effects
+  type: Randomized Controlled Trial
+  year: 2017
+dilokthornsakul2019:
+  authors: Dilokthornsakul W, Dhippayom T, Dilokthornsakul P
+  doi: 10.1111/jocd.12910
+  journal: J Cosmet Dermatol
+  pmid: '30895708'
+  title: 'The clinical effect of glutathione on skin color and other related skin conditions: A systematic review'
+  type: Systematic Review
+  year: 2019
+sarkar2025:
+  authors: Sarkar R, et al.
+  doi: 10.1111/ijd.17535
+  journal: Int J Dermatol
+  pmid: '39444151'
+  title: 'Glutathione as a skin-lightening agent and in melasma: a systematic review'
+  type: Systematic Review
+  year: 2025
+sonthalia2016:
+  authors: Sonthalia S, Daulatabad D, Sarkar R
+  doi: 10.4103/0378-6323.179088
+  journal: Indian J Dermatol Venereol Leprol
+  pmid: '27088927'
+  title: 'Glutathione as a skin whitening agent: Facts, myths, evidence and controversies'
+  type: Review
+  year: 2016
+davids2016:
+  authors: Davids LM, Van Wyk JC, Khumalo NP
+  doi: 10.7196/SAMJ.2016.v106i8.10878
+  journal: S Afr Med J
+  pmid: '27499402'
+  title: 'Intravenous glutathione for skin lightening: Inadequate safety data'
+  year: 2016
+richie2015:
+  authors: Richie JP, et al.
+  doi: 10.1007/s00394-014-0706-z
+  journal: Eur J Nutr
+  pmid: '24791752'
+  title: Randomized controlled trial of oral glutathione supplementation on body stores of glutathione
+  type: Randomized Controlled Trial
+  year: 2015
+kawada2015:
+  authors: Kawada C, et al.
+  doi: 10.3164/jcbn.14-81
+  journal: J Clin Biochem Nutr
+  pmid: '25834304'
+  title: 'Ingestion of hyaluronans (molecular weights 800 k and 300 k) improves dry skin conditions: a randomized, double blind, controlled study'
+  type: Randomized Controlled Trial
+  year: 2015
+oe2017:
+  authors: Oe M, et al.
+  doi: 10.2147/CCID.S141845
+  journal: Clin Cosmet Investig Dermatol
+  pmid: '28761365'
+  title: 'Oral hyaluronan relieves wrinkles: a double-blinded, placebo-controlled study over a 12-week period'
+  type: Randomized Controlled Trial
+  year: 2017
+hsu2021:
+  authors: Hsu TF, et al.
+  doi: 10.3390/nu13072220
+  journal: Nutrients
+  pmid: '34203487'
+  title: 'Oral Hyaluronan Relieves Wrinkles and Improves Dry Skin: A 12-Week Double-Blinded, Placebo-Controlled Study'
+  type: Randomized Controlled Trial
+  year: 2021
+amin2025:
+  authors: Amin P, et al.
+  doi: 10.36849/jdd.8542
+  journal: J Drugs Dermatol
+  pmid: '40911749'
+  title: 'Oral Hyaluronic Acid Supplement: Efficacy in Skin Hydration, Elasticity, and Wrinkle Depth Reduction'
+  type: Meta-Analysis
+  year: 2025
+kawada2014:
+  authors: Kawada C, et al.
+  doi: 10.1186/1475-2891-13-70
+  journal: Nutr J
+  pmid: '25014997'
+  title: Ingested hyaluronan moisturizes dry skin
+  type: Review
+  year: 2014
+# --- added by new-comparisons ---
+yang2020bpo:
+  authors: Yang Z, et al.
+  doi: 10.1002/14651858.CD011154.pub2
+  journal: Cochrane Database Syst Rev
+  pmid: '32175593'
+  title: Topical benzoyl peroxide for acne
+  type: Systematic Review
+  year: 2020
+kakpovbia2025:
+  authors: Kakpovbia EE, et al.
+  doi: 10.1111/jdv.20154
+  journal: J Eur Acad Dermatol Venereol
+  pmid: '38943431'
+  title: 'Efficacy of topical treatments for mild-to-moderate acne: A systematic review and meta-analysis of randomized control trials'
+  type: Meta-Analysis
+  year: 2025
+kang2003adapalene:
+  authors: Kang S, et al.
+  doi: 10.1067/mjd.2003.451
+  journal: J Am Acad Dermatol
+  pmid: '12833014'
+  title: 'Assessment of adapalene gel for the treatment of actinic keratoses and lentigines: a randomized trial'
+  type: Randomized Controlled Trial
+  year: 2003
+shalita1989:
+  authors: Shalita AR
+  journal: Clin Ther
+  pmid: '2525420'
+  title: Comparison of a salicylic acid cleanser and a benzoyl peroxide wash in the treatment of acne vulgaris
+  type: Comparative Study
+  year: 1989
+matta2020:
+  authors: Matta MK, et al.
+  doi: 10.1001/jama.2019.20747
+  journal: JAMA
+  pmid: '31961417'
+  title: 'Effect of Sunscreen Application on Plasma Concentration of Sunscreen Active Ingredients: A Randomized Clinical Trial'
+  type: Randomized Controlled Trial
+  year: 2020
+abdelazim2025a:
+  authors: Abdel Azim S, et al.
+  doi: 10.1016/j.jaad.2024.02.065
+  journal: J Am Acad Dermatol
+  pmid: '38772426'
+  title: 'Sunscreens part 1: Mechanisms and efficacy'
+  type: Review
+  year: 2025
+abdelazim2025b:
+  authors: Abdel Azim S, et al.
+  doi: 10.1016/j.jaad.2024.02.066
+  journal: J Am Acad Dermatol
+  pmid: '38777185'
+  title: 'Sunscreens part 2: Regulation and safety'
+  type: Review
+  year: 2025
+ekstein2023:
+  authors: Ekstein SF, Hylwa S
+  doi: 10.1097/DER.0000000000000963
+  journal: Dermatitis
+  pmid: '36279254'
+  title: 'Sunscreens: A Review of UV Filters and Their Allergic Potential'
+  type: Review
+  year: 2023
+cole2016:
+  authors: Cole C, et al.
+  doi: 10.1111/phpp.12214
+  journal: Photodermatol Photoimmunol Photomed
+  pmid: '26431814'
+  title: Metal oxide sunscreens protect skin by absorption, not by reflection or scattering
+  year: 2016
+lyons2021:
+  authors: Lyons AB, et al.
+  doi: 10.1016/j.jaad.2020.04.079
+  journal: J Am Acad Dermatol
+  pmid: '32335182'
+  title: 'Photoprotection beyond ultraviolet radiation: A review of tinted sunscreens'
+  type: Review
+  year: 2021
+kashetsky2024:
+  authors: Kashetsky N, et al.
+  doi: 10.1111/jdv.19566
+  journal: J Eur Acad Dermatol Venereol
+  pmid: '37843491'
+  title: 'Post-inflammatory hyperpigmentation: A systematic review of treatment outcomes'
+  type: Systematic Review
+  year: 2024
+callender2022:
+  authors: Callender VD, et al.
+  doi: 10.1007/s40257-021-00643-2
+  journal: Am J Clin Dermatol
+  pmid: '34751927'
+  title: 'Effects of Topical Retinoids on Acne and Post-inflammatory Hyperpigmentation in Patients with Skin of Color: A Clinical Review and Implications for Practice'
+  type: Review
+  year: 2022
+dreno2017scars:
+  authors: Dréno B, et al.
+  doi: 10.1111/jdv.14026
+  journal: J Eur Acad Dermatol Venereol
+  pmid: '27790756'
+  title: 'Adapalene 0.1%/benzoyl peroxide 2.5% gel reduces the risk of atrophic scar formation in moderate inflammatory acne: a split-face randomized controlled trial'
+  type: Randomized Controlled Trial
+  year: 2017
+kalantari2022:
+  authors: Kalantari Y, et al.
+  doi: 10.1111/jocd.14804
+  journal: J Cosmet Dermatol
+  pmid: '35076997'
+  title: 'Post-acne erythema treatment: A systematic review of the literature'
+  type: Systematic Review
+  year: 2022
+sitohang2021:
+  authors: Sitohang IBS, et al.
+  doi: 10.1111/iwj.13559
+  journal: Int Wound J
+  pmid: '33538106'
+  title: 'Microneedling in the treatment of atrophic scars: A systematic review of randomised controlled trials'
+  type: Systematic Review
+  year: 2021
+lee2016pores:
+  authors: Lee SJ, et al.
+  doi: 10.1097/DSS.0000000000000657
+  journal: Dermatol Surg
+  pmid: '26918966'
+  title: 'Facial Pores: Definition, Causes, and Treatment Options'
+  type: Review
+  year: 2016
+dong2016pores:
+  authors: Dong J, Lanoue J, Goldenberg G
+  journal: Cutis
+  pmid: '27529707'
+  title: 'Enlarged facial pores: an update on treatments'
+  type: Review
+  year: 2016
+roh2006:
+  authors: Roh M, et al.
+  doi: 10.1111/j.1365-2133.2006.07465.x
+  journal: Br J Dermatol
+  pmid: '17034515'
+  title: Sebum output as a factor contributing to the size of facial pores
+  year: 2006
+piquerocasals2021:
+  authors: Piquero-Casals J, et al.
+  doi: 10.1007/s13555-021-00611-y
+  journal: Dermatol Ther (Heidelb)
+  pmid: '34596890'
+  title: 'Urea in Dermatology: A Review of its Emollient, Moisturizing, Keratolytic, Skin Barrier Enhancing and Antimicrobial Properties'
+  type: Review
+  year: 2021

@@ -1,0 +1,210 @@
+{{ define "head" }}
+{{- /* Explainer CSS for this lesson (teach pages list explainers in front matter, not in data/explainers.yaml) */ -}}
+{{ $exCss := slice }}{{ range .Params.explainers }}{{ with resources.Get (printf "css/ex/%s.css" .) }}{{ $exCss = $exCss | append . }}{{ end }}{{ end }}
+{{ with $exCss }}<style>{{ (. | resources.Concat (printf "css/ex-%s.css" (md5 $.RelPermalink)) | minify).Content | safeCSS }}</style>{{ end }}
+{{- $mins := int (.Params.minutes | default 55) -}}
+{{- $ld := dict
+  "@context" "https://schema.org"
+  "@type" "LearningResource"
+  "name" .Title
+  "description" .Description
+  "url" .Permalink
+  "inLanguage" "en-GB"
+  "learningResourceType" (slice "Lesson plan" "Worksheet" "Practical activity")
+  "educationalLevel" (.Params.level | default "Lower secondary (ages 11 to 14)")
+  "typicalAgeRange" (.Params.ages | default "11-14")
+  "timeRequired" (printf "PT%dM" $mins)
+  "teaches" (.Params.teaches | default slice)
+  "educationalUse" "Classroom lesson"
+  "isAccessibleForFree" true
+  "license" "https://creativecommons.org/licenses/by-nc/4.0/"
+  "author" (dict "@type" "Person" "name" site.Params.author_name "url" (absURL "/about/#who-writes-this") "jobTitle" "Science and mathematics teacher")
+  "publisher" (dict "@type" "Organization" "name" site.Title "url" site.BaseURL)
+  "isPartOf" (dict "@type" "Collection" "name" "Skin science for the classroom" "url" (absURL "/teach/"))
+  "dateModified" (.Lastmod.Format "2006-01-02")
+-}}
+<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+{{ end }}
+
+{{ define "main" }}
+{{ $p := . }}
+{{ $c := .Params.colour | default "barrier" }}
+{{ $q := .Params.questions | default slice }}
+{{ $total := 0 }}{{ range $q }}{{ $total = add $total (int .marks) }}{{ end }}
+<article class="tl" style="--fc:var(--f-{{ $c }});--fw:var(--f-{{ $c }}-w)">
+  <header class="hero-v3 tl-hero">
+    <div class="container--narrow">
+      <a class="tl-crumb" href="/teach/">← Skin science for the classroom</a>
+      <span class="fam-tab"><span class="fam-tab__ico">{{ partial "doodle.html" (.Params.icon | default "flask") }}</span>Lesson {{ .Params.lesson }} of {{ len (where site.RegularPages "Section" "teach") }}</span>
+      <h1 class="display display--lg">{{ .Title }}</h1>
+      {{ with .Params.big_question }}<p class="tl-bigq"><span>Big question:</span> {{ . }}</p>{{ end }}
+      <ul class="tl-meta" aria-label="Lesson details">
+        <li>{{ partial "doodle.html" "heart" }}<span><b>Ages</b> {{ .Params.ages_label | default "11 to 14" }}</span></li>
+        <li>{{ partial "doodle.html" "clock" }}<span><b>Time</b> {{ .Params.minutes | default 55 }} minutes</span></li>
+        <li>{{ partial "doodle.html" "flasks" }}<span><b>Activity</b> {{ .Params.practical.short | default .Params.practical.title }}</span></li>
+        <li>{{ partial "doodle.html" "check" }}<span><b>Marks</b> {{ $total }}</span></li>
+      </ul>
+      <div class="tl-print" role="group" aria-label="Print this lesson">
+        <button type="button" class="tl-btn" data-print="student">{{ partial "doodle.html" "list" }}Print student sheet</button>
+        <button type="button" class="tl-btn tl-btn--ghost" data-print="teacher">{{ partial "doodle.html" "book" }}Print teacher notes</button>
+        <button type="button" class="tl-btn tl-btn--ghost" data-print="all">Print both</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="container--narrow tl-body">
+    <div class="tl-teacher" id="teacher-notes">
+      <p class="tl-for print-only">Teacher notes · {{ .Title }} · dermaprotocol.org{{ .RelPermalink }}</p>
+
+      <section class="tl-sec tl-glance">
+        <div class="tl-card tl-card--obj">
+          <h2 class="tl-h3">By the end, students can</h2>
+          <ul class="tl-ticks">{{ range .Params.objectives }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+        </div>
+        <div class="tl-card tl-card--cur">
+          <h2 class="tl-h3">Curriculum links</h2>
+          <ul class="tl-cur">{{ range .Params.curriculum }}<li><b>{{ .topic }}</b>{{ with .note }} <span>{{ . | markdownify }}</span>{{ end }}</li>{{ end }}</ul>
+        </div>
+      </section>
+
+      <section class="tl-sec">
+        <h2 class="tl-h2">Key vocabulary</h2>
+        <ul class="tl-vocab">{{ range $i, $v := .Params.vocab }}<li style="--i:{{ $i }}">{{ partial "doodle.html" (dict "n" ($v.icon | default "book") "size" 34) }}<b>{{ $v.term }}</b><span>{{ $v.def }}</span></li>{{ end }}</ul>
+      </section>
+
+      {{ with .Params.sequence }}
+      <section class="tl-sec">
+        <h2 class="tl-h2">Lesson at a glance</h2>
+        <ol class="tl-seq">{{ range . }}<li><span class="tl-seq__t">{{ .min }} min</span><div><b>{{ .stage }}</b> {{ .what | markdownify }}</div></li>{{ end }}</ol>
+      </section>
+      {{ end }}
+
+      {{ with .Params.explainers }}
+      <section class="tl-sec tl-ex">
+        <h2 class="tl-h2">The diagram</h2>
+        <p class="tl-ex__how no-print">Put this on the board and let students call out what to try. It works with a mouse, a touch screen or the keyboard.</p>
+        {{ range . }}{{ partial "explainer.html" (dict "name" . "page" $p) }}{{ end }}
+        <p class="print-only tl-ex__print">Interactive diagram{{ if gt (len .) 1 }}s{{ end }}: open <b>dermaprotocol.org{{ $p.RelPermalink }}</b> on the board.</p>
+      </section>
+      {{ end }}
+
+      <section class="tl-sec tl-notes">
+        <h2 class="tl-h2">Teacher notes: the science</h2>
+        <div class="prose">{{ .Content }}</div>
+      </section>
+
+      {{ with .Params.practical }}
+      <section class="tl-sec">
+        <h2 class="tl-h2">Practical: {{ .title }}</h2>
+        {{ with .intro }}<p>{{ . | markdownify }}</p>{{ end }}
+        <div class="tl-two">
+          <div class="tl-card tl-card--kit">
+            <h3 class="tl-h3">{{ partial "doodle.html" "flasks" }} Equipment <small>(per group)</small></h3>
+            <ul>{{ range .equipment }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+            {{ with .prep }}<h3 class="tl-h3 tl-h3--sub">Before the lesson</h3><ul>{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>{{ end }}
+          </div>
+          <div class="tl-card tl-card--safe">
+            <h3 class="tl-h3">{{ partial "doodle.html" "warning" }} Safety</h3>
+            <ul>{{ range .safety }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+            <p class="tl-small">Check against your school's own risk assessment and your technician's guidance before the lesson.</p>
+          </div>
+        </div>
+        {{ with .expected }}<div class="tl-card tl-card--exp"><h3 class="tl-h3">{{ partial "doodle.html" "magnifier" }} What you should see</h3>{{ . | markdownify }}</div>{{ end }}
+        <p class="tl-small no-print">The student method and results table are on the <a href="#student-sheet">student sheet</a> below.</p>
+      </section>
+      {{ end }}
+
+      {{ with .Params.differentiation }}
+      <section class="tl-sec">
+        <h2 class="tl-h2">Differentiation</h2>
+        <div class="tl-diff">
+          <div class="tl-card tl-card--sup"><h3 class="tl-h3">{{ partial "doodle.html" "heart" }} Support</h3><ul>{{ range .support }}<li>{{ . | markdownify }}</li>{{ end }}</ul></div>
+          <div class="tl-card tl-card--str"><h3 class="tl-h3">{{ partial "doodle.html" "sparkle" }} Stretch</h3><ul>{{ range .stretch }}<li>{{ . | markdownify }}</li>{{ end }}</ul></div>
+          <div class="tl-card tl-card--eal"><h3 class="tl-h3">{{ partial "doodle.html" "book" }} EAL-friendly</h3><ul>{{ range .eal }}<li>{{ . | markdownify }}</li>{{ end }}</ul></div>
+        </div>
+      </section>
+      {{ end }}
+
+      {{ with $q }}
+      <section class="tl-sec">
+        <h2 class="tl-h2">Mark scheme <small>({{ $total }} marks)</small></h2>
+        <ol class="tl-ms">{{ range . }}<li><p class="tl-ms__q">{{ .q | markdownify }} <span class="tl-marks">[{{ .marks }}]</span></p><div class="tl-ms__a">{{ .answer | markdownify }}</div></li>{{ end }}</ol>
+      </section>
+      {{ end }}
+
+      {{ with .Params.links }}
+      <section class="tl-sec">
+        <h2 class="tl-h2">Go further on DermaProtocol</h2>
+        <ul class="tl-links">{{ range . }}<li data-u="{{ .u }}"><a href="{{ .u }}">{{ .t }}</a>{{ with .d }}<span>{{ . }}</span>{{ end }}</li>{{ end }}</ul>
+      </section>
+      {{ end }}
+
+      {{ partial "teach/refs.html" . }}
+
+      <aside class="tl-foot">
+        <p><b>Written by a science teacher.</b> Spotted an error, or tried this with a class? <a href="/contact/">Tell me how it went</a>. Health questions from students should go to a school nurse, pharmacist or doctor.</p>
+        {{ partial "teach/licence.html" . }}
+      </aside>
+    </div>
+
+    {{/* ---------------- Student sheet ---------------- */}}
+    <section class="tl-sheet" id="student-sheet" aria-labelledby="sheet-h">
+      <div class="tl-sheet__top">
+        <p class="tl-sheet__k">Student sheet · Lesson {{ .Params.lesson }}</p>
+        <h2 class="tl-sheet__h" id="sheet-h">{{ .Title }}</h2>
+        <div class="tl-sheet__name"><span>Name</span><i></i><span>Class</span><i></i><span>Date</span><i></i></div>
+      </div>
+      {{ with .Params.big_question }}<p class="tl-sheet__bigq">{{ partial "doodle.html" "question" }} {{ . }}</p>{{ end }}
+
+      <div class="tl-sheet__words">
+        <p class="tl-sheet__label">Word bank</p>
+        <ul>{{ range .Params.vocab }}<li>{{ partial "doodle.html" (dict "n" (.icon | default "book") "size" 22) }}<b>{{ .term }}</b> <span>{{ .simple | default .def }}</span></li>{{ end }}</ul>
+      </div>
+
+      {{ with .Params.practical }}
+      <div class="tl-sheet__block">
+        <p class="tl-sheet__label">Aim</p>
+        <p>{{ .aim | markdownify }}</p>
+        {{ with .predict }}<p class="tl-sheet__label">Predict</p><p>{{ . | markdownify }}</p><p class="tl-line"></p><p class="tl-line"></p>{{ end }}
+      </div>
+      <div class="tl-sheet__safe">{{ partial "doodle.html" (dict "n" "warning" "size" 26) }}<p><b>Stay safe:</b> {{ delimit (.student_safety | default slice) " · " | markdownify }}</p></div>
+      <div class="tl-sheet__block">
+        <p class="tl-sheet__label">{{ .method_label | default "Method" }}</p>
+        <ol class="tl-steps">{{ range .method }}<li>{{ . | markdownify }}</li>{{ end }}</ol>
+      </div>
+      {{ with .table }}
+      <div class="tl-sheet__block tl-sheet__results">
+        <p class="tl-sheet__label">Results</p>
+        <div class="tl-tablewrap"><table class="tl-table">
+          {{ with .caption }}<caption>{{ . | markdownify }}</caption>{{ end }}
+          <thead><tr>{{ range .cols }}<th scope="col">{{ . | markdownify }}</th>{{ end }}</tr></thead>
+          <tbody>
+            {{ $n := len .cols }}
+            {{ range .rows }}<tr><th scope="row">{{ . | markdownify }}</th>{{ range seq (sub $n 1) }}<td></td>{{ end }}</tr>{{ end }}
+            {{ with .blank }}{{ range seq . }}<tr><th scope="row"></th>{{ range seq (sub $n 1) }}<td></td>{{ end }}</tr>{{ end }}{{ end }}
+          </tbody>
+        </table></div>
+        {{ with .key }}<p class="tl-key">{{ . | markdownify }}</p>{{ end }}
+      </div>
+      {{ end }}
+      {{ end }}
+
+      {{ with $q }}
+      <div class="tl-sheet__block tl-sheet__qs">
+        <p class="tl-sheet__label">Questions <small>({{ $total }} marks)</small></p>
+        <ol class="tl-qs">{{ range . }}<li><p>{{ .q | markdownify }} <span class="tl-marks">[{{ .marks }}]</span></p>{{ range seq (int (.lines | default (add (int .marks) 1))) }}<p class="tl-line"></p>{{ end }}</li>{{ end }}</ol>
+      </div>
+      {{ end }}
+      <p class="tl-sheet__foot">DermaProtocol · Skin science for the classroom · CC BY-NC 4.0 · dermaprotocol.org{{ .RelPermalink }}</p>
+    </section>
+  </div>
+</article>
+{{ end }}
+
+{{ define "scripts" }}
+{{ with .Params.explainers }}<script src="/js/explainers.js" defer></script>{{ end }}
+<script>
+(function(){var d=document.documentElement;document.querySelectorAll('.tl-print [data-print]').forEach(function(b){b.addEventListener('click',function(){d.setAttribute('data-print',b.getAttribute('data-print'));window.print();});});
+window.addEventListener('afterprint',function(){d.removeAttribute('data-print');});})();
+</script>
+{{ end }}

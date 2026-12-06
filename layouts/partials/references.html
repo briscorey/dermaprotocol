@@ -1,4 +1,4 @@
-{{/* Numbered reference list from front matter `references:` keys -> data/references.yaml */}}
+{{/* Numbered reference list from front matter `references:` keys -> data/references.yaml. Entries without doi/pmid (e.g. FDA, NIH ODS) may give a `url`. */}}
 {{ $page := . }}
 {{ with .Params.references }}
 <div class="detail-section reveal" id="references">
@@ -10,6 +10,7 @@
     <li id="ref-{{ add $i 1 }}">{{ $r.authors }} ({{ $r.year }}). {{ $r.title }}. <em>{{ $r.journal }}</em>.
       {{ with $r.doi }}<a href="https://doi.org/{{ . }}" rel="noopener" target="_blank">doi:{{ . }}</a>{{ end }}
       {{ with $r.pmid }}· <a href="https://pubmed.ncbi.nlm.nih.gov/{{ . }}/" rel="noopener" target="_blank">PubMed {{ . }}</a>{{ end }}
+      {{ if and $r.url (not $r.doi) (not $r.pmid) }}<a href="{{ $r.url }}" rel="noopener" target="_blank">{{ (urls.Parse $r.url).Host }}</a>{{ end }}
       {{ with $r.type }}<span class="refs__type">{{ . }}</span>{{ end }}</li>
   {{ end }}
   </ol>
