@@ -3,4 +3,11 @@ Allow: /
 
 # Tag archives are kept out of search with a noindex tag (not blocked here, so crawlers can see it).
 
+# Perplexity is not allowed to crawl or fetch this site (its crawler is also blocked at Cloudflare).
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Perplexity-User
+Disallow: /
+
 Sitemap: https://dermaprotocol.org/sitemap.xml

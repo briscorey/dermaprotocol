@@ -1,0 +1,12 @@
+/* SEO UI: visible breadcrumbs (layouts/partials/breadcrumbs.html).
+   Crisp UI text in the notebook mono, pen-blue links, ink for the current page. */
+.crumbs{background:var(--paper,transparent);border-bottom:1px solid var(--rule,var(--border-light))}
+.crumbs__list{list-style:none;margin:0;padding:.55rem 0;display:flex;flex-wrap:wrap;align-items:center;gap:.15rem .5rem;font-family:var(--font-mono,monospace);font-size:.8rem;line-height:1.4;color:var(--text-muted)}
+.crumbs__list li{display:inline-flex;align-items:center;min-width:0}
+.crumbs__list li+li::before{content:"/";margin-right:.5rem;color:var(--text-light)}
+.crumbs__list a{color:var(--pen,var(--accent));text-decoration:none;padding:.2rem 0}
+.crumbs__list a:hover,.crumbs__list a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+.crumbs__list li[aria-current="page"]{display:block;color:var(--ink,var(--text));overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:60ch}
+/* Phones: the page title is the H1 right below, so show only the path to it */
+@media (max-width:560px){.crumbs__list li[aria-current="page"]{display:none}}
+@media print{.crumbs{display:none}}

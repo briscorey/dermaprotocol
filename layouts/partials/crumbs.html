@@ -1,0 +1,18 @@
+{{/* Breadcrumb trail as data: slice of dict {name, url}. Shared by the visible
+     breadcrumbs (breadcrumbs.html) and the BreadcrumbList JSON-LD in baseof.html,
+     so the two always match. Section names come from the main menu labels. */}}
+{{- $c := slice (dict "name" "Home" "url" site.Home.Permalink) -}}
+{{- if not .IsHome -}}
+  {{- if and .IsPage .Section (ne .Section "pages") -}}
+    {{- $secURL := printf "/%s/" .Section -}}
+    {{- $name := "" -}}
+    {{- range site.Menus.main }}{{ if eq .URL $secURL }}{{ $name = .Name }}{{ end }}{{ end -}}
+    {{- if not $name }}{{ with site.GetPage $secURL }}{{ $name = .LinkTitle }}{{ else }}{{ $name = humanize $.Section }}{{ end }}{{ end -}}
+    {{- if eq .Section "best-for" }}{{ $name = "Best for" }}{{ end -}}
+    {{- $c = $c | append (dict "name" $name "url" (absURL $secURL)) -}}
+  {{- else if in (slice "term") .Kind -}}
+    {{- $c = $c | append (dict "name" "Tags" "url" (absURL "/tags/")) -}}
+  {{- end -}}
+  {{- $c = $c | append (dict "name" (.Params.crumb | default .LinkTitle) "url" .Permalink) -}}
+{{- end -}}
+{{- return $c -}}

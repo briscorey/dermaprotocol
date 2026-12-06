@@ -56,7 +56,7 @@ This is the ideal time to discuss tretinoin with a dermatologist. Having retinol
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
 <div class="alert__title">If your primary concern is acne (beyond mild)</div>
-Tretinoin is the first-line prescription topical retinoid for acne. If OTC retinol is not adequately controlling your acne after 12 weeks, tretinoin is the evidence-based next step. Discuss with your dermatologist.
+Tretinoin is the first-line prescription topical retinoid for acne. If OTC retinol is not adequately controlling your acne after 12 weeks, tretinoin is the evidence-based next step. Discuss with your dermatologist. Adapalene is a gentler retinoid with equally strong acne evidence; see <a href="/comparisons/adapalene-vs-tretinoin/">Adapalene vs Tretinoin</a>.
 </div>
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
