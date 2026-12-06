@@ -46,8 +46,20 @@ safety:
   conditions: "Arbutin is related to hydroquinone. European safety regulators consider alpha-arbutin safe at up to 2% in face creams; avoid stronger or unlabelled products."
   see_a_doctor: "a dark patch is new, changing, raised, itchy or bleeding (it should be checked before you treat it as pigmentation), or if you think you have melasma."
 faq:
-  - q: What is alpha arbutin?
-    a: A brightening ingredient related to hydroquinone (it is hydroquinone joined to a sugar). It slows the enzyme tyrosinase that makes melanin. It is much milder than hydroquinone.
-  - q: Does alpha arbutin work?
-    a: 'The evidence is limited: mostly lab studies and small trials, often of mixed products. Use it with daily sunscreen and expect slow results.'
+  - q: "What is alpha arbutin?"
+    a: "A brightening ingredient related to hydroquinone (it is hydroquinone joined to a sugar). It slows tyrosinase, the enzyme that makes melanin, and is much milder than hydroquinone."
+  - q: "What is alpha arbutin used for?"
+    a: "Fading dark spots and evening out skin tone: marks left after spots (post-inflammatory hyperpigmentation), sun and age spots, and melasma as part of a combination plan. It suits sensitive skin that can't tolerate hydroquinone or vitamin C."
+  - q: "Does alpha arbutin work?"
+    a: "The evidence is limited: mostly lab studies and small trials, often of mixed products. Use it with daily sunscreen and expect slow results."
+  - q: "What are the side effects of alpha arbutin?"
+    a: "Side effects are rare; it is generally very well tolerated, with occasional mild sensitivity. European safety regulators consider alpha arbutin safe at up to 2% in face creams, so avoid stronger or unlabelled products."
+  - q: "Alpha arbutin vs hydroquinone: which is better?"
+    a: "They work the same way, but alpha arbutin is much milder: it releases hydroquinone slowly and at low concentrations, so it is far less irritating and avoids the concerns of long-term hydroquinone use. Its evidence is limited, so for stubborn pigmentation such as melasma, see a dermatologist."
+  - q: "How long does alpha arbutin take to work?"
+    a: "Subtle changes may show at 6–8 weeks, but meaningful fading usually takes 12–16 weeks or more. Daily sunscreen is the biggest factor in seeing results."
+  - q: "Can I use alpha arbutin with vitamin C or niacinamide?"
+    a: "Yes. Alpha arbutin rarely conflicts with other actives and pairs well with niacinamide, vitamin C and azelaic acid. Just avoid combining it with high-strength hydroquinone."
+  - q: "Can I use alpha arbutin in pregnancy?"
+    a: "There is little safety data in pregnancy or breastfeeding, so ask your doctor or pharmacist before using it."
 ---

@@ -5,10 +5,20 @@ seo_title: "Hyaluronic Acid vs Ceramides: Which Do You Need?"
 description: "Two staple moisturising ingredients that work completely differently. One attracts water; the other holds your barrier together. You probably need both."
 short_answer: "You probably want both. Hyaluronic acid pulls water into the skin; ceramides help the barrier hold onto it. If you can only pick one for dry or irritated skin, choose a ceramide moisturiser."
 faq:
+  - q: "Can I use ceramides with hyaluronic acid?"
+    a: "Yes, and it is the ideal pairing: hyaluronic acid draws water into the skin and ceramides stop it escaping. Apply a hyaluronic acid serum to damp skin, then a ceramide moisturiser on top; many moisturisers contain both."
+  - q: "Which is better, ceramides or hyaluronic acid?"
+    a: "For dry, irritated or damaged skin, ceramides: they have strong evidence for dryness as part of a moisturiser, while hyaluronic acid has moderate evidence for hydration. For skin that is dehydrated or dull, a hyaluronic acid serum gives a quick plumping boost."
+  - q: "Ceramides or hyaluronic acid for dry skin?"
+    a: "Ceramides. Skin that feels tight and dry despite moisturising usually has a leaky barrier, and ceramides help repair it; hyaluronic acid can be layered underneath but must be sealed in."
+  - q: "Which is better for barrier repair, ceramides or hyaluronic acid?"
+    a: "Ceramides. They restore the lipids between cells in the skin's outer layer, the structural fix for a damaged barrier, and work best alongside cholesterol and fatty acids. Hyaluronic acid adds water but does not repair the barrier."
   - q: "Do I need hyaluronic acid or ceramides?"
     a: "They serve different functions and work best together. Hyaluronic acid is a humectant that draws water into the skin. Ceramides are barrier lipids that prevent water from escaping. Apply hyaluronic acid to damp skin first, then a ceramide moisturiser on top to lock it in."
   - q: "Can hyaluronic acid dry out your skin?"
     a: "In very dry or low-humidity environments, hyaluronic acid can draw moisture from deeper skin layers instead of the air, potentially making dryness worse. Sealing it with a ceramide moisturiser or occlusive prevents this."
+  - q: "Are ceramides good for sensitive or eczema-prone skin?"
+    a: "Yes. Ceramides are a good fit for sensitive, barrier-compromised and eczema-prone skin because they support the barrier that is often weakened in these conditions."
 references: [pavicic2011, draelos2018, rajkumar2023]
 ---
 

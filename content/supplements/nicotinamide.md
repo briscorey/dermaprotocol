@@ -78,8 +78,22 @@ safety:
   medications: "High doses may interact with some medicines, including those affecting the liver or blood sugar. Tell your doctor or pharmacist, especially if you have had an organ transplant."
   see_a_doctor: "you have had skin cancer or many sun-damage patches. Nicotinamide is an add-on to regular skin checks with your doctor, not a replacement."
 faq:
-  - q: What is nicotinamide used for?
-    a: Mainly for lowering the risk of new non-melanoma skin cancers and sun-damage spots (actinic keratoses) in people at high risk, at 500 mg twice a day, based on a large trial. Benefits stopped when people stopped taking it.
-  - q: Is nicotinamide the same as niacin?
-    a: No. Both are forms of vitamin B3, but niacin (nicotinic acid) causes flushing and has not shown the same skin-cancer benefit. Check the label says nicotinamide or niacinamide.
+  - q: "What is nicotinamide used for?"
+    a: "Its best-supported use is lowering the risk of new non-melanoma skin cancers and actinic keratoses (sun-damage patches) in people at high risk, at 500 mg twice a day, based on one large trial. Benefits stopped when people stopped taking it."
+  - q: "Does nicotinamide prevent skin cancer?"
+    a: "In people at high risk, partly: in the ONTRAC trial, 500 mg twice daily for 12 months lowered the rate of new non-melanoma skin cancers by 23% in people who had already had at least two. It has not been tested in people without a history of skin cancer, and it does not replace sunscreen or skin checks."
+  - q: "What is the nicotinamide dose for skin cancer prevention?"
+    a: "500 mg twice daily (1,000 mg a day), the dose used in the ONTRAC trial. Talk to your doctor first, and stay within studied doses: very high doses (3,000 mg or more) may harm the liver."
+  - q: "Nicotinamide vs niacinamide: are they the same?"
+    a: "Yes. Nicotinamide and niacinamide are two names for the same molecule, the amide form of vitamin B3. Tablets and skincare serums use the same compound, but they do different jobs: oral nicotinamide supports DNA repair after UV, while topical niacinamide supports the barrier, oil control and pigmentation."
+  - q: "Is nicotinamide the same as niacin?"
+    a: "No. Both are forms of vitamin B3, but niacin (nicotinic acid) causes flushing and has not shown the same skin-cancer benefit. Check the label says nicotinamide or niacinamide."
+  - q: "Does nicotinamide help actinic keratosis?"
+    a: "Yes, modestly: in the ONTRAC trial it reduced actinic keratoses by 11–20% compared with placebo, and earlier phase 2 trials also found fewer of them. It is an add-on to treatment and skin checks from your doctor, not a replacement."
+  - q: "Do you have to keep taking nicotinamide?"
+    a: "Yes. In the ONTRAC trial there was no benefit in the 6 months after people stopped, so the protection lasts only while you take it."
+  - q: "Is oral nicotinamide safe?"
+    a: "At the studied 1,000 mg a day it is well tolerated by most people; occasional stomach upset is the main side effect. Ask your doctor or pharmacist first if you are pregnant or breastfeeding, have had an organ transplant, or take medicines that affect the liver or blood sugar."
+  - q: "Can I take nicotinamide and use niacinamide serum?"
+    a: "Yes. Oral nicotinamide and topical niacinamide work on different things, so using both is complementary rather than redundant."
 ---
