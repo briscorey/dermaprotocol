@@ -1,6 +1,7 @@
 ---
 title: "Evidence-Based Skincare for Men: The No-Nonsense Guide"
 description: "52% of men now use skincare. Most are overwhelmed by marketing. Here is the minimum effective routine backed by evidence — and the supplements that actually support it."
+seo_description: "The minimum effective skincare routine for men: gentle cleanser, moisturiser and SPF 30+ every morning, plus one targeted active once those are a habit."
 short_answer: "The minimum routine is three steps: a gentle cleanser, a moisturiser and SPF 30+ every morning. Add one targeted active, such as a retinoid, only once those are a habit."
 date: 2026-03-16
 tags: ["routine", "guide", "men"]

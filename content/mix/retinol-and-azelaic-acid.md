@@ -1,7 +1,8 @@
 ---
-title: Can You Use Retinol and Azelaic acid Together?
-seo_title: Can You Mix Retinol and Azelaic acid?
+title: Can You Use Retinol and Azelaic Acid Together?
+seo_title: Can You Mix Retinol and Azelaic Acid?
 description: Yes, most people can use both. Azelaic acid is gentle; if your skin is sensitive, put azelaic acid in the morning and retinol at night.
+seo_description: 'Yes, most people can use both. If your skin is sensitive, use azelaic acid in the morning with SPF 30+ and retinol at night.'
 date: '2026-12-04'
 a: retinol
 b: azelaic-acid

@@ -1,6 +1,6 @@
 ---
 title: "Melanin, tanning and the UV index: a data lesson"
-seo_title: "Why Skin Tans and Burns: Melanin and UV Index Lesson Plan (Ages 11–14)"
+seo_title: "Melanin and UV Index Lesson Plan: Why Skin Tans (Ages 11–14)"
 description: "A free lesson for ages 11 to 14 on how melanin protects skin, why skin tans and burns, and how to read the UV index, with a real-data graphing activity. Printable sheet and mark scheme."
 lesson: 4
 topic: "Variation and data analysis"

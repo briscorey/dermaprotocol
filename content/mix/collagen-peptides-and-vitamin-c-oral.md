@@ -1,7 +1,8 @@
 ---
-title: Can You Take Collagen and Vitamin C tablets Together?
-seo_title: Can You Mix Collagen and Vitamin C tablets?
+title: Can You Take Collagen and Vitamin C Tablets Together?
+seo_title: Can You Mix Collagen and Vitamin C Tablets?
 description: Yes. Vitamin C is needed to make collagen, so it makes sense to get enough while taking collagen.
+seo_description: 'Yes. Vitamin C is needed to make collagen. Take collagen at any time of day and get vitamin C from food or a modest 200–500 mg supplement.'
 date: '2026-12-04'
 a: collagen-peptides
 b: vitamin-c-oral

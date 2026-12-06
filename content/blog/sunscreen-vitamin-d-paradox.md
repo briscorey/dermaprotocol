@@ -2,6 +2,7 @@
 title: "Sunscreen and Vitamin D: Do You Have to Choose?"
 seo_title: "Does Sunscreen Cause Vitamin D Deficiency? The Evidence"
 description: "Sunscreen blocks vitamin D production in the lab, but real-world studies tell a different story. What the research shows, and when a vitamin D supplement makes sense."
+seo_description: "Does sunscreen cause vitamin D deficiency? In real-life use, daily sunscreen doesn't seem to. What the research shows, and when to take vitamin D."
 short_answer: "In real-life use, daily sunscreen doesn't seem to cause vitamin D deficiency. Keep wearing it, and if you're at risk of low vitamin D, take a supplement rather than skipping sunscreen."
 date: 2026-03-18
 reviewed: 2026-12-03

@@ -3,8 +3,9 @@ date: '2026-12-05'
 reviewed: '2026-12-05'
 weight: 8
 title: Best Ingredients for Large Pores
-seo_title: "Best Ingredients for Large Pores: What Actually Makes Them Look Smaller"
+seo_title: "Best Ingredients for Large Pores, Ranked by Evidence"
 description: Can you shrink pores? What causes large pores, and which ingredients (retinoids, salicylic acid, niacinamide, sunscreen) make them look smaller, ranked honestly by evidence.
+seo_description: "Can you shrink pores? What makes pores look large, and which ingredients (retinoids, salicylic acid, niacinamide, sunscreen) help, ranked honestly by evidence."
 short_answer: 'Honest answer: no cream permanently shrinks pores, and few trials measure pore size at all. Pores look bigger when they are clogged, when skin is oily, and as skin loses firmness with age and sun. Retinoids, salicylic acid and daily sunscreen target those causes. The grades below are for those related outcomes, not pore size itself.'
 concern: large pores
 emoji_color: var(--hl-emerging)

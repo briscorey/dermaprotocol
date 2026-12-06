@@ -1,7 +1,7 @@
 ---
 date: 2026-12-05
 title: "Polypodium Leucotomos"
-seo_title: "Polypodium Leucotomos (Oral Sun Protection): Evidence, Dose & Safety"
+seo_title: "Polypodium Leucotomos: Oral Sun Protection Evidence & Safety"
 description: "A fern extract taken as a tablet to reduce sun damage. Small studies show less sunburn redness, but it is an extra layer, never a replacement for sunscreen."
 category: "Botanical Extract"
 summary: "Polypodium leucotomos extract (PLE) is the best-studied 'oral sunscreen'. Small human studies show it reduces redness and cell damage after UV exposure and may help people with sun allergy (polymorphic light eruption). The studies are small and short, and it offers far less protection than sunscreen."

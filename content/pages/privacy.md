@@ -1,6 +1,7 @@
 ---
 title: "Privacy Policy"
 description: "What information DermaProtocol collects (very little), how it is used, and your rights."
+seo_description: "What information DermaProtocol collects (very little: no accounts, analytics or tracking), what stays on your device, how it is used, and your rights."
 url: /privacy/
 reviewed: 2026-12-03
 ---

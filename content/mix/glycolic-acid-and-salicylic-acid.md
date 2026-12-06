@@ -1,8 +1,8 @@
 ---
-title: Can You Use Glycolic acid and Salicylic acid Together?
-seo_title: Can You Mix Glycolic acid and Salicylic acid?
+title: Can You Use Glycolic Acid and Salicylic Acid Together?
+seo_title: Can You Mix Glycolic Acid and Salicylic Acid?
 description: Don't layer two exfoliating acids. Pick one, or alternate them on different days.
-seo_description: "Don't layer glycolic and salicylic acid: two exfoliating acids can damage the skin barrier. Pick one, or use them on different nights with rest nights between."
+seo_description: 'Don''t layer two exfoliating acids. Pick one, or alternate: glycolic acid on some nights, salicylic acid on others, with rest nights between.'
 date: '2026-12-04'
 a: glycolic-acid
 b: salicylic-acid

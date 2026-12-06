@@ -3,7 +3,7 @@ date: '2026-12-05'
 reviewed: '2026-12-05'
 weight: 7
 title: Best Ingredients for Acne Marks and Scars
-seo_title: "Best Ingredients for Acne Marks and Scars, Ranked by Evidence"
+seo_title: "Best Ingredients for Acne Marks & Scars, Ranked by Evidence"
 description: Brown marks, red marks or pitted scars? What creams can and can't do for each, with azelaic acid, niacinamide, retinoids and sunscreen ranked by evidence.
 short_answer: 'Flat brown or red marks usually fade on their own over months; sunscreen, azelaic acid, niacinamide and retinoids can speed that up. Pitted or indented scars are different: no cream fills them, and they need in-clinic treatments such as microneedling or laser. The best way to avoid new scars is to treat acne early.'
 concern: acne marks and scars

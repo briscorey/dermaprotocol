@@ -1,7 +1,8 @@
 ---
-title: Can You Use Retinol and Salicylic acid Together?
-seo_title: Can You Mix Retinol and Salicylic acid?
+title: Can You Use Retinol and Salicylic Acid Together?
+seo_title: Can You Mix Retinol and Salicylic Acid?
 description: Yes, but on different nights, or salicylic acid as a short-contact morning cleanser with retinol at night.
+seo_description: 'Yes, but on different nights, or use a rinse-off salicylic acid cleanser in the morning 2–3 times a week with retinol at night.'
 date: '2026-12-04'
 a: retinol
 b: salicylic-acid

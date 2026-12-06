@@ -9,7 +9,10 @@ Standard library only. See docs/indexnow.md.
     python3 tools/indexnow.py --dry-run             # show what would be sent
     python3 tools/indexnow.py --since 2026-12-01    # only URLs with lastmod on/after this date
     python3 tools/indexnow.py --changed-since HEAD~1  # only pages whose source changed since a git ref
+    python3 tools/indexnow.py --changed-since SHA --fallback-all  # ...or everything if SHA is unknown/all-zero
     python3 tools/indexnow.py                       # send every URL in the sitemap
+
+.github/workflows/indexnow.yml runs this after every push to main (see docs/indexnow.md).
 
 Only submit URLs that really changed: IndexNow is for "this page was added, updated or
 deleted", and engines may ignore sites that resubmit everything every day.
@@ -44,6 +47,15 @@ def sitemap_urls(path: Path):
     return out
 
 
+def ref_usable(ref: str) -> bool:
+    """False for the all-zero SHA GitHub sends on a branch's first push, or a ref not in this clone."""
+    if not ref or re.fullmatch(r"0+", ref):
+        return False
+    r = subprocess.run(["git", "-C", str(ROOT), "rev-parse", "--verify", "--quiet", f"{ref}^{{commit}}"],
+                       capture_output=True, text=True)
+    return r.returncode == 0
+
+
 def changed_paths(ref: str):
     """URL paths for content files changed since a git ref (best effort mapping)."""
     files = subprocess.run(
@@ -67,6 +79,9 @@ def main():
     ap.add_argument("--sitemap", default=str(ROOT / "public" / "sitemap.xml"))
     ap.add_argument("--since", help="only URLs whose <lastmod> date is on/after YYYY-MM-DD")
     ap.add_argument("--changed-since", metavar="GIT_REF", help="only URLs for content files changed since this git ref")
+    ap.add_argument("--fallback-all", action="store_true",
+                    help="with --changed-since: if the ref is all zeros (first push) or not in this clone "
+                         "(e.g. after a force-push), send every sitemap URL instead of failing")
     ap.add_argument("--url", action="append", default=[], help="submit this URL (repeatable); skips the sitemap")
     ap.add_argument("--dry-run", action="store_true", help="print the payload, send nothing")
     args = ap.parse_args()
@@ -78,8 +93,13 @@ def main():
         if args.since:
             entries = [(u, d) for u, d in entries if d[:10] >= args.since]
         if args.changed_since:
-            wanted = changed_paths(args.changed_since)
-            entries = [(u, d) for u, d in entries if re.sub(r"^https?://[^/]+", "", u) in wanted]
+            if ref_usable(args.changed_since):
+                wanted = changed_paths(args.changed_since)
+                entries = [(u, d) for u, d in entries if re.sub(r"^https?://[^/]+", "", u) in wanted]
+            elif args.fallback_all:
+                print(f"git ref {args.changed_since!r} not usable; falling back to every sitemap URL.")
+            else:
+                sys.exit(f"git ref {args.changed_since!r} not found (use --fallback-all to send everything).")
         urls = [u for u, _ in entries]
 
     urls = [u for u in dict.fromkeys(urls) if re.match(rf"^https://{re.escape(HOST)}/", u)]

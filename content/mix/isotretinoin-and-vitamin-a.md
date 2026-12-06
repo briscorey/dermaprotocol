@@ -1,7 +1,8 @@
 ---
-title: Can You Take Isotretinoin and Vitamin A supplements Together?
-seo_title: Can You Mix Isotretinoin and Vitamin A supplements?
+title: Can You Take Isotretinoin and Vitamin A Supplements Together?
+seo_title: Can You Mix Isotretinoin and Vitamin A Supplements?
 description: Don't combine them. Isotretinoin is a form of vitamin A, and extra vitamin A raises the risk of toxicity.
+seo_description: 'Don''t combine them. Isotretinoin is a form of vitamin A: stop vitamin A supplements and cod liver oil, and check multivitamins, while you take it.'
 date: '2026-12-04'
 a: isotretinoin
 b: vitamin-a

@@ -2,6 +2,7 @@
 title: "My Routine"
 seo_title: "Skincare Routine Planner: Order, Clashes and Weekly Schedule"
 description: "Build your morning and evening skincare routine, put it in the right order, check for clashes between actives, plan retinoid and acid nights across the week, then save, share or print it. Free, no account."
+seo_description: "Build your morning and evening skincare routine in the right order, check for clashes between actives and plan retinoid and acid nights. Free, no account."
 url: /my-routine/
 tool: true
 layout: my-routine

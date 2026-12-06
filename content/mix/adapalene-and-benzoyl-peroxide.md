@@ -1,7 +1,8 @@
 ---
-title: Can You Use Adapalene and Benzoyl peroxide Together?
-seo_title: Can You Mix Adapalene and Benzoyl peroxide?
+title: Can You Use Adapalene and Benzoyl Peroxide Together?
+seo_title: Can You Mix Adapalene and Benzoyl Peroxide?
 description: Yes. This is one of the best-studied acne combinations, and it is sold as a ready-made gel. Adapalene isn't broken down by benzoyl peroxide.
+seo_description: 'Yes. One of the best-studied acne combinations: a ready-made gel at night, or a benzoyl peroxide wash in the morning and adapalene at night.'
 date: '2026-12-04'
 a: adapalene
 b: benzoyl-peroxide

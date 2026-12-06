@@ -2,6 +2,7 @@
 title: Can You Take Zinc and Iron Together?
 seo_title: Can You Mix Zinc and Iron?
 description: Take them at different times. In supplement form, iron can reduce how much zinc you absorb, especially on an empty stomach.
+seo_description: 'Take them at different times. Iron can reduce how much zinc you absorb, so take zinc with one meal and iron at another, at least 2 hours apart.'
 date: '2026-12-04'
 a: zinc
 b: iron

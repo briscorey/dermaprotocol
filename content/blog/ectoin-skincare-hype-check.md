@@ -2,6 +2,7 @@
 title: "Ectoin Skincare: The Barrier Ingredient Worth the Hype?"
 seo_title: "Ectoin Skincare: Benefits and Evidence (Hype Check)"
 description: "Ectoin is the barrier-care ingredient of 2026. What ectoin is, what the clinical trials show for hydration and sensitive skin, and how it compares with a good ordinary moisturiser."
+seo_description: "Ectoin: what it is, what the clinical trials show for hydration and sensitive skin, and whether it beats a good ordinary moisturiser. Grade: limited."
 short_answer: "A pleasant, gentle hydrating ingredient with a small amount of trial evidence. A 2% ectoin cream improved skin moisture in one randomised trial, and an ectoin emollient was well liked by children with eczema. There's no evidence it beats a good ceramide or glycerol moisturiser. Grade: limited."
 date: 2026-12-04
 reviewed: 2026-12-04

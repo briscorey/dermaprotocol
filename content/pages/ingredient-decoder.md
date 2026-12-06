@@ -2,6 +2,7 @@
 title: "Skincare Ingredient Checker"
 seo_title: "Skincare Ingredient Checker: Pregnancy, Fungal Acne, Fragrance"
 description: "Paste or photograph any skincare ingredient list and check it for pregnancy safety, fungal acne triggers, fragrance allergens, pore-cloggers and irritating combinations. Free and private."
+seo_description: "Check any skincare ingredient list for pregnancy safety, fungal acne triggers, fragrance allergens, pore-cloggers and irritating combinations. Free and private."
 url: /ingredient-decoder/
 tool: true
 layout: ingredient-decoder

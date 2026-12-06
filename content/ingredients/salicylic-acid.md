@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Salicylic Acid (BHA)"
 seo_title: "Salicylic Acid (BHA) for Blackheads and Pores: What It Does"
 description: "The oil-soluble exfoliant that penetrates pores. First-line OTC treatment for blackheads and oily skin."
+seo_description: "Salicylic acid (BHA) is an oil-soluble exfoliant that gets into pores: moderate evidence for blackheads and whiteheads, limited for inflamed acne."
 category: "Beta Hydroxy Acid"
 summary: "Salicylic acid is a lipophilic (oil-soluble) exfoliant that can penetrate into pores to dissolve sebum plugs and dead cell buildup. It has moderate evidence for comedonal acne (blackheads, whiteheads) and limited evidence for inflammatory acne."
 evidence_strength: "moderate"

@@ -1,7 +1,8 @@
 ---
-title: Can You Use Niacinamide and Tranexamic acid Together?
-seo_title: Can You Mix Niacinamide and Tranexamic acid?
+title: Can You Use Niacinamide and Tranexamic Acid Together?
+seo_title: Can You Mix Niacinamide and Tranexamic Acid?
 description: Yes. Both are gentle options for dark spots and melasma, and they are often combined.
+seo_description: 'Yes. Both are gentle options for dark spots and melasma. Apply tranexamic acid serum, then niacinamide, morning and/or night, with daily SPF 30+.'
 date: '2026-12-04'
 a: niacinamide
 b: tranexamic-acid

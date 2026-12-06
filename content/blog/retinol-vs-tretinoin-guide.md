@@ -1,7 +1,7 @@
 ---
-title: "Retinol vs Tretinoin: Everything You Need to Know Before Choosing"
-seo_title: "Retinol vs Tretinoin: What to Know Before Choosing"
-description: "The OTC retinoid vs the best-studied prescription retinoid. When is retinol enough? When do you need tretinoin? A practical decision framework."
+title: "Starting a Retinoid: Retinol or Tretinoin? A Beginner's Guide"
+seo_title: "Starting a Retinoid: Retinol or Tretinoin? Beginner's Guide"
+description: "New to retinoids? A beginner's guide to when over-the-counter retinol is enough, when to step up to prescription tretinoin, and how to start low and go slow."
 short_answer: "Retinol is enough for many people with early signs of ageing. Tretinoin, by prescription, is stronger and has more evidence, so it's the step up if retinol isn't working after about three months or for more than mild acne."
 date: 2026-03-17
 tags: ["retinoids", "anti-ageing", "guide"]
@@ -10,6 +10,11 @@ references: [weiss1988, kafi2007, milosheska2022, rau2024]
 ---
 
 The retinol vs tretinoin question is one of the most common in skincare. Both are vitamin A derivatives. Both promote cell turnover and collagen production. But they differ significantly in potency, irritation profile, accessibility, and evidence base. Here is a practical framework for deciding which is right for you.
+
+<div class="alert alert--info">
+<div class="alert__title">Looking for the evidence side by side?</div>
+This is the beginner's guide to choosing your first retinoid. For the side-by-side evidence table (strength, irritation, evidence grades and cost), see <a href="/comparisons/retinol-vs-tretinoin/">Retinol vs Tretinoin: the comparison</a>.
+</div>
 
 ## The core difference: conversion steps
 

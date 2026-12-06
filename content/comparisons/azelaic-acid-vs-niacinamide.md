@@ -2,8 +2,9 @@
 date: 2026-12-05
 reviewed: 2026-12-05
 title: "Azelaic Acid vs Niacinamide"
-seo_title: "Azelaic Acid vs Niacinamide: Which for Acne, Redness or Dark Spots?"
+seo_title: "Azelaic Acid vs Niacinamide: Acne, Redness or Dark Spots?"
 description: "Two gentle multi-taskers that both claim to help acne, redness and dark marks. The evidence points to different strengths. Here is which to choose, and when to use both."
+seo_description: "Azelaic acid has stronger evidence for acne and rosacea bumps; for dark marks both are moderate, and niacinamide is the gentler add-on. They work together."
 short_answer: "For acne or rosacea bumps, choose azelaic acid: it has stronger evidence and is recommended in guidelines. For dark marks, both have moderate evidence. For general tone, texture and an easy, cheap add-on, niacinamide is the gentler choice. They work well together."
 faq:
   - q: "Is azelaic acid or niacinamide better for acne?"

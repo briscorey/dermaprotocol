@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Oral Collagen vs Topical Collagen"
 seo_title: "Oral vs Topical Collagen: Which Actually Works?"
 description: "They share a name but work completely differently. Understanding which one actually reaches your dermis."
+seo_description: "Collagen in creams can't reach deeper skin, so it only moisturises. Hydrolysed collagen taken by mouth has moderate evidence for hydration and elasticity."
 short_answer: "Collagen in creams can't get into the deeper skin, so it works only as a moisturiser. Hydrolysed collagen taken by mouth has moderate evidence for skin hydration and elasticity."
 faq:
   - q: "Does oral collagen actually work for skin?"

@@ -2,6 +2,7 @@
 title: Can You Take Zinc and Doxycycline Together?
 seo_title: Can You Mix Zinc and Doxycycline?
 description: Take doxycycline at least 2 hours before zinc. Minerals like zinc, iron, calcium and magnesium can reduce how well tetracycline-type antibiotics are absorbed, so leaflets advise spacing them.
+seo_description: 'Take doxycycline at least 2 hours before zinc. Zinc, iron, calcium and magnesium can reduce how well tetracycline-type antibiotics are absorbed.'
 date: '2026-12-04'
 a: zinc
 b: doxycycline

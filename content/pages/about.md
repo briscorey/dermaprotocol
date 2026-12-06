@@ -2,6 +2,7 @@
 title: "About DermaProtocol"
 seo_title: "About Corey Zocchi and How DermaProtocol Works"
 description: "Practical, conservative, evidence-aware decision support for skincare, supplements, and nutrition."
+seo_description: "What DermaProtocol is: practical, conservative, evidence-aware decision support for skincare, supplements and nutrition, and how it stays independent."
 url: /about/
 ---
 

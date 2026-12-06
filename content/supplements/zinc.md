@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Zinc"
 seo_title: "Zinc for Acne and Skin: Evidence, Dosing & Best Forms"
 description: "An essential mineral for wound healing, immune function, and acne management. Often deficient in acne patients."
+seo_description: "Zinc is essential for wound healing and immunity. Oral zinc has limited evidence for inflamed acne: it helps, but less than antibiotics. Dose and forms."
 category: "Essential Mineral"
 summary: "Zinc plays a critical role in skin cell turnover, wound healing, and immune regulation. Oral zinc has limited evidence for reducing inflamed acne: it helps somewhat, but less than standard antibiotic treatment."
 evidence_strength: "limited"

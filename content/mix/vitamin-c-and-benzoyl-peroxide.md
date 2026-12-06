@@ -1,7 +1,8 @@
 ---
-title: Can You Use Vitamin C and Benzoyl peroxide Together?
-seo_title: Can You Mix Vitamin C and Benzoyl peroxide?
+title: Can You Use Vitamin C and Benzoyl Peroxide Together?
+seo_title: Can You Mix Vitamin C and Benzoyl Peroxide?
 description: Use them at different times. Benzoyl peroxide is an oxidiser and can break down vitamin C. Try benzoyl peroxide at night and vitamin C in the morning, or use a rinse-off wash.
+seo_description: 'Use them at different times: benzoyl peroxide is an oxidiser and can break down vitamin C. Use vitamin C in the morning, benzoyl peroxide at night.'
 date: '2026-12-04'
 a: vitamin-c
 b: benzoyl-peroxide

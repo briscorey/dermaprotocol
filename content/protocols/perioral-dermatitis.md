@@ -4,6 +4,7 @@ reviewed: 2026-12-04
 title: "Perioral Dermatitis Protocol"
 seo_title: "Perioral Dermatitis: The Zero Therapy Routine That Clears It"
 description: "Small red bumps around the mouth or nose that won't go away? How to recognise perioral dermatitis, why stopping products is the first treatment, and when you need a prescription."
+seo_description: "Red bumps around the mouth or nose? How to recognise perioral dermatitis, why stopping products ('zero therapy') comes first, and when you need a prescription."
 short_answer: "Stop everything you put on the area except water and, if needed, one plain fragrance-free moisturiser. This 'zero therapy' clears most mild cases on its own. Never use steroid creams on it. If it isn't better in 4 to 6 weeks, or it's spreading, see a doctor: prescription treatments work well."
 goal: "Clear the rash"
 references: [hall2010, mokos2015, poelhekken2026]

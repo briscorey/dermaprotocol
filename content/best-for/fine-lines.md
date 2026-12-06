@@ -5,6 +5,7 @@ weight: 5
 title: Best Ingredients for Fine Lines and Wrinkles
 seo_title: "Best Ingredients for Fine Lines, Ranked by Evidence"
 description: Tretinoin, retinol, retinal, sunscreen, vitamin C, niacinamide and peptides ranked by the strength of the evidence for fine lines and wrinkles, with how to start each.
+seo_description: "Tretinoin, retinol, retinal, sunscreen, vitamin C, niacinamide and peptides ranked by evidence for fine lines and wrinkles, with how to start each one."
 short_answer: 'Two things have strong evidence: daily sunscreen (it prevents new lines) and prescription tretinoin (it improves existing ones). Over the counter, retinol, niacinamide, vitamin C and glycolic acid have moderate evidence. Peptides and hyaluronic acid help less than their marketing suggests.'
 concern: fine lines
 emoji_color: var(--dn-lilac)

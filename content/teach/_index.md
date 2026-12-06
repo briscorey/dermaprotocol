@@ -1,7 +1,8 @@
 ---
 title: "Skin science for the classroom"
-seo_title: "Skin Science Lesson Plans: Free Printable Resources (Ages 11–16)"
+seo_title: "Skin Science Lesson Plans: Free Printables (Ages 11–16)"
 description: "Free, printable skin science lessons for ages 11 to 16: skin cells, UV beads and sunscreen, pH of skincare products, melanin and the UV index, and evaluating evidence."
+seo_description: "Free, printable skin science lessons for ages 11 to 16: skin cells, UV beads and sunscreen, pH of skincare, melanin and the UV index, and evaluating evidence."
 lede: "Five free lessons that use skin, sunscreen and the bathroom shelf to teach cells, light, acids and alkalis, and how to judge evidence. Each one is built around an animated diagram you can put on the board."
 ---
 

@@ -32,7 +32,7 @@ enableGitInfo = true
   filename = "sitemap.xml"
 
 [params]
-  description = "Practical decision support for skincare, supplements, and nutrition. Build smarter routines without the hype."
+  description = "Practical, evidence-graded decision support for skincare, supplements and nutrition. Every claim graded by research strength, without the hype."
   tagline = "Skincare and supplement decisions, simplified."
   author = "DermaProtocol"
   author_name = "Corey Zocchi"
@@ -87,9 +87,27 @@ enableGitInfo = true
     baseName = "evidence-scorecard"
     isPlainText = true
     notAlternative = true
+  # /llms.txt and /evidence-grades.{csv,json}: machine-readable summaries built from
+  # front matter (layouts/index.llmstxt.txt, index.gradescsv.csv, index.gradesjson.json).
+  # They are not pages, so they never appear in sitemap.xml.
+  [outputFormats.LLMSTXT]
+    mediaType = "text/plain"
+    baseName = "llms"
+    isPlainText = true
+    notAlternative = true
+  [outputFormats.GRADESCSV]
+    mediaType = "text/csv"
+    baseName = "evidence-grades"
+    isPlainText = true
+    notAlternative = true
+  [outputFormats.GRADESJSON]
+    mediaType = "application/json"
+    baseName = "evidence-grades"
+    isPlainText = true
+    notAlternative = true
 
 [outputs]
-  home = ["HTML", "RSS", "robots", "JSON"]
+  home = ["HTML", "RSS", "robots", "JSON", "LLMSTXT", "GRADESCSV", "GRADESJSON"]
   section = ["HTML", "RSS"]
   taxonomy = ["HTML"]
   term = ["HTML"]

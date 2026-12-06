@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Magnesium"
 seo_title: "Magnesium for Skin and Sleep: Benefits, Forms & Dosing"
 description: "An essential mineral involved in hundreds of enzymatic processes including skin barrier function, inflammation, and sleep quality — all of which affect skin health."
+seo_description: "Magnesium is involved in barrier function, inflammation and sleep, but there is essentially no direct evidence that supplements improve skin. Evidence and dose."
 category: "Essential Mineral"
 summary: "Magnesium is involved in 600+ enzymatic reactions including DNA repair, inflammation regulation, and barrier function. Deficiency is common and may contribute to inflammatory skin conditions. There is essentially no direct evidence that magnesium supplements improve skin, and the evidence for sleep is limited too."
 evidence_strength: "emerging"

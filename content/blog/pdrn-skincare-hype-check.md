@@ -2,6 +2,7 @@
 title: "PDRN Skincare: Does 'Salmon DNA' Actually Work?"
 seo_title: "PDRN Skincare: Does Salmon DNA Work? Evidence Hype Check"
 description: "PDRN is 2026's breakout skincare ingredient. Here is what the research really shows for PDRN serums and creams, how it differs from PDRN injections, and whether it's worth paying extra for."
+seo_description: "PDRN skincare: what the research shows for serums and creams, how they differ from PDRN injections, and whether they are worth paying extra for."
 short_answer: "Probably not worth paying extra for yet. PDRN has real medical evidence for wound healing, and injected polynucleotides show promise in small, low-quality studies. For creams and serums there is one short, company-linked trial. Grade: emerging."
 date: 2026-12-04
 reviewed: 2026-12-04

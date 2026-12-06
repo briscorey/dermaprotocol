@@ -1,6 +1,7 @@
 ---
 title: "Terms of Use"
 description: "The terms for using DermaProtocol's content and interactive tools."
+seo_description: "The terms for using DermaProtocol's skincare and supplement content and interactive tools: educational information only, not medical advice."
 url: /terms/
 reviewed: 2026-12-03
 ---

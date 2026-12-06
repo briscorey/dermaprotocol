@@ -1,6 +1,6 @@
 ---
 title: "Is it evidence or marketing? Testing skincare claims"
-seo_title: "Evaluating Evidence Lesson: Skincare Claims and the Evidence Pyramid (Ages 13–16)"
+seo_title: "Evidence Pyramid Lesson Plan: Skincare Claims (Ages 13–16)"
 description: "A free lesson for ages 13 to 16 on judging scientific claims: sort made-up skincare adverts by the quality of evidence behind them, using the evidence pyramid. Printable claim cards, sheet and mark scheme."
 lesson: 5
 topic: "Evaluating evidence"

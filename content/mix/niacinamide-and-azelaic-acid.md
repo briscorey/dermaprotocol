@@ -1,8 +1,8 @@
 ---
-title: Can You Use Niacinamide and Azelaic acid Together?
-seo_title: Can You Mix Niacinamide and Azelaic acid?
+title: Can You Use Niacinamide and Azelaic Acid Together?
+seo_title: Can You Mix Niacinamide and Azelaic Acid?
 description: Yes. Both are gentle and suit acne-prone, red or uneven skin.
-seo_description: "Yes. Niacinamide and azelaic acid are both gentle and suit acne-prone, red or uneven skin. Apply azelaic acid first, then niacinamide, with SPF 30+ by day."
+seo_description: 'Yes. Both are gentle and suit acne-prone, red or uneven skin. Apply azelaic acid morning or night, then niacinamide, with SPF 30+ by day.'
 date: '2026-12-04'
 a: niacinamide
 b: azelaic-acid
