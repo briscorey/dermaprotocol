@@ -1,11 +1,11 @@
 {{ define "head" }}
 {{ $items := slice }}
-{{ range $i, $l := sort .Pages "Params.lesson" }}{{ $items = $items | append (dict "@type" "ListItem" "position" (add $i 1) "url" $l.Permalink "name" $l.Title) }}{{ end }}
+{{ range $i, $l := sort (where .Pages "Params.lesson" "!=" nil) "Params.lesson" }}{{ $items = $items | append (dict "@type" "ListItem" "position" (add $i 1) "url" $l.Permalink "name" $l.Title) }}{{ end }}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "CollectionPage" "name" .Title "description" .Description "url" .Permalink "inLanguage" "en-GB" "license" "https://creativecommons.org/licenses/by-nc/4.0/" "isAccessibleForFree" true "audience" (dict "@type" "EducationalAudience" "educationalRole" "teacher") "mainEntity" (dict "@type" "ItemList" "itemListElement" $items) | jsonify | safeJS }}</script>
 {{ end }}
 
 {{ define "main" }}
-{{ $lessons := sort .Pages "Params.lesson" }}
+{{ $lessons := sort (where .Pages "Params.lesson" "!=" nil) "Params.lesson" }}
 <div class="th">
   <header class="hero-v3 th-hero" style="--fc:var(--f-barrier);--fw:var(--f-barrier-w)">
     <div class="container th-hero__grid">
@@ -16,7 +16,7 @@
         <ul class="th-facts">
           <li><b>{{ len $lessons }}</b> ready-to-teach lessons</li>
           <li><b>50 to 60</b> minutes each</li>
-          <li><b>Printable</b> student sheets</li>
+          <li><b>Printable</b> PDF sheets</li>
           <li><b>Free</b> for classroom use</li>
         </ul>
       </div>
@@ -47,7 +47,7 @@
         <h2 class="th-h">How to use a lesson</h2>
         <ol class="th-steps">
           <li>{{ partial "doodle.html" (dict "n" "layers" "size" 30) }}<span><b>Show the diagram.</b> Every lesson embeds one of the site's animated explainers. Put it on the board and let students choose what to try.</span></li>
-          <li>{{ partial "doodle.html" (dict "n" "list" "size" 30) }}<span><b>Print the student sheet.</b> The button on each lesson prints just the sheet: word bank, method, results table and questions.</span></li>
+          <li>{{ partial "doodle.html" (dict "n" "list" "size" 30) }}<span><b>Print the student sheet.</b> The button on each lesson prints just the sheet: word bank, method, results table and questions. Or <a href="#downloads">download it as a PDF</a>.</span></li>
           <li>{{ partial "doodle.html" (dict "n" "flasks" "size" 30) }}<span><b>Run the activity.</b> Equipment, safety notes, expected results and a mark scheme are in the teacher notes.</span></li>
         </ol>
       </div>
@@ -69,6 +69,36 @@
       </li>
       {{ end }}
     </ul>
+
+    <section class="th-dl" id="downloads" aria-labelledby="dl-h">
+      <div class="th-dl__head">
+        <h2 class="th-h th-h--big" id="dl-h">Download all as PDF</h2>
+        <p class="th-dl__lede">Every sheet as a ready-to-print A4 PDF, for photocopying, a VLE or a cover lesson. <span class="hand">no printer settings needed</span></p>
+      </div>
+      <div class="th-dl__all">
+        {{ partial "teach/pdf-link.html" (dict "file" "skin-science-lessons-all-student-sheets.pdf" "label" "All five student sheets" "sub" "one file" "kind" "student") }}
+        {{ partial "teach/pdf-link.html" (dict "file" "skin-science-lessons-all-teacher-notes.pdf" "label" "All five sets of teacher notes" "sub" "one file" "kind" "teacher") }}
+      </div>
+      <ul class="th-dl__list">
+        {{ range $i, $l := $lessons }}{{ $c := $l.Params.colour | default "barrier" }}{{ $slug := $l.File.ContentBaseName }}
+        <li style="--fc:var(--f-{{ $c }});--fw:var(--f-{{ $c }}-w);--i:{{ $i }}">
+          <span class="th-dl__no">{{ $l.Params.lesson }}</span>
+          <a class="th-dl__t" href="{{ $l.RelPermalink }}">{{ $l.Title }}</a>
+          <span class="th-dl__files">
+            {{ partial "teach/pdf-link.html" (dict "file" (printf "%s-student-sheet.pdf" $slug) "label" "Student sheet" "kind" "student") }}
+            {{ partial "teach/pdf-link.html" (dict "file" (printf "%s-teacher-notes.pdf" $slug) "label" "Teacher notes" "kind" "teacher") }}
+          </span>
+        </li>
+        {{ end }}
+      </ul>
+      {{ with site.GetPage "/teach/curriculum-map" }}
+      <a class="th-mapcta" href="{{ .RelPermalink }}">
+        <span class="th-mapcta__ico">{{ partial "doodle.html" (dict "n" "grid" "size" 44) }}</span>
+        <span><b>Curriculum map</b> <span>Which lesson covers cells, light, acids and alkalis, variation or working scientifically, with the NGSS and England KS3 links each lesson names.</span></span>
+        <span class="th-mapcta__go" aria-hidden="true">→</span>
+      </a>
+      {{ end }}
+    </section>
 
     <section class="th-grid2">
       <div class="th-note th-note--inside">
@@ -93,6 +123,28 @@
           <li>Follow your school's own risk assessment and your technician's advice.</li>
         </ul>
       </div>
+    </section>
+
+    <section class="th-kitchen" aria-labelledby="kitchen-h">
+      <h2 class="th-h th-h--big" id="kitchen-h">{{ partial "doodle.html" (dict "n" "flask" "size" 34) }} Kitchen science: at home or in a science club</h2>
+      <p class="th-kitchen__lede">Four of the five activities work with household equipment, so they suit a science club, a home-education session or a homework task with an adult. The safety notes are the same as in class.</p>
+      <ul class="th-kit">
+        {{ $k := slice
+          (dict "slug" "ph-of-skincare-products" "tags" (slice "home" "club") "kit" "Red cabbage, a kettle, a sieve, clear glasses or an ice-cube tray, teaspoons. Test lemon juice, bicarbonate of soda, bar soap, shampoo and shower gel." "safe" "An adult handles the hot water. Wear glasses or goggles, and expect stains. Never test on skin and never taste anything. Leave out drain cleaner, bleach and exfoliating acid peels.")
+          (dict "slug" "uv-light-and-sunscreen" "tags" (slice "home" "club") "kit" "A bag of UV beads (cheap online), small clear bags, cling film or a plastic wallet, a sunscreen, some old fabric and a window." "safe" "Never look at the sun. Use daylight, not a UV torch. Beads are a choking hazard for young children, so keep them in sealed bags. Wash hands after sunscreen.")
+          (dict "slug" "melanin-tanning-and-the-uv-index" "tags" (slice "home" "club") "kit" "A phone or computer with an hourly UV forecast, paper and a pencil. Optional: a bag of UV beads on a windowsill, checked every hour." "safe" "No hazards indoors. If you check beads outside, never look at the sun.")
+          (dict "slug" "evidence-or-marketing" "tags" (slice "home" "club") "kit" "The printed claim cards and two highlighters. Packaging and adverts from home make good extra examples." "safe" "No practical hazards. Question the claims, not anyone's choices.")
+          (dict "slug" "skin-layers-and-cells" "tags" (slice "club") "kit" "Clear sticky tape and a microscope that magnifies about 100 times. A magnifying glass shows the flakes on the tape, but not the separate cells." "safe" "Your own unbroken skin only. Leave out the methylene blue stain at home: it needs eye protection and stains.")
+        }}
+        {{ range $i, $x := $k }}{{ with site.GetPage (printf "/teach/%s" $x.slug) }}{{ $c := .Params.colour | default "barrier" }}
+        <li style="--fc:var(--f-{{ $c }});--fw:var(--f-{{ $c }}-w);--i:{{ $i }}">
+          <p class="th-kit__h"><span class="th-kit__ico">{{ partial "doodle.html" (dict "n" (.Params.icon | default "flask") "size" 30) }}</span><a href="{{ .RelPermalink }}">Lesson {{ .Params.lesson }}: {{ .Params.practical.title }}</a></p>
+          <p class="th-kit__tags">{{ if in $x.tags "home" }}<i class="th-tag th-tag--home">At home</i>{{ end }}{{ if in $x.tags "club" }}<i class="th-tag th-tag--club">Science club</i>{{ end }}{{ if not (in $x.tags "home") }}<i class="th-tag th-tag--kit">Needs a microscope</i>{{ end }}</p>
+          <p class="th-kit__p"><b>You need:</b> {{ $x.kit }}</p>
+          <p class="th-kit__p th-kit__safe">{{ partial "doodle.html" (dict "n" "warning" "size" 20) }}<span><b>Safety:</b> {{ $x.safe }}</span></p>
+        </li>
+        {{ end }}{{ end }}
+      </ul>
     </section>
 
     <section class="th-licence">
