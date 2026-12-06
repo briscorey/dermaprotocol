@@ -12,7 +12,7 @@ what_it_does: |
 
   There are two categories of UV filters:
   - **Chemical (organic) filters** — Absorb UV radiation and convert it to heat. Examples: avobenzone, homosalate, octisalate, newer generation filters like Tinosorb S/M, Uvinul A Plus, mexoryl SX/XL.
-  - **Mineral (inorganic) filters** — Primarily scatter and reflect UV. Zinc oxide and titanium dioxide. Better tolerated by sensitive/reactive skin. Zinc oxide provides the broadest single-filter UVA protection.
+  - **Mineral (inorganic) filters** — Zinc oxide and titanium dioxide. Despite the "physical blocker" label, they protect mainly by absorbing UV; lab measurements show they reflect only about 4–5% of it ([Mineral vs Chemical Sunscreen](/comparisons/mineral-vs-chemical-sunscreen/)). Better tolerated by sensitive/reactive skin. Zinc oxide provides the broadest single-filter UVA protection.
 
   Modern European and Asian sunscreens typically offer superior UVA protection compared to US-market products, due to access to newer-generation filters (Tinosorb S, Tinosorb M, Uvinul A Plus) not yet approved by the FDA.
 

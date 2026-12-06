@@ -2,7 +2,7 @@ ingredient,type,family,outcome,grade,sources,page
 {{- range sort (union (where site.RegularPages "Section" "ingredients") (where site.RegularPages "Section" "supplements")) "Title" -}}
 {{- $p := . -}}{{- $f := partial "family.html" . -}}
 {{- range .Params.evidence -}}
-{{- $refs := slice -}}{{- range .refs -}}{{- with index site.Data.references . -}}{{- $refs = $refs | append (cond (isset . "doi") (printf "https://doi.org/%s" .doi) (printf "https://pubmed.ncbi.nlm.nih.gov/%s/" .pmid)) -}}{{- end -}}{{- end -}}
+{{- $refs := slice -}}{{- range .refs -}}{{- with index site.Data.references . -}}{{- $refs = $refs | append (cond (isset . "doi") (printf "https://doi.org/%s" .doi) (cond (isset . "pmid") (printf "https://pubmed.ncbi.nlm.nih.gov/%s/" .pmid) .url)) -}}{{- end -}}{{- end -}}
 {{- $cells := slice -}}
 {{- range (slice $p.Title (cond (eq $p.Section "supplements") "Oral supplement" "Topical") $f.label .outcome .grade (delimit $refs " ") $p.Permalink) -}}{{- $cells = $cells | append (printf "\"%s\"" (replace (string .) "\"" "\"\"")) -}}{{- end }}
 {{ delimit $cells "," }}

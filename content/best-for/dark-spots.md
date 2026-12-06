@@ -50,6 +50,7 @@ related:
 - /ingredients/azelaic-acid/
 - /ingredients/tranexamic-acid/
 - /comparisons/niacinamide-vs-vitamin-c/
+- /best-for/acne-marks/
 ---
 
 <div class="detail-section"><h2 class="detail-section__title">How to put it together</h2><div class="detail-section__body">

@@ -154,3 +154,19 @@ zinc:
   preg: caution
   family: supplement
   facts: {dose: "30 mg a day for acne (as studied)", take: "With food", watch: "Copper loss; antibiotics", pregnancy: "Don't double up"}
+biotin:
+  preg: caution
+  family: supplement
+  facts: {dose: "Adults need 30 mcg a day; food usually covers it", take: "Only if deficient", watch: "False blood test results", pregnancy: "Ask first; no high doses"}
+polypodium-leucotomos:
+  preg: avoid
+  family: supplement
+  facts: {dose: "240 mg twice a day (as studied)", take: "Daily during sun exposure", watch: "Not a sunscreen substitute", pregnancy: "Avoid (no data)"}
+glutathione:
+  preg: avoid
+  family: supplement
+  facts: {dose: "250–500 mg a day (as studied)", take: "Effects fade on stopping", watch: "Avoid injections and drips", pregnancy: "Avoid"}
+hyaluronic-acid-oral:
+  preg: caution
+  family: supplement
+  facts: {dose: "120 mg a day (as studied)", take: "Any time, daily", watch: "Mostly manufacturer-run trials", pregnancy: "No data; use topical"}

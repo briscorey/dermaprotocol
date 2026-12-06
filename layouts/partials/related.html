@@ -1,11 +1,77 @@
-{{/* Related pages from front matter `related: ["/protocols/acne/", ...]` */}}
-{{ with .Params.related }}
+{{/* "Related reading": 3-6 internal links at the end of a page.
+     Order: hand-picked `related: ["/protocols/acne/", ...]` front matter first, then
+     pages about the same ingredient (comparisons/guides that name it in the title, pages
+     that hand-pick it, guides that discuss it most; or, on a comparison/mix/guide page, the
+     ingredients it names and their comparisons), then pages sharing tags (Hugo [related]),
+     then same-section pages. "Can I mix" pages are listed by their own blocks, so they
+     only appear here when hand-picked. */}}
+{{ $self := . }}
+{{ $max := 6 }}
+{{ $seen := slice .RelPermalink }}
+{{ $picks := slice }}
+{{ $ok := slice "ingredients" "supplements" "comparisons" "protocols" "best-for" "blog" }}
+
+{{/* 1. Hand-picked */}}
+{{ range .Params.related }}{{ with site.GetPage . }}{{ if not (in $seen .RelPermalink) }}{{ $seen = $seen | append .RelPermalink }}{{ $picks = $picks | append . }}{{ end }}{{ end }}{{ end }}
+
+{{/* 2. Same ingredient, matched by name (title without the bracketed part) */}}
+{{ $profiles := where site.RegularPages "Section" "in" (slice "ingredients" "supplements") }}
+{{ $articles := where site.RegularPages "Section" "in" (slice "comparisons" "blog" "protocols" "best-for") }}
+{{ $ent := slice }}
+{{ if in (slice "ingredients" "supplements") .Section }}
+  {{ $re := partial "entity-re.html" . }}
+  {{/* a. comparisons/guides with this ingredient in the title */}}
+  {{ range sort (where $articles "Section" "in" (slice "comparisons" "blog")) "Section" }}{{ if findRE $re (lower .Title) 1 }}{{ $ent = $ent | append . }}{{ end }}{{ end }}
+  {{/* b. pages that hand-pick this page in their own `related` list */}}
+  {{ range $articles }}{{ if in (.Params.related | default slice) $self.RelPermalink }}{{ $ent = $ent | append . }}{{ end }}{{ end }}
+  {{/* c. guides and protocols that discuss it most (3+ mentions) */}}
+  {{ $hits := slice }}
+  {{ range where $articles "Section" "in" (slice "blog" "protocols") }}{{ $n := len (findRE $re (lower .Plain)) }}{{ if ge $n 3 }}{{ $hits = $hits | append (dict "p" . "n" $n) }}{{ end }}{{ end }}
+  {{ range first 3 (sort $hits "n" "desc") }}{{ $ent = $ent | append .p }}{{ end }}
+{{ else }}
+  {{ $named := slice }}
+  {{ with .Params.a_link }}{{ with site.GetPage . }}{{ $named = $named | append . }}{{ end }}{{ end }}
+  {{ with .Params.b_link }}{{ with site.GetPage . }}{{ $named = $named | append . }}{{ end }}{{ end }}
+  {{ $t := lower .Title }}
+  {{ range $profiles }}
+    {{ $re := partial "entity-re.html" . }}
+    {{ if findRE $re $t 1 }}{{ $named = $named | append . }}{{ end }}
+  {{ end }}
+  {{/* protocols, best-for and guides: the ingredients they discuss most (3+ mentions) */}}
+  {{ if and (lt (len $named) 2) (in (slice "protocols" "best-for" "blog") .Section) }}
+    {{ $body := lower $self.Plain }}{{ $hits := slice }}
+    {{ range $profiles }}{{ $n := len (findRE (partial "entity-re.html" .) $body) }}{{ if ge $n 3 }}{{ $hits = $hits | append (dict "p" . "n" $n) }}{{ end }}{{ end }}
+    {{ range first 3 (sort $hits "n" "desc") }}{{ $named = $named | append .p }}{{ end }}
+  {{ end }}
+  {{ $ent = $named }}
+  {{/* comparisons that share one of the named ingredients */}}
+  {{ range $named }}
+    {{ $re := partial "entity-re.html" . }}
+    {{ range where site.RegularPages "Section" "comparisons" }}{{ if findRE $re (lower .Title) 1 }}{{ $ent = $ent | append . }}{{ end }}{{ end }}
+  {{ end }}
+{{ end }}
+{{ range $ent }}{{ if and (lt (len $picks) $max) (not (in $seen .RelPermalink)) }}{{ $seen = $seen | append .RelPermalink }}{{ $picks = $picks | append . }}{{ end }}{{ end }}
+
+{{/* 3. Shared tags: same section first (at most 2), then any section */}}
+{{ $tagRel := site.RegularPages.Related . }}
+{{ $n := 0 }}
+{{ range where $tagRel "Section" .Section }}{{ if and (lt $n 2) (lt (len $picks) $max) (in $ok .Section) (not (in $seen .RelPermalink)) }}{{ $seen = $seen | append .RelPermalink }}{{ $picks = $picks | append . }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+{{ range $tagRel }}{{ if and (lt (len $picks) $max) (in $ok .Section) (not (in $seen .RelPermalink)) }}{{ $seen = $seen | append .RelPermalink }}{{ $picks = $picks | append . }}{{ end }}{{ end }}
+
+{{/* 4. Top up so there are always at least 3 */}}
+{{ if eq .Section "mix" }}{{ with site.GetPage "/blog/what-not-to-mix-skincare" }}{{ if and (lt (len $picks) 3) (not (in $seen .RelPermalink)) }}{{ $seen = $seen | append .RelPermalink }}{{ $picks = $picks | append . }}{{ end }}{{ end }}{{ end }}
+{{ if lt (len $picks) 3 }}
+  {{ range (where site.RegularPages "Section" .Section).ByWeight }}{{ if and (lt (len $picks) 3) (not (in $seen .RelPermalink)) }}{{ $seen = $seen | append .RelPermalink }}{{ $picks = $picks | append . }}{{ end }}{{ end }}
+{{ end }}
+
+{{ $labels := dict "ingredients" "Ingredient" "supplements" "Supplement" "comparisons" "Comparison" "protocols" "Protocol" "best-for" "Best for" "blog" "Guide" "mix" "Can I mix?" }}
+{{ with $picks }}
 <div class="detail-section reveal" id="related">
-  <h2 class="detail-section__title">Related on DermaProtocol</h2>
+  <h2 class="detail-section__title">Related reading</h2>
   <div class="related-grid">
-  {{ range . }}{{ with site.GetPage . }}
-    <a class="related-card" href="{{ .RelPermalink }}"><span class="related-card__k">{{ with .Params.goal }}{{ . }}{{ else }}{{ humanize .Section }}{{ end }}</span><b>{{ .Title }}</b><span class="related-card__d">{{ .Description | truncate 110 }}</span></a>
-  {{ end }}{{ end }}
+  {{ range . }}
+    <a class="related-card" href="{{ .RelPermalink }}"><span class="related-card__k">{{ with .Params.goal }}{{ . }}{{ else }}{{ index $labels .Section | default (humanize .Section) }}{{ end }}</span><b>{{ .Title }}</b><span class="related-card__d">{{ .Description | truncate 110 }}</span></a>
+  {{ end }}
   </div>
 </div>
 {{ end }}

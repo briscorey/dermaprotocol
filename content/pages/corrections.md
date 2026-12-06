@@ -1,6 +1,6 @@
 ---
 title: "Corrections Log"
-seo_title: "Corrections Log: Every Change to DermaProtocol's Facts and Grades"
+seo_title: "Corrections Log: Every Fact and Grade We Have Changed"
 description: "A public, dated list of every correction to a fact, figure or evidence grade on DermaProtocol, and why it changed."
 url: /corrections/
 layout: corrections
