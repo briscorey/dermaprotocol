@@ -1,8 +1,9 @@
 ---
-title: "The DermaProtocol Evidence Scorecard"
-seo_title: "Skincare & Supplement Evidence Scorecard: Every Claim Graded"
-description: "Every outcome claimed for 20 skincare ingredients and 15 supplements, graded from strong to evidence against, in one colour-coded table you can download."
-short_answer: "Across the ingredients and supplements we cover, only a minority of claimed benefits have strong evidence. Sunscreen, prescription retinoids, benzoyl peroxide and azelaic acid stand out; most supplement claims are limited or emerging."
+title: "The Skincare Evidence Scorecard 2026"
+seo_title: "The Skincare Evidence Scorecard 2026: Every Claim Graded"
+description: "DermaProtocol's original study: every claim made for popular skincare ingredients and supplements, graded from strong to evidence against, with charts, the full table and free data."
+seo_description: "DermaProtocol graded every claim made for popular skincare ingredients and supplements. Key findings, hand-drawn charts and free CSV and JSON data."
+short_answer: "Only a minority of claims made for popular skincare ingredients and supplements have strong evidence, and topical ingredients are better supported than oral supplements. The numbers on this page are calculated from DermaProtocol's grading data."
 url: /evidence-scorecard/
 layout: evidence-scorecard
 outputs: ["HTML", "CSV"]

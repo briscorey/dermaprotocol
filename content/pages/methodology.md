@@ -14,7 +14,7 @@ We do not amplify marketing claims or recommend products based on popularity. We
 
 ## Our Evidence Grading System
 
-Every ingredient and recommendation on DermaProtocol carries an evidence grade. These grades reflect the quality and consistency of available human research for specific outcomes — not our personal opinions.
+Every ingredient and recommendation on DermaProtocol carries an evidence grade. These grades reflect the quality and consistency of available human research for specific outcomes — not our personal opinions. To see how the grades add up across every ingredient and supplement we cover, read our study, [The Skincare Evidence Scorecard 2026](/evidence-scorecard/).
 
 <div class="detail-section" style="margin-top:var(--sp-6)">
 <div class="detail-section__body">
@@ -131,4 +131,4 @@ If you believe any content on DermaProtocol contains an error, misrepresents a s
 
 ## Open Data
 
-Every grade on this site is available as data: [evidence-grades.csv](/evidence-grades.csv) and [evidence-grades.json](/evidence-grades.json) list each ingredient and supplement outcome with its grade and page, and the [Evidence Scorecard](/evidence-scorecard/) adds the sources behind each one. [llms.txt](/llms.txt) is a plain-text map of every ingredient, supplement, comparison, protocol and lesson page for AI assistants and other tools.
+Every grade on this site is available as data: [evidence-grades.csv](/evidence-grades.csv) and [evidence-grades.json](/evidence-grades.json) list each ingredient and supplement outcome with its grade and page, and the [Evidence Scorecard](/evidence-scorecard/) adds the sources behind each one. Our original study, [The Skincare Evidence Scorecard 2026](/evidence-scorecard/), summarises all of these grades (how many are strong, how topical ingredients compare with supplements, and which popular items are overhyped) with charts and a suggested citation; the data is free to reuse under CC BY 4.0. [llms.txt](/llms.txt) is a plain-text map of every ingredient, supplement, comparison, protocol and lesson page for AI assistants and other tools.

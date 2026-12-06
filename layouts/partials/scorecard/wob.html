@@ -1,0 +1,16 @@
+{{- /* A hand-drawn (slightly wobbly) rectangle as an SVG path. Seeded, so the same input always draws the same shape.
+     Usage: partial "scorecard/wob.html" (dict "x" 0 "y" 0 "w" 100 "h" 40 "s" 3 "a" 1.5) */ -}}
+{{- $x := float .x -}}{{- $y := float .y -}}{{- $w := float .w -}}{{- $h := float .h -}}
+{{- $a := float (.a | default 1.5) -}}{{- $seed := int (.s | default 1) -}}
+{{- $j := slice -}}
+{{- range seq 12 }}{{ $j = $j | append (mul $a (div (float (sub (mod (add (mul (add $seed 3) 7919) (mul . 104729)) 9) 4)) 4.0)) }}{{ end -}}
+{{- $f := "%.1f" -}}
+{{- $pts := slice
+  (printf "M%s %s" (printf $f (add $x (index $j 0))) (printf $f (add $y (index $j 1))))
+  (printf "Q%s %s %s %s" (printf $f (add $x (div $w 2))) (printf $f (add $y (index $j 2))) (printf $f (add $x $w (index $j 3))) (printf $f (add $y (index $j 4))))
+  (printf "Q%s %s %s %s" (printf $f (add $x $w (index $j 5))) (printf $f (add $y (div $h 2))) (printf $f (add $x $w (index $j 6))) (printf $f (add $y $h (index $j 7))))
+  (printf "Q%s %s %s %s" (printf $f (add $x (div $w 2))) (printf $f (add $y $h (index $j 8))) (printf $f (add $x (index $j 9))) (printf $f (add $y $h (index $j 10))))
+  (printf "Q%s %s %s %s" (printf $f (add $x (index $j 11))) (printf $f (add $y (div $h 2))) (printf $f (add $x (index $j 0))) (printf $f (add $y (index $j 1))))
+  "Z"
+-}}
+{{- return delimit $pts "" -}}
