@@ -1,0 +1,9 @@
+{{- /* /evidence-grades.json — same rows as /evidence-grades.csv, plus metadata. */ -}}
+{{- $rows := slice -}}
+{{- range sort (union (where site.RegularPages "Section" "ingredients") (where site.RegularPages "Section" "supplements")) "Title" -}}
+{{- $p := . -}}
+{{- range .Params.evidence -}}
+{{- $rows = $rows | append (dict "item" $p.Title "type" (cond (eq $p.Section "supplements") "supplement" "ingredient") "outcome" (.outcome | plainify | htmlUnescape) "grade" .grade "url" $p.Permalink) -}}
+{{- end -}}
+{{- end -}}
+{{- dict "name" (printf "%s evidence grades" site.Title) "description" "Every outcome claimed for each skincare ingredient and oral supplement on the site, with its evidence grade." "methodology" (absURL "/methodology/") "grades" (slice "strong" "moderate" "limited" "emerging" "against") "count" (len $rows) "rows" $rows | jsonify (dict "indent" "  ") -}}

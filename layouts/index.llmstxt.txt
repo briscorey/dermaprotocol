@@ -1,0 +1,41 @@
+{{- /* /llms.txt — plain-text map of the site for language models (llmstxt.org format). Built from front matter; no hand-maintained lists. */ -}}
+{{- $clean := `\s+` -}}
+# {{ site.Title }}
+
+> An independent, evidence-graded reference for skincare ingredients, oral supplements, routines and ingredient combinations: what works, what is safe, what to use together and what to skip. Written in British English. General educational information, not medical advice.
+
+Every benefit claimed for an ingredient or supplement is graded separately against published human research, using five grades:
+
+- strong: at least two adequately sized randomised controlled trials, or a systematic review or meta-analysis of them, with consistent, noticeable effects
+- moderate: some positive trials with clear limitations (small, short, manufacturer-funded or inconsistent)
+- limited: few human studies, mainly observational data or small pilot trials with mixed results
+- emerging: mainly cell or animal studies, with little or no meaningful human evidence
+- against ("evidence against"): the research contradicts the claimed benefit
+
+Full grading method: {{ absURL "/methodology/" }}
+All grades as data: {{ absURL "/evidence-grades.csv" }} (also {{ absURL "/evidence-grades.json" }}); the scorecard with sources is at {{ absURL "/evidence-scorecard/" }}
+Corrections log: {{ absURL "/corrections/" }}
+{{- $sections := slice
+  (dict "s" "ingredients" "h" "Skincare ingredients")
+  (dict "s" "supplements" "h" "Oral supplements")
+  (dict "s" "comparisons" "h" "Comparisons")
+  (dict "s" "protocols" "h" "Protocols (step-by-step routines)")
+  (dict "s" "best-for" "h" "Best ingredients by skin concern")
+  (dict "s" "teach" "h" "Teaching resources (free lesson plans, ages 11–16)")
+-}}
+{{- range $sections }}
+{{- $sec := .s }}
+
+## {{ .h }}
+{{ range sort (where site.RegularPages "Section" $sec) "Title" }}
+{{- $sum := .Params.short_answer | default .Params.summary | default .Description | plainify | htmlUnescape | replaceRE $clean " " | strings.TrimSpace }}
+- [{{ .Title }}]({{ .Permalink }}): {{ $sum }}
+{{- with .Params.evidence }} Grades: {{ range $i, $e := . }}{{ if $i }}; {{ end }}{{ $e.outcome | plainify | htmlUnescape }}: {{ $e.grade }}{{ end }}.{{ end }}
+{{- end }}
+{{- end }}
+
+## Optional
+
+- [Can I mix…? ingredient combinations]({{ absURL "/mix/" }}): which skincare ingredients and supplements can be used together, at different times, or not at all.
+- [Blog]({{ absURL "/blog/" }}): longer guides and hype checks on new ingredients.
+- [About]({{ absURL "/about/" }}): who writes the site and how it stays independent.

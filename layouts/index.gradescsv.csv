@@ -1,0 +1,10 @@
+{{- /* /evidence-grades.csv — one row per graded outcome, from the same `evidence` front matter the grade chips use. Sources per outcome: /evidence-scorecard/evidence-scorecard.csv */ -}}
+item,type,outcome,grade,url
+{{- range sort (union (where site.RegularPages "Section" "ingredients") (where site.RegularPages "Section" "supplements")) "Title" -}}
+{{- $p := . -}}
+{{- range .Params.evidence -}}
+{{- $cells := slice -}}
+{{- range (slice $p.Title (cond (eq $p.Section "supplements") "supplement" "ingredient") (.outcome | plainify | htmlUnescape) .grade $p.Permalink) -}}{{- $cells = $cells | append (printf "\"%s\"" (replace (string .) "\"" "\"\"")) -}}{{- end }}
+{{ delimit $cells "," }}
+{{- end -}}
+{{- end }}
