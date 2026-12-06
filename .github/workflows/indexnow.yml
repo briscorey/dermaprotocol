@@ -1,0 +1,74 @@
+# Tell Bing and the other IndexNow engines which pages changed, after Cloudflare Pages deploys main.
+# Cloudflare builds and deploys the site itself; this job only rebuilds the sitemap locally to know
+# which URLs exist, waits for the deploy, then runs tools/indexnow.py. See docs/indexnow.md.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Ping every URL in the sitemap (otherwise: pages changed in the last commit)"
+        type: boolean
+        default: false
+      dry_run:
+        description: "Print the payload only; send nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out (full history, for git lastmod and --changed-since)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install Hugo 0.147.7 extended
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "0.147.7"
+          extended: true
+
+      - name: Build (for sitemap.xml)
+        run: hugo --quiet -d public
+
+      - name: Wait for Cloudflare Pages to deploy
+        if: github.event_name == 'push'
+        run: sleep 180
+
+      - name: Send changed URLs to IndexNow
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          ALL: ${{ inputs.all }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          extra=()
+          if [ "${DRY_RUN:-false}" = "true" ]; then extra+=(--dry-run); fi
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            if [ "${ALL:-false}" = "true" ]; then
+              echo "Manual run: every sitemap URL"
+              python3 tools/indexnow.py --sitemap public/sitemap.xml "${extra[@]}"
+            else
+              echo "Manual run: pages changed in the last commit"
+              python3 tools/indexnow.py --sitemap public/sitemap.xml --changed-since HEAD~1 --fallback-all "${extra[@]}"
+            fi
+          elif [ -z "${BEFORE}" ] || [[ "${BEFORE}" =~ ^0+$ ]]; then
+            echo "First push to this branch (no previous commit): every sitemap URL"
+            python3 tools/indexnow.py --sitemap public/sitemap.xml "${extra[@]}"
+          else
+            echo "Pages changed since ${BEFORE}"
+            python3 tools/indexnow.py --sitemap public/sitemap.xml --changed-since "${BEFORE}" --fallback-all "${extra[@]}"
+          fi

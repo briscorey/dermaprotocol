@@ -40,10 +40,27 @@ Responses: `200`/`202` accepted; `403` key file not found or wrong; `422` URL no
 Bing Webmaster Tools → **IndexNow** shows submitted URLs and when Bing fetched them. URL Inspection
 shows whether a page is indexed.
 
-## Possible automation (not set up)
+## Automation: GitHub Action
 
-Cloudflare Pages has no post-deploy hook in this repo. Options, in order of simplicity:
+`.github/workflows/indexnow.yml` runs on every push to `main`:
 
-1. Run the script by hand after merging a batch of content changes.
-2. A GitHub Action on push to `main` that waits for the deploy, builds the sitemap and runs
-   `python3 tools/indexnow.py --changed-since ${{ github.event.before }}`.
+1. checks out the repo with full history (`fetch-depth: 0`, so git lastmod and `--changed-since` work);
+2. installs Hugo 0.147.7 extended and builds `public/` (only to get `sitemap.xml`; Cloudflare Pages
+   still does the real build and deploy);
+3. waits 180 seconds for Cloudflare Pages to finish deploying;
+4. runs `python3 tools/indexnow.py --changed-since <previous main SHA> --fallback-all`, so only pages
+   whose `content/` file changed in that push are sent. On a branch's first push GitHub sends an all-zero
+   "before" SHA; the workflow then sends every sitemap URL (as does `--fallback-all` if the old SHA is
+   missing after a force-push).
+
+Layout-only changes ping nothing, by design. No secrets are needed (the key is public).
+
+Manual runs (Actions tab → IndexNow → Run workflow, or the GitHub CLI):
+
+```bash
+gh workflow run indexnow.yml --repo briscorey/dermaprotocol --ref main -f all=true    # every sitemap URL
+gh workflow run indexnow.yml --repo briscorey/dermaprotocol --ref main                # pages changed in the last commit
+gh workflow run indexnow.yml --repo briscorey/dermaprotocol --ref main -f all=true -f dry_run=true  # just print
+```
+
+Use `all=true` sparingly (a new section, or after a big batch of edits): see the warning above.
