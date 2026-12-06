@@ -12,8 +12,10 @@ enableGitInfo = true
   pagerSize = 20
 
 [frontmatter]
-  # An explicit `lastmod:` wins; otherwise the last git commit that touched the file.
-  lastmod = ["lastmod", ":git", "date", "publishDate"]
+  # An explicit `lastmod:` wins, then the evidence-review date, then the page date.
+  # Git is only the last resort: Cloudflare Pages builds from a shallow clone, so
+  # ":git" gives every page the date of the latest commit.
+  lastmod = ["lastmod", "reviewed", "date", "publishDate", ":git"]
 
 [related]
   # Used by the "Related reading" block (layouts/partials/related.html).
