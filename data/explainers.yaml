@@ -48,6 +48,8 @@ comparisons/adapalene-vs-retinol: [retinoid-pathway, acne-pathway]
 comparisons/salicylic-acid-vs-benzoyl-peroxide: [acne-pathway, exfoliation]
 comparisons/mineral-vs-chemical-sunscreen: [uv-sunscreen]
 comparisons/azelaic-acid-vs-niacinamide: [melanin-pathway, acne-pathway]
+comparisons/tretinoin-vs-isotretinoin: [retinoid-pathway, acne-pathway]
+comparisons/retinol-vs-bakuchiol: [retinoid-pathway, photoageing]
 
 protocols/acne: [acne-pathway, results-timeline]
 protocols/anti-ageing: [photoageing, uv-sunscreen, retinoid-pathway]

@@ -43,7 +43,7 @@ topical_interaction: |
 
   **Oral zinc and topical benzoyl peroxide:** Both have antibacterial properties against *C. acnes*. Using both may provide additive bacterial reduction. No interaction concerns.
 
-  **Oral zinc and oral antibiotics for acne:** Some studies suggest oral zinc may be an alternative to antibiotics for mild-moderate inflammatory acne, avoiding antibiotic resistance concerns. Discuss with your dermatologist if considering this substitution.
+  **Oral zinc and oral antibiotics for acne:** Zinc is sometimes suggested as a way to avoid antibiotics and antibiotic resistance, but in head-to-head trials it generally worked less well than tetracycline-class antibiotics (see "Zinc compared with oral antibiotics" under Key Research). Don't swap one for the other without talking to your doctor, and if you take both, keep the doses apart (see Safety).
 caution_profile: "Nausea is the most common side effect, especially on an empty stomach or with zinc sulfate. Long-term intake above 40mg/day can deplete copper (symptoms include fatigue, anaemia, neurological changes). Do not exceed 40mg elemental zinc daily without medical supervision. Zinc can interact with certain antibiotics (tetracyclines, quinolones) — separate by at least 2 hours."
 who_benefits: "People with inflammatory acne (especially if dietary zinc intake is low), those with slow wound healing, and anyone with confirmed or suspected zinc deficiency. Vegetarians and vegans are at higher risk of low zinc status due to phytate-rich diets reducing absorption."
 common_mistakes:
@@ -59,15 +59,23 @@ key_studies: |
 
   **Brandt (2013):** Systematic review of oral and topical zinc for acne, concluding that the quality of evidence is limited. (*Journal of Drugs in Dermatology*)
 
+  **Zinc compared with oral antibiotics for acne.** Three double-blind trials have compared oral zinc directly with a tetracycline-class antibiotic:
+
+  - **Michaëlsson et al. (1977):** 37 people with moderate to severe acne took zinc or oxytetracycline for 12 weeks. Acne scores fell by about 70% in both groups, with no difference between them. The smallest of the three trials. (*British Journal of Dermatology*)
+  - **Cunliffe et al. (1979):** 48 people took a zinc sulphate/citrate complex or tetracycline for 3 months. Tetracycline was far better; zinc only significantly reduced pustules, and only by the third month. (*British Journal of Dermatology*)
+  - **Dreno et al. (2001):** the largest trial (332 people, described above). Twice as many people reached the trial's success mark (inflamed spots down by more than two-thirds) on minocycline as on 30mg zinc.
+
+  Taken together, zinc does something for inflamed acne but is generally less effective than an antibiotic. Side effects were similar in kind: in the Dreno trial most side effects with both zinc and minocycline were gastrointestinal and moderate. US acne guidelines strongly recommend oral doxycycline (and conditionally minocycline), advise limiting antibiotic use and pairing it with topical treatment, and do not include zinc among their recommendations. Zinc can cause nausea, stomach upset and vomiting, and long-term intake above the 40mg upper limit can lower copper levels, which can lead to anaemia and nerve problems. So zinc is not a like-for-like replacement for an antibiotic; it is something to discuss with your doctor, kept within safe limits. (*Dermatology*; *Journal of the American Academy of Dermatology*; NIH Office of Dietary Supplements)
+
   **Penttilä et al. (1975):** Zinc taken at the same time cut tetracycline absorption by about a third; doxycycline absorption was not significantly changed in this small study. Medicine leaflets still advise spacing minerals from tetracycline-class antibiotics. (*European Journal of Clinical Pharmacology*)
 timeline: "Initial effects on inflammation may begin at 4–6 weeks. Acne studies typically show meaningful improvement at 8–12 weeks. Wound healing support is more immediate if deficiency is corrected."
-reviewed: 2026-12-03
+reviewed: 2026-12-06
 evidence:
   - outcome: "Inflamed acne"
     grade: limited
     note: "Helps somewhat, but less than standard antibiotics in a head-to-head trial; not recommended in major acne guidelines."
-    refs: [yee2020, dreno2001, brandt2013, reynolds2024]
-references: [yee2020, dreno2001, brandt2013, reynolds2024, penttila1975]
+    refs: [yee2020, dreno2001, michaelsson1977, cunliffe1979, brandt2013, reynolds2024]
+references: [yee2020, dreno2001, brandt2013, reynolds2024, penttila1975, michaelsson1977, cunliffe1979, odszinc]
 safety:
   pregnancy: "Pregnancy multivitamins usually contain zinc; don't take extra unless advised."
   medications: "Zinc can reduce absorption of tetracycline antibiotics (shown most clearly for tetracycline itself; often prescribed for acne) and quinolones. Take them at least 2 hours before or 4–6 hours after zinc. Zinc can also reduce absorption of penicillamine."

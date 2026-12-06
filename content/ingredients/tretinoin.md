@@ -20,7 +20,7 @@ best_use_cases:
   - "Post-inflammatory hyperpigmentation"
   - "Skin texture and pore appearance improvement"
   - "Actinic keratoses (adjunctive use)"
-who_benefits: "Adults with moderate-to-severe photoageing, persistent acne not responding to OTC retinoids, or those seeking the most evidence-backed anti-ageing topical available. Requires prescription in most countries."
+who_benefits: "Adults with moderate-to-severe photoageing, persistent acne not responding to OTC retinoids, or those seeking the most evidence-backed anti-ageing topical available. Requires prescription in most countries. Not to be confused with isotretinoin, an oral medicine for severe acne: see [Tretinoin vs Isotretinoin](/comparisons/tretinoin-vs-isotretinoin/)."
 caution_profile: "Tretinoin causes significant irritation during the retinisation period (typically 4–12 weeks): dryness, peeling, redness, stinging, and increased sun sensitivity. Start at the lowest concentration (0.025%) every other night. Always use sunscreen. Do not use in pregnancy: oral retinoids cause birth defects, and topical tretinoin is avoided as a precaution. Not recommended while breastfeeding. Can cause purging (temporary acne worsening) in the first 4–8 weeks."
 common_mistakes:
   - "Starting at too high a concentration (0.05% or 0.1%) without building tolerance"
