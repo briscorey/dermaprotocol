@@ -22,6 +22,7 @@
         <p class="verdict__why">{{ $p.short_answer }}</p>
       </div>
     </div>
+    {{ partial "next-step.html" . }}
 
     {{ partial "explainer.html" (dict "name" "mix-clock" "page" . "focus" .File.ContentBaseName) }}
     {{ partial "page-explainers.html" . }}

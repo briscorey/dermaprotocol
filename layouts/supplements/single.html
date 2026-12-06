@@ -2,6 +2,7 @@
 {{ partial "profile-hero.html" . }}
 <div class="detail-content">
   <div class="container--narrow fam--{{ (partial "family.html" .).key }}">
+    {{ partial "next-step.html" . }}
     <nav class="jump" aria-label="Jump to section">{{ if .Params.evidence }}<a href="#evidence-by-outcome">Evidence</a>{{ end }}{{ if or .Params.dosing .Params.best_use_cases }}<a href="#how-to-use">How to use</a>{{ end }}<a href="#safety">Safety</a>{{ if .Params.combines_well }}<a href="#combining">Combining</a>{{ end }}<a href="#references">Sources</a></nav>
     {{ partial "snapshot.html" . }}
     {{ with .Params.what_it_does }}

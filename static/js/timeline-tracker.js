@@ -71,9 +71,13 @@ spf:{name:"Daily Sunscreen (SPF 30+)",cat:"Photoprotection",phases:[
 var ITEMS=Object.keys(TL).map(function(id){return {id:id,name:TL[id].name,cat:TL[id].cat}});
 var PAGE={retinol:"/ingredients/retinol/",tretinoin:"/ingredients/tretinoin/",vitamin_c:"/ingredients/vitamin-c/",niacinamide:"/ingredients/niacinamide/",azelaic:"/ingredients/azelaic-acid/",aha:"/ingredients/glycolic-acid/",collagen_supp:"/supplements/collagen-peptides/",omega3_supp:"/supplements/omega-3/",zinc_supp:"/supplements/zinc/",spf:"/ingredients/sunscreen/"};
 var root=document.getElementById("timelineApp"),selId=null,startDate="",KEY="dp-timeline";
-(function(){var q=new URLSearchParams(location.search),i=q.get("i"),d=q.get("d");
+(function(){var q=new URLSearchParams(location.search),i=q.get("i")||q.get("add"),d=q.get("d"),sv=null;
+  try{sv=JSON.parse(localStorage.getItem(KEY)||"null");}catch(e){}
+  /* ?add= also takes a site slug (vitamin-c, zinc, glycolic-acid): map it through PAGE */
+  if(i&&!TL[i]){i=String(i).toLowerCase().split(",")[0].trim();var m=null;Object.keys(PAGE).forEach(function(k){if(!m&&PAGE[k].split("/")[2]===i)m=k});if(!m&&TL[i.replace(/-/g,"_")])m=i.replace(/-/g,"_");i=m;}
   if(i&&TL[i]&&/^\d{4}-\d{2}-\d{2}$/.test(d||"")){selId=i;startDate=d;}
-  else{try{var sv=JSON.parse(localStorage.getItem(KEY)||"null");if(sv&&TL[sv.i]){selId=sv.i;startDate=sv.d||"";}}catch(e){}}})();
+  else if(i&&TL[i]){selId=i;startDate=sv&&sv.i===i?sv.d||"":"";}
+  else if(sv&&TL[sv.i]){selId=sv.i;startDate=sv.d||"";}})();
 function save(){try{if(selId)localStorage.setItem(KEY,JSON.stringify({i:selId,d:startDate}));else localStorage.removeItem(KEY);}catch(e){}}
 function shareUrl(){return location.origin+"/timeline-tracker/?i="+selId+"&d="+startDate;}
 function ymd(dt){return dt.getFullYear()+String(dt.getMonth()+1).padStart(2,"0")+String(dt.getDate()).padStart(2,"0");}

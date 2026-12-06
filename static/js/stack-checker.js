@@ -14,7 +14,7 @@
   };
 
   /* Medicines and situations (added Dec 2026): flagged with safety warnings, never 'all clear' */
-  var meds = {'isotretinoin':'isotretinoin','roaccutane':'isotretinoin','accutane':'isotretinoin','doxycycline':'tetracycline','minocycline':'tetracycline','lymecycline':'tetracycline','tetracycline':'tetracycline','warfarin':'anticoagulant','apixaban':'anticoagulant','rivaroxaban':'anticoagulant','clopidogrel':'anticoagulant','aspirin':'anticoagulant','pregnant':'pregnancy','pregnancy':'pregnancy','breastfeeding':'pregnancy','levothyroxine':'thyroid'};
+  var meds = {'isotretinoin':'isotretinoin','roaccutane':'isotretinoin','accutane':'isotretinoin','doxycycline':'tetracycline','minocycline':'tetracycline','lymecycline':'tetracycline','tetracycline':'tetracycline','warfarin':'anticoagulant','apixaban':'anticoagulant','rivaroxaban':'anticoagulant','clopidogrel':'anticoagulant','aspirin':'anticoagulant','pregnant':'pregnancy','pregnancy':'pregnancy','breastfeeding':'pregnancy','levothyroxine':'thyroid','blood thinner':'anticoagulant','blood thinners':'anticoagulant'};
   ['zinc','zinc gluconate','zinc picolinate'].forEach(function(k){if(!known[k])known[k]={group:'supp-zinc',irritation:0,category:'supplement'}});
   /* New supplement guides (Dec 2026) */
   ['polypodium leucotomos','polypodium','fernblock'].forEach(function(k){known[k]={group:'supp-ple',irritation:0,category:'supplement'}});
@@ -101,7 +101,11 @@
   }
 
   /* Pre-fill from ?add=a,b (used by the "Can I mix?" picker) */
-  setTimeout(function(){try{var q=new URLSearchParams(location.search).get('add');if(q){q.split(',').map(normalize).forEach(function(t){if(t&&tags.indexOf(t)===-1)tags.push(t)});renderTags();runCheck()}}catch(e){}},0);
+  /* Also accepts site slugs (?add=vitamin-c,collagen-peptides) from the "Your next step" buttons on profile pages.
+     Unknown names are kept as free-text tags, exactly as if typed. */
+  var SLUG={'vitamin c oral':'vitamin c (oral)','hyaluronic acid oral':'oral hyaluronic acid'};
+  function resolve(t){t=normalize(t).slice(0,40);if(!t||known[t])return t;var sp=t.replace(/-/g,' ').replace(/\s+/g,' ');if(known[sp])return sp;return SLUG[sp]||sp}
+  setTimeout(function(){try{var q=new URLSearchParams(location.search).get('add');if(q){q.split(',').slice(0,8).map(resolve).forEach(function(t){if(t&&tags.indexOf(t)===-1)tags.push(t)});renderTags();runCheck();if(tags.length===1&&!results.innerHTML){results.innerHTML='<div class="checker-result checker-result--tip checker-prefill"><div class="checker-result__type">Next</div><div class="checker-result__text"><b>'+esc(tags[0])+'</b> is in. Now add the other products and supplements you use, and the checks will appear here.</div></div>';field.placeholder='Add what else you use, then press Enter...'}}}catch(e){}},0);
 
   function runCheck(){
     if(tags.length<1||(tags.length<2&&!tags.some(function(t){return known[normalize(t)]&&known[normalize(t)].category==='medicine'}))){results.innerHTML='';return}
