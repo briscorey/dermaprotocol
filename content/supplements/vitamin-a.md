@@ -73,8 +73,20 @@ safety:
   medications: "Never combine with isotretinoin, acitretin or other oral retinoids. Smokers should avoid high-dose beta-carotene supplements."
   conditions: "Liver disease, osteoporosis, or heavy alcohol use."
 faq:
-  - q: Should I take vitamin A tablets for my skin?
-    a: Usually not. Most people get enough vitamin A from food, there is little evidence of skin benefit from extra, and high doses can be harmful. Topical retinoids are the evidence-based way to use vitamin A for skin.
-  - q: Can I take vitamin A in pregnancy?
-    a: Don't take vitamin A supplements, cod liver oil or regular liver if you are pregnant or trying to conceive unless your doctor advises it; high intakes cause birth defects.
+  - q: "Is vitamin A good for skin?"
+    a: "Vitamin A is essential for healthy skin, but extra tablets only help if you are deficient, which is rare with a varied diet. For wrinkles or acne, topical retinoids are the evidence-based way to use vitamin A."
+  - q: "Should I take vitamin A tablets for my skin?"
+    a: "Usually not. Most people get enough vitamin A from food, there is little evidence of skin benefit from extra, and high doses can be harmful. Topical retinoids are the evidence-based way to use vitamin A for skin."
+  - q: "How much vitamin A do you need a day?"
+    a: "900 mcg RAE (about 3,000 IU) for men and 700 mcg RAE (about 2,300 IU) for women, which most people get from a varied diet. The upper limit for preformed vitamin A is 3,000 mcg RAE (10,000 IU) a day."
+  - q: "What is the vitamin A dosage for acne?"
+    a: "There isn't one: vitamin A supplements are not an evidence-based acne treatment, and high doses can damage the liver and bones and cause birth defects. The effective oral retinoid for severe acne is isotretinoin, a prescription drug that needs medical monitoring."
+  - q: "Is isotretinoin the same as vitamin A?"
+    a: "No. Isotretinoin (Accutane) is a prescription retinoid drug for severe acne, used at pharmacological doses with significant side effects and monitoring. Never take vitamin A supplements alongside it, because the combination risks vitamin A toxicity."
+  - q: "What happens if you take too much vitamin A?"
+    a: "Long-term intake above 3,000 mcg RAE (10,000 IU) a day can cause liver damage, bone loss, headaches, nausea and dry, peeling skin. Beta-carotene from vegetables does not cause this, though very high intakes can turn skin orange (harmless)."
+  - q: "Is oral vitamin A better than topical retinoids for skin?"
+    a: "No. Topical retinoids deliver far more vitamin A activity to the skin than oral supplements can, so if you already eat enough, oral vitamin A adds toxicity risk without cosmetic benefit."
+  - q: "Can I take vitamin A in pregnancy?"
+    a: "Don't take vitamin A supplements, cod liver oil or regular liver if you are pregnant or trying to conceive unless your doctor advises it; high intakes cause birth defects."
 ---

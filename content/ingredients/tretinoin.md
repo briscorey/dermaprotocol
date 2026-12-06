@@ -56,10 +56,14 @@ safety:
   conditions: "Rosacea, eczema or very sensitive skin. Avoid waxing treated areas."
   see_a_doctor: "irritation is severe or not settling after the first few weeks. Tretinoin needs a prescription and follow-up."
 faq:
-  - q: Is tretinoin a retinol?
-    a: No. Both are retinoids, but tretinoin is retinoic acid, the active form. Retinol has to be converted in the skin, twice, before it works, which is why it is gentler and weaker.
-  - q: Is tretinoin a retinoid?
-    a: Yes. Tretinoin (all-trans retinoic acid) is the retinoid that the others are converted into, and the best-studied one for wrinkles and acne. It needs a prescription.
-  - q: Can I use tretinoin and retinol together?
-    a: No need. Using two retinoids adds irritation without clear extra benefit. Pick one.
+  - q: "Is tretinoin a retinol?"
+    a: "No. Both are retinoids, but tretinoin is retinoic acid, the active form. Retinol has to be converted in the skin, twice, before it works, which is why it is gentler and weaker."
+  - q: "Is tretinoin a retinoid?"
+    a: "Yes. Tretinoin (all-trans retinoic acid) is the retinoid that the others are converted into, and the best-studied one for wrinkles and acne. It needs a prescription."
+  - q: "Is tretinoin the same as retinoic acid?"
+    a: "Yes. Tretinoin is the medicine name for all-trans retinoic acid, the active form of vitamin A, so it works without any conversion in the skin."
+  - q: "What strength of tretinoin should I start with?"
+    a: "The lowest, 0.025%, every other night, with a pea-sized amount for the whole face and sunscreen every morning. Expect dryness and peeling for the first 4–12 weeks."
+  - q: "Can I use tretinoin and retinol together?"
+    a: "No need. Using two retinoids adds irritation without clear extra benefit. Pick one."
 ---

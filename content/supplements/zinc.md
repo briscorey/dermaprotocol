@@ -81,8 +81,16 @@ safety:
   medications: "Zinc can reduce absorption of tetracycline antibiotics (shown most clearly for tetracycline itself; often prescribed for acne) and quinolones. Take them at least 2 hours before or 4–6 hours after zinc. Zinc can also reduce absorption of penicillamine."
   conditions: "Long-term use above 40mg a day can cause copper deficiency (anaemia, numbness, tingling)."
 faq:
-  - q: Does zinc help acne?
-    a: Zinc has limited evidence for inflamed acne, at about 30 mg of elemental zinc a day. In a head-to-head trial it worked less well than the antibiotic minocycline. Topical treatments come first.
-  - q: Can I take zinc with doxycycline?
-    a: 'Keep them apart: take the antibiotic first and minerals at least 2 hours later, as medicine leaflets advise, and check with your pharmacist.'
+  - q: "Does zinc help acne?"
+    a: "A little. Oral zinc (about 30 mg of elemental zinc a day) has limited evidence for reducing inflamed spots, but in the largest head-to-head trial treatment success was 31% with zinc versus 63% with the antibiotic minocycline. Topical treatments come first."
+  - q: "Can zinc cause acne?"
+    a: "Zinc is not known to cause acne: it is studied as an acne treatment, and people with acne tend to have lower blood zinc levels than people without. Its most common side effect is nausea, especially on an empty stomach."
+  - q: "Is zinc good for skin?"
+    a: "Yes, zinc is essential for wound healing, immune function and skin cell turnover, and deficiency causes slow healing and dermatitis. Supplements mainly help if your intake is low; vegetarians and vegans are at higher risk of low zinc."
+  - q: "How much zinc should I take for acne?"
+    a: "Acne studies mostly used about 30 mg of elemental zinc a day for 8–12 weeks. Don't exceed 40 mg a day from all sources without medical supervision, because long-term excess can deplete copper, and check the label for elemental zinc."
+  - q: "What is the best form of zinc for skin?"
+    a: "Zinc picolinate, bisglycinate and gluconate have the best absorption data. Zinc sulfate was used in many older acne trials but causes more stomach upset; take any form with food."
+  - q: "Can I take zinc with doxycycline?"
+    a: "Keep them apart: take the antibiotic first and minerals at least 2 hours later, as medicine leaflets advise, and check with your pharmacist."
 ---

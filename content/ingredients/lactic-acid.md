@@ -45,4 +45,19 @@ references: [tang2018, ly2023]
 safety:
   pregnancy: "Low-strength lactic acid products are generally considered low risk in pregnancy. Check with your doctor or midwife before peels."
   conditions: "Rosacea, eczema, darker skin tones prone to dark marks, and anyone already using a retinoid."
+faq:
+  - q: "How does lactic acid improve skin hydration?"
+    a: "Lactic acid is part of the skin's natural moisturising factor (NMF), the water-binding substances in the outer layer, so it helps skin hold water while it exfoliates. It has moderate evidence for hydrating dry skin, a benefit glycolic acid doesn't offer."
+  - q: "What does lactic acid do for skin?"
+    a: "It is a gentle AHA exfoliant: it loosens the bonds between dead skin cells for smoother, brighter skin and hydrates at the same time. It has moderate evidence for texture and for dry skin."
+  - q: "Is lactic acid gentler than glycolic acid?"
+    a: "Yes. Lactic acid is a larger molecule (90 Da versus 76 Da), so it penetrates more slowly and is generally better tolerated, which makes it a good first AHA."
+  - q: "Is lactic acid good for sensitive skin?"
+    a: "Often, yes: it is one of the gentler AHAs and suits dry or sensitive skin, but it can still sting compromised skin. Start at 5% two or three times a week, and take extra care with rosacea or eczema."
+  - q: "What strength of lactic acid should I use?"
+    a: "Start around 5%, two or three times a week. Products of 5–12% improve texture, brightness and mild pigmentation; use SPF 30+ daily, as AHAs increase sun sensitivity."
+  - q: "What should you not mix with lactic acid?"
+    a: "Don't use it in the same step as retinoids, other exfoliating acids or benzoyl peroxide; use retinoids on alternate nights. Hyaluronic acid, niacinamide and ceramide moisturisers pair well with it."
+  - q: "Is lactic acid safe in pregnancy?"
+    a: "Low-strength lactic acid products are generally considered low risk in pregnancy. Check with your doctor or midwife before peels."
 ---

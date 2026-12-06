@@ -5,10 +5,18 @@ seo_title: "Niacinamide vs Vitamin C: Can You Use Both?"
 description: "Two of the most popular active ingredients. Can you use them together? Which should you choose if you can only pick one?"
 short_answer: "You can use both: the old warning about combining them doesn't apply to modern products. If you can only pick one, niacinamide is cheaper, gentler and easier; vitamin C is better for daytime antioxidant protection."
 faq:
-  - q: "Can I use niacinamide and vitamin C together?"
-    a: "Yes. The old claim that they cannot be combined has been debunked. Modern formulations are pH-stable and the two ingredients complement each other. Vitamin C provides antioxidant protection while niacinamide supports barrier function and oil control."
+  - q: "Can you use niacinamide and vitamin C together?"
+    a: "Yes. The warning comes from a 1963 chemistry study at extreme temperatures; on the skin the reaction is negligible, and many products contain both. If layering them makes your sensitive skin flush, use vitamin C in the morning and niacinamide in the evening."
+  - q: "Which is better, niacinamide or vitamin C?"
+    a: "It depends on your goal. Niacinamide is the better all-rounder for most people (cheaper, gentler, more stable, good for oil control and the barrier), while vitamin C is better for daytime antioxidant protection and anti-ageing. Many people use both."
   - q: "Which is better for brightening skin?"
     a: "Vitamin C (L-ascorbic acid) is more potent for brightening because it directly inhibits tyrosinase and scavenges free radicals. Niacinamide provides milder brightening through a different mechanism. Using both delivers the strongest results."
+  - q: "Niacinamide or vitamin C for oily and acne-prone skin?"
+    a: "Niacinamide. It regulates oil, improves the look of pores and supports the barrier without the low pH and possible stinging of vitamin C serums."
+  - q: "Should I use vitamin C in the morning or at night?"
+    a: "In the morning, under sunscreen, where its antioxidant protection is most useful. Niacinamide can go on at either time, so the evening suits it if you want to split them."
+  - q: "Is niacinamide or vitamin C better for beginners?"
+    a: "Niacinamide. It has very low irritation, is stable and works at the skin's natural pH, whereas vitamin C needs a low pH (below 3.5) and careful storage because it oxidises with light, air and heat."
 references: [bissett2005, hakozaki2002, humbert2003, correia2023]
 ---
 

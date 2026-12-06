@@ -54,4 +54,21 @@ references: [tang2018, liu2020cochrane, mckesey2020, ly2023]
 safety:
   pregnancy: "Low-strength glycolic acid products are generally considered low risk in pregnancy. Avoid strong peels and check with your doctor or midwife."
   conditions: "Darker skin tones (higher risk of dark marks after irritation), rosacea, eczema, and anyone already using a retinoid."
+faq:
+  - q: "What does glycolic acid do for skin?"
+    a: "It exfoliates: glycolic acid loosens the bonds that hold dead cells on the skin surface so they shed faster, leaving smoother, brighter skin. It has moderate evidence for rough texture and fine lines, and more limited evidence for acne and dark spots."
+  - q: "Is glycolic acid an AHA or a BHA?"
+    a: "Glycolic acid is an AHA (alpha hydroxy acid), and the smallest one, so it penetrates the skin's surface layers most effectively. The BHA is salicylic acid, which is oil-soluble and works inside pores."
+  - q: "What are the side effects of glycolic acid?"
+    a: "Stinging, redness, dryness and peeling are the most common, especially at higher strengths or on damaged skin. It also makes skin more sensitive to the sun, so use SPF 30+ every day; darker skin tones are at higher risk of dark marks after irritation."
+  - q: "What should you not mix with glycolic acid?"
+    a: "Don't use it in the same step as retinoids, other exfoliating acids (salicylic or lactic acid), benzoyl peroxide or very low-pH vitamin C. Use retinoids on alternate nights instead; hyaluronic acid, niacinamide and ceramide moisturisers pair well with it."
+  - q: "What strength of glycolic acid should I start with?"
+    a: "About 5%, two or three times a week, increasing gradually; 5–10% is the usual over-the-counter range. Peels of 20–70% should only be done by trained practitioners."
+  - q: "Can I use glycolic acid every day?"
+    a: "Not at first. Begin two or three times a week and increase only if your skin tolerates it; stinging or dryness is a sign to use it less often."
+  - q: "Is glycolic or lactic acid better for sensitive skin?"
+    a: "Lactic acid. It is a larger molecule, so it penetrates more slowly and is generally better tolerated; mandelic acid is another gentler option."
+  - q: "Is glycolic acid safe in pregnancy?"
+    a: "Low-strength glycolic acid products are generally considered low risk in pregnancy. Avoid strong peels and check with your doctor or midwife."
 ---

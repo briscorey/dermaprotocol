@@ -44,4 +44,17 @@ evidence:
 references: [keen2016]
 safety:
   pregnancy: "Topical vitamin E is considered low risk in pregnancy."
+faq:
+  - q: "Is vitamin E good for skin?"
+    a: "Yes, as a supporting antioxidant: it protects the fats in cell membranes from oxidative damage and works best paired with vitamin C. On its own it does not treat specific skin conditions, and the evidence is limited."
+  - q: "Is vitamin E good for sensitive skin?"
+    a: "Usually, as it is generally well tolerated, but pure tocopherol at high concentrations can cause contact dermatitis in a small minority of people. If you are sensitive, try a new product on a small area first and stop if it irritates."
+  - q: "Why are vitamin C and vitamin E used together?"
+    a: "Because they recharge each other: vitamin C restores vitamin E after it has neutralised a free radical. Serums combining vitamin C, vitamin E and ferulic acid give more antioxidant protection than either vitamin alone."
+  - q: "Does vitamin E help scars?"
+    a: "No. Trials have not shown that vitamin E improves scars, and it can cause contact dermatitis, so don't put vitamin E oil on fresh wounds or surgical scars."
+  - q: "Can I put vitamin E oil on my face?"
+    a: "It is not a good standalone treatment: pure vitamin E oil is heavy, poorly absorbed at high concentrations and may cause breakouts if you are prone to them. It is more useful as one ingredient in a vitamin C serum or moisturiser."
+  - q: "Is vitamin E safe in pregnancy?"
+    a: "Topical vitamin E is considered low risk in pregnancy."
 ---

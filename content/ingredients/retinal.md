@@ -45,8 +45,10 @@ safety:
   pregnancy: "Avoid. Topical retinoids are not used in pregnancy as a precaution, because oral retinoids cause birth defects. If you become pregnant while using it, stop and tell your doctor. Ask before using it while breastfeeding."
   conditions: "Rosacea, eczema or very sensitive skin; avoid the eye area at first, and broken or sunburned skin."
 faq:
-  - q: "Is retinal better than retinol?"
-    a: "It is one conversion step closer to the active form, so at the same strength it is generally considered stronger and faster-acting than retinol. Reviews describe it as less irritating than tretinoin. Direct head-to-head trials against retinol are few, so the difference is plausible rather than proven."
+  - q: "Is retinal stronger than retinol?"
+    a: "Generally, yes. It is one conversion step closer to the active form, so at the same strength it is considered stronger and faster-acting than retinol, and reviews describe it as less irritating than tretinoin. Direct head-to-head trials against retinol are few, so the difference is plausible rather than proven."
+  - q: "What is the difference between retinal and retinol?"
+    a: "Retinal is converted straight to retinoic acid in the skin; retinol has to be converted to retinal first. Both are over-the-counter retinoids, but retinol has more studies behind it."
   - q: "What strength of retinal should I start with?"
     a: "0.05% two or three nights a week is a sensible start. Move to nightly, then to 0.1%, only once your skin has stopped peeling or stinging."
   - q: "Can I use retinal every night?"

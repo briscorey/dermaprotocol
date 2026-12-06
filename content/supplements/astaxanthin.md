@@ -74,10 +74,18 @@ safety:
   pregnancy: "Avoid in pregnancy and breastfeeding: there isn't enough safety data."
   medications: "May slightly lower blood pressure. Check with a pharmacist if you take blood pressure medicines."
 faq:
-  - q: How much astaxanthin per day for skin?
-    a: "Studies showing skin benefits mostly used 4\u20136 mg a day, and the studied range is 4\u201312 mg. Take it with a meal that contains some fat."
-  - q: What does astaxanthin do for skin?
-    a: Small trials found modest improvements in skin moisture and elasticity. The evidence for wrinkles and for protection from UV damage is weaker. It does not replace sunscreen.
-  - q: Is astaxanthin safe in pregnancy?
-    a: There isn't enough safety data, so it is best avoided in pregnancy and breastfeeding.
+  - q: "What are the skin benefits of astaxanthin?"
+    a: "Modest ones: small trials found improvements in skin moisture and elasticity at 4–12 mg a day. The evidence for wrinkles and for protection from UV damage is weaker, and it does not replace sunscreen."
+  - q: "How much astaxanthin per day for skin?"
+    a: "Studies showing skin benefits mostly used 4–6 mg a day, and the studied range is 4–12 mg. Take it with a meal that contains some fat, as absorption depends on it."
+  - q: "Does astaxanthin make your skin darker?"
+    a: "It can slightly: at higher doses (12 mg and above) astaxanthin may give a subtle warm or reddish tint as the pigment deposits in the skin. This is harmless and is not a tan."
+  - q: "Does astaxanthin protect against sun damage?"
+    a: "Only a little, if at all: some small studies suggest it may modestly reduce UV redness, but the evidence is limited. Treat it as an extra, never a replacement for sunscreen."
+  - q: "How long does astaxanthin take to work for skin?"
+    a: "In studies, measurable skin changes appear after 6–12 weeks of daily use; it builds up in the skin over the first 2–4 weeks."
+  - q: "Does astaxanthin have side effects?"
+    a: "It is generally well tolerated. It may slightly lower blood pressure, so check with a pharmacist if you take blood pressure medicines, and take care if you are allergic to seafood or algae."
+  - q: "Is astaxanthin safe in pregnancy?"
+    a: "There isn't enough safety data, so it is best avoided in pregnancy and breastfeeding."
 ---
