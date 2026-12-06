@@ -1,6 +1,6 @@
 ---
 title: "Skin layers and cells: your outer layer is dead"
-seo_title: "Skin Layers Lesson Plan: Skin Cells Under the Microscope (Ages 11–14)"
+seo_title: "Skin Layers Lesson Plan: Cells Under a Microscope (11–14)"
 description: "A free skin science lesson for ages 11 to 14: the layers of skin as tissues, and a sticky-tape practical to see your own dead skin cells under a microscope. Printable sheet and mark scheme."
 lesson: 1
 topic: "Cells and tissues"

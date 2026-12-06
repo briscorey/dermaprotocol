@@ -5,6 +5,7 @@ weight: 6
 title: Best Ingredients for Dry Skin
 seo_title: "Best Ingredients for Dry Skin, Ranked by Evidence"
 description: Which ingredients actually fix dry, tight or flaky skin? Ceramides, lactic acid, hyaluronic acid, urea and squalane ranked by evidence, plus when dryness needs a doctor.
+seo_description: "Which ingredients fix dry, tight or flaky skin? Ceramides, lactic acid, hyaluronic acid, urea and squalane ranked by evidence, and when dryness needs a doctor."
 short_answer: 'A good moisturiser, used twice a day, is the treatment. Ceramide moisturisers have the strongest evidence for relieving dryness; lactic acid and urea help rough, flaky skin; hyaluronic acid adds hydration but needs a cream on top to hold it in. Very dry, itchy or cracked skin may be eczema.'
 concern: dry skin
 emoji_color: var(--dn-teal)

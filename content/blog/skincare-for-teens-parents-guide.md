@@ -2,6 +2,7 @@
 title: "Skincare for Teens and Tweens: A Parent's Guide"
 seo_title: "Skincare for Teens and Tweens: A Parent's Guide"
 description: "Your 11-year-old wants a 10-step routine from TikTok. What dermatologists say children and teenagers really need, which products to avoid, and how to treat teen acne properly."
+seo_description: "What children and teenagers really need for their skin, which products to avoid, and how to treat teen acne properly. A parent's guide to tween skincare."
 short_answer: "Most children need nothing beyond soap-free washing and sunscreen. From the early teens, three steps are enough: a gentle cleanser, a light moisturiser and SPF 30+. Treat acne with benzoyl peroxide or adapalene. Anti-ageing products, retinol, strong acids and fragranced 'glow' serums aren't for young skin."
 date: 2026-12-04
 reviewed: 2026-12-04

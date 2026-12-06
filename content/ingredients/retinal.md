@@ -2,7 +2,7 @@
 date: 2026-12-04
 reviewed: 2026-12-04
 title: "Retinal (Retinaldehyde)"
-seo_title: "Retinal (Retinaldehyde) for Skin: Benefits, Strength, Evidence"
+seo_title: "Retinal (Retinaldehyde): Benefits, Strengths and Evidence"
 description: "Retinal is the retinoid one step from tretinoin: usually faster-acting than retinol and gentler than prescription retinoids. What the research shows, which strength to start with, and who should avoid it."
 category: "Retinoid"
 summary: "An over-the-counter retinoid that the skin converts to retinoic acid in a single step, one step fewer than retinol. Trials show it improves the signs of photoageing and it is generally well tolerated, but there are far fewer studies than for retinol or tretinoin."

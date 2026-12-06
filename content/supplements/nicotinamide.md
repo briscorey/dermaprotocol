@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Nicotinamide (Vitamin B3 Oral)"
 seo_title: "Nicotinamide (Oral Vitamin B3): Uses, Dose and Evidence"
 description: "Oral niacinamide for UV damage prevention, skin cancer risk reduction, and systemic anti-inflammatory support."
+seo_description: "Oral nicotinamide (vitamin B3) cut new non-melanoma skin cancers and actinic keratoses in one large trial in high-risk people. Evidence, dose and safety."
 category: "Water-Soluble Vitamin"
 summary: "Oral nicotinamide (vitamin B3, 500mg twice daily) has good evidence from one large trial for reducing new non-melanoma skin cancers and actinic keratoses in people at high risk. It supports cellular energy production and DNA repair after UV exposure."
 evidence_strength: "moderate"

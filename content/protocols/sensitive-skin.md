@@ -1,8 +1,9 @@
 ---
 date: 2026-03-18
 title: "Sensitive Skin Protocol"
-seo_title: "Sensitive Skin Protocol: Low-Irritation Routine & Ingredients"
+seo_title: "Sensitive Skin Protocol: Gentle Routine and Ingredients"
 description: "A minimal, low-irritation approach for reactive skin. Fewer products, gentler actives, and patience."
+seo_description: "A minimal, low-irritation routine for reactive skin: cream cleanser, ceramide moisturiser and mineral SPF 30+. Add new products one at a time."
 short_answer: "Use as few products as possible: a gentle cream cleanser, a ceramide moisturiser and mineral SPF 30+. Add anything new one at a time, with a patch test, two weeks apart."
 goal: "Calm & Protect"
 references: [rajkumar2023, draelos2018, mah2021, neale2019]

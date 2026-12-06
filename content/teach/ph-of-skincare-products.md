@@ -1,7 +1,8 @@
 ---
 title: "pH of everyday skincare products: a red cabbage indicator lab"
-seo_title: "pH of Skincare Products Lab: Red Cabbage Indicator Lesson (Ages 11–14)"
+seo_title: "Skincare pH Lab: Red Cabbage Indicator Lesson (Ages 11–14)"
 description: "A free acids and alkalis lesson for ages 11 to 14: test soap, shampoo and other bathroom products with red cabbage or universal indicator and compare them with skin's natural pH. Printable sheet and mark scheme."
+seo_description: "A free acids and alkalis lesson for ages 11 to 14: test bathroom products with red cabbage indicator and compare them with skin's natural pH. Printable."
 lesson: 3
 topic: "Acids and alkalis"
 colour: exfoliant

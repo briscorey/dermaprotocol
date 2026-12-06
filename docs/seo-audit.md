@@ -9,7 +9,7 @@ hugo --quiet -d /tmp/out && python3 tools/seo_check.py /tmp/out --lengths
 Targets: `<title>` 60 characters or fewer (Bing and Google cut longer ones), meta description
 120–160 characters. Only indexable pages are counted (tag pages and the 404 are `noindex`).
 
-## Summary
+## Round 1 summary
 
 | | Before | After |
 |---|---|---|
@@ -41,7 +41,62 @@ Targets: `<title>` 60 characters or fewer (Bing and Google cut longer ones), met
    - `seo_description` is a new optional field: `baseof.html` uses it for the meta description, Open Graph,
      Twitter and JSON-LD, falling back to `description`.
 
-## Titles still over 60 characters
+## Round 2 (seo-next): every description in range, titles down to 3
+
+| | Before round 2 | After round 2 |
+|---|---|---|
+| Indexable pages | 155 | 155 |
+| Titles over 60 characters | 22 | 3 |
+| Descriptions outside 120–160 | 49 | 0 |
+| Descriptions cut off mid-sentence with "…" by the template | 24 | 0 |
+| Hard errors (JSON-LD, canonical, sitemap) | 0 | 0 |
+
+What changed:
+
+1. **"Can I mix" pages (38).** Each has a `seo_description` (120–160 characters): the verdict plus the
+   one-line how-to (for example "vitamin C in the morning, glycolic acid 2–3 nights a week"), taken only
+   from that page's own short answer and how-to steps. Generator artefacts in titles fixed:
+   "Benzoyl peroxide" → "Benzoyl Peroxide", "Salicylic acid" → "Salicylic Acid" and so on, in `title`
+   and `seo_title`. The ingredient chips (`a_name`, `b_name`) keep sentence case, as before.
+2. **Retinol vs tretinoin cannibalisation.** `/blog/retinol-vs-tretinoin-guide/` is now explicitly the
+   beginner's guide ("Starting a Retinoid: Retinol or Tretinoin? A Beginner's Guide"), with a callout near
+   the top linking to the comparison's side-by-side evidence table. `/comparisons/retinol-vs-tretinoin/`
+   keeps the head query and links back to the guide for first-time users. URLs and medical content unchanged.
+3. **Titles.** `seo_title` shortened on 19 pages (teach lessons, best-for, biotin, glutathione, Polypodium,
+   retinal, scorecard, two protocols, three comparisons). Wording kept; mostly "and" → "&" or a dropped filler.
+4. **Descriptions.** `seo_description` added to 58 other pages (meta only; the visible intro is untouched),
+   each built from the page's own summary or short answer. The home page uses the updated
+   `params.description` in `hugo.toml`.
+5. **Template fix.** `baseof.html` measured titles and descriptions with `len`, which counts **bytes**,
+   so a description with an en dash or "…" could be cut short although it was under 160 characters.
+   It now uses `strings.RuneCount`.
+
+### Titles still over 60 characters (on purpose)
+
+| Length | Page | Why |
+|---|---|---|
+| 63 | `/ingredients/tretinoin/` | Already wins Bing traffic: leave alone |
+| 62 | `/blog/best-supplements-for-acne/` | Already wins Bing traffic: leave alone |
+| 62 | `/ingredient-decoder/` | Every word is a search term ("skincare ingredient checker", pregnancy, fungal acne, fragrance); any shorter version drops one. Bing shows about 70 characters |
+
+### Machine-readable files (new)
+
+- `/llms.txt` (`layouts/index.llmstxt.txt`, output format `LLMSTXT`): site summary, the five evidence
+  grades with a link to `/methodology/`, then every ingredient, supplement, comparison, protocol, best-for
+  and teach page with its URL and short answer (ingredients and supplements also list their graded outcomes).
+- `/evidence-grades.csv` and `/evidence-grades.json` (`layouts/index.gradescsv.csv`,
+  `index.gradesjson.json`): one row per graded outcome (`item,type,outcome,grade,url`), from the same
+  `evidence:` front matter as the grade chips and `/evidence-scorecard/evidence-scorecard.csv`
+  (which also lists sources).
+- All three are home-page output formats, not pages, so they never enter `sitemap.xml`. Linked from the
+  "Open Data" section at the end of `/methodology/`.
+
+## Round 1 (before round 2): titles and descriptions left over
+
+The tables below are the state after round 1, kept for history. All of the descriptions and all but
+three of the titles were fixed in round 2.
+
+### Titles over 60 characters after round 1
 
 Left alone on purpose: tretinoin and best supplements for acne are among the pages that already win
 Bing traffic, and the rest are only 1–3 characters over (Bing shows about 70).
@@ -57,7 +112,7 @@ Bing traffic, and the rest are only 1–3 characters over (Bing shows about 70).
 | 61 | `/best-for/` | Skincare Ingredient Finder: Best Ingredients for Your Concern |
 | 61 | `/protocols/sensitive-skin/` | Sensitive Skin Protocol: Low-Irritation Routine & Ingredients |
 
-## Descriptions still outside 120–160 characters
+### Descriptions outside 120–160 characters after round 1
 
 Most are 85–120 characters: not wrong, just leaving space unused. Search engines often rewrite short
 descriptions from the page text. Fix these by adding `seo_description:` (preferred, so the visible
@@ -169,5 +224,5 @@ from the same partial (`layouts/partials/crumbs.html`), so they always match.
   `/pages/` section index are excluded; no `noindex` page is listed.
 - **Canonicals**: exactly one per page, absolute, self-referencing.
 - **Images**: every `<img>` has `alt`.
-- **Possible keyword overlap**: `/comparisons/retinol-vs-tretinoin/` and `/blog/retinol-vs-tretinoin-guide/`
-  target the same query. Consider merging or making one clearly the beginner's guide and linking between them.
+- **Keyword overlap (fixed in round 2)**: `/comparisons/retinol-vs-tretinoin/` and `/blog/retinol-vs-tretinoin-guide/`
+  targeted the same query. The blog post is now the beginner's guide and the two link to each other.

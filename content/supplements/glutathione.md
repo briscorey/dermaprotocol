@@ -1,8 +1,9 @@
 ---
 date: 2026-12-05
 title: "Glutathione"
-seo_title: "Glutathione for Skin Lightening: Oral Evidence, Dose & Injection Risks"
+seo_title: "Glutathione for Skin Lightening: Evidence, Dose and Risks"
 description: "An antioxidant sold for skin lightening. Small oral trials show slight, reversible lightening at best. Glutathione injections and drips have no good evidence and real risks."
+seo_description: "Oral glutathione showed slight, reversible skin lightening at best in small trials. Glutathione injections and drips have no good evidence and real risks."
 category: "Antioxidant"
 summary: "Oral glutathione (250–500mg a day in trials) produced small reductions in skin melanin in a few short trials, mostly on sun-exposed skin, and the effect fades when you stop. Reviews call the evidence inconclusive. Intravenous glutathione for lightening has no good evidence of benefit and has prompted official warnings."
 evidence_strength: "limited"

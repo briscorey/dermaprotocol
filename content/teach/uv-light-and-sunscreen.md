@@ -1,6 +1,6 @@
 ---
 title: "UV light and sunscreen: the UV bead experiment"
-seo_title: "UV Beads Experiment: Sunscreen Lesson Plan for Students (Ages 11–14)"
+seo_title: "UV Beads Experiment: Sunscreen Lesson Plan (Ages 11–14)"
 description: "A free UV beads experiment for ages 11 to 14: test sunscreens, fabrics and glass with colour-changing beads, and learn what SPF really means. Printable results table, safety notes and mark scheme."
 lesson: 2
 topic: "Light and the electromagnetic spectrum"

@@ -4,6 +4,7 @@ reviewed: 2026-12-04
 title: "Seborrheic Dermatitis Protocol"
 seo_title: "Seborrheic Dermatitis on the Face and Scalp: What Works"
 description: "Flaky, red patches by the nose, eyebrows, hairline or scalp? An evidence-based routine for seborrheic dermatitis built around antifungal ketoconazole, with what to expect and when to see a doctor."
+seo_description: "Flaky, red patches by the nose, eyebrows or scalp? An evidence-based seborrheic dermatitis routine built around ketoconazole, and when to see a doctor."
 short_answer: "Use a 2% ketoconazole shampoo or cream on the affected areas two or three times a week until it clears, then once a week to keep it away. In trials it worked about as well as steroid creams, with fewer side effects. Keep the rest of your routine gentle and fragrance-free."
 goal: "Calm the flakes"
 references: [okokon2015, polaskey2024]

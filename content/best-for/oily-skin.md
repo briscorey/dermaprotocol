@@ -5,6 +5,7 @@ weight: 4
 title: Best Ingredients for Oily Skin
 seo_title: 'Best Ingredients for Oily Skin: What Really Reduces Shine'
 description: Does anything actually reduce oily skin? Niacinamide, salicylic acid and retinoids ranked by evidence, plus the one prescription option that works and the myths to skip.
+seo_description: "Does anything reduce oily skin? Niacinamide, salicylic acid and retinoids ranked by evidence, the one prescription option that works, and the myths to skip."
 short_answer: 'Honest answer: nothing you can buy over the counter reduces oil much. Niacinamide may reduce shine a little, and salicylic acid keeps oily pores clearer. The only treatment shown to substantially reduce oil production is prescription isotretinoin. A gentle cleanser and a light moisturiser matter more than stripping products.'
 concern: oily skin
 emoji_color: var(--dn-blue)

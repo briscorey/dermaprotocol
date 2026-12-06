@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Barrier Repair Protocol"
 seo_title: "Over-Exfoliated Skin? How to Repair Your Skin Barrier"
 description: "Stinging, tight, shiny or suddenly sensitive skin after too many acids or retinoids? A step-by-step skin barrier reset: what to stop, what to use, and how to bring actives back safely."
+seo_description: "Stinging or tight skin after too many acids or retinoids? Strip back to cleanser, ceramide moisturiser and SPF 30+, then reintroduce actives one at a time."
 short_answer: "Strip the routine back: gentle cleanser, ceramide moisturiser twice a day and SPF 30+. Stop all acids and retinoids until stinging and redness settle (usually 2\u20136 weeks), then add them back one at a time, 1\u20132 weeks apart."
 goal: "Barrier Health"
 references: [rajkumar2023, draelos2018, vansmeden2016, poelhekken2026, patel2022]

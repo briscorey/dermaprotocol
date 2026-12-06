@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Niacinamide"
 seo_title: "Niacinamide for Skin: Benefits, Evidence & How to Use It"
 description: "A versatile, well-tolerated active used for oil control, barrier support, and pigmentation."
+seo_description: "Niacinamide (vitamin B3): moderate evidence for blotchiness, dark spots and signs of ageing, limited for oil control and acne. Well tolerated."
 category: "Topical Active"
 summary: "A form of vitamin B3 with moderate evidence for blotchiness, dark spots and signs of ageing, and more limited evidence for oil control and acne. Well tolerated by most skin types."
 evidence_strength: "moderate"

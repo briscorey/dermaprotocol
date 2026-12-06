@@ -1,6 +1,7 @@
 ---
 title: "Our Methodology"
 description: "How DermaProtocol evaluates evidence, grades ingredients, and maintains editorial independence."
+seo_description: "How DermaProtocol grades evidence (strong, moderate, limited, emerging) for each outcome, selects and reviews ingredients, and keeps editorial independence."
 url: /methodology/
 layout: methodology
 ---
@@ -127,3 +128,7 @@ We are transparent about what this site cannot do:
 ## Contact and Corrections
 
 If you believe any content on DermaProtocol contains an error, misrepresents a study, or needs updating based on new evidence, we want to know. Accuracy is our primary obligation. Email <a href="mailto:corrections@dermaprotocol.org">corrections@dermaprotocol.org</a> or see the <a href="/contact/">contact page</a>. Significant corrections are noted on the page that changed.
+
+## Open Data
+
+Every grade on this site is available as data: [evidence-grades.csv](/evidence-grades.csv) and [evidence-grades.json](/evidence-grades.json) list each ingredient and supplement outcome with its grade and page, and the [Evidence Scorecard](/evidence-scorecard/) adds the sources behind each one. [llms.txt](/llms.txt) is a plain-text map of every ingredient, supplement, comparison, protocol and lesson page for AI assistants and other tools.

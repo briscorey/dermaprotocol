@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Tretinoin"
 seo_title: "Tretinoin: What It Is, Is It a Retinol, Strengths, Side Effects"
 description: "The gold-standard prescription retinoid. The most extensively studied topical for wrinkles, photoageing, and acne."
+seo_description: "Tretinoin, the gold-standard prescription retinoid: the most extensively studied topical for wrinkles, photoageing and acne. Strengths, side effects and use."
 category: "Prescription Retinoid"
 summary: "Tretinoin (all-trans retinoic acid) is the most studied topical anti-ageing ingredient in dermatology. It is the active form of vitamin A — no conversion required — and has strong evidence for reducing wrinkles, improving skin texture, treating acne, and reversing photoageing."
 evidence_strength: "strong"

@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Vitamin C (L-Ascorbic Acid)"
 seo_title: "Vitamin C Serum for Skin: Forms, Evidence & How to Choose"
 description: "A potent antioxidant for brightening, photoprotection support, and collagen synthesis."
+seo_description: "Topical vitamin C (L-ascorbic acid): moderate evidence for photoageing, more limited for brightening and protection under sunscreen. How to choose."
 category: "Antioxidant"
 summary: "L-ascorbic acid is the most studied form of topical vitamin C. It has moderate evidence for improving signs of photoageing, and more limited evidence for brightening and extra protection under sunscreen."
 evidence_strength: "moderate"

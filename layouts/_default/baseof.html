@@ -7,9 +7,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   {{ $base := .Params.seo_title | default .Title }}
-  {{ $pageTitle := cond .IsHome (printf "%s — %s" .Site.Title .Site.Params.home_title) (cond (gt (len $base) 44) $base (printf "%s — %s" $base .Site.Title)) }}{{/* brand only when the whole title stays within 60 characters */}}
+  {{ $pageTitle := cond .IsHome (printf "%s — %s" .Site.Title .Site.Params.home_title) (cond (gt (strings.RuneCount $base) 44) $base (printf "%s — %s" $base .Site.Title)) }}{{/* brand only when the whole title stays within 60 characters */}}
   {{ $desc := .Params.seo_description | default .Description | default .Site.Params.description }}{{/* seo_description: meta-only override, leaves the visible description alone */}}
-  {{ if gt (len $desc) 160 }}{{ $m := findRE `^.*?[.!?](\s|$)` $desc 1 }}{{ $first := "" }}{{ with $m }}{{ $first = index . 0 | strings.TrimSpace }}{{ end }}{{ if and $first (le (len $first) 160) (ge (len $first) 70) }}{{ $desc = $first }}{{ else }}{{ $desc = printf "%s…" (strings.TrimRight " ,;:" (substr $desc 0 155)) }}{{ end }}{{ end }}
+  {{ if gt (strings.RuneCount $desc) 160 }}{{ $m := findRE `^.*?[.!?](\s|$)` $desc 1 }}{{ $first := "" }}{{ with $m }}{{ $first = index . 0 | strings.TrimSpace }}{{ end }}{{ if and $first (le (strings.RuneCount $first) 160) (ge (strings.RuneCount $first) 70) }}{{ $desc = $first }}{{ else }}{{ $desc = printf "%s…" (strings.TrimRight " ,;:" (substr $desc 0 155)) }}{{ end }}{{ end }}
   {{ $reviewed := .Lastmod }}{{ with .Params.reviewed }}{{ $reviewed = time . }}{{ end }}
   <title>{{ $pageTitle }}</title>
   <meta name="description" content="{{ $desc }}">

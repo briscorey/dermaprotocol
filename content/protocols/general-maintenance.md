@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "General Maintenance Protocol"
 seo_title: "Skin Maintenance Protocol: A Simple Evidence-Based Routine"
 description: "A simple, well-rounded baseline for healthy skin. If you do not have a specific concern, start here."
+seo_description: "A simple baseline for healthy skin with no specific concern: gentle cleanser, moisturiser and SPF 30+ every morning. Add an active only for a goal."
 short_answer: "Three steps are enough for most people: a gentle cleanser, a moisturiser and SPF 30+ every morning. Add an active only if you have a specific goal."
 goal: "Healthy Baseline"
 references: [hughes2013, green2011, neale2019, ross2011, pullar2017, oyetakinwhite2015, meixiong2022]

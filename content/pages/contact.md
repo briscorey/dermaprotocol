@@ -2,6 +2,7 @@
 seo_title: "Contact DermaProtocol and Report a Correction"
 title: "Contact"
 description: "How to contact DermaProtocol, report an error or suggest a correction."
+seo_description: "How to contact DermaProtocol, report an error or suggest a correction to a fact, figure or evidence grade, and what we can and can't help with."
 url: /contact/
 ---
 

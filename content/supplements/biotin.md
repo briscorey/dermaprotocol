@@ -1,8 +1,9 @@
 ---
 date: 2026-12-05
 title: "Biotin"
-seo_title: "Biotin for Skin, Hair and Nails: Evidence, Dose & Lab Test Warning"
+seo_title: "Biotin for Skin, Hair and Nails: Evidence & Lab Test Warning"
 description: "Biotin (vitamin B7) is sold for hair, skin and nails, but deficiency is rare and high doses can make some blood tests read wrongly, including a heart attack test."
+seo_description: "Biotin (B7) is sold for hair, skin and nails, but deficiency is rare and high doses can make some blood tests read wrongly, including a heart attack test."
 category: "Water-Soluble Vitamin"
 summary: "Biotin helps people who are truly deficient, but deficiency is rare and there are no good trials showing it improves skin, hair or nails in healthy people. High-dose 'hair, skin and nails' products can give false results on some blood tests, which the FDA has warned about."
 evidence_strength: "emerging"

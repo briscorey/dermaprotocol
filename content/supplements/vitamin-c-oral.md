@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Vitamin C (Oral)"
 seo_title: "Oral Vitamin C for Skin: Collagen, Absorption & Evidence"
 description: "A collagen synthesis cofactor and systemic antioxidant. Essential for skin, but most people get enough from diet."
+seo_description: "Oral vitamin C is essential for collagen and wound healing, but most people get enough from diet, and extra adds little for skin in healthy people."
 category: "Water-Soluble Vitamin"
 summary: "Oral vitamin C (ascorbic acid) is essential for collagen synthesis, wound healing, and systemic antioxidant defence. Deficiency impairs skin health, but supplementation beyond adequate intake has limited additional skin benefits in healthy people."
 evidence_strength: "strong"

@@ -2,6 +2,7 @@
 title: "Beta-Glucan Skincare: Calming Hero or Rebranded Oat?"
 seo_title: "Beta-Glucan Skincare: Does It Work? (Hype Check)"
 description: "Beta-glucan is being called the barrier-repair hero of 2026. What it is, what the human evidence actually shows, and whether a beta-glucan serum is worth adding to your routine."
+seo_description: "Beta-glucan, the 2026 barrier-repair hero? What it is, what the human evidence shows (very little so far), and whether a serum is worth it. Grade: emerging."
 short_answer: "A soothing, hydrating ingredient with very little human evidence. Lab and animal studies suggest it helps wound healing, and one trial found a beta-glucan regimen mildly improved stretch marks. That's about it. Grade: emerging."
 date: 2026-12-04
 reviewed: 2026-12-04
