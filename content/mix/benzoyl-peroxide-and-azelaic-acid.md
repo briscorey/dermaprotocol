@@ -1,7 +1,8 @@
 ---
-title: Can You Use Benzoyl peroxide and Azelaic acid Together?
-seo_title: Can You Mix Benzoyl peroxide and Azelaic acid?
+title: Can You Use Benzoyl Peroxide and Azelaic Acid Together?
+seo_title: Can You Mix Benzoyl Peroxide and Azelaic Acid?
 description: Yes. Both are recommended acne treatments and can be used in the same routine, often one in the morning and one at night.
+seo_description: 'Yes. Both are recommended acne treatments and work in one routine: benzoyl peroxide wash or gel in the morning, azelaic acid at night.'
 date: '2026-12-04'
 a: benzoyl-peroxide
 b: azelaic-acid

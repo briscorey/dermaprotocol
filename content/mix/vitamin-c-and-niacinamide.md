@@ -2,6 +2,7 @@
 title: Can You Use Vitamin C and Niacinamide Together?
 seo_title: Can You Mix Vitamin C and Niacinamide?
 description: Yes. The old warning that they cancel each other out doesn't apply to modern products at room temperature. Use them together, or split them morning and night if your skin flushes.
+seo_description: 'Yes. The old warning that they cancel out doesn''t apply to modern products. Layer them in the morning, or split them morning and night if you flush.'
 date: '2026-12-04'
 a: vitamin-c
 b: niacinamide

@@ -1,7 +1,8 @@
 ---
-title: Can You Use Retinol and Hyaluronic acid Together?
-seo_title: Can You Mix Retinol and Hyaluronic acid?
+title: Can You Use Retinol and Hyaluronic Acid Together?
+seo_title: Can You Mix Retinol and Hyaluronic Acid?
 description: Yes. Hyaluronic acid is a simple hydrator that pairs well with retinol and can make the dry early weeks more comfortable.
+seo_description: 'Yes. Hyaluronic acid pairs well with retinol: retinol at night, then hyaluronic acid serum and a moisturiser to seal it in during the dry early weeks.'
 date: '2026-12-04'
 a: retinol
 b: hyaluronic-acid

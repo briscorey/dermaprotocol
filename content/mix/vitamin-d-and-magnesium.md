@@ -2,6 +2,7 @@
 title: Can You Take Vitamin D and Magnesium Together?
 seo_title: Can You Mix Vitamin D and Magnesium?
 description: Yes. They can be taken together; there is no known problem with combining them at normal doses.
+seo_description: 'Yes, there is no known problem at normal doses. Take vitamin D with a meal containing some fat; magnesium can go with the same meal or in the evening.'
 date: '2026-12-04'
 a: vitamin-d
 b: magnesium

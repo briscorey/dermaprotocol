@@ -1,7 +1,8 @@
 ---
-title: Can You Use Vitamin C and Tranexamic acid Together?
-seo_title: Can You Mix Vitamin C and Tranexamic acid?
+title: Can You Use Vitamin C and Tranexamic Acid Together?
+seo_title: Can You Mix Vitamin C and Tranexamic Acid?
 description: Yes. Tranexamic acid is gentle and pairs well with vitamin C for dark spots and melasma.
+seo_description: 'Yes. Tranexamic acid pairs well with vitamin C for dark spots and melasma: vitamin C, then tranexamic acid, then SPF 30+, or tranexamic acid at night.'
 date: '2026-12-04'
 a: vitamin-c
 b: tranexamic-acid

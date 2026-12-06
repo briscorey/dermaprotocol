@@ -2,6 +2,7 @@
 title: Can You Use Retinol and Peptides Together?
 seo_title: Can You Mix Retinol and Peptides?
 description: 'Yes. Peptides are gentle and can go in the same routine as retinol. Just keep expectations modest: the evidence for peptides is limited.'
+seo_description: 'Yes. Apply retinol, then a peptide serum at night, or use peptides in the morning. Keep expectations modest: the evidence for peptides is limited.'
 date: '2026-12-04'
 a: retinol
 b: peptides

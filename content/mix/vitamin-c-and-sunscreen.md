@@ -2,6 +2,7 @@
 title: Can You Use Vitamin C and Sunscreen Together?
 seo_title: Can You Mix Vitamin C and Sunscreen?
 description: 'Yes. Vitamin C under sunscreen is one of the best morning pairings: sunscreen blocks UV and vitamin C may mop up some of the damage that gets through.'
+seo_description: 'Yes. One of the best morning pairings: vitamin C serum first, SPF 30+ last. Sunscreen blocks UV; vitamin C may mop up some damage that gets through.'
 date: '2026-12-04'
 a: vitamin-c
 b: sunscreen

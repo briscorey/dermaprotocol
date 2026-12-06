@@ -1,8 +1,8 @@
 ---
-title: Can You Use Niacinamide and Salicylic acid Together?
-seo_title: Can You Mix Niacinamide and Salicylic acid?
+title: Can You Use Niacinamide and Salicylic Acid Together?
+seo_title: Can You Mix Niacinamide and Salicylic Acid?
 description: Yes. Niacinamide and salicylic acid work well together for oily, acne-prone skin.
-seo_description: "Yes. Niacinamide and salicylic acid work well together for oily, acne-prone skin. Apply salicylic acid, then niacinamide. If skin gets dry, use the acid less."
+seo_description: 'Yes. They work well together for oily, acne-prone skin: a salicylic acid cleanser or leave-on product, then niacinamide serum or moisturiser.'
 date: '2026-12-04'
 a: niacinamide
 b: salicylic-acid
