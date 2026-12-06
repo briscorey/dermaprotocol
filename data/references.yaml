@@ -1357,3 +1357,95 @@ piquerocasals2021:
   title: 'Urea in Dermatology: A Review of its Emollient, Moisturizing, Keratolytic, Skin Barrier Enhancing and Antimicrobial Properties'
   type: Review
   year: 2021
+# --- added by content-next ---
+dhaliwal2019:
+  authors: Dhaliwal S, et al.
+  doi: 10.1111/bjd.16918
+  journal: Br J Dermatol
+  pmid: '29947134'
+  title: Prospective, randomized, double-blind assessment of topical bakuchiol and retinol for facial photoageing
+  type: Randomized Controlled Trial
+  year: 2019
+fanning2024:
+  authors: Fanning JE, McGee SA, Ibrahim OI
+  doi: 10.36849/JDD.7763
+  journal: J Drugs Dermatol
+  pmid: '38564402'
+  title: 'Human Clinical Trials Using Topical Bakuchiol Formulations for the Treatment of Skin Disorders: A Systematic Review'
+  type: Systematic Review
+  year: 2024
+lau2024:
+  authors: Lau M, et al.
+  doi: 10.1007/s00403-024-02908-2
+  journal: Arch Dermatol Res
+  pmid: '38758222'
+  title: 'Cosmeceuticals for antiaging: a systematic review of safety and efficacy'
+  type: Systematic Review
+  year: 2024
+chaudhuri2014:
+  authors: Chaudhuri RK, Bojanowski K
+  doi: 10.1111/ics.12117
+  journal: Int J Cosmet Sci
+  pmid: '24471735'
+  title: 'Bakuchiol: a retinol-like functional compound revealed by gene expression profiling and clinically proven to have anti-aging effects'
+  year: 2014
+costa2018:
+  authors: Costa CS, et al.
+  doi: 10.1002/14651858.CD009435.pub2
+  journal: Cochrane Database Syst Rev
+  pmid: '30484286'
+  title: Oral isotretinoin for acne
+  type: Systematic Review
+  year: 2018
+bagatin2020:
+  authors: Bagatin E, Costa CS
+  doi: 10.1080/17512433.2020.1796637
+  journal: Expert Rev Clin Pharmacol
+  pmid: '32744074'
+  title: 'The use of isotretinoin for acne - an update on optimal dosing, surveillance, and adverse effects'
+  type: Review
+  year: 2020
+fdaipledge:
+  authors: US Food and Drug Administration
+  journal: FDA (accessed 6 December 2026)
+  title: iPLEDGE Risk Evaluation and Mitigation Strategy (REMS)
+  type: Regulatory information
+  url: https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/ipledge-risk-evaluation-and-mitigation-strategy-rems
+  year: 2026
+nhsisotretinoin:
+  authors: NHS
+  journal: NHS website (accessed 6 December 2026)
+  title: 'Isotretinoin: a medicine for severe acne'
+  type: Patient information
+  url: https://www.nhs.uk/medicines/isotretinoin-capsules/
+  year: 2026
+medlineplusisotretinoin:
+  authors: US National Library of Medicine
+  journal: MedlinePlus (accessed 6 December 2026)
+  title: Isotretinoin
+  type: Patient information
+  url: https://medlineplus.gov/druginfo/meds/a681043.html
+  year: 2026
+michaelsson1977:
+  authors: Michaëlsson G, Juhlin L, Ljunghall K
+  doi: 10.1111/j.1365-2133.1977.tb14136.x
+  journal: Br J Dermatol
+  pmid: '145237'
+  title: A double-blind study of the effect of zinc and oxytetracycline in acne vulgaris
+  type: Double-blind trial
+  year: 1977
+cunliffe1979:
+  authors: Cunliffe WJ, Burke B, Dodman B, Gould DJ
+  doi: 10.1111/j.1365-2133.1979.tb05626.x
+  journal: Br J Dermatol
+  pmid: '159714'
+  title: A double-blind trial of a zinc sulphate/citrate complex and tetracycline in the treatment of acne vulgaris
+  type: Double-blind trial
+  year: 1979
+odszinc:
+  authors: NIH Office of Dietary Supplements
+  journal: National Institutes of Health (accessed 6 December 2026)
+  title: 'Zinc: Fact Sheet for Health Professionals'
+  type: Fact sheet
+  url: https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/
+  year: 2026

@@ -14,7 +14,7 @@ best_use_cases:
   - "Skin texture and roughness"
   - "Mild acne (comedonal)"
   - "Some improvement in pigmentation over time"
-who_benefits: "Adults concerned with signs of ageing, rough texture, or mild acne. Not ideal for very sensitive or barrier-compromised skin without careful introduction."
+who_benefits: "Adults concerned with signs of ageing, rough texture, or mild acne. Not ideal for very sensitive or barrier-compromised skin without careful introduction. Wondering about bakuchiol, the plant-based alternative? See [Retinol vs Bakuchiol](/comparisons/retinol-vs-bakuchiol/)."
 caution_profile: "Retinol causes irritation, dryness, and peeling during the adjustment period (retinisation). Start with a low concentration (0.25-0.3%) 2-3 nights per week. Always use sunscreen the following day. Not recommended during pregnancy."
 common_mistakes:
   - "Starting with a high concentration too quickly"
