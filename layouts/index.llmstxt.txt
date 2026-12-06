@@ -15,7 +15,7 @@ Every benefit claimed for an ingredient or supplement is graded separately again
 Full grading method: {{ absURL "/methodology/" }}
 All grades as data: {{ absURL "/evidence-grades.csv" }} (also {{ absURL "/evidence-grades.json" }}); the scorecard with sources is at {{ absURL "/evidence-scorecard/" }}
 {{- $st := partialCached "scorecard/stats.html" "sc" }}{{ with site.GetPage "/pages/evidence-scorecard" }}
-Original study: {{ .Title }} ({{ .Permalink }}). DermaProtocol graded {{ $st.total }} outcomes claimed for {{ $st.items }} popular skincare ingredients and supplements; only {{ index $st.count "strong" }} ({{ index $st.share "strong" }}%) have strong evidence, and {{ (index $st.types "ingredient").smPct }}% of topical-ingredient claims reach strong or moderate evidence against {{ (index $st.types "supplement").smPct }}% for oral supplements. Free to quote with a link; data CC BY 4.0.{{ end }}
+Original study: {{ .Title }} ({{ .Permalink }}). DermaProtocol graded {{ $st.total }} outcomes claimed for {{ $st.items }} popular skincare ingredients and supplements; only {{ index $st.count "strong" }} ({{ index $st.share "strong" }}%) have strong evidence, and {{ (index $st.types "ingredient").smPct }}% of topical-ingredient questions reach strong or moderate evidence against {{ (index $st.types "supplement").smPct }}% for oral supplements. Free to quote with a link; data CC BY 4.0.{{ end }}
 Corrections log: {{ absURL "/corrections/" }}
 {{- $sections := slice
   (dict "s" "ingredients" "h" "Skincare ingredients")

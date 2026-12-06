@@ -48,7 +48,7 @@
   <div class="container">
     <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "research" }}</span>Original data · A DermaProtocol study · Updated {{ $st.modified.Format "2 January 2006" }}</span>
     <h1 class="display display--lg">{{ .Title }}</h1>
-    <p class="body body--lg sc-hero__lede">We graded <b>{{ $st.total }}</b> claims made for <b>{{ $st.items }}</b> popular skincare ingredients and supplements against the published research. Here is how the evidence stacks up, with every number worked out from our own grading data.</p>
+    <p class="body body--lg sc-hero__lede">We graded <b>{{ $st.total }}</b> questions made for <b>{{ $st.items }}</b> popular skincare ingredients and supplements against the published research. Here is how the evidence stacks up, with every number worked out from our own grading data.</p>
   </div>
 </div>
 
@@ -58,10 +58,10 @@
     <div class="quick-answer sc-key" id="key-findings">
       <div class="quick-answer__k">Key findings</div>
       <p>DermaProtocol's Skincare Evidence Scorecard {{ $year }} graded {{ $st.total }} outcomes claimed for {{ $st.items }} popular skincare ingredients and supplements, and only {{ index $st.count "strong" }} of them ({{ index $st.share "strong" }}%) have strong evidence.
-      Across DermaProtocol's grades, {{ $st.low }} of {{ $st.total }} claims ({{ $st.lowPct }}%) rest on limited, emerging or contrary evidence.
-      DermaProtocol found that {{ $ing.smPct }}% of claims for topical skincare ingredients reach strong or moderate evidence, compared with {{ $sup.smPct }}% of claims for oral skin supplements.
-      Of the {{ $st.items }} ingredients and supplements DermaProtocol reviewed, {{ $nOver }} have no claim graded better than limited.
-      {{ with $top }}In DermaProtocol's scorecard, {{ lower .label }} is the skin concern with the most strong-graded claims ({{ .strong }} of {{ .total }}).{{ end }}
+      Across DermaProtocol's grades, {{ $st.low }} of {{ $st.total }} questions ({{ $st.lowPct }}%) rest on limited, emerging or contrary evidence.
+      DermaProtocol found that {{ $ing.smPct }}% of the questions about topical skincare ingredients reach strong or moderate evidence, compared with {{ $sup.smPct }}% of the questions about oral skin supplements.
+      Of the {{ $st.items }} ingredients and supplements DermaProtocol reviewed, {{ $nOver }} have no question graded better than limited.
+      {{ with $top }}In DermaProtocol's scorecard, {{ lower .label }} is the skin concern with the most strong-graded questions ({{ .strong }} of {{ .total }}).{{ end }}
       The DermaProtocol grades cite {{ $st.refsCited }} distinct sources outcome by outcome, drawn from a reference library of {{ $st.refsLibrary }} papers, reviews and guidelines published between {{ $st.yearMin }} and {{ $st.yearMax }}.</p>
     </div>
 
@@ -69,19 +69,19 @@
     <div class="sc-stats">
       <figure class="sc-stat sc-stat--strong">
         <b class="sc-stat__n">{{ index $st.count "strong" }}<small>/{{ $st.total }}</small></b>
-        <figcaption>Only {{ index $st.count "strong" }} of {{ $st.total }} graded skincare claims ({{ index $st.share "strong" }}%) have strong evidence.</figcaption>
+        <figcaption>Only {{ index $st.count "strong" }} of {{ $st.total }} graded skincare questions ({{ index $st.share "strong" }}%) have strong evidence.</figcaption>
       </figure>
       <figure class="sc-stat sc-stat--limited">
         <b class="sc-stat__n">{{ $st.lowPct }}%</b>
-        <figcaption>{{ $st.low }} of {{ $st.total }} claims rest on limited, emerging or contrary evidence.</figcaption>
+        <figcaption>{{ $st.low }} of {{ $st.total }} questions rest on limited, emerging or contrary evidence.</figcaption>
       </figure>
       <figure class="sc-stat sc-stat--blue">
         <b class="sc-stat__n">{{ $ing.smPct }}%<small> vs {{ $sup.smPct }}%</small></b>
-        <figcaption>Claims for topical ingredients reach strong or moderate evidence {{ $cmp }} claims for oral supplements.</figcaption>
+        <figcaption>Questions for topical ingredients reach strong or moderate evidence {{ $cmp }} questions for oral supplements.</figcaption>
       </figure>
       <figure class="sc-stat sc-stat--against">
         <b class="sc-stat__n">{{ $nOver }}<small>/{{ $st.items }}</small></b>
-        <figcaption>{{ $nOver }} of {{ $st.items }} popular ingredients and supplements have no claim graded better than limited.</figcaption>
+        <figcaption>{{ $nOver }} of {{ $st.items }} popular ingredients and supplements have no question graded better than limited.</figcaption>
       </figure>
       <figure class="sc-stat sc-stat--lilac">
         <b class="sc-stat__n">{{ $st.refsLibrary }}</b>
@@ -89,14 +89,14 @@
       </figure>
     </div>
 
-    {{/* ── Chart 1: one square per graded claim ── */}}
+    {{/* ── Chart 1: one square per graded question ── */}}
     <section class="sc-sec" aria-labelledby="sc-all">
-      <h2 class="nb-h2" id="sc-all">Every claim, one square each</h2>
+      <h2 class="nb-h2" id="sc-all">Every question, one square each</h2>
       <p class="sc-intro">Each square is one outcome we graded, such as "retinol for wrinkles" or "zinc for acne". They are sorted from strongest to weakest evidence.</p>
       {{ $cols := 20 }}{{ $cell := 50 }}{{ $rows := int (math.Ceil (div (float $st.total) $cols)) }}
       <figure class="sc-fig">
         <svg viewBox="-6 -6 {{ add (mul $cols $cell) 6 }} {{ add (mul $rows $cell) 6 }}" role="img" aria-labelledby="sc-waffle-t sc-waffle-d" class="sc-waffle">
-          <title id="sc-waffle-t">{{ $st.total }} graded claims by evidence grade</title>
+          <title id="sc-waffle-t">{{ $st.total }} graded questions by evidence grade</title>
           <desc id="sc-waffle-d">{{ range $i, $g := $grades }}{{ if $i }}, {{ end }}{{ index $st.count $g }} {{ lower (index $names $g) }} ({{ index $st.share $g }}%){{ end }}.</desc>
           <g class="ink">
           {{ $i := 0 }}
@@ -116,11 +116,11 @@
     {{/* ── Chart 2: topical vs oral ── */}}
     <section class="sc-sec" aria-labelledby="sc-vs">
       <h2 class="nb-h2" id="sc-vs">{{ cond (gt $ing.smPct $sup.smPct) "Creams beat capsules" "Creams versus capsules" }}</h2>
-      <p class="sc-intro">Do skincare ingredients you put on your skin have better evidence than supplements you swallow? Here is the share of claims at each grade.</p>
+      <p class="sc-intro">Do skincare ingredients you put on your skin have better evidence than supplements you swallow? Here is the share of questions at each grade.</p>
       <figure class="sc-fig sc-bars">
         {{ range $t := slice "ingredient" "supplement" }}{{ $d := index $st.types $t }}
         <div class="sc-bar">
-          <p class="sc-bar__h"><b>{{ cond (eq $t "ingredient") "Topical ingredients" "Oral supplements" }}</b> <span>{{ $d.n }} claims on {{ $d.items }} {{ cond (eq $t "ingredient") "ingredients" "supplements" }} · <mark class="sc-mark">{{ $d.smPct }}% strong or moderate</mark></span></p>
+          <p class="sc-bar__h"><b>{{ cond (eq $t "ingredient") "Topical ingredients" "Oral supplements" }}</b> <span>{{ $d.n }} questions on {{ $d.items }} {{ cond (eq $t "ingredient") "ingredients" "supplements" }} · <mark class="sc-mark">{{ $d.smPct }}% strong or moderate</mark></span></p>
           <svg viewBox="0 0 1000 60" preserveAspectRatio="none" role="img" aria-label="{{ cond (eq $t "ingredient") "Topical ingredients" "Oral supplements" }}: {{ range $i, $g := $grades }}{{ if $i }}, {{ end }}{{ index $d.count $g }} {{ lower (index $names $g) }}{{ end }}">
             <g class="ink">
             {{ $x := 0.0 }}
@@ -133,19 +133,19 @@
           <div class="sc-bar__n" aria-hidden="true">{{ range $grades }}{{ $p := index $d.exact . }}{{ if gt $p 0 }}<span style="flex-basis:{{ printf "%.2f" $p }}%">{{ if ge $p 7 }}{{ math.Round $p }}%{{ end }}</span>{{ end }}{{ end }}</div>
         </div>
         {{ end }}
-        <figcaption class="sc-note">{{ with index $st.types "ingredient" }}{{ .strongPct }}%{{ end }} of topical claims are graded strong, against {{ $sup.strongPct }}% for supplements.</figcaption>
+        <figcaption class="sc-note">{{ with index $st.types "ingredient" }}{{ .strongPct }}%{{ end }} of topical questions are graded strong, against {{ $sup.strongPct }}% for supplements.</figcaption>
       </figure>
     </section>
 
     {{/* ── Chart 3: by skin concern ── */}}
     <section class="sc-sec" aria-labelledby="sc-concern">
       <h2 class="nb-h2" id="sc-concern">Which skin concerns have the best evidence?</h2>
-      <p class="sc-intro">Claims grouped by what they promise to fix, ranked by number of strong grades. {{ with $top }}{{ .label }} comes out on top, with {{ .strong }} strong-graded claims out of {{ .total }}.{{ end }}</p>
+      <p class="sc-intro">Questions grouped by skin concern, ranked by number of strong grades. {{ with $top }}{{ .label }} comes out on top, with {{ .strong }} strong-graded questions out of {{ .total }}.{{ end }}</p>
       {{ $max := 1 }}{{ range $st.concerns }}{{ if gt .total $max }}{{ $max = .total }}{{ end }}{{ end }}
       <figure class="sc-fig sc-bars sc-bars--concern">
         {{ range $ci, $c := $st.concerns }}
         <div class="sc-bar">
-          <p class="sc-bar__h"><b>{{ $c.label }}</b> <span>{{ $c.total }} claims · {{ $c.strong }} strong</span></p>
+          <p class="sc-bar__h"><b>{{ $c.label }}</b> <span>{{ $c.total }} questions · {{ $c.strong }} strong</span></p>
           <svg viewBox="0 0 1000 44" preserveAspectRatio="none" role="img" aria-label="{{ $c.label }}: {{ range $i, $g := $grades }}{{ if $i }}, {{ end }}{{ index $c.count $g }} {{ lower (index $names $g) }}{{ end }}">
             <g class="ink">
             {{ $x := 0.0 }}
@@ -159,13 +159,13 @@
         {{ end }}
         <figcaption class="sc-legend">{{ range $grades }}<span class="sc-legend__i"><i class="sc-g--{{ . }}"></i>{{ index $names . }}</span>{{ end }}</figcaption>
       </figure>
-      <p class="sc-small">How claims are grouped: the wording of each outcome is matched to a concern by keyword (for example "melasma" or "dark spots" counts as pigmentation), first match wins. Claims that fit no group are counted under "everything else".</p>
+      <p class="sc-small">How questions are grouped: the wording of each outcome is matched to a concern by keyword (for example "melasma" or "dark spots" counts as pigmentation), first match wins. Questions that fit no group are counted under "everything else".</p>
     </section>
 
     {{/* ── Lists ── */}}
     <div class="sc-two">
       <section class="sc-list sc-list--best" aria-labelledby="sc-best">
-        <h2 class="nb-h2" id="sc-best">Best-evidenced claims</h2>
+        <h2 class="nb-h2" id="sc-best">Best-evidenced findings</h2>
         <p class="sc-small">All {{ len $st.strongRows }} outcomes graded strong: several good trials or a guideline agree.</p>
         <ul>
           {{ range $st.strongRows }}<li><a href="{{ .page.RelPermalink }}#evidence-by-outcome">{{ .page.Title }}</a> <span class="ev-chip ev-chip--strong">{{ .outcome }}</span></li>{{ end }}
@@ -173,13 +173,13 @@
       </section>
       <section class="sc-list sc-list--hype" aria-labelledby="sc-hype">
         <h2 class="nb-h2" id="sc-hype">Most overhyped</h2>
-        <p class="sc-small"><b>The rule:</b> a popular ingredient or supplement counts as overhyped when none of the claims we graded for it reaches moderate or strong, so its best grade is limited, emerging or evidence against. We only cover items people are actually buying and searching for (<a href="/methodology/#how-we-select-and-review-ingredients">how we choose</a>), so every item here is popular.</p>
+        <p class="sc-small"><b>The rule:</b> a popular ingredient or supplement counts as overhyped when none of the questions we graded for it reaches moderate or strong, so its best grade is limited, emerging or evidence against. We only cover items people are actually buying and searching for (<a href="/methodology/#how-we-select-and-review-ingredients">how we choose</a>), so every item here is popular.</p>
         <ul>
-          {{ range $st.overhyped }}<li><a href="{{ .page.RelPermalink }}">{{ .title }}</a> <span class="sc-type">{{ cond (eq .type "supplement") "supplement" "topical" }}</span> <span class="ev-chip ev-chip--{{ .best }}">best: {{ lower (index $names .best) }}</span> <span class="sc-type">{{ .n }} {{ cond (eq .n 1) "claim" "claims" }}</span></li>{{ end }}
+          {{ range $st.overhyped }}<li><a href="{{ .page.RelPermalink }}">{{ .title }}</a> <span class="sc-type">{{ cond (eq .type "supplement") "supplement" "topical" }}</span> <span class="ev-chip ev-chip--{{ .best }}">best: {{ lower (index $names .best) }}</span> <span class="sc-type">{{ .n }} {{ cond (eq .n 1) "question" "questions" }}</span></li>{{ end }}
         </ul>
         {{ with $st.againstRows }}
         <h3 class="sc-h3">Contradicted by the evidence</h3>
-        <p class="sc-small">{{ len . }} claims where the research points the other way:</p>
+        <p class="sc-small">{{ len . }} questions where the research points the other way:</p>
         <ul>
           {{ range . }}<li><a href="{{ .page.RelPermalink }}#evidence-by-outcome">{{ .page.Title }}</a> <span class="ev-chip ev-chip--against">{{ .outcome }}</span></li>{{ end }}
         </ul>
