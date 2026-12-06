@@ -1,0 +1,20 @@
+{{- /* The two sides of a comparison page, worked out from its title ("A vs B").
+  Returns a slice of two dicts {name, fam, icon, page}; page is nil when there is no profile to link.
+  Usage: partial "polish/vs-sides.html" $page */ -}}
+{{- $t := replaceRE `\s*\(.*\)\s*$` "" .Title -}}
+{{- $parts := split $t " vs " -}}
+{{- $out := slice -}}
+{{- $profiles := union (where site.RegularPages "Section" "ingredients") (where site.RegularPages "Section" "supplements") -}}
+{{- range first 2 $parts -}}
+  {{- $name := strings.TrimSpace . -}}
+  {{- $low := lower $name -}}
+  {{- $oral := hasPrefix $low "oral " -}}
+  {{- $base := replaceRE `^(oral|topical) ` "" $low | urlize -}}
+  {{- $keys := cond $oral (slice (printf "%s-oral" $base) (printf "%s-peptides" $base) $base) (slice $base) -}}
+  {{- $pg := false -}}
+  {{- range $keys }}{{ if not $pg }}{{ range where $profiles "File.ContentBaseName" . }}{{ $pg = . }}{{ end }}{{ end }}{{ end -}}
+  {{- $item := dict "name" $name "fam" (cond $oral "supplement" "barrier") "icon" (cond $oral "pill" "droplet") "page" false -}}
+  {{- with $pg }}{{ $p := partial "polish/pic.html" . }}{{ $item = dict "name" $name "fam" $p.fam "icon" $p.icon "page" . }}{{ end -}}
+  {{- $out = $out | append $item -}}
+{{- end -}}
+{{- return $out -}}

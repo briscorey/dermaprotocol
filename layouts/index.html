@@ -41,15 +41,15 @@
     <div>
       <h2 class="nb-h2">Contents</h2>
       <ol class="nb-contents">
-        <li><a href="/ingredients/"><span>Skincare ingredients</span><i></i><b>{{ len $ing }}</b></a></li>
-        <li><a href="/supplements/"><span>Supplements</span><i></i><b>{{ len $sup }}</b></a></li>
-        <li><a href="/mix/"><span>Can I mix…?</span><i></i><b>{{ len $mix }}</b></a></li>
-        <li><a href="/protocols/"><span>Routines for a goal</span><i></i><b>{{ len (where .Site.RegularPages "Section" "protocols") }}</b></a></li>
-        <li><a href="/comparisons/"><span>This or that?</span><i></i><b>{{ len (where .Site.RegularPages "Section" "comparisons") }}</b></a></li>
-        <li><a href="/evidence-scorecard/"><span>The evidence scorecard</span><i></i><b>1</b></a></li>
-        <li><a href="/how-skin-works/"><span>How skin works, drawn out</span><i></i><b>{{ len site.Data.explainer_catalog }}</b></a></li>
-        <li><a href="/blog/"><span>Longer reads</span><i></i><b>{{ len (where .Site.RegularPages "Section" "blog") }}</b></a></li>
-        <li><a href="/stack-checker/"><span>Tools: stack checker, routine builder and more</span><i></i><b>8</b></a></li>
+        <li class="nb-c1"><a href="/ingredients/">{{ partial "doodle.html" (dict "n" "droplet" "class" "nb-contents__dd") }}<span>Skincare ingredients</span><i></i><b>{{ len $ing }}</b></a></li>
+        <li class="nb-c2"><a href="/supplements/">{{ partial "doodle.html" (dict "n" "pill" "class" "nb-contents__dd") }}<span>Supplements</span><i></i><b>{{ len $sup }}</b></a></li>
+        <li class="nb-c3"><a href="/mix/">{{ partial "doodle.html" (dict "n" "flasks" "class" "nb-contents__dd") }}<span>Can I mix…?</span><i></i><b>{{ len $mix }}</b></a></li>
+        <li class="nb-c4"><a href="/protocols/">{{ partial "doodle.html" (dict "n" "list" "class" "nb-contents__dd") }}<span>Routines for a goal</span><i></i><b>{{ len (where .Site.RegularPages "Section" "protocols") }}</b></a></li>
+        <li class="nb-c5"><a href="/comparisons/">{{ partial "doodle.html" (dict "n" "scales" "class" "nb-contents__dd") }}<span>This or that?</span><i></i><b>{{ len (where .Site.RegularPages "Section" "comparisons") }}</b></a></li>
+        <li class="nb-c6"><a href="/evidence-scorecard/">{{ partial "doodle.html" (dict "n" "grid" "class" "nb-contents__dd") }}<span>The evidence scorecard</span><i></i><b>1</b></a></li>
+        <li class="nb-c7"><a href="/how-skin-works/">{{ partial "doodle.html" (dict "n" "layers" "class" "nb-contents__dd") }}<span>How skin works, drawn out</span><i></i><b>{{ len site.Data.explainer_catalog }}</b></a></li>
+        <li class="nb-c8"><a href="/blog/">{{ partial "doodle.html" (dict "n" "book" "class" "nb-contents__dd") }}<span>Longer reads</span><i></i><b>{{ len (where .Site.RegularPages "Section" "blog") }}</b></a></li>
+        <li class="nb-c9"><a href="/stack-checker/">{{ partial "doodle.html" (dict "n" "magnifier" "class" "nb-contents__dd") }}<span>Tools: stack checker, routine builder and more</span><i></i><b>8</b></a></li>
       </ol>
     </div>
     <div>
@@ -99,7 +99,7 @@
       <h2 class="nb-h2">Longer reads</h2>
       <ul class="nb-reads">
         {{ range first 5 ((where .Site.RegularPages "Section" "blog").ByDate.Reverse) }}
-        <li><a href="{{ .RelPermalink }}"><b>{{ .Title }}</b>{{ with .Params.short_answer }}<span>{{ . | truncate 110 }}</span>{{ end }}</a></li>
+        <li><a href="{{ .RelPermalink }}">{{ with .Params.hype }}<span class="ev-chip ev-chip--{{ .grade }} nb-reads__g">Hype check <b>· {{ index (dict "strong" "Strong" "moderate" "Moderate" "limited" "Limited" "emerging" "Emerging" "against" "Evidence against") .grade }}</b></span>{{ end }}<b>{{ .Title }}</b>{{ with .Params.short_answer }}<span>{{ . | truncate 110 }}</span>{{ end }}</a></li>
         {{ end }}
       </ul>
     </div>

@@ -1,14 +1,27 @@
 {{ define "main" }}
 <div class="hero-v3 fam--brightener">
   <div class="container--narrow">
-    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "mix" }}</span>Comparison</span>
-    <h1 class="display display--lg">{{ .Title }}</h1>
-    {{ with .Description }}<p class="body body--lg" style="margin-top:var(--sp-3)">{{ . }}</p>{{ end }}
+    {{ $sides := partial "polish/vs-sides.html" . }}{{ $a := index $sides 0 }}{{ $b := index $sides 1 | default $a }}
+    <div class="vs-hero" style="--fa:var(--f-{{ $a.fam }});--fwa:var(--f-{{ $a.fam }}-w);--fb:var(--f-{{ $b.fam }});--fwb:var(--f-{{ $b.fam }}-w)">
+      <div class="vs-hero__text">
+        <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "mix" }}</span>Comparison</span>
+        <h1 class="display display--lg">{{ .Title }}</h1>
+        {{ with .Description }}<p class="body body--lg" style="margin-top:var(--sp-3)">{{ . }}</p>{{ end }}
+      </div>
+      <div class="vs-hero__pair">
+        {{ range $i, $s := (slice $a $b) }}{{ if $i }}<span class="vs-hero__vs" aria-hidden="true">vs</span>{{ end }}
+        {{ with $s.page }}<a class="vs-hero__side vs-hero__side--{{ cond (eq $i 0) "a" "b" }}" href="{{ .RelPermalink }}">{{ else }}<span class="vs-hero__side vs-hero__side--{{ cond (eq $i 0) "a" "b" }}">{{ end }}
+          <span class="vs-hero__blob" aria-hidden="true">{{ partial "doodle.html" (dict "n" $s.icon "size" 56) }}</span>
+          <span class="vs-hero__name">{{ $s.name }}</span>
+        {{ if $s.page }}</a>{{ else }}</span>{{ end }}
+        {{ end }}
+      </div>
+    </div>
     {{ partial "last-reviewed.html" . }}
   </div>
 </div>
 <div class="detail-content">
-  <div class="container--narrow fam--brightener">
+  <div class="container--narrow fam--brightener" style="--fwa:var(--f-{{ $a.fam }}-w);--fwb:var(--f-{{ $b.fam }}-w)">
     {{ partial "quick-answer.html" . }}
     {{ partial "page-explainers.html" . }}
     {{ .Content }}

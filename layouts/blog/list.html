@@ -16,8 +16,8 @@
     </section>
     {{ end }}
     {{ range .Pages.ByDate.Reverse }}{{ if not .Params.hype }}
-    <a href="{{ .RelPermalink }}" class="card card--interactive reveal" style="margin-bottom:var(--sp-6);display:block">
-      <div style="display:flex;gap:var(--sp-3);align-items:center;margin-bottom:var(--sp-2)">
+    <a href="{{ .RelPermalink }}" class="card card--interactive post-card reveal" style="margin-bottom:var(--sp-6);display:block">
+      <div class="post-card__meta" style="display:flex;flex-wrap:wrap;gap:var(--sp-2) var(--sp-3);align-items:center;margin-bottom:var(--sp-2)">
         {{ range .Params.tags }}<span class="badge badge--neutral" style="font-size:0.7rem">{{ . }}</span> {{ end }}
         <span class="body--sm" style="color:var(--text-muted)">{{ .Date.Format "2 Jan 2006" }}</span>
       </div>

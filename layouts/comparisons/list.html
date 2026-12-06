@@ -8,12 +8,13 @@
 </div>
 <div class="section">
   <div class="container">
-    <div class="grid grid--2">
-      {{ range .Pages }}
-      <a href="{{ .RelPermalink }}" class="card card--interactive reveal">
-        <span class="badge badge--info" style="margin-bottom:var(--sp-3)">Comparison</span>
-        <h3 class="heading--md" style="margin-bottom:var(--sp-2)">{{ .Title }}</h3>
-        <p class="body--sm">{{ .Description }}</p>
+    <div class="vs-grid">
+      {{ range .Pages }}{{ $sides := partial "polish/vs-sides.html" . }}
+      {{ $a := index $sides 0 }}{{ $b := index $sides 1 | default $a }}
+      <a href="{{ .RelPermalink }}" class="vs-card" style="--fa:var(--f-{{ $a.fam }});--fwa:var(--f-{{ $a.fam }}-w);--fb:var(--f-{{ $b.fam }});--fwb:var(--f-{{ $b.fam }}-w)">
+        <span class="vs-card__pics" aria-hidden="true"><span class="vs-card__a">{{ partial "doodle.html" (dict "n" $a.icon "size" 34) }}</span><span class="vs-card__vs">vs</span><span class="vs-card__b">{{ partial "doodle.html" (dict "n" $b.icon "size" 34) }}</span></span>
+        <h2 class="vs-card__t">{{ .Title }}</h2>
+        {{ with .Params.short_answer }}<p class="vs-card__s"><span class="vs-card__k">Short answer:</span> {{ . | plainify }}</p>{{ else }}<p class="vs-card__s">{{ .Description }}</p>{{ end }}
       </a>
       {{ end }}
     </div>

@@ -1,0 +1,17 @@
+{{- /* Colourful index card for an ingredient or supplement: doodle in a watercolour blob, first sentence of the
+  summary as a teaser, and one hand-coloured chip per graded outcome. Usage: partial "polish/profile-card.html" $page */ -}}
+{{- $p := partial "polish/pic.html" . -}}
+{{- $names := dict "strong" "Strong" "moderate" "Moderate" "limited" "Limited" "emerging" "Emerging" "against" "Evidence against" -}}
+{{- $s := .Params.summary | default .Description | plainify -}}
+{{- $m := findRE `^.*?[.!?](\s|$)` $s 1 -}}{{- $tease := $s -}}{{- with $m }}{{ $tease = index . 0 | strings.TrimSpace }}{{ end -}}
+{{- if gt (len $tease) 170 }}{{ $tease = $tease | truncate 160 }}{{ end -}}
+<a href="{{ .RelPermalink }}" class="pc fam--{{ $p.fam }}"{{ with $p.tone }} style="--pt:var(--tx-{{ . }})"{{ end }}>
+  <span class="pc__pic" aria-hidden="true">{{ partial "doodle.html" (dict "n" $p.icon "size" 44) }}</span>
+  <h3 class="pc__t">{{ .Title }}</h3>
+  <p class="pc__s">{{ $tease }}</p>
+  {{- with .Params.evidence }}
+  <span class="pc__ev">{{ range first 3 . }}<span class="pc__row"><span class="ev-chip ev-chip--{{ .grade }}">{{ index $names .grade }}</span><span class="pc__o">{{ .outcome }}</span></span>{{ end }}{{ if gt (len .) 3 }}<span class="pc__more">+{{ sub (len .) 3 }} more graded</span>{{ end }}</span>
+  {{- else }}{{ with .Params.evidence_strength }}
+  <span class="pc__ev"><span class="pc__row"><span class="ev-chip ev-chip--{{ . }}">{{ index $names . | default (humanize .) }}</span><span class="pc__o">overall</span></span></span>
+  {{- end }}{{ end }}
+</a>
