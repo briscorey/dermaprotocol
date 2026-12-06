@@ -985,6 +985,36 @@ gollnick2003:
   title: 'Topical treatment in acne: current status and future aspects'
   type: Review
   year: 2003
+# --- added by teach-section ---
+fitzpatrick1988:
+  authors: Fitzpatrick TB
+  doi: 10.1001/archderm.124.6.869
+  journal: Arch Dermatol
+  pmid: '3377516'
+  title: The validity and practicality of sun-reactive skin types I through VI
+  year: 1988
+brenner2008:
+  authors: Brenner M, Hearing VJ
+  doi: 10.1111/j.1751-1097.2007.00226.x
+  journal: Photochem Photobiol
+  pmid: '18435612'
+  title: The protective role of melanin against UV damage in human skin
+  type: Review
+  year: 2008
+fioletov2010:
+  authors: Fioletov V, Kerr JB, Fergusson A
+  doi: 10.1007/BF03405303
+  journal: Can J Public Health
+  pmid: '21033538'
+  title: 'The UV index: definition, distribution and factors affecting it'
+  year: 2010
+murad2016:
+  authors: Murad MH, et al.
+  doi: 10.1136/ebmed-2016-110401
+  journal: Evid Based Med
+  pmid: '27339128'
+  title: New evidence pyramid
+  year: 2016
 # --- added by new-supplements ---
 patel2017:
   authors: Patel DP, Swink SM, Castelo-Soccio L
