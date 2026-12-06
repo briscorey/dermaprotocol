@@ -1,0 +1,99 @@
+{{- /* The Skincare Evidence Scorecard: every headline number, computed from the `evidence:` front matter
+     of ingredient and supplement pages (the same rows as /evidence-grades.csv). Nothing here is typed by hand.
+     Usage: partialCached "scorecard/stats.html" "sc"   →  dict (see the `return` at the bottom).
+
+     Rules, stated on the page as well:
+     - "Overhyped": an ingredient or supplement whose best grade, across every outcome graded for it, is limited,
+       emerging or evidence against (none reaches moderate or strong). Every item on the site is chosen for
+       consumer relevance and search demand (see /methodology/), so all of them count as popular.
+     - Skin concern: the outcome wording is matched, case-insensitively, against the keyword rules below, first match wins.
+*/ -}}
+{{- $grades := slice "strong" "moderate" "limited" "emerging" "against" -}}
+{{- $names := dict "strong" "Strong" "moderate" "Moderate" "limited" "Limited" "emerging" "Emerging" "against" "Evidence against" -}}
+{{- $rank := dict "strong" 0 "moderate" 1 "limited" 2 "emerging" 3 "against" 4 -}}
+{{- $concernRules := slice
+  (dict "key" "acne" "label" "Acne and rosacea" "re" `acne|blackhead|whitehead|rosacea|oil control`)
+  (dict "key" "sun" "label" "Sun damage and skin cancer" "re" `cancer|melanoma|\buv\b|sunburn|keratos|light eruption`)
+  (dict "key" "ageing" "label" "Wrinkles, texture and ageing" "re" `wrinkle|fine lines|ageing|elasticity|firmness|texture|roughness`)
+  (dict "key" "pigment" "label" "Dark spots and melasma" "re" `dark spot|dark mark|melasma|pigment|uneven tone|lightening|vitiligo`)
+  (dict "key" "hydration" "label" "Dryness and the skin barrier" "re" `hydrat|moistur|dryness|water loss|barrier|irritation|softening`)
+  (dict "key" "other" "label" "Everything else (deficiency, tolerability, scars, sleep…)" "re" "")
+-}}
+{{- $all := sort (union (where site.RegularPages "Section" "ingredients") (where site.RegularPages "Section" "supplements")) "Title" -}}
+{{- $s := newScratch -}}
+{{- $items := slice -}}{{- $strongRows := slice -}}{{- $againstRows := slice -}}{{- $cited := slice -}}
+{{- $modified := time "2000-01-01" -}}
+{{- range $all -}}
+  {{- $p := . -}}
+  {{- $type := cond (eq .Section "supplements") "supplement" "ingredient" -}}
+  {{- with .Params.reviewed }}{{ $t := time . }}{{ if gt $t.Unix $modified.Unix }}{{ $modified = $t }}{{ end }}{{ end -}}
+  {{- $best := 9 -}}{{- $nStrong := 0 -}}{{- $nSM := 0 -}}{{- $n := 0 -}}
+  {{- range .Params.evidence -}}
+    {{- $g := .grade -}}
+    {{- if not (isset $rank $g) }}{{ errorf "Unknown evidence grade %q on %s" $g $p.File.Path }}{{ end -}}
+    {{- $r := index $rank $g -}}
+    {{- $n = add $n 1 -}}
+    {{- if lt $r $best }}{{ $best = $r }}{{ end -}}
+    {{- if eq $g "strong" }}{{ $nStrong = add $nStrong 1 }}{{ $strongRows = $strongRows | append (dict "page" $p "type" $type "outcome" (.outcome | plainify | htmlUnescape)) }}{{ end -}}
+    {{- if eq $g "against" }}{{ $againstRows = $againstRows | append (dict "page" $p "type" $type "outcome" (.outcome | plainify | htmlUnescape)) }}{{ end -}}
+    {{- if lt $r 2 }}{{ $nSM = add $nSM 1 }}{{ end -}}
+    {{- $s.Add "total" 1 -}}
+    {{- $s.Add (printf "g-%s" $g) 1 -}}
+    {{- $s.Add (printf "t-%s" $type) 1 -}}
+    {{- $s.Add (printf "t-%s-%s" $type $g) 1 -}}
+    {{- range .refs }}{{ $cited = $cited | append . }}{{ end -}}
+    {{- $out := .outcome | plainify | htmlUnescape -}}
+    {{- $ck := "other" -}}
+    {{- range $concernRules -}}{{- if and (eq $ck "other") .re (findRE (printf "(?i)%s" .re) $out 1) }}{{ $ck = .key }}{{ end -}}{{- end -}}
+    {{- $s.Add (printf "c-%s" $ck) 1 -}}
+    {{- $s.Add (printf "c-%s-%s" $ck $g) 1 -}}
+  {{- end -}}
+  {{- if $n -}}
+  {{- $s.Add "items" 1 -}}{{- $s.Add (printf "items-%s" $type) 1 -}}
+  {{- $items = $items | append (dict "page" $p "title" $p.Title "type" $type "n" $n "strong" $nStrong "sm" $nSM "smPct" (math.Round (mul 100 (div (float $nSM) $n))) "best" (index $grades $best) "bestRank" $best) -}}
+  {{- end -}}
+{{- end -}}
+{{- $total := $s.Get "total" | default 0 -}}
+{{- if not $total }}{{ errorf "Scorecard: no graded outcomes found" }}{{ end -}}
+{{- /* Grade counts and percentages, overall and per type */ -}}
+{{- $count := dict -}}{{- $share := dict -}}
+{{- range $grades }}{{ $c := $s.Get (printf "g-%s" .) | default 0 }}{{ $count = merge $count (dict . $c) }}{{ $share = merge $share (dict . (math.Round (mul 100 (div (float $c) $total)))) }}{{ end -}}
+{{- $types := dict -}}
+{{- range slice "ingredient" "supplement" -}}
+  {{- $t := . -}}{{- $tn := $s.Get (printf "t-%s" $t) | default 0 -}}{{- $den := float (cond (gt $tn 0) $tn 1) -}}
+  {{- $tc := dict -}}{{- $tp := dict -}}
+  {{- range $grades }}{{ $c := $s.Get (printf "t-%s-%s" $t .) | default 0 }}{{ $tc = merge $tc (dict . $c) }}{{ $tp = merge $tp (dict . (div (mul 100.0 $c) $den)) }}{{ end -}}
+  {{- $sm := add (index $tc "strong") (index $tc "moderate") -}}
+  {{- $types = merge $types (dict $t (dict "n" $tn "items" ($s.Get (printf "items-%s" $t) | default 0) "count" $tc "exact" $tp "strongPct" (math.Round (index $tp "strong")) "sm" $sm "smPct" (math.Round (div (mul 100.0 $sm) $den)))) -}}
+{{- end -}}
+{{- /* Skin concerns, ranked by strong grades, then moderate, then total */ -}}
+{{- $concerns := slice -}}
+{{- range $concernRules -}}
+  {{- $k := .key -}}{{- $cn := $s.Get (printf "c-%s" $k) | default 0 -}}
+  {{- if $cn -}}
+  {{- $cc := dict -}}{{- range $grades }}{{ $cc = merge $cc (dict . ($s.Get (printf "c-%s-%s" $k .) | default 0)) }}{{ end -}}
+  {{- $concerns = $concerns | append (dict "key" $k "label" .label "total" $cn "count" $cc "strong" (index $cc "strong") "isOther" (eq $k "other") "sortKey" (add (mul (index $cc "strong") 1000000) (mul (index $cc "moderate") 1000) $cn)) -}}
+  {{- end -}}
+{{- end -}}
+{{- $concernsNamed := sort (where $concerns "isOther" false) "sortKey" "desc" -}}
+{{- $concernsAll := $concernsNamed | append (where $concerns "isOther" true) -}}
+{{- /* Overhyped: best grade limited or worse; worst first, then A–Z */ -}}
+{{- $overhyped := sort (where $items "bestRank" "ge" 2) "title" -}}
+{{- $overhyped = sort $overhyped "bestRank" "desc" -}}
+{{- /* References */ -}}
+{{- $yMin := 9999 -}}{{- $yMax := 0 -}}
+{{- range site.Data.references }}{{ with .year }}{{ $y := int . }}{{ if lt $y $yMin }}{{ $yMin = $y }}{{ end }}{{ if gt $y $yMax }}{{ $yMax = $y }}{{ end }}{{ end }}{{ end -}}
+{{- $low := add (index $count "limited") (index $count "emerging") (index $count "against") -}}
+{{- $sm := add (index $count "strong") (index $count "moderate") -}}
+{{- return dict
+  "grades" $grades "names" $names
+  "total" $total "items" ($s.Get "items" | default 0)
+  "count" $count "share" $share
+  "low" $low "lowPct" (math.Round (div (mul 100.0 $low) $total))
+  "sm" $sm "smPct" (math.Round (div (mul 100.0 $sm) $total))
+  "types" $types
+  "concerns" $concernsAll "concernsNamed" $concernsNamed
+  "itemsList" $items "overhyped" $overhyped "strongRows" $strongRows "againstRows" $againstRows
+  "refsLibrary" (len site.Data.references) "refsCited" (len (uniq $cited))
+  "yearMin" $yMin "yearMax" $yMax "modified" $modified
+-}}
