@@ -1,0 +1,11 @@
+{{/* Visible breadcrumbs; same trail as the BreadcrumbList JSON-LD (crumbs.html). */}}
+{{ $c := partial "crumbs.html" . }}
+{{ if gt (len $c) 1 }}
+<nav class="crumbs" aria-label="Breadcrumb">
+  <div class="container">
+    <ol class="crumbs__list">
+      {{ range $i, $e := $c }}{{ if eq (add $i 1) (len $c) }}<li aria-current="page">{{ $e.name }}</li>{{ else }}<li><a href="{{ $e.url | relURL }}">{{ $e.name }}</a></li>{{ end }}{{ end }}
+    </ol>
+  </div>
+</nav>
+{{ end }}

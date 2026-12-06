@@ -1,7 +1,8 @@
 ---
 title: "Pregnancy-Safe Skincare: Every Ingredient Checked"
-seo_title: "Pregnancy-Safe Skincare: Which Ingredients to Avoid (Full List)"
+seo_title: "Pregnancy-Safe Skincare: Which Ingredients to Avoid"
 description: "Is retinol, salicylic acid, vitamin C or azelaic acid safe in pregnancy? Every skincare ingredient and supplement on DermaProtocol sorted into usually fine, ask first, and avoid, with a pregnancy-safe routine for acne, melasma and ageing."
+seo_description: "Is retinol, salicylic acid, vitamin C or azelaic acid safe in pregnancy? Every ingredient on DermaProtocol sorted into usually fine, ask first, and avoid."
 short_answer: "Most skincare is fine in pregnancy because very little is absorbed through the skin. The clear exceptions are retinoids (retinol, retinal, tretinoin, adapalene) and hydroquinone, plus vitamin A supplements. Azelaic acid, niacinamide, vitamin C, hyaluronic acid, ceramides and sunscreen are usually considered fine. Always check with your midwife, doctor or pharmacist."
 url: /pregnancy-safe-skincare/
 layout: pregnancy-safe-skincare

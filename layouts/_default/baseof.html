@@ -7,8 +7,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   {{ $base := .Params.seo_title | default .Title }}
-  {{ $pageTitle := cond .IsHome (printf "%s — %s" .Site.Title .Site.Params.home_title) (cond (gt (len $base) 50) $base (printf "%s — %s" $base .Site.Title)) }}
-  {{ $desc := .Description | default .Site.Params.description }}
+  {{ $pageTitle := cond .IsHome (printf "%s — %s" .Site.Title .Site.Params.home_title) (cond (gt (len $base) 44) $base (printf "%s — %s" $base .Site.Title)) }}{{/* brand only when the whole title stays within 60 characters */}}
+  {{ $desc := .Params.seo_description | default .Description | default .Site.Params.description }}{{/* seo_description: meta-only override, leaves the visible description alone */}}
   {{ if gt (len $desc) 160 }}{{ $m := findRE `^.*?[.!?](\s|$)` $desc 1 }}{{ $first := "" }}{{ with $m }}{{ $first = index . 0 | strings.TrimSpace }}{{ end }}{{ if and $first (le (len $first) 160) (ge (len $first) 70) }}{{ $desc = $first }}{{ else }}{{ $desc = printf "%s…" (strings.TrimRight " ,;:" (substr $desc 0 155)) }}{{ end }}{{ end }}
   {{ $reviewed := .Lastmod }}{{ with .Params.reviewed }}{{ $reviewed = time . }}{{ end }}
   <title>{{ $pageTitle }}</title>
@@ -37,29 +37,32 @@
   <meta name="twitter:description" content="{{ $desc }}">
 
   <!-- JSON-LD structured data (values passed through jsonify so quotes can't break the JSON) -->
-  {{ $publisher := dict "@type" "Organization" "name" .Site.Title "url" .Site.BaseURL }}
+  {{ $publisher := dict "@type" "Organization" "@id" (absURL "/#organization") "name" .Site.Title "url" .Site.BaseURL "logo" (dict "@type" "ImageObject" "url" (absURL "/apple-touch-icon.png") "width" 180 "height" 180) }}
   {{ $author := dict "@type" "Person" "name" .Site.Params.author_name "url" (absURL "/about/#who-writes-this") "jobTitle" "Science and mathematics teacher" }}
-  {{ $site := dict "@type" "WebSite" "name" .Site.Title "url" .Site.BaseURL }}
+  {{ $site := dict "@type" "WebSite" "@id" (absURL "/#website") "name" .Site.Title "url" .Site.BaseURL }}
+  {{ $dates := dict "dateModified" (.Lastmod.Format "2006-01-02") }}{{ if not .Date.IsZero }}{{ $dates = merge $dates (dict "datePublished" (.Date.Format "2006-01-02")) }}{{ end }}
   {{ if .IsHome }}
-  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" .Site.Title "url" .Site.BaseURL "description" .Site.Params.description "publisher" $publisher | jsonify | safeJS }}</script>
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "@id" (absURL "/#website") "name" .Site.Title "url" .Site.BaseURL "description" .Site.Params.description "inLanguage" "en-GB" "publisher" $publisher | jsonify | safeJS }}</script>
   {{ else if and .IsPage (or (in (slice "ingredients" "supplements" "protocols" "comparisons" "mix" "best-for") .Section) .Params.medical) }}
-  {{ $ld := dict "@context" "https://schema.org" "@type" "MedicalWebPage" "name" .Title "description" $desc "url" .Permalink "image" $og "dateModified" (.Lastmod.Format "2006-01-02") "author" $author "publisher" $publisher "isPartOf" $site }}
+  {{ $ld := merge $dates (dict "@context" "https://schema.org" "@type" "MedicalWebPage" "@id" .Permalink "name" .Title "headline" ($.Params.seo_title | default .Title) "description" $desc "url" .Permalink "mainEntityOfPage" .Permalink "inLanguage" "en-GB" "image" $og "author" $author "publisher" $publisher "isPartOf" $site) }}
   {{ with .Params.reviewed }}{{ $ld = merge $ld (dict "lastReviewed" ((time .).Format "2006-01-02")) }}{{ end }}
   {{ with .Params.reviewed_by }}{{ with index site.Data.reviewers . }}{{ if $.Params.medically_reviewed }}{{ $ld = merge $ld (dict "reviewedBy" (dict "@type" "Person" "name" .name "jobTitle" .role "url" (.url | default (absURL "/about/#reviewers")))) }}{{ end }}{{ end }}{{ end }}
   {{/* No Product-type "about" (Google treated DietarySupplement as a product and flagged missing offers) */}}
   {{ with .Params.references }}{{ $cites := slice }}{{ range . }}{{ with index site.Data.references . }}{{ $u := cond (isset . "doi") (printf "https://doi.org/%s" .doi) (printf "https://pubmed.ncbi.nlm.nih.gov/%s/" .pmid) }}{{ $cites = $cites | append (dict "@type" "ScholarlyArticle" "name" .title "url" $u) }}{{ end }}{{ end }}{{ $ld = merge $ld (dict "citation" $cites) }}{{ end }}
   <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
   {{ else if and .IsPage (eq .Section "blog") }}
-  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Article" "headline" .Title "description" $desc "image" $og "url" .Permalink "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink) "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "author" $author "publisher" $publisher "isPartOf" $site | jsonify | safeJS }}</script>
+  <script type="application/ld+json">{{ merge $dates (dict "@context" "https://schema.org" "@type" "Article" "headline" .Title "description" $desc "image" $og "url" .Permalink "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink) "inLanguage" "en-GB" "author" $author "publisher" $publisher "isPartOf" $site) | jsonify | safeJS }}</script>
+  {{ else if and (not .IsHome) (or (eq .Kind "section") (and .IsPage (eq .Section "pages") (not .Params.tool))) (not (and (eq .Kind "section") (eq .Section "pages"))) }}
+  {{/* Section indexes and plain pages (About, Methodology...): a simple WebPage so crawlers see author, publisher and dates */}}
+  {{ $t := cond (eq .Kind "section") "CollectionPage" (cond (eq .File.ContentBaseName "about") "AboutPage" "WebPage") }}
+  <script type="application/ld+json">{{ merge $dates (dict "@context" "https://schema.org" "@type" $t "name" .Title "description" $desc "url" .Permalink "inLanguage" "en-GB" "publisher" $publisher "isPartOf" $site) | jsonify | safeJS }}</script>
   {{ end }}
   {{ if .Params.tool }}<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebApplication" "name" .Title "description" $desc "url" .Permalink "applicationCategory" "HealthApplication" "operatingSystem" "Any (runs in the browser)" "browserRequirements" "Requires JavaScript" "isAccessibleForFree" true "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "USD") "author" $author "publisher" $publisher | jsonify | safeJS }}</script>{{ end }}
   {{ if .IsPage }}{{ with .Params.faq }}{{ $qs := slice }}{{ range . }}{{ $qs = $qs | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" (.a | plainify))) }}{{ end }}
   <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $qs | jsonify | safeJS }}</script>
   {{ end }}{{ end }}
   {{ if not .IsHome }}
-  {{ $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" .Site.BaseURL) }}
-  {{ if and .IsPage .Section (ne .Section "pages") }}{{ $crumbs = $crumbs | append (dict "@type" "ListItem" "position" 2 "name" (.Section | humanize) "item" (absURL (printf "/%s/" .Section))) }}{{ end }}
-  {{ $crumbs = $crumbs | append (dict "@type" "ListItem" "position" (add (len $crumbs) 1) "name" .Title) }}
+  {{ $crumbs := slice }}{{ range $i, $c := partial "crumbs.html" . }}{{ $crumbs = $crumbs | append (dict "@type" "ListItem" "position" (add $i 1) "name" $c.name "item" $c.url) }}{{ end }}
   <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $crumbs | jsonify | safeJS }}</script>
   {{ end }}
 
@@ -68,7 +71,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/ahn-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   {{/* All CSS inlined and minified: no render-blocking stylesheet requests */}}
-  {{ $css := slice (resources.Get "css/fonts.css") (resources.Get "css/dp.css") (resources.Get "css/v3.css") (resources.Get "css/notebook.css") (resources.Get "css/ex-base.css") (resources.Get "css/nav.css") (resources.Get "css/bestfor.css") (resources.Get "css/organic.css") (resources.Get "css/organic-site.css") | resources.Concat "css/site.css" | minify }}
+  {{ $css := slice (resources.Get "css/fonts.css") (resources.Get "css/dp.css") (resources.Get "css/v3.css") (resources.Get "css/notebook.css") (resources.Get "css/ex-base.css") (resources.Get "css/nav.css") (resources.Get "css/bestfor.css") (resources.Get "css/organic.css") (resources.Get "css/seo-ui.css") (resources.Get "css/organic-site.css") | resources.Concat "css/site.css" | minify }}
   <style>{{ $css.Content | safeCSS }}</style>
   {{ $ex := partial "explainer-list.html" . }}
   {{ with $ex }}{{ $exCss := slice }}{{ range . }}{{ with resources.Get (printf "css/ex/%s.css" .) }}{{ $exCss = $exCss | append . }}{{ end }}{{ end }}{{ with $exCss }}<style>{{ (. | resources.Concat (printf "css/ex-%s.css" (md5 $.RelPermalink)) | minify).Content | safeCSS }}</style>{{ end }}{{ end }}
@@ -81,6 +84,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   {{ partial "nav.html" . }}
   <main id="main">
+    {{ if and (not .IsHome) (ne .Kind "404") }}{{ partial "breadcrumbs.html" . }}{{ end }}
     {{ if in (slice "stack-checker" "routine-builder" "protocol-generator" "nutrition-scorer" "ingredient-decoder" "interaction-matrix" "meal-guide" "timeline-tracker") .Params.layout }}
     <noscript><div class="noscript-note">This interactive tool needs JavaScript. Please enable it, or browse the <a href="/ingredients/">ingredient</a> and <a href="/protocols/">protocol</a> pages instead.</div></noscript>
     {{ end }}

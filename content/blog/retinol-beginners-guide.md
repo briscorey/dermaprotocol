@@ -1,5 +1,6 @@
 ---
 title: "Retinol for Beginners: How to Start Without Destroying Your Skin"
+seo_title: "Retinol for Beginners: How to Start Without Irritation"
 description: "Retinol is the most effective OTC anti-ageing ingredient. It is also the most commonly misused. Here is the step-by-step approach that minimises irritation and maximises results."
 short_answer: "Start with 0.25\u20130.3% retinol two or three nights a week, a pea-sized amount on dry skin, with moisturiser and daily sunscreen. Increase slowly over 8\u201312 weeks. Don't use it if you're pregnant or trying to conceive."
 date: 2026-03-10

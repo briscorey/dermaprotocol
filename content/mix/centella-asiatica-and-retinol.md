@@ -2,6 +2,7 @@
 title: Can You Use Centella and Retinol Together?
 seo_title: Can You Mix Centella and Retinol?
 description: Yes. Centella is a calming ingredient that pairs well with retinol.
+seo_description: "Yes. Centella (cica) is a calming ingredient with no known interaction with retinol. Apply retinol at night, then a centella cream or serum on top."
 date: '2026-12-04'
 a: centella-asiatica
 b: retinol
