@@ -64,6 +64,7 @@ safety:
 <li><strong>Azelaic acid 15–20%:</strong> an alternative to adapalene if you're pregnant or can't tolerate retinoids, and helpful for dark marks.</li>
 </ul>
 <p>Use only one exfoliating acid at a time, and don't add anything new until your skin has settled for 2 weeks.</p>
+<p>Choosing between options? See <a href="/comparisons/salicylic-acid-vs-benzoyl-peroxide/">Salicylic Acid vs Benzoyl Peroxide</a>, <a href="/comparisons/adapalene-vs-tretinoin/">Adapalene vs Tretinoin</a> and, for marks left behind, <a href="/best-for/acne-marks/">Best Ingredients for Acne Marks and Scars</a>.</p>
 </div>
 </div>
 

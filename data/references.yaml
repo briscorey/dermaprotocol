@@ -985,3 +985,152 @@ gollnick2003:
   title: 'Topical treatment in acne: current status and future aspects'
   type: Review
   year: 2003
+# --- added by new-comparisons ---
+yang2020bpo:
+  authors: Yang Z, et al.
+  doi: 10.1002/14651858.CD011154.pub2
+  journal: Cochrane Database Syst Rev
+  pmid: '32175593'
+  title: Topical benzoyl peroxide for acne
+  type: Systematic Review
+  year: 2020
+kakpovbia2025:
+  authors: Kakpovbia EE, et al.
+  doi: 10.1111/jdv.20154
+  journal: J Eur Acad Dermatol Venereol
+  pmid: '38943431'
+  title: 'Efficacy of topical treatments for mild-to-moderate acne: A systematic review and meta-analysis of randomized control trials'
+  type: Meta-Analysis
+  year: 2025
+kang2003adapalene:
+  authors: Kang S, et al.
+  doi: 10.1067/mjd.2003.451
+  journal: J Am Acad Dermatol
+  pmid: '12833014'
+  title: 'Assessment of adapalene gel for the treatment of actinic keratoses and lentigines: a randomized trial'
+  type: Randomized Controlled Trial
+  year: 2003
+shalita1989:
+  authors: Shalita AR
+  journal: Clin Ther
+  pmid: '2525420'
+  title: Comparison of a salicylic acid cleanser and a benzoyl peroxide wash in the treatment of acne vulgaris
+  type: Comparative Study
+  year: 1989
+matta2020:
+  authors: Matta MK, et al.
+  doi: 10.1001/jama.2019.20747
+  journal: JAMA
+  pmid: '31961417'
+  title: 'Effect of Sunscreen Application on Plasma Concentration of Sunscreen Active Ingredients: A Randomized Clinical Trial'
+  type: Randomized Controlled Trial
+  year: 2020
+abdelazim2025a:
+  authors: Abdel Azim S, et al.
+  doi: 10.1016/j.jaad.2024.02.065
+  journal: J Am Acad Dermatol
+  pmid: '38772426'
+  title: 'Sunscreens part 1: Mechanisms and efficacy'
+  type: Review
+  year: 2025
+abdelazim2025b:
+  authors: Abdel Azim S, et al.
+  doi: 10.1016/j.jaad.2024.02.066
+  journal: J Am Acad Dermatol
+  pmid: '38777185'
+  title: 'Sunscreens part 2: Regulation and safety'
+  type: Review
+  year: 2025
+ekstein2023:
+  authors: Ekstein SF, Hylwa S
+  doi: 10.1097/DER.0000000000000963
+  journal: Dermatitis
+  pmid: '36279254'
+  title: 'Sunscreens: A Review of UV Filters and Their Allergic Potential'
+  type: Review
+  year: 2023
+cole2016:
+  authors: Cole C, et al.
+  doi: 10.1111/phpp.12214
+  journal: Photodermatol Photoimmunol Photomed
+  pmid: '26431814'
+  title: Metal oxide sunscreens protect skin by absorption, not by reflection or scattering
+  year: 2016
+lyons2021:
+  authors: Lyons AB, et al.
+  doi: 10.1016/j.jaad.2020.04.079
+  journal: J Am Acad Dermatol
+  pmid: '32335182'
+  title: 'Photoprotection beyond ultraviolet radiation: A review of tinted sunscreens'
+  type: Review
+  year: 2021
+kashetsky2024:
+  authors: Kashetsky N, et al.
+  doi: 10.1111/jdv.19566
+  journal: J Eur Acad Dermatol Venereol
+  pmid: '37843491'
+  title: 'Post-inflammatory hyperpigmentation: A systematic review of treatment outcomes'
+  type: Systematic Review
+  year: 2024
+callender2022:
+  authors: Callender VD, et al.
+  doi: 10.1007/s40257-021-00643-2
+  journal: Am J Clin Dermatol
+  pmid: '34751927'
+  title: 'Effects of Topical Retinoids on Acne and Post-inflammatory Hyperpigmentation in Patients with Skin of Color: A Clinical Review and Implications for Practice'
+  type: Review
+  year: 2022
+dreno2017scars:
+  authors: Dréno B, et al.
+  doi: 10.1111/jdv.14026
+  journal: J Eur Acad Dermatol Venereol
+  pmid: '27790756'
+  title: 'Adapalene 0.1%/benzoyl peroxide 2.5% gel reduces the risk of atrophic scar formation in moderate inflammatory acne: a split-face randomized controlled trial'
+  type: Randomized Controlled Trial
+  year: 2017
+kalantari2022:
+  authors: Kalantari Y, et al.
+  doi: 10.1111/jocd.14804
+  journal: J Cosmet Dermatol
+  pmid: '35076997'
+  title: 'Post-acne erythema treatment: A systematic review of the literature'
+  type: Systematic Review
+  year: 2022
+sitohang2021:
+  authors: Sitohang IBS, et al.
+  doi: 10.1111/iwj.13559
+  journal: Int Wound J
+  pmid: '33538106'
+  title: 'Microneedling in the treatment of atrophic scars: A systematic review of randomised controlled trials'
+  type: Systematic Review
+  year: 2021
+lee2016pores:
+  authors: Lee SJ, et al.
+  doi: 10.1097/DSS.0000000000000657
+  journal: Dermatol Surg
+  pmid: '26918966'
+  title: 'Facial Pores: Definition, Causes, and Treatment Options'
+  type: Review
+  year: 2016
+dong2016pores:
+  authors: Dong J, Lanoue J, Goldenberg G
+  journal: Cutis
+  pmid: '27529707'
+  title: 'Enlarged facial pores: an update on treatments'
+  type: Review
+  year: 2016
+roh2006:
+  authors: Roh M, et al.
+  doi: 10.1111/j.1365-2133.2006.07465.x
+  journal: Br J Dermatol
+  pmid: '17034515'
+  title: Sebum output as a factor contributing to the size of facial pores
+  year: 2006
+piquerocasals2021:
+  authors: Piquero-Casals J, et al.
+  doi: 10.1007/s13555-021-00611-y
+  journal: Dermatol Ther (Heidelb)
+  pmid: '34596890'
+  title: 'Urea in Dermatology: A Review of its Emollient, Moisturizing, Keratolytic, Skin Barrier Enhancing and Antimicrobial Properties'
+  type: Review
+  year: 2021
