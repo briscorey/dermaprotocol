@@ -35,7 +35,7 @@
   <header class="hero-v3 tl-hero">
     <div class="container--narrow">
       <a class="tl-crumb" href="/teach/">← Skin science for the classroom</a>
-      <span class="fam-tab"><span class="fam-tab__ico">{{ partial "doodle.html" (.Params.icon | default "flask") }}</span>Lesson {{ .Params.lesson }} of {{ len (where site.RegularPages "Section" "teach") }}</span>
+      <span class="fam-tab"><span class="fam-tab__ico">{{ partial "doodle.html" (.Params.icon | default "flask") }}</span>Lesson {{ .Params.lesson }} of {{ len (where (where site.RegularPages "Section" "teach") "Params.lesson" "!=" nil) }}</span>
       <h1 class="display display--lg">{{ .Title }}</h1>
       {{ with .Params.big_question }}<p class="tl-bigq"><span>Big question:</span> {{ . }}</p>{{ end }}
       <ul class="tl-meta" aria-label="Lesson details">
@@ -48,6 +48,12 @@
         <button type="button" class="tl-btn" data-print="student">{{ partial "doodle.html" "list" }}Print student sheet</button>
         <button type="button" class="tl-btn tl-btn--ghost" data-print="teacher">{{ partial "doodle.html" "book" }}Print teacher notes</button>
         <button type="button" class="tl-btn tl-btn--ghost" data-print="all">Print both</button>
+      </div>
+      {{ $slug := .File.ContentBaseName }}
+      <div class="tl-dl" role="group" aria-label="Download this lesson as PDF">
+        <span class="tl-dl__k">or download a PDF <svg viewBox="0 0 44 18" width="40" height="16" aria-hidden="true"><path class="hand-line" d="M2 6c10 6 22 8 36 4m-6-6c3 2 5 4 7 6-3 1-5 3-7 5" fill="none" stroke-width="1.8"/></svg></span>
+        {{ partial "teach/pdf-link.html" (dict "file" (printf "%s-student-sheet.pdf" $slug) "label" "Student sheet" "kind" "student") }}
+        {{ partial "teach/pdf-link.html" (dict "file" (printf "%s-teacher-notes.pdf" $slug) "label" "Teacher notes" "kind" "teacher") }}
       </div>
     </div>
   </header>

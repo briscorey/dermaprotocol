@@ -1,0 +1,63 @@
+{{ define "main" }}
+{{ $lessons := sort (where (where site.RegularPages "Section" "teach") "Params.lesson" "!=" nil) "Params.lesson" }}
+{{ $map := .Params.map }}
+{{ $skills := .Params.skills }}
+<div class="th tm">
+  <header class="hero-v3 th-hero tm-hero" style="--fc:var(--f-barrier);--fw:var(--f-barrier-w)">
+    <div class="container">
+      <a class="tl-crumb" href="/teach/">← Skin science for the classroom</a>
+      <span class="fam-tab"><span class="fam-tab__ico">{{ partial "doodle.html" "grid" }}</span>Curriculum map · {{ len $lessons }} lessons</span>
+      <h1 class="display display--lg">Curriculum <span class="th-hl">map</span></h1>
+      <p class="body body--lg">{{ .Params.lede }}</p>
+    </div>
+  </header>
+
+  <div class="container th-body tm-body">
+    <h2 class="th-h th-h--big tm-h">Lessons by topic</h2>
+    <div class="tm-wrap">
+      <table class="tm-table">
+        <caption class="sr-only">Each lesson mapped to science topics, NGSS and England key stage 3</caption>
+        <thead><tr>
+          <th scope="col">Lesson</th>
+          <th scope="col">Main topic</th>
+          <th scope="col">Science topics covered</th>
+          <th scope="col"><abbr title="Next Generation Science Standards (US)">NGSS</abbr></th>
+          <th scope="col">England <abbr title="Key stage 3 (ages 11 to 14)">KS3</abbr></th>
+          <th scope="col">Ages · activity</th>
+        </tr></thead>
+        <tbody>
+        {{ range $i, $l := $lessons }}{{ $c := $l.Params.colour | default "barrier" }}{{ $m := index $map $l.File.ContentBaseName | default dict }}
+          <tr style="--fc:var(--f-{{ $c }});--fw:var(--f-{{ $c }}-w);--i:{{ $i }}">
+            <th scope="row" data-l="Lesson"><a href="{{ $l.RelPermalink }}"><span class="tm-no">{{ $l.Params.lesson }}</span><span class="tm-ico">{{ partial "doodle.html" (dict "n" ($l.Params.icon | default "flask") "size" 30) }}</span><b>{{ $l.Title }}</b></a></th>
+            <td data-l="Main topic"><span class="tm-subj">{{ $m.subject }}</span> {{ $l.Params.topic }}</td>
+            <td data-l="Science topics"><ul class="tm-chips">{{ range $l.Params.curriculum }}<li>{{ .topic }}</li>{{ end }}</ul></td>
+            <td data-l="NGSS">{{ with $m.ngss }}<ul class="tm-codes">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ else }}<span class="tm-none">Not named</span>{{ end }}{{ with $m.ngss_note }}<small>{{ . }}</small>{{ end }}</td>
+            <td data-l="England KS3">{{ with $m.ks3 }}{{ . }}{{ else }}<span class="tm-none">Not named</span>{{ end }}</td>
+            <td data-l="Ages · activity">{{ $l.Params.ages_label | default "11 to 14" }} · {{ $l.Params.minutes | default 55 }} min<small>{{ $l.Params.practical.short }}</small></td>
+          </tr>
+        {{ end }}
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="th-h th-h--big tm-h">Working scientifically skills</h2>
+    <div class="tm-wrap">
+      <table class="tm-table tm-skills">
+        <caption class="sr-only">Which working scientifically skills each lesson practises</caption>
+        <thead><tr><th scope="col">Skill</th>{{ range $lessons }}{{ $c := .Params.colour | default "barrier" }}<th scope="col" style="--fc:var(--f-{{ $c }});--fw:var(--f-{{ $c }}-w)"><a href="{{ .RelPermalink }}" title="{{ .Title }}"><span class="tm-no">{{ .Params.lesson }}</span><span class="tm-short">{{ .Params.topic }}</span></a></th>{{ end }}</tr></thead>
+        <tbody>
+        {{ range $skills }}{{ $k := .k }}
+          <tr><th scope="row">{{ .t }}</th>{{ range $lessons }}{{ $c := .Params.colour | default "barrier" }}{{ $m := index $map .File.ContentBaseName | default dict }}{{ $on := in ($m.skills | default slice) $k }}<td class="{{ if $on }}tm-yes{{ else }}tm-no-skill{{ end }}" style="--fc:var(--f-{{ $c }});--fw:var(--f-{{ $c }}-w)">{{ if $on }}<span class="tm-tick" role="img" aria-label="Yes"></span>{{ else }}<span class="sr-only">No</span>{{ end }}</td>{{ end }}</tr>
+        {{ end }}
+        </tbody>
+      </table>
+    </div>
+
+    <section class="th-note tm-note">
+      <p class="th-h">{{ partial "doodle.html" "question" }} About these links</p>
+      {{ .Content }}
+      <p><a href="/teach/">Back to all lessons</a> · <a href="/teach/#downloads">Download the PDFs</a></p>
+    </section>
+  </div>
+</div>
+{{ end }}
