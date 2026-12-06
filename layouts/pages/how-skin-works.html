@@ -11,7 +11,14 @@
   <div class="container--narrow">
     {{ partial "quick-answer.html" . }}
     {{ $groups := slice }}{{ range site.Data.explainer_catalog }}{{ if not (in $groups .group) }}{{ $groups = $groups | append .group }}{{ end }}{{ end }}
-    <nav class="nb-contents-wrap" aria-label="On this page"><ol class="nb-contents">{{ range site.Data.explainer_catalog }}{{ if templates.Exists (printf "partials/explainers/%s.html" .name) }}<li><a href="#ex-{{ .name }}"><span>{{ .title }}</span><i></i><b>{{ .group }}</b></a></li>{{ end }}{{ end }}</ol></nav>
+{{ $look := dict
+      "skin-layers" (slice "magnifier" "tx-collagen") "cell-journey" (slice "layers" "tx-cell") "molecule-ruler" (slice "molecule" "tx-water")
+      "skin-barrier" (slice "bricks" "tx-fat-line") "uv-sunscreen" (slice "sun" "tx-uvb") "ph-scale" (slice "flask" "tx-vessel")
+      "photoageing" (slice "spots" "tx-uva") "itch-scratch" (slice "waves" "tx-inflame") "retinoid-pathway" (slice "moon" "f-retinoid")
+      "exfoliation" (slice "sparkle" "f-exfoliant") "acne-pathway" (slice "microbe" "tx-bacteria") "melanin-pathway" (slice "gem" "tx-melanin")
+      "antioxidant-relay" (slice "citrus" "f-antioxidant") "supplement-journey" (slice "pill" "f-supplement") "results-timeline" (slice "clock" "f-barrier")
+      "mix-clock" (slice "flasks" "f-brightener") "evidence-pyramid" (slice "scales" "f-sun") }}
+    <nav class="ex-thumbs-wrap" aria-label="Diagrams on this page"><ol class="ex-thumbs">{{ range site.Data.explainer_catalog }}{{ if templates.Exists (printf "partials/explainers/%s.html" .name) }}{{ $l := index $look .name | default (slice "magnifier" "f-barrier") }}<li><a class="ex-thumb" href="#ex-{{ .name }}" style="--et:var(--{{ index $l 1 }})"><span class="ex-thumb__pic">{{ partial "doodle.html" (dict "n" (index $l 0) "size" 46) }}</span><span class="ex-thumb__t">{{ .title }}</span><span class="ex-thumb__g">{{ .group }}</span></a></li>{{ end }}{{ end }}</ol></nav>
     {{ $p := . }}
     {{ range $groups }}{{ $g := . }}
       <h2 class="nb-h2" style="margin-top:var(--sp-12)">{{ $g }}</h2>

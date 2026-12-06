@@ -1,0 +1,26 @@
+{{- /* Hand-drawn hero illustration for a tool or index page: a big doodle on a family-colour watercolour blob,
+  two smaller doodles tumbling round it and a short handwritten note with an inked arrow. Decorative only.
+  Usage: partial "polish/tool-art.html" "routine-builder" */ -}}
+{{- $art := dict
+  "routine-builder"    (slice "barrier" "list" "sun" "moon" "step by step")
+  "stack-checker"      (slice "exfoliant" "layers" "warning" "check" "what clashes?")
+  "sunscreen-helper"   (slice "sun" "sun" "droplet" "shield" "how much?")
+  "ingredient-decoder" (slice "antimicrobial" "magnifier" "list" "flask" "read the label")
+  "interaction-matrix" (slice "retinoid" "grid" "molecule" "cross" "every pair")
+  "my-routine"         (slice "brightener" "heart" "sun" "moon" "kept on your device")
+  "skin-diary"         (slice "antioxidant" "camera" "book" "clock" "week by week")
+  "cost-per-active"    (slice "sun" "coin" "scales" "droplet" "per month")
+  "timeline-tracker"   (slice "retinoid" "clock" "leaf" "check" "give it time")
+  "meal-guide"         (slice "antioxidant" "leaf" "citrus" "heart" "eat for skin")
+  "nutrition-scorer"   (slice "supplement" "citrus" "scales" "leaf" "11 nutrients")
+  "protocol-generator" (slice "brightener" "flasks" "question" "list" "10 questions")
+  "protocols"          (slice "barrier" "list" "sun" "moon" "one goal, one plan")
+-}}
+{{- with index $art . -}}
+<div class="tool-art fam--{{ index . 0 }}" aria-hidden="true">
+  <span class="tool-art__main">{{ partial "doodle.html" (dict "n" (index . 1) "size" 112) }}</span>
+  <span class="tool-art__s tool-art__s--1">{{ partial "doodle.html" (dict "n" (index . 2) "size" 40) }}</span>
+  <span class="tool-art__s tool-art__s--2">{{ partial "doodle.html" (dict "n" (index . 3) "size" 36) }}</span>
+  <span class="tool-art__note"><svg viewBox="0 0 44 30" width="44" height="30" focusable="false"><path d="M40 4C30 6 18 9 12 17c-2 3-3 6-4 9M4 19c1 3 3 6 4 8 3-2 6-3 9-4"/></svg>{{ index . 4 }}</span>
+</div>
+{{- end -}}

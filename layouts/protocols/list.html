@@ -1,21 +1,17 @@
 {{ define "main" }}
-<div class="hero-v3 fam--barrier">
+<div class="hero-v3 fam--barrier tool-hero">
   <div class="container">
     <span class="label">Protocols</span>
     <h1 class="display display--lg">Goal-Based Protocols</h1>
     <p class="body body--lg" style="margin-top:var(--sp-3)">Structured, practical protocols organised around specific skin goals.</p>
+    {{ partial "polish/tool-art.html" "protocols" }}
   </div>
 </div>
 <div class="section">
   <div class="container">
-    <div class="grid grid--3">
-      {{ range .Pages }}
-      <a href="{{ .RelPermalink }}" class="protocol-card reveal">
-        {{ with .Params.goal }}<span class="protocol-card__goal">{{ . }}</span>{{ end }}
-        <h3 class="protocol-card__title">{{ .Title }}</h3>
-        <p class="protocol-card__desc">{{ .Description }}</p>
-      </a>
-      {{ end }}
+    <p class="pc-key" aria-hidden="true"><span class="pc-key__i"><span class="rt__when rt--am">{{ partial "doodle.html" (dict "n" "sun" "size" 20) }}</span>morning</span><span class="pc-key__i"><span class="rt__when rt--pm">{{ partial "doodle.html" (dict "n" "moon" "size" 20) }}</span>evening</span><span class="pc-key__sep">·</span>{{ range slice (slice "droplet" "cleanse") (slice "flask" "active") (slice "bricks" "moisturise") (slice "shield" "sunscreen") (slice "pill" "supplement") }}<span class="pc-key__i rt__s--{{ index . 0 }}">{{ partial "doodle.html" (dict "n" (index . 0) "size" 18) }}{{ index . 1 }}</span>{{ end }}</p>
+    <div class="pc-grid">
+      {{ range .Pages }}{{ partial "polish/protocol-card.html" . }}{{ end }}
     </div>
   </div>
 </div>

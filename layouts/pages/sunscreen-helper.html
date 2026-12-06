@@ -1,9 +1,10 @@
 {{ define "main" }}
-<div class="hero-v3 bf-hero uv-hero">
+<div class="hero-v3 bf-hero uv-hero tool-hero">
   <div class="container--narrow">
     <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "research" }}</span>Free tool</span>
     <h1 class="display display--lg">How much sunscreen <span class="bf-hl">do you really need?</span></h1>
     <p class="body body--lg" style="margin-top:var(--sp-3)">SPF is tested at a thick 2 mg per square centimetre. In real life people apply about 0.4 to 1 mg, which lowers protection considerably.<sup class="cite"><a href="#ref-1">1</a></sup> Here's the right amount for you, and today's UV.</p>
+    {{ partial "polish/tool-art.html" "sunscreen-helper" }}
   </div>
 </div>
 <div class="section--sm">

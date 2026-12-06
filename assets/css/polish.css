@@ -132,3 +132,115 @@ a.vs-hero__side .vs-hero__name{text-decoration:underline;text-decoration-thickne
   .pc:hover,.pc:focus-visible,.vs-card:hover,.vs-card:focus-visible,.nb-goals a:hover,.nb-goals a:focus-visible{transform:none!important}
 }
 @media print{.pc,.vs-card{box-shadow:none!important;transform:none!important}.pc__pic,.vs-card__pics,.vs-hero__pair{display:none}}
+
+/* ═══ Polish pass 2: protocol cards, tool hero doodles, mix stamps, explainer thumbnails,
+   coloured comparison headings, tighter home rhythm ═══ */
+
+/* ───────── 6. Protocols index: goal cards with routine step doodles ───────── */
+.pc-key{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:.86rem;color:var(--text-secondary);margin:0 0 var(--sp-8);padding:8px 14px;border:1.5px dashed var(--rule);border-radius:var(--r-w2);width:fit-content;max-width:100%}
+.pc-key .dd{color:var(--ink);--dd-wash:.3}
+.pc-key__sep{color:var(--rule);margin:0 4px}
+.pc__goal{align-self:flex-start;font-family:var(--hand-face,var(--font-hand));font-weight:600;font-size:1.2rem;line-height:1;color:var(--fc);background:var(--fw);padding:3px 10px 4px;margin:0 84px 2px 0;border-radius:9px 4px 8px 5px/5px 8px 4px 9px;transform:rotate(-2deg)}
+.pc--proto .pc__t{min-height:0;margin-top:8px}
+.pc__routine{gap:9px}
+.rt{display:flex;align-items:center;gap:8px;min-width:0}
+.rt__when{flex:0 0 auto;width:32px;height:30px;display:inline-flex;align-items:center;justify-content:center;border-radius:58% 42% 63% 37%/44% 58% 42% 56%}
+.rt--am .rt__when,.pc-key .rt--am{background:var(--am-w);color:var(--am)}
+.rt--pm .rt__when,.pc-key .rt--pm{background:var(--pm-w);color:var(--pm);border-radius:42% 58% 37% 63%/58% 42% 56% 44%}
+.pc-key .rt__when{width:28px;height:26px}
+.pc-key .rt--am .dd{color:var(--am)}.pc-key .rt--pm .dd{color:var(--pm)}
+.rt__when .dd{--dd-wash:.35}
+.rt__steps{display:flex;flex-wrap:wrap;align-items:center;gap:2px;min-width:0}
+.rt__s{display:inline-flex;align-items:center;color:var(--fc)}
+.rt__s+.rt__s::before{content:"";width:7px;height:0;border-top:1.5px dotted var(--rule);margin:0 2px 0 0}
+.rt__s .dd{stroke-width:2.3;--dd-wash:.3}
+.rt__s--shield{color:var(--f-sun)}.rt__s--pill{color:var(--f-supplement)}.rt__s--cross{color:var(--redpen)}
+.rt__n{margin-left:auto;font-family:var(--font-mono);font-size:.72rem;color:var(--text-muted);white-space:nowrap}
+
+/* ───────── 7. Tool and index heroes: a hand-drawn doodle beside the title ───────── */
+.tool-hero .container--narrow,.tool-hero .container{display:grid;grid-template-columns:minmax(0,1fr) 230px;column-gap:var(--sp-8);align-items:center}
+.tool-hero .container--narrow{max-width:960px}
+.tool-hero .container--narrow>*:not(.tool-art),.tool-hero .container>*:not(.tool-art){grid-column:1}
+.tool-hero .container--narrow>.label,.tool-hero .container--narrow>.fam-tab,.tool-hero .container>.label{justify-self:start}
+.bf-hero.tool-hero::after{opacity:.28}
+.tool-art{grid-column:2;grid-row:1/span 6;position:relative;width:220px;height:200px;justify-self:end;color:var(--fc)}
+.tool-art::before{content:"";position:absolute;inset:18px 14px 24px 22px;background:var(--fw);border:2px dashed color-mix(in srgb,var(--fc) 45%,transparent);border-radius:61% 39% 54% 46%/42% 57% 43% 58%;transform:rotate(-8deg)}
+.tool-art__main{position:absolute;left:52px;top:36px;transform:rotate(-5deg)}
+.tool-art__main .dd{stroke-width:1.5;--dd-wash:.3}
+.tool-art__s{position:absolute;display:inline-flex;color:var(--ink)}
+.tool-art__s .dd{stroke-width:2;--dd-wash:.28}
+.tool-art__s--1{right:4px;top:4px;transform:rotate(12deg);color:var(--redpen)}
+.tool-art__s--2{left:6px;bottom:30px;transform:rotate(-14deg);color:var(--pen)}
+.tool-art__note{position:absolute;right:-4px;bottom:-2px;display:flex;align-items:flex-end;gap:2px;font-family:var(--font-hand);font-weight:600;font-size:1.3rem;line-height:1;color:var(--hand-ink);transform:rotate(-4deg);white-space:nowrap}
+.tool-art__note svg{fill:none;stroke:var(--hand-ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px;transform:scaleX(-1) rotate(10deg)}
+@media(prefers-reduced-motion:no-preference){
+  .tool-art__s--1{animation:dp-bob 6s ease-in-out infinite}
+  .tool-art__s--2{animation:dp-bob 7s ease-in-out -2s infinite}
+}
+@keyframes dp-bob{50%{translate:0 -4px}}
+@media(max-width:760px){
+  .tool-hero .container--narrow,.tool-hero .container{grid-template-columns:minmax(0,1fr) 96px;column-gap:var(--sp-3)}
+  .tool-art{grid-row:1;width:96px;height:92px;align-self:end}
+  .tool-art::before{inset:6px 4px 8px 6px}
+  .tool-art__main{left:20px;top:16px}
+  .tool-art__main .dd{width:56px;height:56px;stroke-width:1.8}
+  .tool-art__s--1{right:-4px;top:-4px}.tool-art__s--1 .dd{width:24px;height:24px}
+  .tool-art__s--2{left:-4px;bottom:2px}.tool-art__s--2 .dd{width:22px;height:22px}
+  .tool-art__note{display:none}
+  .tool-hero .container--narrow>*:not(.tool-art):not(.label):not(.fam-tab),.tool-hero .container>*:not(.tool-art):not(.label){grid-column:1/-1}
+  .tool-hero .container--narrow>.label,.tool-hero .container--narrow>.fam-tab,.tool-hero .container>.label{align-self:end}
+}
+
+/* ───────── 8. "Can I mix…?" cards: verdict stamps and a "how" teaser ───────── */
+.mix-grid{gap:20px 20px!important;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr))!important}
+.mix-card{position:relative;display:flex!important;flex-direction:column;gap:8px;padding:14px 16px 16px!important;background:color-mix(in srgb,var(--vw) 45%,var(--paper))!important;border:2px solid var(--ink)!important;border-left:2px solid var(--ink)!important;border-radius:var(--r-w1)!important;box-shadow:4px 5px 0 -1px var(--vc)!important;transition:transform .2s!important}
+.mix-card:nth-child(3n+2){border-radius:var(--r-w2)!important}.mix-card:nth-child(3n){border-radius:var(--r-w3)!important}
+.mix-card:hover,.mix-card:focus-visible{transform:translate(-2px,-2px) rotate(-.3deg)!important}
+.mix-card__t{font-family:var(--font-display);font-size:1.08rem;line-height:1.25}
+.mix-card__how{margin:0;font-size:.84rem;line-height:1.45;color:var(--text-secondary)}
+.mix-card__hk{font-family:var(--hand-face,var(--font-hand));font-weight:600;font-size:1.1rem;color:var(--hand-ink);margin-right:2px}
+.mix-card__how .dd{vertical-align:-3px;--dd-wash:.35}
+.mix-card__am{color:var(--am)}.mix-card__pm{color:var(--pm)}
+.mix-card__v{align-self:flex-end;margin-top:auto!important;border:3px double var(--vc)!important;border-radius:6px 3px 7px 4px/4px 7px 3px 6px!important;background:color-mix(in srgb,var(--paper) 70%,transparent)!important;padding:3px 9px!important;transform:rotate(-4deg);font-weight:700;letter-spacing:.05em}
+.mix-card:nth-child(even) .mix-card__v{transform:rotate(3deg)}
+.mix-card__v svg{width:14px;height:14px}
+
+/* ───────── 9. Explainers hub: thumbnail grid instead of a dotted contents list ───────── */
+.ex-thumbs-wrap{margin:var(--sp-8) 0 var(--sp-4)}
+.ex-thumbs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px 14px}
+.ex-thumbs li{margin:0;padding:0}
+.ex-thumbs li::before{content:none!important}
+.ex-thumb{height:100%;display:flex;flex-direction:column;gap:6px;padding:12px 12px 10px;background:color-mix(in srgb,var(--et) 15%,var(--paper));border:1.5px solid color-mix(in srgb,var(--et) 55%,var(--rule));border-radius:var(--r-w1);color:var(--ink);text-decoration:none!important;transition:transform .2s;box-shadow:3px 4px 0 -1px color-mix(in srgb,var(--et) 45%,transparent)}
+.ex-thumbs li:nth-child(3n+2) .ex-thumb{border-radius:var(--r-w2)}.ex-thumbs li:nth-child(3n) .ex-thumb{border-radius:var(--r-w3)}
+.ex-thumb:hover,.ex-thumb:focus-visible{transform:translate(-1px,-3px) rotate(-.6deg)}
+.ex-thumb__pic{width:62px;height:56px;display:flex;align-items:center;justify-content:center;color:var(--et);background:var(--paper);border-radius:61% 39% 54% 46%/42% 57% 43% 58%;transform:rotate(-6deg)}
+.ex-thumbs li:nth-child(even) .ex-thumb__pic{transform:rotate(5deg);border-radius:44% 56% 41% 59%/58% 44% 56% 42%}
+.ex-thumb__pic .dd{--dd-wash:.3;stroke-width:1.9}
+.ex-thumb__t{font-weight:700;font-size:.9rem;line-height:1.3}
+.ex-thumb__g{margin-top:auto;font-family:var(--hand-face,var(--font-hand));font-weight:600;font-size:1.05rem;line-height:1.1;color:var(--hand-ink)}
+@media(max-width:560px){.ex-thumbs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}.ex-thumb__t{font-size:.85rem}}
+
+/* ───────── 10. Desktop comparison tables: the A/B colours in the column headings ───────── */
+@media(min-width:769px){
+  .comparison-table thead th:nth-child(2){background:var(--fwa,var(--f-retinoid-w));color:var(--fa,var(--ink));box-shadow:inset 0 -4px 0 var(--fa,var(--f-retinoid))}
+  .comparison-table thead th:nth-child(3){background:var(--fwb,var(--f-barrier-w));color:var(--fb,var(--ink));box-shadow:inset 0 -4px 0 var(--fb,var(--f-barrier))}
+  .comparison-table thead th:nth-child(n+2){font-size:.95rem;font-weight:700}
+  .comparison-table tbody td:nth-child(2){background:color-mix(in srgb,var(--fwa,transparent) 40%,transparent)}
+  .comparison-table tbody td:nth-child(3){background:color-mix(in srgb,var(--fwb,transparent) 40%,transparent)}
+}
+
+/* ───────── 11. Home: tighter rhythm between sections at desktop width ───────── */
+@media(min-width:900px){
+  .nb-intro~.section--sm{padding-top:var(--sp-8);padding-bottom:var(--sp-8)}
+  .nb-intro+.section--sm{padding-top:var(--sp-10)}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .mix-card,.ex-thumb{transition:none!important}
+  .mix-card:hover,.mix-card:focus-visible,.ex-thumb:hover,.ex-thumb:focus-visible{transform:none!important}
+  .tool-art__s{animation:none!important}
+}
+@media print{.tool-art,.ex-thumb__pic,.rt__steps{display:none}}
+.pc-key__i{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;color:var(--text-secondary)!important}
+.pc-key .rt__s--shield .dd{color:var(--f-sun)}.pc-key .rt__s--pill .dd{color:var(--f-supplement)}
+.pc--proto .pc__s{-webkit-line-clamp:4}

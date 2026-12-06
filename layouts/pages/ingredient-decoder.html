@@ -1,10 +1,11 @@
 {{ define "main" }}
-<div class="hero-v3 bf-hero lc-hero">
+<div class="hero-v3 bf-hero lc-hero tool-hero">
   <div class="container--narrow">
     <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "research" }}</span>Free tool · works on your device</span>
     <h1 class="display display--lg">Is this product <span class="bf-hl">OK for me?</span></h1>
     <p class="body body--lg" style="margin-top:var(--sp-3)">Paste or photograph any skincare ingredient list. We'll check it for pregnancy, fungal acne, fragrance allergens, pore-cloggers and irritating combinations, and explain every ingredient.</p>
     {{ partial "last-reviewed.html" . }}
+    {{ partial "polish/tool-art.html" "ingredient-decoder" }}
   </div>
 </div>
 <div class="section--sm">

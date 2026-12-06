@@ -1,9 +1,10 @@
 {{ define "main" }}
-<div class="hero-v3 bf-hero sd-hero">
+<div class="hero-v3 bf-hero sd-hero tool-hero">
   <div class="container--narrow">
     <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "research" }}</span>Free tool · photos stay on your device</span>
     <h1 class="display display--lg">Your skin, <span class="bf-hl">week by week</span></h1>
     <p class="body body--lg" style="margin-top:var(--sp-3)">Skin changes too slowly to see in the mirror. Take a weekly photo, score how your skin feels, then compare any two days side by side.</p>
+    {{ partial "polish/tool-art.html" "skin-diary" }}
   </div>
 </div>
 <div class="section--sm">

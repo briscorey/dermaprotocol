@@ -1,5 +1,15 @@
+{{- /* Card on the "Can I mix…?" index: the verdict as a hand-inked stamp and, when the page has how_to steps,
+  the first two steps as a short "how" teaser with [AM]/[PM] shown as tiny sun and moon doodles. */ -}}
 {{ $v := .Params.verdict }}
 <a class="mix-card verdict--{{ $v }}" href="{{ .RelPermalink }}" data-verdict="{{ $v }}">
   <div class="mix-card__t"><span class="fam-dot fam--{{ .Params.a_family }}"></span>{{ .Params.a_name }} + <span class="fam-dot fam--{{ .Params.b_family }}"></span>{{ .Params.b_name }}</div>
+  {{- with .Params.how_to }}{{ $h := delimit (first 2 .) " · " | markdownify | plainify | htmlUnescape | strings.TrimSpace | truncate 120 | htmlEscape }}
+  {{- $both := printf "%s%s" (partial "doodle.html" (dict "n" "sun" "size" 17 "class" "mix-card__am")) (partial "doodle.html" (dict "n" "moon" "size" 17 "class" "mix-card__pm")) }}
+  {{- $h = replace $h "[AM and/or PM]" (printf `<span role="img" aria-label="Morning and/or evening">%s</span>` $both) }}
+  {{- $h = replace $h "[AM or PM]" (printf `<span role="img" aria-label="Morning or evening">%s</span>` $both) }}
+  {{- $h = replace $h "[AM]" (partial "doodle.html" (dict "n" "sun" "size" 17 "label" "Morning" "class" "mix-card__am")) }}
+  {{- $h = replace $h "[PM]" (partial "doodle.html" (dict "n" "moon" "size" 17 "label" "Evening" "class" "mix-card__pm")) }}
+  <p class="mix-card__how"><span class="mix-card__hk">how:</span> {{ $h | safeHTML }}</p>
+  {{- end }}
   <span class="mix-card__v">{{ partial "icon.html" $v }}{{ .Params.verdict_label }}</span>
 </a>
