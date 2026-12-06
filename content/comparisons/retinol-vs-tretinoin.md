@@ -3,6 +3,7 @@ date: 2026-03-18
 title: "Retinol vs Tretinoin"
 seo_title: "Tretinoin vs Retinol: Differences, Strength and Which to Use"
 description: "OTC versus prescription retinoid. When to start with retinol and when to step up to tretinoin."
+seo_description: "Retinol vs tretinoin side by side: over-the-counter versus prescription, strength, irritation and evidence, and when to step up from retinol to tretinoin."
 short_answer: "Start with retinol if you've never used a retinoid. Move to prescription tretinoin, with a doctor, if retinol isn't enough after about 12 weeks or if your acne is more than mild. Tretinoin is stronger and better studied but more irritating."
 faq:
   - q: "Is retinol or tretinoin better for wrinkles?"
@@ -20,6 +21,11 @@ references: [kafi2007, weiss1988, milosheska2022, reynolds2024]
 <p>Retinol and tretinoin are both forms of vitamin A that ultimately convert to the same active molecule (retinoic acid) in the skin. The difference is directness: tretinoin IS retinoic acid — no conversion required. Retinol needs two enzymatic conversions to become active. This makes tretinoin dramatically more potent, faster-acting, and more irritating.</p>
 <p>This is not a question of which is "better" — it is a question of which is appropriate for your situation, tolerance, and access.</p>
 </div>
+</div>
+
+<div class="alert alert--info">
+<div class="alert__title">Never used a retinoid?</div>
+This page is the side-by-side evidence comparison. If you are choosing your first retinoid, start with our <a href="/blog/retinol-vs-tretinoin-guide/">beginner's guide to starting a retinoid: retinol or tretinoin?</a>
 </div>
 
 <table class="comparison-table">
