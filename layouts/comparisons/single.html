@@ -21,7 +21,7 @@
   </div>
 </div>
 <div class="detail-content">
-  <div class="container--narrow fam--brightener" style="--fwa:var(--f-{{ $a.fam }}-w);--fwb:var(--f-{{ $b.fam }}-w)">
+  <div class="container--narrow fam--brightener" style="--fa:var(--f-{{ $a.fam }});--fwa:var(--f-{{ $a.fam }}-w);--fb:var(--f-{{ $b.fam }});--fwb:var(--f-{{ $b.fam }}-w)">
     {{ partial "quick-answer.html" . }}
     {{ partial "page-explainers.html" . }}
     {{ .Content }}

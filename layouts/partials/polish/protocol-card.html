@@ -1,0 +1,43 @@
+{{- /* Colourful index card for a goal protocol: goal doodle in a family-colour blob, the first sentence of the
+  short answer as a teaser, and the morning and evening routine as rows of tiny step doodles (read from the
+  routine blocks in the page body). Usage: partial "polish/protocol-card.html" $page */ -}}
+{{- $looks := dict
+  "acne" (slice "antimicrobial" "microbe") "pigmentation" (slice "brightener" "gem") "anti-ageing" (slice "retinoid" "clock")
+  "rosacea" (slice "exfoliant" "flame") "barrier-repair" (slice "barrier" "bricks") "sensitive-skin" (slice "supplement" "leaf")
+  "eczema" (slice "sun" "waves") "perioral-dermatitis" (slice "antioxidant" "spots") "general-maintenance" (slice "barrier" "shield")
+  "seborrheic-dermatitis" (slice "brightener" "sparkle") -}}
+{{- $look := index $looks .File.ContentBaseName | default (slice "barrier" "list") -}}
+{{- $s := .Params.short_answer | default .Description | plainify -}}
+{{- $m := findRE `^.*?[.!?](\s|$)` $s 1 -}}{{- $tease := $s -}}{{- with $m }}{{ $tease = index . 0 | strings.TrimSpace }}{{ end -}}
+{{- if gt (len $tease) 210 }}{{ $tease = $tease | truncate 200 }}{{ end -}}
+{{- $c := string .RawContent -}}
+{{- $am := slice -}}{{- $pm := slice -}}
+{{- $parts := split $c "routine-block--pm" -}}
+{{- if ge (len $parts) 2 -}}
+  {{- $amPart := index (split (index $parts 0) "routine-block--am") 1 | default "" -}}
+  {{- $pmPart := index (split (index $parts 1) "routine-pair") 0 -}}
+  {{- range findRE `routine-step__name">[^<]*` $amPart }}{{ $am = $am | append (replace . `routine-step__name">` "" | htmlUnescape) }}{{ end -}}
+  {{- range findRE `routine-step__name">[^<]*` $pmPart }}{{ $pm = $pm | append (replace . `routine-step__name">` "" | htmlUnescape) }}{{ end -}}
+{{- end -}}
+<a href="{{ .RelPermalink }}" class="pc pc--proto fam--{{ index $look 0 }}">
+  <span class="pc__pic" aria-hidden="true">{{ partial "doodle.html" (dict "n" (index $look 1) "size" 44) }}</span>
+  {{ with .Params.goal }}<span class="pc__goal">{{ . }}</span>{{ end }}
+  <h3 class="pc__t">{{ replace .Title " Protocol" "" }}</h3>
+  <p class="pc__s">{{ $tease }}</p>
+  {{- if or $am $pm }}
+  <span class="pc__ev pc__routine">
+    {{- range $i, $set := slice (dict "k" "am" "ico" "sun" "label" "Morning" "steps" $am) (dict "k" "pm" "ico" "moon" "label" "Evening" "steps" $pm) }}{{ with $set.steps }}
+    <span class="rt rt--{{ $set.k }}"><span class="rt__when">{{ partial "doodle.html" (dict "n" $set.ico "size" 22) }}<span class="sr-only">{{ $set.label }}: {{ delimit . ", " }}</span></span>
+      <span class="rt__steps" aria-hidden="true">{{ range . }}{{ $l := lower . }}{{ $ico := "flask" }}
+        {{- if findRE `sunscreen|spf|shade` $l }}{{ $ico = "shield" }}
+        {{- else if findRE `moistur|occlusive|ceramide` $l }}{{ $ico = "bricks" }}
+        {{- else if findRE `peroxide|acid|retino|adapalene|vitamin c serum|niacinamide|ketoconazole|prescribed` $l }}{{ $ico = "flask" }}
+        {{- else if findRE `\d\s*(mg|iu|g)\b|\dg\)|omega|collagen|vitamin d` $l }}{{ $ico = "pill" }}
+        {{- else if findRE `nothing else` $l }}{{ $ico = "cross" }}
+        {{- else if findRE `cleans|water|rinse|bath|shower|wash` $l }}{{ $ico = "droplet" }}{{ end -}}
+        <span class="rt__s rt__s--{{ $ico }}" title="{{ . }}">{{ partial "doodle.html" (dict "n" $ico "size" 18) }}</span>{{ end }}</span>
+      <span class="rt__n" aria-hidden="true">{{ len . }} step{{ if ne (len .) 1 }}s{{ end }}</span></span>
+    {{- end }}{{ end }}
+  </span>
+  {{- end }}
+</a>
