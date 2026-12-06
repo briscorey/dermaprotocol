@@ -1,6 +1,6 @@
 ---
 title: "Curriculum map: skin science lessons"
-seo_title: "Skin Science Curriculum Map: Lessons Mapped to KS3 and NGSS Topics"
+seo_title: "Skin Science Curriculum Map: KS3 and NGSS Links"
 description: "Which skin science lesson covers which topic: cells and tissues, light and UV, acids and alkalis, variation and working scientifically, with the NGSS and England KS3 links each lesson names."
 layout: curriculum-map
 lede: "Find the lesson that fits your scheme of work. Each row links a lesson to general science topics, then to the NGSS and England KS3 areas the lesson itself names."
