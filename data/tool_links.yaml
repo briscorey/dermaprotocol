@@ -1,0 +1,24 @@
+# Which interactive tools can open with an item already chosen, by link: /<tool>/?add=<key>
+# Keys are content file names (ingredients, supplements) or the a/b keys used on mix pages.
+# The tool scripts resolve these keys themselves (static/js/*.js); keep this list in step with them.
+# Used by layouts/partials/next-step.html so a "Your next step" button only prefills a tool that knows the item.
+
+# Stack Checker: /stack-checker/?add=retinol,vitamin-c  (unknown names would still be added as free text, so list only real matches)
+stack: [adapalene, alpha-arbutin, azelaic-acid, benzoyl-peroxide, centella-asiatica, ceramides, glycolic-acid, hyaluronic-acid,
+  lactic-acid, mandelic-acid, niacinamide, peptides, retinal, retinol, salicylic-acid, squalane, sunscreen, tranexamic-acid,
+  tretinoin, vitamin-c, vitamin-e, bakuchiol,
+  astaxanthin, biotin, collagen-peptides, glutathione, hyaluronic-acid-oral, magnesium, nicotinamide, omega-3,
+  polypodium-leucotomos, probiotics, vitamin-a, vitamin-c-oral, vitamin-d, zinc,
+  isotretinoin, iron, doxycycline, blood-thinners]
+
+# My Routine: /my-routine/?add=retinol (selects it in the "Add a product" form; topical products only)
+routine: [adapalene, alpha-arbutin, azelaic-acid, benzoyl-peroxide, ceramides, glycolic-acid, hyaluronic-acid, lactic-acid,
+  mandelic-acid, niacinamide, peptides, retinal, retinol, salicylic-acid, squalane, sunscreen, tranexamic-acid, tretinoin, vitamin-c]
+
+# Results Timeline: /timeline-tracker/?add=zinc
+timeline: [retinol, tretinoin, vitamin-c, niacinamide, azelaic-acid, glycolic-acid, collagen-peptides, omega-3, zinc, sunscreen]
+
+# Interaction Matrix: /interaction-matrix/?add=zinc (one item lists its pairings) or ?add=retinol,ceramides (opens that cell)
+matrix: [retinol, vitamin-c, niacinamide, glycolic-acid, lactic-acid, mandelic-acid, salicylic-acid, azelaic-acid, benzoyl-peroxide,
+  ceramides, hyaluronic-acid, sunscreen, vitamin-c-oral, vitamin-d, omega-3, zinc, collagen-peptides, nicotinamide, selenium,
+  astaxanthin, magnesium, probiotics]

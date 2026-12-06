@@ -170,4 +170,28 @@
   });
   document.getElementById('mrClear').addEventListener('click', function () { if (state.items.length && !root.querySelector('.mr-clear.confirm')) { this.classList.add('confirm'); this.textContent = 'Tap again to clear'; return; } state.items = []; save(); render(); this.classList.remove('confirm'); this.textContent = 'Start again'; });
   load(); render();
+
+  /* Prefill from ?add=retinol or ?add=vitamin-c,niacinamide (type ids or site slugs). Selects the product in the
+     "Add a product" form so the reader confirms when and how often; nothing is added or saved until they press Add.
+     Several items queue up: after each Add the next one is selected. Unknown keys get a gentle note. */
+  (function () {
+    var q; try { q = new URLSearchParams(location.search).get('add'); } catch (e) { return; }
+    if (!q) return;
+    var BY = { 'lactic-acid': 'aha', 'mandelic-acid': 'aha', squalane: 'oil', 'benzoyl-peroxide': 'bpgel' };
+    T.forEach(function (t) { var p = t[2].p; if (p) { var s = p.split('/')[2]; if (s && !BY[s]) BY[s] = t[0]; } });
+    var want = [], miss = [];
+    q.split(',').slice(0, 6).forEach(function (k) { k = k.toLowerCase().trim().slice(0, 40); if (!k) return; var id = TYPE[k] && k !== 'other' ? k : BY[k]; if (id && want.indexOf(id) < 0) want.push(id); else if (!id) miss.push(k); });
+    var btn = document.getElementById('mrAddBtn'), form = root.querySelector('.mr-form'), msg = document.createElement('p');
+    msg.className = 'lc-status mr-prefill-note'; msg.setAttribute('aria-live', 'polite'); form.parentNode.insertBefore(msg, form.nextSibling);
+    function pick() {
+      var id = want.shift(); if (!id) return false;
+      sel.value = id; sel.dispatchEvent(new Event('change'));
+      var have = state.items.some(function (i) { return i.t === id; });
+      msg.textContent = TYPE[id].label + ' is selected' + (have ? ' (you already have one in your routine)' : '') + '. Check when and how often, then press "Add to routine".' + (want.length ? ' ' + TYPE[want[0]].label + ' comes next.' : '');
+      root.querySelector('.mr-add').classList.add('mr-add--prefill');
+      return true;
+    }
+    if (!pick() && miss.length) msg.textContent = 'That product isn\'t in the list yet. Choose "Something else" and type its name.';
+    btn.addEventListener('click', function () { if (want.length) setTimeout(pick, 0); else { msg.textContent = 'Added. See your morning and evening steps below.'; root.querySelector('.mr-add').classList.remove('mr-add--prefill'); } });
+  })();
 })();

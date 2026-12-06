@@ -111,5 +111,17 @@ window._mxClick=function(a,b){
   render(currentSel);
 };
 window._mxClose=function(){currentSel=null;render(null)};
-render(null);
+/* ?add=retinol,vitamin-c (item ids or site slugs): two known items open their cell; one lists everything it meets in the grid */
+var SL={"vitamin-c":"vitc_top",niacinamide:"niacin_top","glycolic-acid":"aha","lactic-acid":"aha","mandelic-acid":"aha","salicylic-acid":"bha","azelaic-acid":"azelaic","benzoyl-peroxide":"benzoyl","hyaluronic-acid":"hyaluronic",sunscreen:"spf","vitamin-c-oral":"vitc_oral","vitamin-d":"vitd","omega-3":"omega3",zinc:"zinc_oral","collagen-peptides":"collagen"};
+function byId(id){return ITEMS.filter(function(i){return i.id===id})[0]}
+function pre(){var q;try{q=new URLSearchParams(location.search).get("add")}catch(e){}if(!q)return null;
+  var ids=[];q.toLowerCase().split(",").slice(0,4).forEach(function(k){k=k.trim();var id=byId(k)?k:SL[k];if(id&&ids.indexOf(id)<0)ids.push(id)});
+  if(ids.length>=2&&gi(ids[0],ids[1])){window._mxClick(ids[0],ids[1]);return true}
+  if(!ids.length)return null;
+  var it=byId(ids[0]),rows=ITEMS.filter(function(o){return o.id!==it.id&&gi(it.id,o.id)});if(!rows.length)return null;
+  var order={conflict:0,caution:1,synergy:2,neutral:3};rows.sort(function(a,b){return order[gi(it.id,a.id).type]-order[gi(it.id,b.id).type]});
+  render(null);var box=document.createElement("div");box.className="mx-focus";box.style.cssText="margin-top:20px;padding:18px 20px;border:1.5px solid var(--border-light);border-radius:16px;background:var(--bg-card)";
+  box.innerHTML='<h3 style="font-family:var(--font-display);font-size:18px;font-weight:500;margin:0 0 10px">'+it.name+' with…</h3><ul style="list-style:none;margin:0;padding:0">'+rows.map(function(o){var ix=gi(it.id,o.id),tc=TC[ix.type];return '<li style="padding:8px 0;border-top:1px solid var(--border-light)"><button type="button" onclick="window._mxClick(\''+it.id+'\',\''+o.id+'\')" style="background:none;border:0;padding:0;margin:0;text-align:left;font:inherit;color:inherit;cursor:pointer;display:block;width:100%"><span style="font-size:10px;font-weight:700;color:'+tc.c+';font-family:var(--font-mono);text-transform:uppercase;letter-spacing:.06em">'+tc.l+'</span> <b style="font-size:14px">'+o.name+'</b><span style="display:block;font-size:13px;color:var(--text-secondary)">'+ix.title+'</span></button></li>'}).join("")+'</ul>';
+  root.appendChild(box);return true}
+if(!pre())render(null);
 })();

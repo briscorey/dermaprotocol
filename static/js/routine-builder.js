@@ -148,7 +148,9 @@
       var html = renderRoutine(btn.dataset.goal);
       output.innerHTML = html;
       output.style.display = 'block';
-      output.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      output.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
     });
   });
+  /* ?goal=acne opens that routine straight away; unknown goals are ignored */
+  try { var g = new URLSearchParams(location.search).get('goal'); if (g && routines[g]) { goals.forEach(function(b) { if (b.dataset.goal === g) { b.classList.add('active'); output.innerHTML = renderRoutine(g); output.style.display = 'block'; } }); } } catch (e) {}
 })();

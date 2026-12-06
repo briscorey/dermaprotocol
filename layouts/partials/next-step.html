@@ -1,0 +1,124 @@
+{{- /* "Your next step": 2–3 hand-drawn buttons right under the short answer, opening a tool with this item already chosen.
+  Which tools know which item: data/tool_links.yaml. A tool that doesn't know the item gets a plain link instead.
+  Ingredient and supplement pages also get a "Print a one-page summary" button (print CSS: polish.css section 12).
+  Usage: partial "next-step.html" . (ingredients, supplements, comparisons, mix single templates) */ -}}
+{{- $T := site.Data.tool_links -}}
+{{- $sec := .Section -}}
+{{- $k := .File.ContentBaseName -}}
+{{- $btns := slice -}}
+{{- $mixes := where site.RegularPages "Section" "mix" -}}
+
+{{- /* keys this page is about */ -}}
+{{- $keys := slice -}}{{- $names := slice -}}
+{{- if or (eq $sec "ingredients") (eq $sec "supplements") -}}
+  {{- $keys = slice $k -}}{{- $names = slice .Title -}}
+{{- else if eq $sec "comparisons" -}}
+  {{- range partial "polish/vs-sides.html" . -}}
+    {{- $key := "" -}}
+    {{- with .page }}{{ $key = .File.ContentBaseName }}{{ else }}{{ $key = replaceRE `^(topical|oral) ` "" (lower .name) | urlize }}{{ end -}}
+    {{- $keys = $keys | append $key -}}{{- $names = $names | append .name -}}
+  {{- end -}}
+{{- else if eq $sec "mix" -}}
+  {{- $keys = slice .Params.a .Params.b -}}{{- $names = slice .Params.a_name .Params.b_name -}}
+{{- end -}}
+
+{{- /* which of them each tool supports */ -}}
+{{- $inStack := slice }}{{ $stackNames := slice }}{{ $inRoutine := slice }}{{ $routineNames := slice }}{{ $inMatrix := slice }}{{ $inTimeline := slice -}}
+{{- range $i, $key := $keys -}}
+  {{- if in $T.stack $key }}{{ $inStack = $inStack | append $key }}{{ $stackNames = $stackNames | append (index $names $i) }}{{ end -}}
+  {{- if in $T.routine $key }}{{ $inRoutine = $inRoutine | append $key }}{{ $routineNames = $routineNames | append (index $names $i) }}{{ end -}}
+  {{- if in $T.matrix $key }}{{ $inMatrix = $inMatrix | append $key }}{{ end -}}
+  {{- if in $T.timeline $key }}{{ $inTimeline = $inTimeline | append $key }}{{ end -}}
+{{- end -}}
+{{- $stackQ := delimit $inStack "," -}}
+
+{{- if or (eq $sec "ingredients") (eq $sec "supplements") -}}
+  {{- $supp := eq $sec "supplements" -}}
+  {{- /* 1. stack checker */ -}}
+  {{- if $inStack -}}
+    {{- $btns = $btns | append (dict "href" (printf "/stack-checker/?add=%s" $stackQ) "t" (cond $supp "Check supplement interactions" "Check it against your routine") "s" (cond $supp "with your other supplements, medicines and skincare" "add your other products and see what clashes") "i" "scales" "c" "exfoliant") -}}
+  {{- else -}}
+    {{- $btns = $btns | append (dict "href" "/stack-checker/" "t" "Check your stack" "s" "type in what you use and see what clashes" "i" "scales" "c" "exfoliant") -}}
+  {{- end -}}
+  {{- /* 2. my routine, else the results timeline */ -}}
+  {{- if $inRoutine -}}
+    {{- $btns = $btns | append (dict "href" (printf "/my-routine/?add=%s" $k) "t" "Add it to My Routine" "s" "morning and evening order, plus a week plan" "i" "list" "c" "barrier") -}}
+  {{- else if $inTimeline -}}
+    {{- $btns = $btns | append (dict "href" (printf "/timeline-tracker/?add=%s" $k) "t" "Track when results should show" "s" "pick your start date, get a week-by-week guide" "i" "clock" "c" "retinoid") -}}
+  {{- else if not $supp -}}
+    {{- $btns = $btns | append (dict "href" "/my-routine/" "t" "Plan your routine" "s" "morning and evening order, plus a week plan" "i" "list" "c" "barrier") -}}
+  {{- end -}}
+  {{- /* 3. what it pairs with: this item's mix pages, else the interaction matrix */ -}}
+  {{- $pairs := 0 }}{{ range $mixes }}{{ if in (slice .Params.a .Params.b) $k }}{{ $pairs = add $pairs 1 }}{{ end }}{{ end -}}
+  {{- if $pairs -}}
+    {{- $btns = $btns | append (dict "href" "#mixing" "t" "See what it pairs with" "s" (printf "%d %s checked" $pairs (cond (eq $pairs 1) "pairing" "pairings")) "i" "flasks" "c" "brightener") -}}
+  {{- else if $inMatrix -}}
+    {{- $btns = $btns | append (dict "href" (printf "/interaction-matrix/?add=%s" $k) "t" "See what it pairs with" "s" "every pairing in our interaction grid" "i" "grid" "c" "brightener") -}}
+  {{- else -}}
+    {{- $btns = $btns | append (dict "href" "/mix/" "t" "Can I mix it?" "s" "pairings we have checked" "i" "flasks" "c" "brightener") -}}
+  {{- end -}}
+
+{{- else if eq $sec "comparisons" -}}
+  {{- if $inStack -}}
+    {{- $t := cond (eq (len $inStack) 2) "Check both against your routine" (printf "Check %s against your routine" (index $stackNames 0)) -}}
+    {{- $btns = $btns | append (dict "href" (printf "/stack-checker/?add=%s" $stackQ) "t" $t "s" "add the rest of what you use and see what clashes" "i" "scales" "c" "exfoliant") -}}
+  {{- else -}}
+    {{- $btns = $btns | append (dict "href" "/stack-checker/" "t" "Check your stack" "s" "type in what you use and see what clashes" "i" "scales" "c" "exfoliant") -}}
+  {{- end -}}
+  {{- $pair := false -}}
+  {{- if eq (len $keys) 2 }}{{ range $mixes }}{{ if and (not $pair) (in (slice .Params.a .Params.b) (index $keys 0)) (in (slice .Params.a .Params.b) (index $keys 1)) }}{{ $pair = . }}{{ end }}{{ end }}{{ end -}}
+  {{- with $pair -}}
+    {{- $btns = $btns | append (dict "href" .RelPermalink "t" "Can you use them together?" "s" .Params.verdict_label "i" "flasks" "c" "brightener") -}}
+  {{- else -}}{{- if eq (len $inMatrix) 2 -}}
+    {{- $btns = $btns | append (dict "href" (printf "/interaction-matrix/?add=%s" (delimit $inMatrix ",")) "t" "See how they interact" "s" "open this pair in the interaction grid" "i" "grid" "c" "brightener") -}}
+  {{- end }}{{ end -}}
+  {{- if $inRoutine -}}
+    {{- $btns = $btns | append (dict "href" (printf "/my-routine/?add=%s" (index $inRoutine 0)) "t" (printf "Add %s to My Routine" (index $routineNames 0)) "s" "where it goes, morning or evening, and which nights" "i" "list" "c" "barrier") -}}
+  {{- else if $inTimeline -}}
+    {{- $btns = $btns | append (dict "href" (printf "/timeline-tracker/?add=%s" (index $inTimeline 0)) "t" "Track when results should show" "s" "pick your start date, get a week-by-week guide" "i" "clock" "c" "retinoid") -}}
+  {{- end -}}
+
+  {{- if lt (len $btns) 2 -}}
+    {{- if in (lower .Title) "sunscreen" -}}
+      {{- $btns = $btns | append (dict "href" "/sunscreen-helper/" "t" "Check today's UV where you are" "s" "and how much sunscreen to use" "i" "sun" "c" "sun") -}}
+    {{- else -}}
+      {{- $btns = $btns | append (dict "href" "/my-routine/" "t" "Plan your routine" "s" "morning and evening order, plus a week plan" "i" "list" "c" "barrier") -}}
+    {{- end -}}
+  {{- end -}}
+
+{{- else if eq $sec "mix" -}}
+  {{- if $inStack -}}
+    {{- $btns = $btns | append (dict "href" (printf "/stack-checker/?add=%s" $stackQ) "t" "Check them with the rest of your routine" "s" "add everything else you use" "i" "scales" "c" "exfoliant") -}}
+  {{- else -}}
+    {{- $btns = $btns | append (dict "href" "/stack-checker/" "t" "Check your whole stack" "s" "type in what you use and see what clashes" "i" "scales" "c" "exfoliant") -}}
+  {{- end -}}
+  {{- if $inRoutine -}}
+    {{- $btns = $btns | append (dict "href" (printf "/my-routine/?add=%s" (delimit $inRoutine ",")) "t" (cond (eq (len $inRoutine) 2) "Plan them across your week" "Add it to My Routine") "s" "morning and evening order, and which nights" "i" "list" "c" "barrier") -}}
+  {{- end -}}
+  {{- if eq (len $inMatrix) 2 -}}
+    {{- $btns = $btns | append (dict "href" (printf "/interaction-matrix/?add=%s" (delimit $inMatrix ",")) "t" "See the interaction grid" "s" "this pair and every other one we track" "i" "grid" "c" "brightener") -}}
+  {{- else if lt (len $btns) 2 -}}
+    {{- $btns = $btns | append (dict "href" "/mix/" "t" "More pairings" "s" "every combination we have checked" "i" "flasks" "c" "brightener") -}}
+  {{- end -}}
+{{- end -}}
+
+{{- with $btns }}
+<nav class="next-step no-print" aria-label="Your next step">
+  <p class="next-step__k">{{ partial "doodle.html" (dict "n" "sparkle" "size" 18) }} Your next step</p>
+  <ul class="next-step__list">
+    {{- range first 3 . }}
+    <li><a class="next-step__b" href="{{ .href }}" style="--nc:var(--f-{{ .c }});--nw:var(--f-{{ .c }}-w)">
+      <span class="next-step__ico">{{ partial "doodle.html" (dict "n" .i "size" 26) }}</span>
+      <span class="next-step__txt"><b>{{ .t }}</b><span>{{ .s }}</span></span>
+    </a></li>
+    {{- end }}
+  </ul>
+  {{- if or (eq $sec "ingredients") (eq $sec "supplements") }}
+  <button type="button" class="next-step__print" data-print-summary>{{ partial "doodle.html" (dict "n" "book" "size" 18) }} Print a one-page summary</button>
+  {{- end }}
+</nav>
+{{- if or (eq $sec "ingredients") (eq $sec "supplements") }}
+<p class="ps-foot">One-page summary of {{ site.BaseURL | replaceRE `^https?://` "" | strings.TrimSuffix "/" }}{{ $.RelPermalink }}{{ with $.Params.references }} · the full page has the evidence table and {{ if eq (len .) 1 }}its source{{ else }}all {{ len . }} sources{{ end }}{{ end }} · educational only, not medical advice</p>
+<script>document.querySelector('[data-print-summary]').addEventListener('click',function(){var h=document.documentElement;h.classList.add('print-summary');window.addEventListener('afterprint',function(){h.classList.remove('print-summary')},{once:true});window.print()});</script>
+{{- end }}
+{{- end -}}
