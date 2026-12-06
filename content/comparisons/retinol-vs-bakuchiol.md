@@ -2,7 +2,7 @@
 date: 2026-12-06
 reviewed: 2026-12-06
 title: "Retinol vs Bakuchiol"
-seo_title: "Bakuchiol vs Retinol: Is the Plant 'Retinol Alternative' as Good?"
+seo_title: "Bakuchiol vs Retinol: Is the Plant Alternative as Good?"
 description: "Bakuchiol is sold as a gentle, plant-based retinol alternative. It may irritate less, but its evidence rests on one small trial and a handful of weaker studies."
 short_answer: "Retinol has much more evidence for fine lines and rough texture. Bakuchiol looked about as good as retinol in one small 12-week trial and caused less stinging and flaking, but most other bakuchiol studies are small, uncontrolled or test mixed products. If you tolerate retinol, it is the better-supported choice; bakuchiol is a reasonable experiment if retinol irritates you, with modest expectations."
 faq:

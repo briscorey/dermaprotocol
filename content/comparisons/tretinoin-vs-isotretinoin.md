@@ -2,7 +2,7 @@
 date: 2026-12-06
 reviewed: 2026-12-06
 title: "Tretinoin vs Isotretinoin"
-seo_title: "Tretinoin vs Isotretinoin: Cream vs Tablet, and Why They Differ"
+seo_title: "Tretinoin vs Isotretinoin: Cream vs Capsule, Explained"
 description: "The names look alike, but one is a cream you put on your skin and the other is a strong oral medicine for severe acne with strict safety rules. What each is for."
 short_answer: "They are not interchangeable. Tretinoin is a prescription cream or gel for acne and sun-damaged skin. Isotretinoin is a capsule taken by mouth for severe or scarring acne that other treatments have not cleared. It can seriously harm an unborn baby, so it comes with pregnancy-prevention rules and regular check-ups. Whether either is right for you is decided with a doctor, usually a dermatologist for isotretinoin."
 faq:
