@@ -1,5 +1,20 @@
 # Public corrections log, newest first. Add an entry whenever a fact, figure or grade changes.
 - date: '2026-12-08'
+  page: /mix/benzoyl-peroxide-and-salicylic-acid/
+  what: 'Verdict changed from "use together" to "use at different times", to match the page''s own routine (benzoyl peroxide wash in the morning, salicylic acid at night) and the ingredient pages.'
+- date: '2026-12-08'
+  page: /stack-checker/
+  what: 'The retinoid + benzoyl peroxide warning no longer covers adapalene, which is stable with benzoyl peroxide and sold combined with it.'
+- date: '2026-12-08'
+  page: /interaction-matrix/
+  what: 'Benzoyl peroxide + azelaic acid, zinc + magnesium and zinc + selenium relabelled from "caution" to "fine together", matching the mix pages and the matrix''s own notes; only very high zinc doses (around 140 mg a day) affect magnesium absorption.'
+- date: '2026-12-08'
+  page: /ingredients/azelaic-acid/
+  what: 'Retinoid advice aligned across azelaic acid, tretinoin and peptides pages: fine in the same routine; if skin is sensitive, use the gentler product in the morning and the retinoid at night.'
+- date: '2026-12-08'
+  page: /blog/supplements-for-skin-health-evidence-guide/
+  what: 'Removed the statement that oral glutathione is largely degraded in the gut; a 6-month randomised trial found it raised blood levels, as the glutathione page already said.'
+- date: '2026-12-08'
   page: /ingredients/sunscreen/
   what: 'Squamous cell skin cancer prevention regraded strong → moderate: it rests on one randomised trial (Nambour). The previous citation was the melanoma follow-up, which does not report squamous cell results. Bemotrizinol (FDA-approved June 2026) is no longer described as unapproved in the US.'
 - date: '2026-12-08'

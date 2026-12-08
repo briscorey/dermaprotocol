@@ -23,7 +23,7 @@ common_mistakes:
   - "Giving up too early before seeing pigmentation changes"
 combines_well:
   - "Niacinamide"
-  - "Retinoids (on alternate nights or as tolerated)"
+  - "Retinoids (fine together; if your skin is sensitive, azelaic acid in the morning and the retinoid at night)"
   - "Sunscreen (essential for pigmentation concerns)"
 combines_poorly:
   - "Rarely conflicts with other actives, making it a versatile addition"

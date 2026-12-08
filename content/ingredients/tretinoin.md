@@ -34,7 +34,7 @@ combines_well:
   - "Niacinamide (reduces irritation and supports barrier)"
   - "Hyaluronic acid and ceramides (hydration and barrier support during retinisation)"
   - "Sunscreen (non-negotiable)"
-  - "Azelaic acid (on alternate nights for pigmentation and acne)"
+  - "Azelaic acid (fine together for pigmentation and acne; if your skin is sensitive, azelaic acid in the morning and tretinoin at night)"
 combines_poorly:
   - "AHA/BHA exfoliants in the same PM routine (use on non-tretinoin nights)"
   - "Benzoyl peroxide at the same time (may degrade tretinoin — use AM/PM split)"

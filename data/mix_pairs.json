@@ -328,14 +328,14 @@
     {
      "generic": false,
      "label": "Azelaic acid combines well with",
-     "light": "amber",
+     "light": "green",
      "ref": "content/ingredients/azelaic-acid.md combines_well",
      "src": "profile",
-     "text": "Retinoids (on alternate nights or as tolerated)",
+     "text": "Retinoids (fine together; if your skin is sensitive, azelaic acid in the morning and the retinoid at night)",
      "url": "/ingredients/azelaic-acid/"
     }
    ],
-   "v": "amber"
+   "v": "green"
   },
   "adapalene|benzoyl-peroxide": {
    "s": [
@@ -351,14 +351,6 @@
      "src": "mix",
      "text": "Yes. This is one of the best-studied acne combinations, and it is sold as a ready-made gel. Adapalene isn't broken down by benzoyl peroxide.",
      "url": "/mix/adapalene-and-benzoyl-peroxide/"
-    },
-    {
-     "label": "irritation",
-     "light": "amber",
-     "ref": "static/js/stack-checker.js rules[9]",
-     "src": "stack",
-     "text": "Retinoid + benzoyl peroxide: BP may degrade some retinoids on contact. Apply at different times of day (BP in AM, retinoid in PM) or on alternate nights.",
-     "url": "/stack-checker/?add=adapalene,benzoyl peroxide"
     },
     {
      "generic": false,
@@ -379,7 +371,7 @@
      "url": "/ingredients/benzoyl-peroxide/"
     }
    ],
-   "v": "unclear"
+   "v": "green"
   },
   "adapalene|centella-asiatica": {
    "s": [
@@ -526,14 +518,14 @@
     {
      "generic": false,
      "label": "Peptides combines well with",
-     "light": "amber",
+     "light": "green",
      "ref": "content/ingredients/peptides.md combines_well",
      "src": "profile",
-     "text": "Retinoids (different collagen pathways — on alternate nights or AM peptide / PM retinoid)",
+     "text": "Retinoids (different collagen pathways; fine in the same routine, or peptides in the morning and the retinoid at night if your skin is sensitive)",
      "url": "/ingredients/peptides/"
     }
    ],
-   "v": "amber"
+   "v": "green"
   },
   "adapalene|retinol": {
    "s": [
@@ -816,15 +808,15 @@
      "url": "/mix/benzoyl-peroxide-and-azelaic-acid/"
     },
     {
-     "label": "Potential irritation",
-     "light": "amber",
+     "label": "Same routine is fine",
+     "light": "green",
      "ref": "static/js/interaction-matrix.js IX[\"benzoyl|azelaic\"]",
      "src": "matrix",
-     "text": "Both effective for acne but combining increases dryness. Alternate.",
+     "text": "Both are recommended acne treatments and can go in the same routine, often one in the morning and one at night. Together they can be drying: if your skin gets irritated, use them on different days.",
      "url": "/interaction-matrix/?add=benzoyl-peroxide,azelaic-acid"
     }
    ],
-   "v": "unclear"
+   "v": "green"
   },
   "azelaic-acid|ceramides": {
    "s": [
@@ -920,14 +912,14 @@
     {
      "generic": false,
      "label": "Azelaic acid combines well with",
-     "light": "amber",
+     "light": "green",
      "ref": "content/ingredients/azelaic-acid.md combines_well",
      "src": "profile",
-     "text": "Retinoids (on alternate nights or as tolerated)",
+     "text": "Retinoids (fine together; if your skin is sensitive, azelaic acid in the morning and the retinoid at night)",
      "url": "/ingredients/azelaic-acid/"
     }
    ],
-   "v": "unclear"
+   "v": "green"
   },
   "azelaic-acid|salicylic-acid": {
    "s": [
@@ -996,23 +988,23 @@
     {
      "generic": false,
      "label": "Azelaic acid combines well with",
-     "light": "amber",
+     "light": "green",
      "ref": "content/ingredients/azelaic-acid.md combines_well",
      "src": "profile",
-     "text": "Retinoids (on alternate nights or as tolerated)",
+     "text": "Retinoids (fine together; if your skin is sensitive, azelaic acid in the morning and the retinoid at night)",
      "url": "/ingredients/azelaic-acid/"
     },
     {
      "generic": false,
      "label": "Tretinoin combines well with",
-     "light": "amber",
+     "light": "green",
      "ref": "content/ingredients/tretinoin.md combines_well",
      "src": "profile",
-     "text": "Azelaic acid (on alternate nights for pigmentation and acne)",
+     "text": "Azelaic acid (fine together for pigmentation and acne; if your skin is sensitive, azelaic acid in the morning and tretinoin at night)",
      "url": "/ingredients/tretinoin/"
     }
    ],
-   "v": "amber"
+   "v": "green"
   },
   "azelaic-acid|vitamin-c": {
    "s": [
@@ -1147,7 +1139,7 @@
      "light": "amber",
      "ref": "static/js/stack-checker.js rules[9]",
      "src": "stack",
-     "text": "Retinoid + benzoyl peroxide: BP may degrade some retinoids on contact. Apply at different times of day (BP in AM, retinoid in PM) or on alternate nights.",
+     "text": "Retinol, retinal or tretinoin + benzoyl peroxide: BP can break these retinoids down on contact. Apply at different times of day (BP in AM, retinoid in PM) or on alternate nights. Adapalene is the exception: it is stable with BP and sold combined with it.",
      "url": "/stack-checker/?add=retinol,benzoyl peroxide"
     },
     {
@@ -1179,11 +1171,11 @@
       "PM: Salicylic acid 2–3 nights a week, or on nights you don't use a retinoid.",
       "Moisturise well."
      ],
-     "label": "Use together",
-     "light": "green",
+     "label": "Use at different times",
+     "light": "amber",
      "ref": "content/mix/benzoyl-peroxide-and-salicylic-acid.md",
      "src": "mix",
-     "text": "Yes, they can be used together for acne, but the pair is drying. Many people use one as a wash and the other as a leave-on.",
+     "text": "Yes for acne, but at different times of day, because the pair is drying: a benzoyl peroxide wash in the morning and salicylic acid at night.",
      "url": "/mix/benzoyl-peroxide-and-salicylic-acid/"
     },
     {
@@ -1201,11 +1193,11 @@
      "light": "amber",
      "ref": "content/ingredients/salicylic-acid.md combines_well",
      "src": "profile",
-     "text": "Benzoyl peroxide (on alternate applications or different areas)",
+     "text": "Benzoyl peroxide (at different times of day, as the pair is drying: for example a BP wash in the morning, salicylic acid at night)",
      "url": "/ingredients/salicylic-acid/"
     }
    ],
-   "v": "unclear"
+   "v": "amber"
   },
   "benzoyl-peroxide|sunscreen": {
    "s": [
@@ -1241,7 +1233,7 @@
      "light": "amber",
      "ref": "static/js/stack-checker.js rules[9]",
      "src": "stack",
-     "text": "Retinoid + benzoyl peroxide: BP may degrade some retinoids on contact. Apply at different times of day (BP in AM, retinoid in PM) or on alternate nights.",
+     "text": "Retinol, retinal or tretinoin + benzoyl peroxide: BP can break these retinoids down on contact. Apply at different times of day (BP in AM, retinoid in PM) or on alternate nights. Adapalene is the exception: it is stable with BP and sold combined with it.",
      "url": "/stack-checker/?add=tretinoin,benzoyl peroxide"
     },
     {
@@ -2579,11 +2571,11 @@
   "magnesium|zinc": {
    "s": [
     {
-     "label": "Absorption competition",
-     "light": "amber",
+     "label": "No need to separate",
+     "light": "green",
      "ref": "static/js/interaction-matrix.js IX[\"zinc_oral|magnesium\"]",
      "src": "matrix",
-     "text": "High zinc + magnesium compete. Zinc with lunch, magnesium before bed.",
+     "text": "Only very high zinc doses (around 140 mg a day) have been shown to reduce magnesium absorption. At usual supplement doses they can be taken together.",
      "url": "/interaction-matrix/?add=zinc,magnesium"
     },
     {
@@ -2595,7 +2587,7 @@
      "url": "/stack-checker/?add=zinc,magnesium"
     }
    ],
-   "v": "unclear"
+   "v": "green"
   },
   "niacinamide|nicotinamide": {
    "s": [
@@ -2925,14 +2917,14 @@
     {
      "generic": false,
      "label": "Peptides combines well with",
-     "light": "amber",
+     "light": "green",
      "ref": "content/ingredients/peptides.md combines_well",
      "src": "profile",
-     "text": "Retinoids (different collagen pathways — on alternate nights or AM peptide / PM retinoid)",
+     "text": "Retinoids (different collagen pathways; fine in the same routine, or peptides in the morning and the retinoid at night if your skin is sensitive)",
      "url": "/ingredients/peptides/"
     }
    ],
-   "v": "unclear"
+   "v": "green"
   },
   "peptides|salicylic-acid": {
    "s": [
@@ -2967,14 +2959,14 @@
     {
      "generic": false,
      "label": "Peptides combines well with",
-     "light": "amber",
+     "light": "green",
      "ref": "content/ingredients/peptides.md combines_well",
      "src": "profile",
-     "text": "Retinoids (different collagen pathways — on alternate nights or AM peptide / PM retinoid)",
+     "text": "Retinoids (different collagen pathways; fine in the same routine, or peptides in the morning and the retinoid at night if your skin is sensitive)",
      "url": "/ingredients/peptides/"
     }
    ],
-   "v": "amber"
+   "v": "green"
   },
   "retinol|salicylic-acid": {
    "s": [
@@ -3223,18 +3215,17 @@
    "v": "amber"
   },
   "selenium|zinc": {
-   "note": "The Interaction Matrix tags this pair 'caution', but its own note says there is no direct interaction.",
    "s": [
     {
-     "label": "Mineral balance",
-     "light": "amber",
+     "label": "No direct interaction",
+     "light": "green",
      "ref": "static/js/interaction-matrix.js IX[\"zinc_oral|selenium\"]",
      "src": "matrix",
      "text": "No direct interaction between zinc and selenium. The thing to watch is copper: high zinc over months can lower copper, so stay at or below 40 mg zinc a day unless a doctor advises more.",
      "url": "/interaction-matrix/?add=zinc,selenium"
     }
    ],
-   "v": "unclear"
+   "v": "green"
   },
   "sunscreen|tranexamic-acid": {
    "s": [

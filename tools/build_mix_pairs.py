@@ -82,8 +82,6 @@ STACK_SKIP = {
 
 # Entries whose own wording contradicts their tag: shown as "not enough evidence", never re-tagged.
 SELF_CONTRADICTORY = {
-    # interaction-matrix.js tags zinc|selenium "caution" but its text says "No direct interaction"
-    "selenium|zinc": "The Interaction Matrix tags this pair 'caution', but its own note says there is no direct interaction.",
 }
 
 # Profile lines: (file, list, exact line, [partner slugs], light).  "*" partners = every other topical.
@@ -100,7 +98,7 @@ FM = [
     ("alpha-arbutin", "well", "Azelaic acid (addresses pigmentation through different mechanism)", ["azelaic-acid"], G),
     ("alpha-arbutin", "well", "Sunscreen (essential for any pigmentation protocol)", ["sunscreen"], G),
     ("azelaic-acid", "well", "Niacinamide", ["niacinamide"], G),
-    ("azelaic-acid", "well", "Retinoids (on alternate nights or as tolerated)", RETINOIDS, A),
+    ("azelaic-acid", "well", "Retinoids (fine together; if your skin is sensitive, azelaic acid in the morning and the retinoid at night)", RETINOIDS, G),
     ("azelaic-acid", "well", "Sunscreen (essential for pigmentation concerns)", ["sunscreen"], G),
     ("benzoyl-peroxide", "well", "Niacinamide (for oil control and barrier support)", ["niacinamide"], G),
     ("benzoyl-peroxide", "well", "Adapalene (prescription combination — FDA-approved fixed-dose product exists)", ["adapalene"], G),
@@ -137,7 +135,7 @@ FM = [
     ("niacinamide", "poorly", "Vitamin C at very low pH (older concern, generally fine in modern formulations)", ["vitamin-c"], G),
     ("peptides", "well", "Hyaluronic acid (hydration + peptide signalling)", ["hyaluronic-acid"], G),
     ("peptides", "well", "Niacinamide (barrier support + peptide signalling)", ["niacinamide"], G),
-    ("peptides", "well", "Retinoids (different collagen pathways — on alternate nights or AM peptide / PM retinoid)", RETINOIDS, A),
+    ("peptides", "well", "Retinoids (different collagen pathways; fine in the same routine, or peptides in the morning and the retinoid at night if your skin is sensitive)", RETINOIDS, G),
     ("peptides", "well", "Ceramide moisturisers (seal peptides in)", ["ceramides"], G),
     ("peptides", "poorly", "Strong AHAs/BHAs in the same step (low pH may denature peptide bonds)", ["glycolic-acid", "salicylic-acid"], A),
     ("peptides", "poorly", "Benzoyl peroxide (may degrade some peptide structures)", ["benzoyl-peroxide"], A),
@@ -148,7 +146,7 @@ FM = [
     ("retinol", "poorly", "Benzoyl peroxide (may degrade retinol on contact)", ["benzoyl-peroxide"], A),
     ("retinol", "poorly", "Vitamin C at low pH in the same step (use AM/PM split instead)", ["vitamin-c"], A),
     ("salicylic-acid", "well", "Niacinamide (oil control plus barrier support)", ["niacinamide"], G),
-    ("salicylic-acid", "well", "Benzoyl peroxide (on alternate applications or different areas)", ["benzoyl-peroxide"], A),
+    ("salicylic-acid", "well", "Benzoyl peroxide (at different times of day, as the pair is drying: for example a BP wash in the morning, salicylic acid at night)", ["benzoyl-peroxide"], A),
     ("salicylic-acid", "well", "Ceramide moisturiser (to offset potential dryness)", ["ceramides"], G),
     ("salicylic-acid", "well", "Sunscreen (essential)", ["sunscreen"], G),
     ("salicylic-acid", "poorly", "AHA exfoliants in the same step (over-exfoliation risk)", ["glycolic-acid"], A),
@@ -164,7 +162,7 @@ FM = [
     ("tretinoin", "well", "Niacinamide (reduces irritation and supports barrier)", ["niacinamide"], G),
     ("tretinoin", "well", "Hyaluronic acid and ceramides (hydration and barrier support during retinisation)", ["hyaluronic-acid", "ceramides"], G),
     ("tretinoin", "well", "Sunscreen (non-negotiable)", ["sunscreen"], G),
-    ("tretinoin", "well", "Azelaic acid (on alternate nights for pigmentation and acne)", ["azelaic-acid"], A),
+    ("tretinoin", "well", "Azelaic acid (fine together for pigmentation and acne; if your skin is sensitive, azelaic acid in the morning and tretinoin at night)", ["azelaic-acid"], G),
     ("tretinoin", "poorly", "AHA/BHA exfoliants in the same PM routine (use on non-tretinoin nights)", ["glycolic-acid", "salicylic-acid"], A),
     ("tretinoin", "poorly", "Benzoyl peroxide at the same time (may degrade tretinoin — use AM/PM split)", ["benzoyl-peroxide"], A),
     ("tretinoin", "poorly", "Vitamin C at low pH in the same step (potential irritation stacking — use vitamin C in AM)", ["vitamin-c"], A),

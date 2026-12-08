@@ -75,7 +75,7 @@ Most combination supplements marketed for skin health contain subtherapeutic dos
 
 ### Glutathione
 
-While glutathione is a potent endogenous antioxidant, oral glutathione has poor bioavailability — it is largely degraded in the GI tract. Claims about skin lightening from oral glutathione are based on limited, low-quality studies. The evidence does not justify the typically high price.
+Glutathione is an antioxidant the body makes itself. It was long assumed that swallowed glutathione is simply digested, but a 6-month randomised trial found that 250 mg or 1,000 mg a day did raise blood levels, which fell back within a month of stopping (see our [glutathione page](/supplements/glutathione/)). Claims about skin lightening from oral glutathione are based on limited, low-quality studies. The evidence does not justify the typically high price.
 
 ## How supplements interact with your topical routine
 
