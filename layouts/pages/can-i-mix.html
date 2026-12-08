@@ -1,0 +1,86 @@
+{{ define "main" }}
+{{- $d := site.Data.mix_pairs -}}
+{{- $kinds := slice (dict "k" "topical" "t" "Skincare") (dict "k" "supplement" "t" "Supplements") (dict "k" "medicine" "t" "Medicines") -}}
+{{- $lights := slice
+  (dict "k" "green" "t" "Fine together" "d" "Use them in the same routine.")
+  (dict "k" "amber" "t" "OK if you split them" "d" "Morning and night, or alternate nights.")
+  (dict "k" "red" "t" "Avoid, or ask a professional" "d" "Don't combine without a doctor or pharmacist.")
+  (dict "k" "unclear" "t" "Not enough evidence to say" "d" "Our sources don't cover it or don't agree.") -}}
+<div class="hero-v3 bf-hero tool-hero cim-hero">
+  <div class="container--narrow">
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "mix" }}</span>Free tool</span>
+    <h1 class="display display--lg">Can I mix <span class="bf-hl">these?</span></h1>
+    <p class="body body--lg" style="margin-top:var(--sp-3)">Tap two things you use. Get a <b class="cim-word cim-word--green">green</b>, <b class="cim-word cim-word--amber">amber</b> or <b class="cim-word cim-word--red">red</b> light in one second.</p>
+    <div class="cim-hero__lamp" aria-hidden="true"><span></span><span></span><span></span></div>
+  </div>
+</div>
+<div class="section--sm">
+  <div class="container--narrow">
+    <div class="cim" id="cimApp">
+      <div class="cim-slots" aria-live="polite">
+        <button type="button" class="cim-slot" data-slot="0" aria-label="First pick (tap to clear)"><span class="cim-slot__n">1</span><span class="cim-slot__t">Pick one</span></button>
+        <span class="cim-plus" aria-hidden="true">+</span>
+        <button type="button" class="cim-slot" data-slot="1" aria-label="Second pick (tap to clear)"><span class="cim-slot__n">2</span><span class="cim-slot__t">Pick another</span></button>
+      </div>
+
+      <div class="cim-search">
+        <label class="sr-only" for="cimQ">Search ingredients, supplements and medicines</label>
+        <input id="cimQ" type="search" placeholder="Search… e.g. retinol, vitamin C, zinc" autocomplete="off">
+      </div>
+
+      <div class="cim-chips" id="cimChips">
+        {{- range $kinds }}{{ $k := .k }}
+        <div class="cim-group" data-kind="{{ $k }}">
+          <h2 class="cim-group__t">{{ .t }}</h2>
+          <div class="cim-group__list">
+          {{- range $slug, $it := $d.items }}{{ if eq $it.k $k }}
+            <button type="button" class="cim-chip fam--{{ $it.fam | default "supplement" }}" data-k="{{ $slug }}" aria-pressed="false">{{ $it.n }}</button>
+          {{- end }}{{ end }}
+          </div>
+        </div>
+        {{- end }}
+        <p class="cim-none" id="cimNone" hidden>Nothing matches. Try a shorter word.</p>
+      </div>
+
+      <div class="cim-result" id="cimResult" aria-live="polite" tabindex="-1">
+        <div class="cim-result__idle">
+          <div class="cim-light cim-light--idle" aria-hidden="true"><span class="cim-light__r"></span><span class="cim-light__a"></span><span class="cim-light__g"></span></div>
+          <p>Pick two to see the light.</p>
+        </div>
+      </div>
+      <noscript><p class="cim-noscript">This checker needs JavaScript. Every pair is also on our <a href="/mix/">Can I mix…? pages</a>.</p></noscript>
+    </div>
+
+    <div class="cim-qa">{{ partial "quick-answer.html" . }}</div>
+
+    <div class="detail-section cim-explore" id="all-pairs">
+      <h2 class="detail-section__title">Explore all pairs</h2>
+      <p class="cim-key">{{ range $lights }}<span class="cim-key__i cim-key__i--{{ .k }}"><b></b>{{ .t }}</span>{{ end }}</p>
+      <div class="cim-filter" role="group" aria-label="Show pairs">
+        <button type="button" class="cim-filter__b" data-f="all" aria-pressed="true">All</button>
+        {{- range $lights }}<button type="button" class="cim-filter__b cim-filter__b--{{ .k }}" data-f="{{ .k }}" aria-pressed="false">{{ .t }}</button>{{ end }}
+      </div>
+      <div class="cim-grid" id="cimGrid">
+        {{- range slice "red" "amber" "unclear" "green" }}{{ $v := . }}
+        {{- range $pk, $p := $d.pairs }}{{ if eq $p.v $v }}
+          {{- $ab := split $pk "|" }}{{ $a := index $d.items (index $ab 0) }}{{ $b := index $d.items (index $ab 1) }}
+          {{- $mix := "" }}{{ range $p.s }}{{ if eq .src "mix" }}{{ $mix = .url }}{{ end }}{{ end }}
+          <a class="cim-tile cim-tile--{{ $v }}" data-v="{{ $v }}" data-a="{{ index $ab 0 }}" data-b="{{ index $ab 1 }}" href="{{ with $mix }}{{ . }}{{ else }}?a={{ index $ab 0 }}&amp;b={{ index $ab 1 }}{{ end }}"><span class="cim-tile__dot" aria-hidden="true"></span><span>{{ $a.n }} + {{ $b.n }}</span><span class="sr-only">: {{ (index (where $lights "k" $v) 0).t }}</span></a>
+        {{- end }}{{ end }}
+        {{- end }}
+      </div>
+      <p class="byline" style="margin-top:var(--sp-4)">{{ len $d.pairs }} pairs covered. Any pair not shown here gets "Not enough evidence to say". Want the long version? Read the <a href="/mix/">Can I mix…? pages</a>, or check a whole routine in the <a href="/stack-checker/">Stack Checker</a>.</p>
+    </div>
+
+    {{ partial "faq.html" . }}
+
+    <div class="disclaimer" style="margin-top:var(--sp-10)">
+      <div class="disclaimer__title">Disclaimer</div>
+      <p class="disclaimer__text">General information, not personal medical advice. If you take prescription medicines, are pregnant or breastfeeding, or have a skin condition, check with a doctor or pharmacist. What you pick stays in your browser.</p>
+    </div>
+    {{ partial "author-box.html" . }}
+  </div>
+</div>
+<script type="application/json" id="cimData">{{ $d | jsonify | safeJS }}</script>
+{{ end }}
+{{ define "scripts" }}<script src="/js/can-i-mix.js" defer></script>{{ end }}
