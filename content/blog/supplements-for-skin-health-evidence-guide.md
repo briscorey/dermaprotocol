@@ -1,15 +1,15 @@
 ---
 title: "The Evidence-Based Guide to Supplements for Skin Health"
 description: "Which oral supplements actually help your skin, which are overhyped, and how they interact with your topical routine — based on what the research shows."
-short_answer: "Only a few supplements have useful skin evidence: collagen peptides for hydration and elasticity, and nicotinamide for skin cancer prevention in high-risk people. Most others are limited or unproven. None replace sunscreen or topical treatments."
+short_answer: "Only a few supplements have useful skin evidence: nicotinamide for skin cancer prevention in high-risk people, and collagen peptides for hydration and elasticity, though independent trials of collagen are less positive. Most others are limited or unproven. None replace sunscreen or topical treatments."
 date: 2026-03-15
 tags: ["supplements", "evidence review", "oral-topical integration"]
 read_time: 10
-reviewed: 2026-12-03
-references: [neale2019, ross2011, demiranda2021, chen2015, li2017, pullar2017, jung2014, shields2023, yee2020]
+reviewed: 2026-12-08
+references: [neale2019, ross2011, demiranda2021, chen2015, li2017, pullar2017, jung2014, shields2023, yee2020, myung2025, breglio2025, tan2026nicotinamide, fda2019biotin, dreno2001]
 ---
 
-The supplement industry generates over $150 billion globally. A growing portion of that targets skin health — collagen powders, "beauty vitamins," glow supplements, and skin-specific multivitamins. Most of these products make claims that far exceed their evidence base.
+Supplements are a huge industry. A growing portion of that targets skin health — collagen powders, "beauty vitamins," glow supplements, and skin-specific multivitamins. Most of these products make claims that far exceed their evidence base.
 
 This guide evaluates the supplements with the strongest skin-specific evidence, explains where the research is genuinely promising versus merely preliminary, and covers something no other resource does: how oral supplements interact with your topical skincare routine.
 
@@ -33,27 +33,27 @@ Sunscreen blocks vitamin D production in the lab, but a 2019 systematic review f
 
 [Vitamin D](/supplements/vitamin-d/) at a standard dose (often 400–1,000 IU, up to 2,000 IU) is sensible if you have those risk factors. Its evidence *for skin* is limited: low levels are linked to acne and other conditions, but trials of supplements are small. Don't take more than 4,000 IU a day without medical advice.<sup class="cite"><a href="#ref-2">2</a></sup>
 
-### Omega-3 fatty acids — systemic anti-inflammatory support
+### Omega-3 fatty acids — limited evidence for skin
 
-[EPA and DHA from fish oil or algae](/supplements/omega-3/) at 1–2g daily have moderate evidence for reducing UV-induced inflammation, supporting barrier lipid composition, and modulating inflammatory pathways relevant to acne and rosacea. The mechanism is well-understood — omega-3s compete with pro-inflammatory omega-6 fatty acids for enzymatic conversion.
+[EPA and DHA from fish oil or algae](/supplements/omega-3/) at 1–2g daily have limited evidence for skin. The best skin trial is a small one in acne, where 2g a day for 10 weeks reduced spots,<sup class="cite"><a href="#ref-7">7</a></sup> and reviews of acne supplements list omega-3 among those with possible benefit.<sup class="cite"><a href="#ref-8">8</a></sup> The idea is that omega-3s compete with omega-6 fatty acids and so dampen inflammation, but that hasn't been shown to translate into clear skin benefits.
 
-What makes omega-3s particularly interesting from a DermaProtocol perspective is the oral-topical synergy: omega-3s improve barrier lipids systemically, while topical ceramides restore them locally. If you are dealing with dry or barrier-compromised skin, this inside-out approach is more effective than either strategy alone.
+There is no trial showing that omega-3 plus a ceramide moisturiser works better than the moisturiser alone for dry or damaged skin. Check with a pharmacist first if you take blood thinners.
 
-### Collagen peptides — moderate but real evidence
+### Collagen peptides — mixed evidence
 
-The hype around [oral collagen](/supplements/collagen-peptides/) is excessive, but the evidence is better than many sceptics assume. A 2021 meta-analysis of 19 randomised trials found improvements in skin hydration and elasticity, with some benefit for wrinkles.<sup class="cite"><a href="#ref-3">3</a></sup> Most trials were small and funded by manufacturers. Hydrolysed collagen peptides at 2.5–10g daily appear to stimulate fibroblasts through a signalling mechanism involving hydroxyproline-containing peptide fragments.
+The hype around [oral collagen](/supplements/collagen-peptides/) is excessive, but the evidence is better than many sceptics assume. A 2021 meta-analysis of 19 randomised trials found improvements in skin hydration and elasticity, with some benefit for wrinkles.<sup class="cite"><a href="#ref-3">3</a></sup> Most trials were small and funded by manufacturers, and a 2025 meta-analysis of 23 trials found that the benefit disappeared when it looked only at independently funded or high-quality trials.<sup class="cite"><a href="#ref-10">10</a></sup> The proposed mechanism, small collagen fragments signalling skin cells to make more collagen, comes mainly from lab and animal studies.
 
-The critical nuance: oral collagen does NOT replace topical collagen (intact collagen molecules are too large to pass into the dermis, so it works only as a surface moisturiser). It also requires adequate [vitamin C](/supplements/vitamin-c-oral/) as a cofactor for collagen crosslinking. Supplementing collagen without ensuring vitamin C adequacy is like hiring builders without providing tools.
+Collagen in creams is a different thing: intact collagen molecules are too large to reach the dermis, so it works only as a surface moisturiser. Your body also needs [vitamin C](/supplements/vitamin-c-oral/) to make collagen, though most people get enough from food.<sup class="cite"><a href="#ref-6">6</a></sup>
 
 ### Nicotinamide — strong trial, narrow use
 
-[Oral nicotinamide at 500mg twice daily](/supplements/nicotinamide/) has one of the best single trials of any skin supplement: the ONTRAC phase 3 trial of 386 people who had already had at least two non-melanoma skin cancers found a 23% reduction in new ones over 12 months, and fewer actinic keratoses.<sup class="cite"><a href="#ref-4">4</a></sup> The benefit stopped when people stopped taking it, and it hasn't been tested in people without a history of skin cancer, so it's something to discuss with your doctor if you're high risk, not a general supplement.
+[Oral nicotinamide at 500mg twice daily](/supplements/nicotinamide/) has one of the best single trials of any skin supplement: the ONTRAC phase 3 trial of 386 people who had already had at least two non-melanoma skin cancers found a 23% reduction in new ones over 12 months, and fewer actinic keratoses.<sup class="cite"><a href="#ref-4">4</a></sup> The benefit stopped when people stopped taking it, and it hasn't been tested in people without a history of skin cancer, so it's something to discuss with your doctor if you're high risk, not a general supplement. A large 2025 study of US veterans also linked it to fewer skin cancers,<sup class="cite"><a href="#ref-11">11</a></sup> but it was observational, and a 2026 critique concluded the evidence is still not settled.<sup class="cite"><a href="#ref-12">12</a></sup>
 
 The mechanism — boosting NAD+ to enhance DNA repair after UV damage — is well-characterised. Importantly, oral nicotinamide and topical niacinamide serve different purposes: oral supports systemic DNA repair and photoprotection, while topical niacinamide supports the barrier and controls oil locally. There's no evidence on whether using both adds anything.
 
 ### Zinc — specifically for acne
 
-[Oral zinc at 30mg elemental zinc daily](/supplements/zinc/) has moderate evidence for reducing inflammatory acne, particularly in people with low baseline zinc status (which appears to be more common in acne patients). It is not a replacement for topical treatments but may provide additive anti-inflammatory and antibacterial benefit.
+[Oral zinc at 30mg elemental zinc daily](/supplements/zinc/) has limited evidence for reducing inflammatory acne. People with acne tend to have lower blood zinc levels, and zinc reduced inflamed spots in a meta-analysis,<sup class="cite"><a href="#ref-9">9</a></sup> but it worked less well than an antibiotic in a head-to-head trial.<sup class="cite"><a href="#ref-14">14</a></sup> It is not a replacement for topical treatments. Take tetracycline antibiotics 2–3 hours before zinc.
 
 If you are also using topical zinc oxide sunscreen, know that oral zinc and topical zinc serve completely different functions — systemic immune support versus physical UV protection. They are complementary, not redundant.
 
@@ -81,14 +81,14 @@ Key oral-topical interactions to understand:
 
 **Daily sunscreen doesn't mean you need vitamin D.** In real life, it doesn't seem to cause deficiency. Take [vitamin D](/supplements/vitamin-d/) if you have other risk factors.
 
-**Collagen supplementation pairs naturally with topical retinoids.** [Retinoids](/ingredients/retinol/) stimulate collagen production from outside; [oral collagen peptides](/supplements/collagen-peptides/) may support it from inside. Ensure [adequate vitamin C](/supplements/vitamin-c-oral/) to complete the synthesis pathway.
+**Collagen supplements don't replace a retinoid.** [Retinoids](/ingredients/retinol/) have much stronger evidence for building collagen in the skin. No trial has tested whether adding [oral collagen peptides](/supplements/collagen-peptides/) helps.
 
-**Omega-3s complement topical barrier repair.** If you are using [ceramide-based moisturisers](/ingredients/ceramides/) for barrier support, [oral omega-3s](/supplements/omega-3/) address barrier lipid composition from the systemic side. This combination hasn't been tested directly, so think of omega-3 as optional.
+**Omega-3s complement topical barrier repair.** If you are using [ceramide-based moisturisers](/ingredients/ceramides/) for barrier support, [oral omega-3s](/supplements/omega-3/) are sometimes suggested to support barrier lipids from the inside, but this combination hasn't been tested, so think of omega-3 as optional.
 
 Use our [Stack Checker](/stack-checker/) to check your combined topical and supplement stack for synergies, conflicts, and optimisation opportunities.
 
 ## The bottom line
 
-Most skin supplements are not worth your money. The best-supported are collagen peptides (moderate evidence for hydration and elasticity) and, for people at high risk of skin cancer, nicotinamide. Vitamin D is worth taking if your levels are low. Omega-3 and zinc for acne have limited evidence. High-dose biotin can interfere with blood tests, including thyroid and heart tests.<sup class="cite"><a href="#ref-5">5</a></sup>
+Most skin supplements are not worth your money. The best-supported are nicotinamide, for people at high risk of skin cancer, and collagen peptides, whose positive trials are mostly industry-funded. Vitamin D is worth taking if your levels are low. Omega-3 and zinc for acne have limited evidence. High-dose biotin can interfere with blood tests, including thyroid and heart tests.<sup class="cite"><a href="#ref-5">5</a>,<a href="#ref-13">13</a></sup>
 
 The biggest mistake is treating supplements as a replacement for the fundamentals — sunscreen, a gentle cleanser, moisturiser, and a well-chosen active ingredient. Supplements are the supporting cast, not the lead. Get your topical routine right first; then optimise with targeted oral support where the evidence justifies it.

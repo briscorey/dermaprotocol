@@ -26,7 +26,7 @@ objectives:
   - "Explain why the amount of product and water must be kept the same."
 curriculum:
   - topic: "Acids and alkalis"
-    note: "The pH scale for measuring acidity and alkalinity, and indicators. In England this is KS3 chemistry; it fits any middle-school unit on acids, bases and indicators."
+    note: "The pH scale for measuring acidity and alkalinity, and indicators. In England this is KS3 chemistry (chemical reactions: acids and alkalis, the pH scale and indicators); it fits any middle-school unit on acids, bases and indicators."
   - topic: "Working scientifically"
     note: "Control variables, using a reference chart, and judging the limits of a method."
   - topic: "Maths in science"

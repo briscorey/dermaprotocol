@@ -1,14 +1,16 @@
 ---
 date: 2026-03-18
+reviewed: '2026-12-08'
 title: "General Maintenance Protocol"
 seo_title: "Skin Maintenance Protocol: A Simple Evidence-Based Routine"
 description: "A simple, well-rounded baseline for healthy skin. If you do not have a specific concern, start here."
 seo_description: "A simple baseline for healthy skin with no specific concern: gentle cleanser, moisturiser and SPF 30+ every morning. Add an active only for a goal."
 short_answer: "Three steps are enough for most people: a gentle cleanser, a moisturiser and SPF 30+ every morning. Add an active only if you have a specific goal."
 goal: "Healthy Baseline"
-references: [hughes2013, green2011, neale2019, ross2011, pullar2017, oyetakinwhite2015, meixiong2022]
+references: [hughes2013, green2011, neale2019, ross2011, pullar2017, oyetakinwhite2015, meixiong2022, petersen2014]
 safety:
   pregnancy: "This basic routine (cleanser, moisturiser, sunscreen) is suitable in pregnancy. Check with your doctor or midwife before adding actives or supplements."
+  see_a_doctor: "a mole or spot is new, changing, bleeding or itchy, or a rash or irritation doesn't settle after you simplify your routine."
   medications: "Supplements can interact with medicines: omega-3 with blood thinners, vitamin D with some heart and water tablets, magnesium and zinc with some antibiotics and thyroid medicine. Check with a pharmacist."
 ---
 
@@ -26,7 +28,7 @@ safety:
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
 <div class="alert__title">The 80/20 rule of skincare</div>
-Three things account for roughly 80% of your skin health outcomes: sunscreen, a gentle cleanser, and a moisturiser. Everything else is optimisation. Get these right first.
+Three things do most of the work: sunscreen, a gentle cleanser, and a moisturiser. Of these, daily sunscreen has by far the strongest evidence.<sup class="cite"><a href="#ref-1">1</a></sup> Everything else is optional. Get these right first.
 </div>
 
 </div>
@@ -42,7 +44,7 @@ Three things account for roughly 80% of your skin health outcomes: sunscreen, a 
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Gentle cleanser (or water rinse)</div><div class="routine-step__detail">Fragrance-free. If skin is not oily in the morning, water alone is fine.</div></div></div>
 <div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Moisturiser</div><div class="routine-step__detail">Lightweight for oily skin, richer for dry. Look for ceramides or hyaluronic acid.</div></div></div>
-<div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Sunscreen SPF 30+</div><div class="routine-step__detail">Broad-spectrum, daily. This is the single highest-impact skincare step. Apply generously — most people underapply by 50%.</div></div></div>
+<div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Sunscreen SPF 30+</div><div class="routine-step__detail">Broad-spectrum, daily. This is the single highest-impact skincare step. Apply generously: in real life people apply roughly a fifth to a half of the amount used to test the SPF.<sup class="cite"><a href="#ref-8">8</a></sup></div></div></div>
 </div>
 </div>
 <div class="routine-block routine-block--pm">
@@ -65,10 +67,10 @@ Three things account for roughly 80% of your skin health outcomes: sunscreen, a 
 <p>Only add these after your baseline routine has been stable for at least 2–4 weeks. Add one at a time, with 2 weeks between introductions.</p>
 
 <p><strong>Priority 1: Vitamin C serum (AM, before moisturiser)</strong></p>
-<p>Provides antioxidant protection that works synergistically with sunscreen. This is the most valuable addition to a maintenance routine — it addresses UV damage prevention from a different angle than SPF alone. Start with 10–15% L-ascorbic acid, or a gentler derivative (ascorbyl glucoside) for sensitive skin. See our <a href="/ingredients/vitamin-c/">vitamin C guide</a>.</p>
+<p>An antioxidant that may add some protection against UV damage alongside sunscreen, though it doesn't replace it, and has moderate evidence for photoageing. Start with 10–15% L-ascorbic acid, or a gentler derivative (ascorbyl glucoside) for sensitive skin. See our <a href="/ingredients/vitamin-c/">vitamin C guide</a>.</p>
 
 <p><strong>Priority 2: Retinoid (PM, before moisturiser)</strong></p>
-<p>The most evidence-backed anti-ageing active. Start with retinol 0.25–0.3% twice per week and build gradually. This is a long-term investment — benefits accumulate over months and years. See our <a href="/ingredients/retinol/">retinol guide</a> or <a href="/comparisons/retinal-vs-retinol/">retinal vs retinol comparison</a>.</p>
+<p>The most evidence-backed anti-ageing active. Start with retinol 0.25–0.3% twice per week and build gradually. Don't use retinoids if you are pregnant or trying to conceive. This is a long-term investment — benefits accumulate over months and years. See our <a href="/ingredients/retinol/">retinol guide</a> or <a href="/comparisons/retinal-vs-retinol/">retinal vs retinol comparison</a>.</p>
 
 <p><strong>Priority 3: Niacinamide 4–5% (AM or PM)</strong></p>
 <p>A versatile, low-irritation active that supports barrier function, helps with oil control, and provides mild brightening. One of the safest actives to add to any routine. See our <a href="/ingredients/niacinamide/">niacinamide guide</a>.</p>
@@ -99,12 +101,12 @@ Supplements are optional. Most people get more from daily sunscreen, sleep and a
 <h2 class="detail-section__title">Lifestyle Factors That Matter More Than Products</h2>
 <div class="detail-section__body">
 <ul>
-<li><strong>Sleep</strong> — 7–9 hours consistently. Sleep deprivation measurably increases transepidermal water loss, reduces barrier recovery speed, and accelerates skin ageing markers.</li>
-<li><strong>Hydration</strong> — Adequate water intake supports skin hydration from within. Not a cure for dry skin, but chronic dehydration does impair skin function.</li>
+<li><strong>Sleep</strong> — 7–9 hours consistently. In one small study, chronic poor sleepers had more water loss through the skin, slower barrier recovery and higher skin-ageing scores than good sleepers.<sup class="cite"><a href="#ref-6">6</a></sup></li>
+<li><strong>Hydration</strong> — Drink enough to stay normally hydrated. Extra water hasn't been shown to fix dry skin; moisturiser does that job.</li>
 <li><strong>Diet</strong> — High glycaemic index diets are associated with acne. A balanced diet rich in antioxidants (fruits, vegetables, omega-3 from fish) supports skin health more reliably than any supplement.</li>
 <li><strong>Exercise</strong> — Improves circulation and overall health. Wash face promptly after sweating to prevent pore congestion.</li>
-<li><strong>Stress management</strong> — Chronic stress elevates cortisol, which breaks down collagen, impairs barrier function, and can trigger flares of acne, eczema, and rosacea.</li>
-<li><strong>Not smoking</strong> — Smoking is one of the most significant accelerators of skin ageing, second only to UV exposure.</li>
+<li><strong>Stress management</strong> — Stress is a commonly reported trigger for flares of acne, eczema and rosacea, and may slow barrier recovery.</li>
+<li><strong>Not smoking</strong> — Smoking is one of the biggest avoidable causes of skin ageing after sun exposure.</li>
 </ul>
 </div>
 </div>

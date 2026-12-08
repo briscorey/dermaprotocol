@@ -1,6 +1,6 @@
 ---
 date: 2026-12-04
-reviewed: 2026-12-04
+reviewed: 2026-12-08
 title: "Eczema Protocol"
 seo_title: "Eczema Skincare Routine: What Actually Helps"
 description: "An evidence-based skincare routine for eczema (atopic dermatitis): which moisturisers work, how to bathe, what to avoid, and when you need a prescription."
@@ -28,7 +28,7 @@ related: ["/protocols/barrier-repair/", "/protocols/sensitive-skin/", "/ingredie
 <div class="detail-section">
 <h2 class="detail-section__title">Who This Is For</h2>
 <div class="detail-section__body">
-<p>This routine is for people with <strong>atopic dermatitis</strong>, the most common type of eczema: dry, itchy, inflamed patches that come and go, often in the creases of elbows and knees, on the hands, face or neck. It affects nearly 1 in 10 people, and many more children.</p>
+<p>This routine is for people with <strong>atopic dermatitis</strong>, the most common type of eczema: dry, itchy, inflamed patches that come and go, often in the creases of elbows and knees, on the hands, face or neck. It is common in children and affects a smaller but significant share of adults.</p>
 <p>It is the everyday skincare part of eczema care. Most people with moderate or severe eczema also need a prescription treatment for flares. The routine below makes those treatments work better and helps you need them less often.</p>
 </div>
 </div>
@@ -46,7 +46,7 @@ Moisturising is not a nice extra for eczema: it is treatment. In a Cochrane revi
 <li><strong>Moisturisers:</strong> strongly recommended by the American Academy of Dermatology's 2023 guideline. No single brand has been shown to be better, so choose a fragrance-free product you like enough to use often.</li>
 <li><strong>Prescription anti-inflammatory creams</strong> (topical steroids, calcineurin inhibitors, and newer PDE-4 and JAK inhibitor creams): strongly recommended for flares. They need a doctor or pharmacist.</li>
 <li><strong>Bathing and wet wraps:</strong> conditionally recommended, which means they help some people. Short lukewarm baths followed by moisturiser within a few minutes are the usual advice.</li>
-<li><strong>Not recommended:</strong> antiseptic washes, topical antibiotics used routinely, and antihistamine creams. Probiotic supplements make little or no difference.</li>
+<li><strong>Advised against</strong> (a conditional recommendation in the adult guideline): topical antiseptics and antimicrobials, and antihistamine creams. Probiotic supplements make little or no difference.</li>
 </ul>
 </div>
 </div>
@@ -69,7 +69,7 @@ Moisturising is not a nice extra for eczema: it is treatment. In a Cochrane revi
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Short lukewarm bath or shower</div><div class="routine-step__detail">5 to 10 minutes, soap-free wash only where needed.</div></div></div>
 <div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Prescribed cream on flaring patches</div><div class="routine-step__detail">Only if you have one, and exactly as directed.</div></div></div>
-<div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Moisturiser within 3 minutes</div><div class="routine-step__detail">All over, while skin is still slightly damp. Use an ointment on very dry areas overnight.</div></div></div>
+<div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Moisturiser within a few minutes</div><div class="routine-step__detail">All over, while skin is still slightly damp. Use an ointment on very dry areas overnight.</div></div></div>
 </div>
 </div>
 </div>
@@ -96,7 +96,7 @@ Moisturising is not a nice extra for eczema: it is treatment. In a Cochrane revi
 <div class="detail-section__body">
 <ul>
 <li><strong><a href="/ingredients/ceramides/">Ceramides</a>:</strong> good at reducing dryness and water loss; whether they beat other good moisturisers is less clear.</li>
-<li><strong>Urea and glycerol:</strong> both improved dryness in trials included in the Cochrane review. Urea can sting on broken skin.</li>
+<li><strong>Urea and glycerol:</strong> in the Cochrane review, urea creams improved dryness and glycerol creams modestly improved eczema severity compared with a plain base. Urea can sting on broken skin.</li>
 <li><strong>Colloidal oatmeal:</strong> helped reduce flares in one small trial, but did not clearly improve severity overall.</li>
 <li><strong>Ectoin:</strong> a trending barrier ingredient. One small uncontrolled study in children found an ectoin emollient was well liked, but it hasn't been tested against ordinary moisturisers.</li>
 <li><strong><a href="/supplements/probiotics/">Probiotics</a>:</strong> evidence against, for treating eczema.</li>

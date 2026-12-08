@@ -1,6 +1,6 @@
 ---
 date: '2026-12-05'
-reviewed: '2026-12-05'
+reviewed: '2026-12-08'
 weight: 7
 title: Best Ingredients for Acne Marks and Scars
 seo_title: "Best Ingredients for Acne Marks & Scars, Ranked by Evidence"
@@ -66,7 +66,7 @@ references:
 <li><strong>Pitted or indented scars</strong> (atrophic scars): loss of tissue under the skin. Creams can't fill them. Microneedling and laser treatments have the best evidence, done by a trained professional.<sup class="cite"><a href="#ref-6">6</a></sup></li>
 <li><strong>Raised, firm scars</strong> (hypertrophic scars or keloids), often on the chest, back or jaw: see a doctor; these need medical treatment.</li></ul></div></div>
 <div class="detail-section"><h2 class="detail-section__title">Prevention beats treatment</h2><div class="detail-section__body">
-<p>Every inflamed spot is a chance for a new mark or scar, so getting acne under control is the most effective thing you can do. Guidelines recommend a retinoid plus benzoyl peroxide as the backbone of treatment.<sup class="cite"><a href="#ref-7">7</a></sup> In a split-face trial of 31 adults, the side treated with adapalene and benzoyl peroxide for six months developed fewer new pitted scars than the untreated side.<sup class="cite"><a href="#ref-5">5</a></sup> Retinoids also help fade brown marks in darker skin, so starting them early is worthwhile.<sup class="cite"><a href="#ref-1">1</a></sup></p>
+<p>Every inflamed spot is a chance for a new mark or scar, so getting acne under control is the most effective thing you can do. Guidelines recommend a retinoid plus benzoyl peroxide as the backbone of treatment.<sup class="cite"><a href="#ref-7">7</a></sup> In a split-face trial of 31 adults, run with the manufacturer, scar counts stayed stable over six months on the side treated with adapalene and benzoyl peroxide but rose by about a quarter on the side given a plain gel.<sup class="cite"><a href="#ref-5">5</a></sup> Retinoids also help fade brown marks in darker skin, so starting them early is worthwhile.<sup class="cite"><a href="#ref-1">1</a></sup></p>
 <p>Use sunscreen daily. Tinted sunscreens containing iron oxides also block visible light, which can deepen marks on darker skin.<sup class="cite"><a href="#ref-3">3</a></sup> Don't pick or squeeze spots, and avoid harsh scrubs: irritation itself can cause new dark marks.</p>
 <p>The <a href="/protocols/acne/">Acne Protocol</a> covers active acne; the <a href="/protocols/pigmentation/">Pigmentation Protocol</a> and <a href="/best-for/dark-spots/">Best Ingredients for Dark Spots</a> cover fading brown marks in more detail.</p></div></div>
 <div class="detail-section"><h2 class="detail-section__title">See a doctor if</h2><div class="detail-section__body"><p>Your acne is leaving scars, is deep or painful, or is affecting your mood. Early prescription treatment prevents scarring. A dermatologist can also advise on procedures for established scars. Choose an experienced practitioner, especially if you have darker skin, because some lasers and peels can cause new pigment problems.</p></div></div>

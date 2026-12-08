@@ -83,6 +83,7 @@ chen2015:
   year: 2015
 clark1996:
   authors: Clark LC, et al.
+  doi: 10.1001/jama.1996.03540240035027
   journal: JAMA
   pmid: '8971064'
   title: Effects of selenium supplementation for cancer prevention in patients with carcinoma of the skin. A randomized controlled trial. Nutritional Prevention of Cancer Study Group
@@ -600,7 +601,7 @@ wang2023txa:
   journal: Indian J Dermatol Venereol Leprol
   pmid: '36332095'
   title: 'The optimal dose of oral tranexamic acid in melasma: A network meta-analysis'
-  type: Review
+  type: Meta-Analysis
   year: 2023
 weiss1988:
   authors: Weiss JS, et al.
@@ -733,7 +734,7 @@ sorg2006:
   type: Review
   year: 2006
 creidi1999:
-  authors: Creidi P, et al.
+  authors: Creidi P, Humbert P
   doi: 10.1159/000051379
   journal: Dermatology
   pmid: '10473961'
@@ -930,7 +931,7 @@ weisshaar2019:
   journal: Acta Derm Venereol
   pmid: '30931482'
   title: European S2k Guideline on Chronic Pruritus
-  type: Guideline
+  type: Practice Guideline
   year: 2019
 battie2014:
   authors: Battie C, et al.
@@ -1036,7 +1037,7 @@ fda2019biotin:
   journal: FDA Safety Communication (first issued 28 November 2017; updated 5 November 2019)
   title: 'UPDATE: The FDA Warns that Biotin May Interfere with Lab Tests'
   type: Regulatory safety communication
-  url: https://www.fda.gov/medical-devices/safety-communications/update-fda-warns-biotin-may-interfere-lab-tests-fda-safety-communication
+  url: https://downloads.regulations.gov/FDA-2019-D-1876-0015/content.pdf
   year: 2019
 odsbiotin:
   authors: NIH Office of Dietary Supplements
@@ -1449,3 +1450,280 @@ odszinc:
   type: Fact sheet
   url: https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/
   year: 2026
+# --- added by audit-ingredients ---
+draelos2006niacinamide:
+  authors: Draelos ZD, Matsubara A, Smiles K
+  doi: 10.1080/14764170600717704
+  journal: J Cosmet Laser Ther
+  pmid: '16766489'
+  title: The effect of 2% niacinamide on facial sebum production
+  type: Randomized Controlled Trial
+  year: 2006
+green1999:
+  authors: Green A, et al.
+  doi: 10.1016/S0140-6736(98)12168-2
+  journal: Lancet
+  pmid: '10475183'
+  title: 'Daily sunscreen application and betacarotene supplementation in prevention of basal-cell and squamous-cell carcinomas of the skin: a randomised controlled trial'
+  type: Randomized Controlled Trial
+  year: 1999
+vanderpols2006:
+  authors: van der Pols JC, et al.
+  doi: 10.1158/1055-9965.EPI-06-0352
+  journal: Cancer Epidemiol Biomarkers Prev
+  pmid: '17132769'
+  title: Prolonged prevention of squamous cell carcinoma of the skin by regular sunscreen use
+  type: Randomized Controlled Trial
+  year: 2006
+stiller1996:
+  authors: Stiller MJ, et al.
+  journal: Arch Dermatol
+  pmid: '8651713'
+  title: 'Topical 8% glycolic acid and 8% L-lactic acid creams for the treatment of photodamaged skin. A double-blind vehicle-controlled clinical trial'
+  type: Randomized Controlled Trial
+  year: 1996
+dahl1983:
+  authors: Dahl MV, Dahl AC
+  journal: Arch Dermatol
+  pmid: '6336928'
+  title: '12% lactate lotion for the treatment of xerosis. A double-blind clinical evaluation'
+  type: Randomized Controlled Trial
+  year: 1983
+mills1986:
+  authors: Mills OH, et al.
+  doi: 10.1111/j.1365-4362.1986.tb04534.x
+  journal: Int J Dermatol
+  pmid: '2948929'
+  title: Comparing 2.5%, 5%, and 10% benzoyl peroxide on inflammatory acne vulgaris
+  type: Controlled Clinical Trial
+  year: 1986
+sarkar2016:
+  authors: Sarkar R, et al.
+  doi: 10.1097/DSS.0000000000000642
+  journal: Dermatol Surg
+  pmid: '26859648'
+  title: Comparative Evaluation of Efficacy and Tolerability of Glycolic Acid, Salicylic Mandelic Acid, and Phytic Acid Combination Peels in Melasma
+  type: Randomized Controlled Trial
+  year: 2016
+calacattawi2024:
+  authors: Calacattawi R, et al.
+  doi: 10.1080/09546634.2024.2361106
+  journal: J Dermatolog Treat
+  pmid: '38843906'
+  title: 'Tranexamic acid as a therapeutic option for melasma management: meta-analysis and systematic review of randomized controlled trials'
+  type: Meta-Analysis
+  year: 2024
+liang2024txa:
+  authors: Liang R, et al.
+  doi: 10.1111/jocd.16104
+  journal: J Cosmet Dermatol
+  pmid: '38059683'
+  title: 'Comparative efficacy and safety of tranexamic acid for melasma by different administration methods: A systematic review and network meta-analysis'
+  type: Network Meta-Analysis
+  year: 2024
+lactmedtretinoin:
+  authors: Drugs and Lactation Database (LactMed)
+  journal: National Institute of Child Health and Human Development (revised 15 October 2024)
+  pmid: '30000479'
+  title: Tretinoin
+  type: Drug information database
+  url: https://www.ncbi.nlm.nih.gov/books/NBK501419/
+  year: 2024
+fdabenzene2025:
+  authors: US Food and Drug Administration
+  journal: FDA Drug Alerts and Statements (11 March 2025)
+  title: Limited number of voluntary recalls initiated after FDA testing of acne products for benzene; findings show
+  type: Regulatory safety communication
+  url: https://www.fda.gov/drugs/drug-alerts-and-statements/limited-number-voluntary-recalls-initiated-after-fda-testing-acne-products-benzene-findings-show
+  year: 2025
+fdabemotrizinol2026:
+  authors: US Food and Drug Administration
+  journal: FDA press announcement (9 June 2026)
+  title: FDA expands sunscreen options for the first time in 20 years
+  type: Regulatory information
+  url: https://www.fda.gov/news-events/press-announcements/fda-expands-sunscreen-options-first-time-20-years
+  year: 2026
+eu2024996:
+  authors: European Commission
+  journal: Official Journal of the European Union
+  title: Commission Regulation (EU) 2024/996 amending Regulation (EC) No 1223/2009 as regards the use of Vitamin A, Alpha-Arbutin and Arbutin and certain substances with potential endocrine disrupting properties in cosmetic products
+  type: Regulation
+  url: https://eur-lex.europa.eu/eli/reg/2024/996/oj
+  year: 2024
+# --- added by audit-comparisons ---
+vanzuuren2015rosacea:
+  authors: van Zuuren EJ, et al.
+  doi: 10.1002/14651858.CD003262.pub5
+  journal: Cochrane Database Syst Rev
+  pmid: '25919144'
+  title: Interventions for rosacea
+  type: Systematic Review
+  year: 2015
+bagatin2018:
+  authors: Bagatin E, et al.
+  doi: 10.1684/ejd.2018.3320
+  journal: Eur J Dermatol
+  pmid: '30105991'
+  title: Comparable efficacy of adapalene 0.3% gel and tretinoin 0.05% cream as treatment for cutaneous photoaging
+  type: Randomized Controlled Trial
+  year: 2018
+kim2021retinal:
+  authors: Kim J, et al.
+  doi: 10.1111/jocd.13993
+  journal: J Cosmet Dermatol
+  pmid: '33569865'
+  title: 'The efficacy and safety of multilamellar vesicle containing retinaldehyde: A double-blinded, randomized, split-face controlled study'
+  type: Randomized Controlled Trial
+  year: 2021
+fluhr1999:
+  authors: Fluhr JW, et al.
+  doi: 10.1159/000051381
+  journal: Dermatology
+  pmid: '10473963'
+  title: Tolerance profile of retinol, retinaldehyde and retinoic acid under maximized and long-term clinical conditions
+  type: Randomized Controlled Trial
+  year: 1999
+myung2025:
+  authors: Myung SK, Park Y
+  doi: 10.1016/j.amjmed.2025.04.034
+  journal: Am J Med
+  pmid: '40324552'
+  title: 'Effects of Collagen Supplements on Skin Aging: A Systematic Review and Meta-Analysis of Randomized Controlled Trials'
+  type: Meta-Analysis
+  year: 2025
+fdabha:
+  authors: US Food and Drug Administration
+  journal: FDA (accessed 8 December 2026)
+  title: Beta Hydroxy Acids
+  type: Regulatory information
+  url: https://www.fda.gov/cosmetics/cosmetic-ingredients/beta-hydroxy-acids
+  year: 2026
+fdadifferinotc:
+  authors: US Food and Drug Administration
+  journal: FDA news release (accessed 8 December 2026)
+  title: FDA approves Differin Gel 0.1% for over-the-counter use to treat acne
+  type: Regulatory information
+  url: https://www.fda.gov/newsevents/newsroom/pressannouncements/ucm510362.htm
+  year: 2016
+emcdifferin:
+  authors: Galderma (UK) Ltd
+  journal: electronic medicines compendium (accessed 8 December 2026)
+  title: Differin Gel 0.1% - Summary of Product Characteristics
+  type: Regulatory information
+  url: https://www.medicines.org.uk/emc/product/921/smpc
+  year: 2026
+# --- added by audit-protocols-mix-blog ---
+delrosso2023ebpo:
+  authors: Del Rosso J, et al.
+  doi: 10.1016/j.jaad.2023.05.093
+  journal: J Am Acad Dermatol
+  pmid: '37356627'
+  title: 'Efficacy and safety of microencapsulated benzoyl peroxide and microencapsulated tretinoin for the treatment of acne vulgaris: Results from two phase 3 double-blind, randomized, vehicle-controlled studies'
+  type: Randomized Controlled Trial
+# --- added by audit-supplements ---
+odsvitamina:
+  authors: NIH Office of Dietary Supplements
+  journal: National Institutes of Health (accessed 8 December 2026)
+  title: 'Vitamin A and Carotenoids: Fact Sheet for Health Professionals'
+  type: Fact sheet
+  url: https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/
+  year: 2026
+odsselenium:
+  authors: NIH Office of Dietary Supplements
+  journal: National Institutes of Health (accessed 8 December 2026)
+  title: 'Selenium: Fact Sheet for Health Professionals'
+  type: Fact sheet
+  url: https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/
+  year: 2026
+odsniacin:
+  authors: NIH Office of Dietary Supplements
+  journal: National Institutes of Health (accessed 8 December 2026)
+  title: 'Niacin: Fact Sheet for Health Professionals'
+  type: Fact sheet
+  url: https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/
+  year: 2026
+odsmagnesium:
+  authors: NIH Office of Dietary Supplements
+  journal: National Institutes of Health (accessed 8 December 2026)
+  title: 'Magnesium: Fact Sheet for Health Professionals'
+  type: Fact sheet
+  url: https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/
+  year: 2026
+efsaul2024:
+  authors: European Food Safety Authority
+  journal: EFSA (accessed 8 December 2026)
+  title: 'Overview on Tolerable Upper Intake Levels as derived by the Scientific Committee on Food (SCF) and the EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA)'
+  type: Summary report
+  url: https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf
+  year: 2024
+nhspregnancy:
+  authors: NHS
+  journal: NHS website (accessed 8 December 2026)
+  title: 'Vitamins, supplements and nutrition in pregnancy'
+  type: Health guidance
+  url: https://www.nhs.uk/pregnancy/keeping-well/vitamins-supplements-and-nutrition/
+  year: 2026
+allen2023:
+  authors: Allen NC, et al.
+  doi: 10.1056/NEJMoa2203086
+  journal: N Engl J Med
+  pmid: '36856616'
+  title: Nicotinamide for Skin-Cancer Chemoprevention in Transplant Recipients
+  type: Clinical Trial, Phase III
+  year: 2023
+tosti2023:
+  authors: Tosti G, et al.
+  doi: 10.3390/nu16010100
+  journal: Nutrients
+  pmid: '38201930'
+  title: 'The Role of Nicotinamide as Chemo-Preventive Agent in NMSCs: A Systematic Review and Meta-Analysis'
+  type: Meta-Analysis
+  year: 2023
+breglio2025:
+  authors: Breglio KF, et al.
+  doi: 10.1001/jamadermatol.2025.3238
+  journal: JAMA Dermatol
+  pmid: '40960808'
+  title: Nicotinamide for Skin Cancer Chemoprevention
+  type: Cohort study
+  year: 2025
+tan2026nicotinamide:
+  authors: Tan E, Williams HC
+  doi: 10.1007/s40257-025-01005-y
+  journal: Am J Clin Dermatol
+  pmid: '41505062'
+  title: 'Nicotinamide for Skin Cancer Chemoprevention: The Jury Was Out and Still is'
+  type: Review
+  year: 2026
+flament2013:
+  authors: Flament F, et al.
+  doi: 10.2147/CCID.S44686
+  journal: Clin Cosmet Investig Dermatol
+  pmid: '24101874'
+  title: Effect of the sun on visible clinical signs of aging in Caucasian skin
+  type: Observational study
+  year: 2013
+klein2011:
+  authors: Klein EA, et al.
+  doi: 10.1001/jama.2011.1437
+  journal: JAMA
+  pmid: '21990298'
+  title: 'Vitamin E and the risk of prostate cancer: the Selenium and Vitamin E Cancer Prevention Trial (SELECT)'
+  type: Randomized Controlled Trial
+  year: 2011
+gencer2021:
+  authors: Gencer B, et al.
+  doi: 10.1161/CIRCULATIONAHA.121.055654
+  journal: Circulation
+  pmid: '34612056'
+  title: 'Effect of Long-Term Marine Omega-3 Fatty Acids Supplementation on the Risk of Atrial Fibrillation in Randomized Controlled Trials of Cardiovascular Outcomes: A Systematic Review and Meta-Analysis'
+  type: Meta-Analysis
+  year: 2021
+efsa2020astaxanthin:
+  authors: EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA)
+  doi: 10.2903/j.efsa.2020.5993
+  journal: EFSA J
+  pmid: '32874213'
+  title: Safety of astaxanthin for its use as a novel food in food supplements
+  type: Scientific opinion
+  year: 2020

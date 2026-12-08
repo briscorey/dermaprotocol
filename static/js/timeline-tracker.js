@@ -4,9 +4,9 @@ var TL={
 retinol:{name:"Retinol (0.25–0.5%)",cat:"Retinoid",phases:[
 {w:0,e:1,l:"Adjustment",d:"Possible mild dryness, flaking, tightness. Normal — your skin is adapting.",c:"#B86420",i:"🔄"},
 {w:1,e:4,l:"Retinisation",d:"Peeling, sensitivity, possible purging. The hardest phase — it passes.",c:"#A84040",i:"⚡"},
-{w:4,e:12,l:"Texture improvement",d:"Skin begins feeling smoother. Pores may appear smaller.",c:"#A68A30",i:"✨"},
-{w:12,e:24,l:"Visible results",d:"Fine lines soften. Tone evens out. Pigmentation fades.",c:"#3D7A52",i:"🎯"},
-{w:24,e:52,l:"Collagen remodelling",d:"Deeper wrinkle reduction. Firmer skin. 3-12 months for structural change.",c:"#3D7A52",i:"💎"}
+{w:4,e:12,l:"Texture improvement",d:"Skin may begin to feel smoother.",c:"#A68A30",i:"✨"},
+{w:12,e:24,l:"Visible results",d:"Fine lines may soften and tone may look more even.",c:"#3D7A52",i:"🎯"},
+{w:24,e:52,l:"Longer-term benefits",d:"Fine wrinkles can keep improving: in one trial, 0.4% retinol for 24 weeks raised collagen production in older skin.",c:"#3D7A52",i:"💎"}
 ],ev:"Moderate (fine wrinkles and texture)",tip:"Don't increase frequency until retinisation passes. More is not better during adaptation."},
 
 tretinoin:{name:"Tretinoin (Rx)",cat:"Retinoid",phases:[
@@ -14,58 +14,58 @@ tretinoin:{name:"Tretinoin (Rx)",cat:"Retinoid",phases:[
 {w:4,e:8,l:"Adaptation",d:"Irritation subsides. Skin adjusts to new turnover rate.",c:"#B86420",i:"🔄"},
 {w:8,e:16,l:"Texture + tone",d:"Smoother skin, reduced fine lines, improved pigmentation.",c:"#A68A30",i:"✨"},
 {w:16,e:52,l:"Full remodelling",d:"Progressive collagen rebuilding. Peak results at 6-12 months.",c:"#3D7A52",i:"💎"}
-],ev:"Strong (photoageing and acne)",tip:"Tretinoin improves skin for up to 2 years of consistent use. Long-term investment."},
+],ev:"Strong (photoageing and acne)",tip:"Improvement can continue for many months of consistent use, so give it time."},
 
 vitamin_c:{name:"Vitamin C Serum (L-AA)",cat:"Antioxidant",phases:[
-{w:0,e:2,l:"Antioxidant protection",d:"UV free radical scavenging is immediate. Photoprotection from day one.",c:"#3D7A52",i:"🛡️"},
-{w:2,e:8,l:"Brightness boost",d:"Skin appears brighter. Tyrosinase inhibition starts evening tone.",c:"#A68A30",i:"✨"},
-{w:8,e:16,l:"Pigmentation fading",d:"Dark spots and PIH visibly lighten with consistent AM use.",c:"#3D7A52",i:"🎯"},
-{w:16,e:24,l:"Collagen stimulation",d:"Measurable collagen density increase. Skin feels firmer.",c:"#3D7A52",i:"💎"}
+{w:0,e:2,l:"Antioxidant on the skin",d:"It can mop up some UV free radicals from the day you start, but it is not a sunscreen.",c:"#3D7A52",i:"🛡️"},
+{w:2,e:8,l:"Brightness boost",d:"Skin may look a little brighter.",c:"#A68A30",i:"✨"},
+{w:8,e:16,l:"Pigmentation fading",d:"Dark spots and marks may lighten slowly with consistent morning use (limited evidence).",c:"#3D7A52",i:"🎯"},
+{w:16,e:24,l:"Fine lines",d:"Small trials found skin a little smoother and less wrinkled after about 3 months or more.",c:"#3D7A52",i:"💎"}
 ],ev:"Moderate for fine lines; limited for dark spots",tip:"Store in cool, dark place. If serum turns brown/orange, it's oxidised — replace it."},
 
 niacinamide:{name:"Niacinamide (4-5%)",cat:"Vitamin B3",phases:[
-{w:0,e:2,l:"Barrier support begins",d:"Ceramide synthesis stimulation starts. Skin may feel more comfortable.",c:"#A68A30",i:"🛡️"},
-{w:2,e:8,l:"Oil control + pores",d:"Sebum normalises. Pores less congested. Mild brightening.",c:"#3D7A52",i:"✨"},
-{w:8,e:16,l:"Full benefits",d:"Barrier noticeably stronger. Pigmentation fading. Oil control established.",c:"#3D7A52",i:"🎯"}
+{w:0,e:2,l:"Barrier support begins",d:"Skin may feel more comfortable. In lab studies niacinamide raises ceramide production.",c:"#A68A30",i:"🛡️"},
+{w:2,e:8,l:"Oil control + pores",d:"Some people see less oiliness and mild brightening.",c:"#3D7A52",i:"✨"},
+{w:8,e:16,l:"Full benefits",d:"In a 12-week trial, 5% niacinamide improved fine lines, blotchiness and dark spots.",c:"#3D7A52",i:"🎯"}
 ],ev:"Moderate (ageing signs and dark spots)",tip:"One of the most well-tolerated actives. Can use AM and PM. Works with nearly everything."},
 
 azelaic:{name:"Azelaic Acid (10-15%)",cat:"Multi-functional",phases:[
 {w:0,e:4,l:"Anti-bacterial action",d:"Reducing C. acnes and calming inflammation. Mild tingling normal.",c:"#A68A30",i:"🔄"},
 {w:4,e:12,l:"Acne + pigmentation",d:"Inflammatory lesions reduce. Post-acne marks start fading.",c:"#3D7A52",i:"✨"},
 {w:12,e:24,l:"Sustained improvement",d:"Significant reduction in lesions and hyperpigmentation.",c:"#3D7A52",i:"🎯"}
-],ev:"Strong for rosacea; moderate for acne and dark marks",tip:"More effective at Rx strength (15-20%). Suitable for rosacea and pregnancy."},
+],ev:"Strong for rosacea; moderate for acne and dark marks",tip:"Prescription strengths (15% gel, 20% cream) are the best studied. Used for rosacea, and usually considered suitable in pregnancy."},
 
 aha:{name:"AHAs (Glycolic/Lactic)",cat:"Exfoliant",phases:[
 {w:0,e:2,l:"Surface exfoliation",d:"Dead cells shed faster. Smoother feel almost immediately.",c:"#A68A30",i:"⚡"},
 {w:2,e:6,l:"Texture refinement",d:"Rough patches smooth. Skin reflects light more evenly — the 'glow'.",c:"#3D7A52",i:"✨"},
-{w:6,e:12,l:"Pigmentation + tone",d:"Sun damage and PIH begin to fade. Tone evens significantly.",c:"#3D7A52",i:"🎯"},
-{w:12,e:24,l:"Collagen stimulation",d:"At adequate concentration/pH, glycolic acid stimulates collagen.",c:"#3D7A52",i:"💎"}
-],ev:"Moderate (texture and fine lines)",tip:"SPF is non-negotiable with AHAs. Start 2x/week and increase slowly."},
+{w:6,e:12,l:"Pigmentation + tone",d:"Sun spots and dark marks may begin to fade.",c:"#3D7A52",i:"🎯"},
+{w:12,e:24,l:"Longer-term",d:"Small studies suggest glycolic acid at an effective strength and pH may increase collagen; the evidence is limited.",c:"#3D7A52",i:"💎"}
+],ev:"Moderate (texture and fine lines)",tip:"AHAs can make skin burn more easily, so use SPF daily. Start 2x/week and increase slowly."},
 
 collagen_supp:{name:"Collagen Peptides (5-10g oral)",cat:"Supplement",phases:[
-{w:0,e:4,l:"Absorption phase",d:"Peptides absorbed and reaching dermis. No visible change yet.",c:"#7A7D76",i:"🔄"},
+{w:0,e:4,l:"Absorption phase",d:"Small collagen fragments are absorbed into the blood. No visible change yet.",c:"#7A7D76",i:"🔄"},
 {w:4,e:8,l:"Hydration improvement",d:"Some studies show measurable hydration increase at 4-8 weeks.",c:"#A68A30",i:"💧"},
-{w:8,e:16,l:"Elasticity improvement",d:"RCTs show improved elasticity at 8-12 weeks. Skin feels firmer.",c:"#3D7A52",i:"✨"},
+{w:8,e:16,l:"Elasticity improvement",d:"Trials show modest gains in elasticity at 8-12 weeks.",c:"#3D7A52",i:"✨"},
 {w:16,e:24,l:"Wrinkle reduction",d:"Some studies show measurable wrinkle depth reduction at 12-24 weeks.",c:"#3D7A52",i:"🎯"}
-],ev:"Moderate (hydration and elasticity)",tip:"Take with vitamin C for optimal collagen hydroxylation. Consistency over months matters."},
+],ev:"Moderate (hydration and elasticity)",tip:"Consistency over months matters. Your body needs vitamin C to make collagen, but a normal diet with fruit and vegetables usually covers it."},
 
 omega3_supp:{name:"Omega-3 (1-2g EPA+DHA oral)",cat:"Supplement",phases:[
-{w:0,e:4,l:"Membrane incorporation",d:"EPA/DHA incorporating into cell membranes. Anti-inflammatory shift begins.",c:"#7A7D76",i:"🔄"},
-{w:4,e:8,l:"Inflammation reduction",d:"Systemic markers decreasing. Skin may appear less red/irritated.",c:"#A68A30",i:"✨"},
-{w:8,e:16,l:"Barrier improvement",d:"Barrier lipid composition improves. Skin feels less dry.",c:"#3D7A52",i:"🛡️"},
-{w:16,e:24,l:"Full benefit",d:"Optimal anti-inflammatory and barrier benefits established.",c:"#3D7A52",i:"🎯"}
+{w:0,e:4,l:"Membrane incorporation",d:"EPA and DHA build up in cell membranes over weeks. No visible change yet.",c:"#7A7D76",i:"🔄"},
+{w:4,e:8,l:"Inflammation reduction",d:"Some people notice less redness or irritation; the evidence is limited.",c:"#A68A30",i:"✨"},
+{w:8,e:16,l:"Barrier improvement",d:"Skin may feel less dry (small studies).",c:"#3D7A52",i:"🛡️"},
+{w:16,e:24,l:"Judge it",d:"If you have noticed nothing by now, it is unlikely to help your skin.",c:"#3D7A52",i:"🎯"}
 ],ev:"Limited",tip:"Take with a fat-containing meal. Higher EPA ratio better for inflammatory conditions."},
 
 zinc_supp:{name:"Zinc (30mg oral)",cat:"Supplement",phases:[
-{w:0,e:4,l:"Zinc levels rising",d:"Serum zinc normalises. Immune function improving.",c:"#A68A30",i:"🔄"},
-{w:4,e:12,l:"Acne improvement",d:"Meta-analyses show significant inflammatory acne reduction by 8-12 weeks.",c:"#3D7A52",i:"🎯"}
-],ev:"Limited (inflamed acne)",tip:"Picolinate or bisglycinate absorb best. Take with food. Don't exceed 40mg long-term."},
+{w:0,e:4,l:"Zinc levels rising",d:"Zinc levels rise if they were low. No visible change yet.",c:"#A68A30",i:"🔄"},
+{w:4,e:12,l:"Acne improvement",d:"In trials, inflamed spots fell modestly by 8-12 weeks, less than with antibiotics.",c:"#3D7A52",i:"🎯"}
+],ev:"Limited (inflamed acne)",tip:"Take with food if it upsets your stomach. Don't exceed 40mg a day long-term unless a doctor advises it."},
 
 spf:{name:"Daily Sunscreen (SPF 30+)",cat:"Photoprotection",phases:[
-{w:0,e:1,l:"Immediate UV protection",d:"UV damage prevention is instant. Every day prevents future damage.",c:"#3D7A52",i:"🛡️"},
-{w:4,e:12,l:"Pigmentation fading",d:"Without ongoing UV stimulus, existing melanin sheds through turnover.",c:"#A68A30",i:"✨"},
-{w:12,e:52,l:"Visible reversal",d:"Consistent daily SPF is the single highest-ROI anti-ageing step.",c:"#3D7A52",i:"💎"}
-],ev:"Strong (prevents photoageing and skin cancer)",tip:"Reapply every 2 hours during sun exposure. No other product has this evidence level."}
+{w:0,e:1,l:"Immediate UV protection",d:"Protects from the moment it's on, if you use enough.",c:"#3D7A52",i:"🛡️"},
+{w:4,e:12,l:"Pigmentation fading",d:"With less UV, existing dark spots may slowly fade as pigmented cells shed.",c:"#A68A30",i:"✨"},
+{w:12,e:52,l:"Less ageing over years",d:"In a 4.5-year trial, daily users showed no detectable increase in skin ageing.",c:"#3D7A52",i:"💎"}
+],ev:"Strong (prevents photoageing and skin cancer)",tip:"Reapply about every 2 hours outdoors. It has the strongest evidence of any anti-ageing step."}
 };
 
 var ITEMS=Object.keys(TL).map(function(id){return {id:id,name:TL[id].name,cat:TL[id].cat}});

@@ -4,6 +4,7 @@ seo_title: Can You Mix Omega-3 and Blood Thinners?
 description: Check with your doctor or pharmacist first. Normal doses don't seem to raise bleeding risk much, but high doses of EPA may, and blood thinners are a medicine where small changes matter.
 seo_description: 'Check with your doctor or pharmacist first. Normal doses don''t seem to raise bleeding risk much, but high-dose EPA may. Don''t exceed the agreed dose.'
 date: '2026-12-04'
+reviewed: '2026-12-08'
 a: omega-3
 b: blood-thinners
 a_name: Omega-3
@@ -18,7 +19,7 @@ short_answer: Check with your doctor or pharmacist first. Normal doses don't see
 how_to:
 - Tell your doctor before starting fish oil if you take warfarin, apixaban, rivaroxaban, clopidogrel or aspirin.
 - Don't take more than the dose agreed with them.
-why: A 2024 meta-analysis of 11 trials with over 120,000 people found no overall increase in bleeding with omega-3. High-dose purified EPA raised the relative risk of bleeding by about 50%, though the absolute increase was small (0.6%). Background antiplatelet use didn't change the risk in that analysis.<sup class="cite"><a href="#ref-1">1</a></sup> Because people on blood thinners already have a higher bleeding risk, it's still worth checking first.
+why: A 2024 meta-analysis of 11 trials with over 120,000 people found no overall increase in bleeding with omega-3. High-dose purified EPA raised the relative risk of bleeding by about 50%, though the absolute increase was small (0.6%). Background antiplatelet use (such as aspirin) didn't change the risk in that analysis,<sup class="cite"><a href="#ref-1">1</a></sup> but it didn't answer the question for anticoagulants such as warfarin or apixaban. Because people on blood thinners already have a higher bleeding risk, it's still worth checking first.
 watch_out:
 - Watch for unusual bruising or bleeding.
 evidence_note: Based on a meta-analysis of bleeding risk.

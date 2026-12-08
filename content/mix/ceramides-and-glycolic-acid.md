@@ -4,6 +4,7 @@ seo_title: Can You Mix Ceramides and Glycolic Acid?
 description: Yes. A ceramide moisturiser after glycolic acid helps protect the skin barrier.
 seo_description: 'Yes. Use glycolic acid 2–3 nights a week with a ceramide moisturiser on top to help protect the skin barrier, and SPF 30+ each morning.'
 date: '2026-12-04'
+reviewed: '2026-12-08'
 a: ceramides
 b: glycolic-acid
 a_name: Ceramides
@@ -29,7 +30,7 @@ faq:
 - q: Should I wait before moisturising?
   a: A minute or two is enough.
 - q: Does moisturiser cancel the acid?
-  a: No meaningful effect.
+  a: There's no evidence that it does. Apply the acid first, then the moisturiser.
 tags:
 - ceramides
 - glycolic acid

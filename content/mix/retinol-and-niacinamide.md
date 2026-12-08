@@ -4,6 +4,7 @@ seo_title: Can You Mix Retinol and Niacinamide?
 description: Yes. Niacinamide is gentle and pairs well with retinol in the same routine, and many products already contain both.
 seo_description: 'Yes. Niacinamide is gentle and pairs well with retinol: use both at night, niacinamide before or after retinol, and sunscreen the next morning.'
 date: '2026-12-04'
+reviewed: '2026-12-08'
 a: retinol
 b: niacinamide
 a_name: Retinol
@@ -19,9 +20,9 @@ how_to:
 - '[PM] Retinol on dry skin.'
 - '[PM] Niacinamide serum or a moisturiser that contains it, before or after.'
 - '[AM] Sunscreen the next morning.'
-why: Niacinamide has moderate evidence for blotchiness and signs of ageing and is well tolerated.<sup class="cite"><a href="#ref-1">1</a></sup> It doesn't change retinol's pH or stability, so there is no chemical reason to separate them. A moisturiser with niacinamide may also make the retinol adjustment period easier, though that hasn't been tested directly.
+why: Niacinamide has moderate evidence for blotchiness and signs of ageing and is well tolerated.<sup class="cite"><a href="#ref-1">1</a></sup> There is no known chemical interaction, so there is no reason to separate them. A moisturiser with niacinamide may also make the retinol adjustment period easier, though that hasn't been tested directly.
 watch_out:
-- Niacinamide above 10% can cause flushing in some people; 4–5% is enough.
+- High strengths (10% or more) are more likely to irritate; 4–5% is the strength used in most studies.
 - Don't use retinol, retinal, adapalene or tretinoin if you are pregnant or trying to conceive.
 evidence_note: No trial has tested this exact pair. The advice is based on how each ingredient works and on irritation seen with each one alone.
 references:

@@ -1,5 +1,6 @@
 ---
 date: 2026-03-18
+reviewed: '2026-12-08'
 title: "Sensitive Skin Protocol"
 seo_title: "Sensitive Skin Protocol: Gentle Routine and Ingredients"
 description: "A minimal, low-irritation approach for reactive skin. Fewer products, gentler actives, and patience."
@@ -8,7 +9,7 @@ short_answer: "Use as few products as possible: a gentle cream cleanser, a ceram
 goal: "Calm & Protect"
 references: [rajkumar2023, draelos2018, mah2021, neale2019]
 safety:
-  pregnancy: "This gentle routine is suitable in pregnancy. Check with your doctor or midwife before adding supplements."
+  pregnancy: "The basic routine is suitable in pregnancy. Avoid retinoids (including retinal), and check with your doctor or midwife before adding supplements."
   medications: "Supplements can interact with medicines: omega-3 with blood thinners, vitamin D with some heart and water tablets, magnesium and zinc with some antibiotics and thyroid medicine. Check with a pharmacist."
   see_a_doctor: "you have a rash, itching, scaling or weeping skin, or stinging that doesn't settle within 4 weeks of simplifying your routine. Sensitive skin can be a sign of eczema, rosacea or contact allergy, which need diagnosis."
 ---
@@ -33,7 +34,7 @@ Fewer ingredients per product. Fewer products per routine. Fewer changes per mon
 <ul>
 <li><strong>Fragrance-free everything.</strong> Fragrance (including "natural" essential oils like lavender, tea tree, eucalyptus) is the most common cause of cosmetic contact dermatitis.</li>
 <li><strong>Short ingredient lists.</strong> More ingredients means more potential triggers. Choose products with 10–15 ingredients over those with 30+.</li>
-<li><strong>Patch test every new product.</strong> Apply a small amount behind your ear or on your inner forearm for 48 hours before facial use.</li>
+<li><strong>Patch test every new product.</strong> Apply a small amount twice a day to the same small area (such as the side of the neck or inner arm) for about a week before using it on your face. A reaction can take a few days to appear.</li>
 <li><strong>One new product at a time.</strong> Wait 2 weeks between introductions so you can identify the cause if a reaction occurs.</li>
 </ul>
 </div>
@@ -48,8 +49,8 @@ Fewer ingredients per product. Fewer products per routine. Fewer changes per mon
 <div class="routine-block__header">&#9728;&#65039; AM Routine</div>
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Gentle cream cleanser or water rinse</div><div class="routine-step__detail">No foaming agents, no fragrance, no SLS. If skin feels fine with just water in the morning, skip the cleanser.</div></div></div>
-<div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Ceramide moisturiser</div><div class="routine-step__detail">Fragrance-free, minimal ingredient list. Ceramides, cholesterol, and fatty acids in a ratio that mimics the natural skin barrier.</div></div></div>
-<div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Mineral sunscreen SPF 30+</div><div class="routine-step__detail">Zinc oxide-based. Zinc is anti-inflammatory. Avoid chemical UV filters (oxybenzone, avobenzone) if they cause stinging.</div></div></div>
+<div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Ceramide moisturiser</div><div class="routine-step__detail">Fragrance-free, minimal ingredient list. Look for ceramides with cholesterol and fatty acids, the lipids of the natural skin barrier.</div></div></div>
+<div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Mineral sunscreen SPF 30+</div><div class="routine-step__detail">Zinc oxide-based is often tolerated best. Avoid chemical UV filters (such as oxybenzone or avobenzone) if they cause stinging.</div></div></div>
 </div>
 </div>
 <div class="routine-block routine-block--pm">
@@ -73,7 +74,7 @@ Fewer ingredients per product. Fewer products per routine. Fewer changes per mon
 <p><strong>Tier 1 — Safest first introductions:</strong></p>
 <ul>
 <li><strong>Niacinamide 4–5%</strong> — The gentlest effective active. Barrier support, mild oil control, anti-inflammatory. Start 3x per week.</li>
-<li><strong>Centella asiatica (cica)</strong> — Calming, wound-healing support. Very well tolerated.</li>
+<li><strong>Centella asiatica (cica)</strong> — Usually well tolerated. Evidence is mainly for wound healing; calming evidence is limited.</li>
 </ul>
 
 <p><strong>Tier 2 — After 8+ weeks of stability:</strong></p>
@@ -84,7 +85,7 @@ Fewer ingredients per product. Fewer products per routine. Fewer changes per mon
 
 <p><strong>Tier 3 — Approach with caution (12+ weeks of stability):</strong></p>
 <ul>
-<li><strong>Retinal (retinaldehyde) 0.025–0.05%</strong> — If you want retinoid benefits, retinal may be better tolerated than retinol. Start once per week. The sandwich method (moisturiser → retinal → moisturiser) reduces irritation.</li>
+<li><strong>Retinal (retinaldehyde) 0.025–0.05% or a low-strength retinol</strong> — If you want retinoid benefits, start with a low strength once per week; tolerance varies from person to person. Not in pregnancy or while trying to conceive. The sandwich method (moisturiser → retinoid → moisturiser) may reduce irritation.</li>
 <li><strong>Mandelic acid 5%</strong> — The gentlest AHA. Larger molecular size means slower, less irritating penetration. Once per week maximum initially.</li>
 </ul>
 </div>

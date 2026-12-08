@@ -1,6 +1,6 @@
 ---
 date: 2026-12-04
-reviewed: 2026-12-04
+reviewed: 2026-12-08
 title: "Perioral Dermatitis Protocol"
 seo_title: "Perioral Dermatitis: The Zero Therapy Routine That Clears It"
 description: "Small red bumps around the mouth or nose that won't go away? How to recognise perioral dermatitis, why stopping products is the first treatment, and when you need a prescription."
@@ -30,7 +30,7 @@ related: ["/protocols/barrier-repair/", "/protocols/rosacea/", "/protocols/sebor
 <h2 class="detail-section__title">Who This Is For</h2>
 <div class="detail-section__body">
 <p>Perioral dermatitis is a common rash of small red bumps around the mouth, and sometimes around the nose and eyes. In its classic form it mostly affects women aged 15 to 45, though children and men get it too. A clear rim of skin right next to the lip line is a typical clue.</p>
-<p>It is increasingly seen in clinics. In a 2026 survey of 168 Dutch dermatologists, 88% said they regularly see skin problems caused by skincare, and perioral dermatitis was the second most common (reported by 53%). Exfoliating acids were linked to it in particular.</p>
+<p>Dermatologists say they see it often in people using a lot of skincare. In a 2026 survey of 168 Dutch dermatologists and trainees, 88% said they regularly see skin problems caused by skincare, and perioral dermatitis was the second most common (reported by 53%). Exfoliating acids were linked to it in particular.</p>
 </div>
 </div>
 
@@ -40,7 +40,7 @@ related: ["/protocols/barrier-repair/", "/protocols/rosacea/", "/protocols/sebor
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
 <div class="alert__title">Less is the treatment</div>
-Reviews of every published treatment found the strongest evidence for <strong>"zero therapy"</strong>: stopping cosmetics and steroid creams on the area. Most mild cases clear on their own once the triggers stop. Adding more products, even "calming" ones, usually prolongs it.
+A review of all published treatments found that most cases settle on their own once cosmetics and steroid creams are stopped (<strong>"zero therapy"</strong>), and ranked zero therapy among the best-supported approaches, alongside a few prescription treatments. Adding more products, even "calming" ones, can keep it going.
 </div>
 
 <ul>

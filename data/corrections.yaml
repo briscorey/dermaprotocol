@@ -1,4 +1,70 @@
 # Public corrections log, newest first. Add an entry whenever a fact, figure or grade changes.
+- date: '2026-12-08'
+  page: /ingredients/sunscreen/
+  what: 'Squamous cell skin cancer prevention regraded strong → moderate: it rests on one randomised trial (Nambour). The previous citation was the melanoma follow-up, which does not report squamous cell results. Bemotrizinol (FDA-approved June 2026) is no longer described as unapproved in the US.'
+- date: '2026-12-08'
+  page: /ingredients/tranexamic-acid/
+  what: 'Topical tranexamic acid for melasma regraded limited → moderate, based on two 2024 meta-analyses of randomised trials. Oral tablets remain prescription-only, with clotting and pregnancy cautions.'
+- date: '2026-12-08'
+  page: /ingredients/tretinoin/
+  what: 'Breastfeeding advice updated to LactMed: topical tretinoin is low risk because little is absorbed; avoid applying it near the nipple.'
+- date: '2026-12-08'
+  page: /ingredients/retinol/
+  what: 'Added the EU limit of 0.3% retinol in face products (new products from November 2025). Retinol for acne now cites the 2024 AAD acne guideline, which recommends prescription retinoids rather than retinol.'
+- date: '2026-12-08'
+  page: /ingredients/alpha-arbutin/
+  what: 'Corrected how alpha-arbutin works (it does not act by releasing hydroquinone), removed "no safety concerns", and noted the EU 2% limit in face products.'
+- date: '2026-12-08'
+  page: /supplements/collagen-peptides/
+  what: 'Hydration and elasticity regraded moderate → limited: a 2025 meta-analysis of 23 trials found no benefit in independently funded or high-quality trials. Matching changes on the comparison, best-for and anti-ageing pages.'
+- date: '2026-12-08'
+  page: /supplements/nicotinamide/
+  what: 'Added the 2023 NEJM trial in organ transplant recipients (no benefit, graded "against"), a 2025 observational study and a 2026 critique. Noted that 1,000 mg a day is well above the US upper limit and the EU level, so take it on medical advice.'
+- date: '2026-12-08'
+  page: /supplements/magnesium/
+  what: 'Suggested dose capped at the US upper limit for supplements (350 mg a day; EFSA: 250 mg). Corrected antibiotic and levothyroxine timing and the description of a 2010 trial.'
+- date: '2026-12-08'
+  page: /supplements/omega-3/
+  what: 'Added the higher risk of atrial fibrillation at doses above 1 g a day (2021 meta-analysis). Bleeding text now follows a 2024 meta-analysis.'
+- date: '2026-12-08'
+  page: /supplements/selenium/
+  what: 'Added the EFSA upper limit (255 mcg a day) and lowered the suggested supplement amount to 50–100 mcg. Corrected a statement about the SELECT trial, which did not measure skin cancer, and added its 2011 follow-up.'
+- date: '2026-12-08'
+  page: /supplements/vitamin-a/
+  what: 'Pregnancy advice now matches the NHS (no retinol supplements, cod liver oil or liver). Toxicity wording now matches the NIH fact sheet.'
+- date: '2026-12-08'
+  page: /comparisons/topical-vitamin-c-vs-oral-vitamin-c/
+  what: 'Rewritten: removed an unsourced "20–40x higher skin levels" figure and corrected the saturation dose to about 1,000 mg a day, as in the cited source.'
+- date: '2026-12-08'
+  page: /comparisons/retinal-vs-retinol/
+  what: 'Removed the claim that retinal is gentler than retinol (a patch-test study found similar irritation). Added the only head-to-head trial.'
+- date: '2026-12-08'
+  page: /comparisons/adapalene-vs-tretinoin/
+  what: 'Adapalene 0.1% is over the counter in the US but prescription-only in the UK; three pages had implied it was over the counter more widely.'
+- date: '2026-12-08'
+  page: /protocols/sensitive-skin/
+  what: 'Removed "suitable in pregnancy" from a routine that offers retinal. Retinoid pregnancy cautions added across protocols and blog posts.'
+- date: '2026-12-08'
+  page: /blog/best-supplements-for-acne/
+  what: 'Corrected an overstated claim that zinc "blocks" antibiotic absorption; spacing advice now follows the product information.'
+- date: '2026-12-08'
+  page: /protocols/rosacea/
+  what: 'Now cites the 2015 Cochrane review on rosacea (replacing 2011). Clarified that the strong azelaic acid evidence is for the 15% prescription gel, and softened a rebound-redness statement about brimonidine.'
+- date: '2026-12-08'
+  page: /stack-checker/
+  what: 'Removed an incorrect vitamin C–zinc warning and a hydroquinone–vitamin C warning; "synergy" pairs that have never been tested are now neutral tips.'
+- date: '2026-12-08'
+  page: /interaction-matrix/
+  what: 'Removed an incorrect warning that vitamin C reduces zinc absorption (human studies found no effect) and an unsourced "20-40x" skin-level figure; untested pairs relabelled neutral.'
+- date: '2026-12-08'
+  page: /meal-guide/
+  what: 'Corrected food facts (walnut, brown rice GI, spinach zinc, red pepper, sebum fatty acid, chia omega-3), removed a green tea photoprotection claim contradicted by a trial, and stopped linking vitamin D supplements to sunscreen use.'
+- date: '2026-12-08'
+  page: /sunscreen-helper/
+  what: 'UV index advice now follows WHO: seek shade around midday from UV 3, avoid midday sun from UV 8.'
+- date: '2026-12-08'
+  page: /teach/curriculum-map/
+  what: 'England KS3 links renamed to the programme of study headings (waves: light waves; chemical reactions; genetics and evolution).'
 - date: '2026-12-04'
   page: /timeline-tracker/
   what: 'Evidence labels corrected to match the site''s grades: vitamin C, niacinamide, AHAs, omega-3 and zinc had been labelled "strong". Retinol''s adjustment phase now matches the retinol page (weeks 1 to 4).'

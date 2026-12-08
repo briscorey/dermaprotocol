@@ -15,7 +15,7 @@ best_use_cases:
   - "Post-inflammatory hyperpigmentation"
   - "Melasma (often used alongside other treatments)"
   - "Rosacea (prescription strength)"
-who_benefits: "People dealing with acne and pigmentation simultaneously. Those who find retinoids or benzoyl peroxide too irritating. Safe for use during pregnancy at lower concentrations (consult your doctor)."
+who_benefits: "People dealing with acne and pigmentation simultaneously. Those who find retinoids or benzoyl peroxide too irritating. Often considered one of the more pregnancy-compatible acne options because little is absorbed (check with your doctor first)."
 caution_profile: "Generally well tolerated. Some users experience mild tingling or stinging on initial application. This usually subsides. Rarely causes significant dryness or irritation."
 common_mistakes:
   - "Expecting instant results — azelaic acid works gradually"
@@ -29,11 +29,11 @@ combines_poorly:
   - "Rarely conflicts with other actives, making it a versatile addition"
 timeline: "Acne improvement may begin within 4-6 weeks. Pigmentation changes are slower, typically 8-16+ weeks. Consistency matters more than concentration."
 disclaimer: "For persistent acne or melasma, professional guidance is recommended. OTC formulations (10%) may be less effective than prescription strength (15-20%)."
-reviewed: 2026-12-03
+reviewed: 2026-12-08
 evidence:
   - outcome: "Rosacea (bumps and pustules)"
     grade: strong
-    refs: [liu2006, vanzuuren2011, thiboutot2020, schaller2020]
+    refs: [liu2006, vanzuuren2015rosacea, thiboutot2020, schaller2020]
   - outcome: "Acne"
     grade: moderate
     note: "Recommended in acne guidelines, but less strongly than retinoids and benzoyl peroxide."
@@ -41,7 +41,7 @@ evidence:
   - outcome: "Melasma and dark marks"
     grade: moderate
     refs: [mckesey2020]
-references: [liu2006, vanzuuren2011, thiboutot2020, schaller2020, reynolds2024, liu2020cochrane, mckesey2020, ly2023]
+references: [liu2006, vanzuuren2015rosacea, thiboutot2020, schaller2020, reynolds2024, liu2020cochrane, mckesey2020, ly2023]
 safety:
   pregnancy: "Often considered one of the more pregnancy-compatible options for acne and rosacea, because little is absorbed. Still check with your doctor or midwife first."
   conditions: "People with very sensitive or broken skin may sting at first. Avoid the eyes and lips."

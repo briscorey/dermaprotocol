@@ -12,7 +12,7 @@ what_it_does: |
 
   **Signal peptides** (e.g. palmitoyl pentapeptide-4 / Matrixyl) — Stimulate fibroblasts to produce collagen and elastin. The most studied category for anti-ageing.
 
-  **Carrier peptides** (e.g. copper tripeptide-1 / GHK-Cu) — Deliver trace elements (typically copper) to cells, supporting wound healing and collagen remodelling. Copper peptides are among the most evidence-backed peptides.
+  **Carrier peptides** (e.g. copper tripeptide-1 / GHK-Cu) — Deliver trace elements (typically copper) to cells, supporting wound healing and collagen remodelling. Copper peptides are among the more studied peptides, though trials are still small.
 
   **Neurotransmitter-inhibiting peptides** (e.g. acetyl hexapeptide-3 / Argireline) — Marketed as "Botox alternatives" that reduce expression lines by inhibiting neurotransmitter release at the neuromuscular junction. Effects are mild at best — they cannot replicate the mechanism of injectable neurotoxins.
 
@@ -23,7 +23,7 @@ best_use_cases:
   - "Post-procedure skin recovery"
   - "Complementing retinoid use (different collagen-stimulating mechanism)"
 who_benefits: "People seeking anti-ageing support who cannot tolerate retinoids, those looking for a gentler collagen-stimulating approach, and anyone in a post-procedure recovery phase. Peptides work best as part of a comprehensive routine rather than as standalone anti-ageing treatment."
-caution_profile: "Generally very well tolerated. Irritation is rare. Copper peptides may cause mild irritation in some individuals. The main risk is financial — peptide serums are often expensive, and expectations should be calibrated to the moderate evidence base."
+caution_profile: "Generally very well tolerated. Irritation is rare. Copper peptides may cause mild irritation in some individuals. The main risk is financial — peptide serums are often expensive, and expectations should be calibrated to the limited evidence base."
 common_mistakes:
   - "Expecting peptides to match retinoid efficacy — they are gentler but less potent"
   - "Using copper peptides with vitamin C in the same step (copper can oxidise ascorbic acid)"
@@ -41,7 +41,7 @@ combines_poorly:
   - "Benzoyl peroxide (may degrade some peptide structures)"
 timeline: "Effects are subtle and gradual. Texture and hydration improvements may be noticeable within 4–8 weeks. Meaningful wrinkle reduction (if any) typically requires 3–6+ months of consistent use. Expectations should be modest."
 disclaimer: "Peptide research is promising but still developing. Many marketed peptide claims are based on in vitro studies that may not translate to real-world topical results. Retinoids remain the gold standard for evidence-based anti-ageing."
-reviewed: 2026-12-03
+reviewed: 2026-12-08
 evidence:
   - outcome: "Fine lines and wrinkles"
     grade: limited

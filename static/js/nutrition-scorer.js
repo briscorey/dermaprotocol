@@ -3,14 +3,14 @@
 var NUTS={
   vitA:{name:"Vitamin A",unit:"mcg RAE",daily:900,skin:"Supports cell turnover, repair, and barrier integrity.",foods:"Sweet potato, carrots, spinach, liver, eggs"},
   vitC:{name:"Vitamin C",unit:"mg",daily:90,skin:"Essential cofactor for collagen synthesis. Antioxidant against UV free radicals.",foods:"Bell peppers, citrus, kiwi, broccoli, strawberries"},
-  vitD:{name:"Vitamin D",unit:"IU",daily:800,skin:"Promotes keratinocyte differentiation and barrier formation.",foods:"Fatty fish, egg yolks, mushrooms, fortified foods"},
+  vitD:{name:"Vitamin D",unit:"IU",daily:600,skin:"Promotes keratinocyte differentiation and barrier formation.",foods:"Fatty fish, egg yolks, mushrooms, fortified foods"},
   vitE:{name:"Vitamin E",unit:"mg",daily:15,skin:"Fat-soluble antioxidant protecting cell membranes from lipid peroxidation.",foods:"Almonds, sunflower seeds, avocado, hazelnuts, olive oil"},
   zinc:{name:"Zinc",unit:"mg",daily:11,skin:"Supports wound healing, immune function, anti-inflammatory effects.",foods:"Oysters, beef, pumpkin seeds, lentils, chickpeas"},
-  omega3:{name:"Omega-3 (EPA+DHA)",unit:"mg",daily:1000,skin:"Reduces UV inflammation, supports barrier lipids, modulates sebaceous glands.",foods:"Salmon, mackerel, sardines, walnuts, chia seeds"},
-  selenium:{name:"Selenium",unit:"mcg",daily:55,skin:"Antioxidant via selenoproteins. Protects against UV damage.",foods:"Brazil nuts (1-2 daily), tuna, eggs, sunflower seeds"},
+  omega3:{name:"Omega-3 (EPA+DHA)",unit:"mg",daily:1000,skin:"May reduce inflammation and help dry skin (limited evidence). Plant foods give ALA, only a little of which the body turns into EPA and DHA.",foods:"Salmon, mackerel, sardines, walnuts, chia seeds"},
+  selenium:{name:"Selenium",unit:"mcg",daily:55,skin:"Needed for antioxidant enzymes (selenoproteins). Too much is harmful: keep Brazil nuts to a few a day.",foods:"Brazil nuts (1-2 daily), tuna, eggs, sunflower seeds"},
   copper:{name:"Copper",unit:"mg",daily:0.9,skin:"Required for melanin synthesis, collagen crosslinking, antioxidant defence.",foods:"Dark chocolate, cashews, liver, mushrooms, sesame seeds"},
-  silicon:{name:"Silicon",unit:"mg",daily:25,skin:"Supports collagen structure and skin elasticity.",foods:"Oats, barley, rice, green beans, bananas"},
-  polyphenols:{name:"Polyphenols",unit:"score",daily:100,skin:"Antioxidants that reduce UV damage, inhibit MMPs, reduce inflammation.",foods:"Green tea, berries, dark chocolate, red grapes, turmeric"},
+  silicon:{name:"Silicon",unit:"mg",daily:25,skin:"Found in connective tissue; no official intake target, and evidence for skin is limited.",foods:"Oats, barley, rice, green beans, bananas"},
+  polyphenols:{name:"Polyphenols",unit:"score",daily:100,skin:"Plant antioxidants; benefits for skin are mostly from lab and small studies. This is a rough score, not an official target.",foods:"Green tea, berries, dark chocolate, red grapes, turmeric"},
   protein:{name:"Protein",unit:"g",daily:56,skin:"Provides amino acids for collagen and keratin synthesis.",foods:"Eggs, chicken, fish, Greek yogurt, lentils, tofu"}
 };
 var FOODS=[
@@ -49,7 +49,7 @@ var FOODS=[
   {id:"walnuts",name:"Walnuts",cat:"Nuts & Seeds",portion:"28g (14 halves)",n:{omega3:2500,copper:0.4,polyphenols:8,protein:4}},
   {id:"pumpkinseeds",name:"Pumpkin seeds",cat:"Nuts & Seeds",portion:"28g",n:{zinc:2.2,vitE:0.6,copper:0.4,protein:7,selenium:3}},
   {id:"sunflowerseeds",name:"Sunflower seeds",cat:"Nuts & Seeds",portion:"28g",n:{vitE:7.4,selenium:19,copper:0.5,zinc:1.4,protein:5}},
-  {id:"chiaseeds",name:"Chia seeds",cat:"Nuts & Seeds",portion:"2 tbsp",n:{omega3:2400,zinc:1,protein:4,selenium:8}},
+  {id:"chiaseeds",name:"Chia seeds",cat:"Nuts & Seeds",portion:"2 tbsp",n:{omega3:4000,zinc:1,protein:4,selenium:8}},
   {id:"flaxseed",name:"Flaxseed (ground)",cat:"Nuts & Seeds",portion:"2 tbsp",n:{omega3:3200,copper:0.2,selenium:4,protein:3}},
   {id:"cashews",name:"Cashews",cat:"Nuts & Seeds",portion:"28g",n:{copper:0.6,zinc:1.6,selenium:3,protein:5}},
   {id:"oats",name:"Oats (rolled)",cat:"Grains",portion:"½ cup dry",n:{silicon:8,zinc:1.5,selenium:7,protein:5,copper:0.1}},

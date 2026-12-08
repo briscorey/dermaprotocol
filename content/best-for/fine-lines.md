@@ -1,6 +1,6 @@
 ---
 date: '2026-12-04'
-reviewed: '2026-12-04'
+reviewed: '2026-12-08'
 weight: 5
 title: Best Ingredients for Fine Lines and Wrinkles
 seo_title: "Best Ingredients for Fine Lines, Ranked by Evidence"
@@ -33,7 +33,7 @@ picks:
   how: 5–10% leave-on, 2 to 3 nights a week, not on retinoid nights.
 - i: supplements/collagen-peptides
   o: Skin elasticity
-  how: 2.5–10 g a day by mouth for 8 to 12 weeks. Mostly industry-funded studies.
+  how: 2.5–10 g a day by mouth for 8 to 12 weeks. Mostly industry-funded studies; a 2025 meta-analysis found no clear benefit in independent ones.
 - i: ingredients/adapalene
   o: Photoageing (fine lines, texture)
   how: Better known for acne; some evidence for texture.
@@ -47,7 +47,7 @@ faq:
 - q: What is the most effective ingredient for wrinkles?
   a: Prescription tretinoin has the strongest evidence for improving existing fine lines, and daily sunscreen for preventing new ones. Retinol is the best-studied option without a prescription.
 - q: Is retinal better than retinol?
-  a: Retinal is one conversion step closer to the active form, so it tends to work a little faster and stronger than retinol at the same strength, while usually being gentler than tretinoin. Head-to-head trials are few.
+  a: Possibly. Retinal is one conversion step closer to the active form, and in one small 8-week trial it improved wrinkle depth slightly more than retinol at the same strength. That is the only head-to-head trial; retinal has not been shown to be gentler than retinol, though it is gentler than tretinoin.
 - q: Do peptides reduce wrinkles?
   a: Possibly a little. The evidence is limited, small and often funded by the companies selling them. They are low risk and can sit alongside a retinoid.
 - q: Does hyaluronic acid get rid of wrinkles?
@@ -57,11 +57,14 @@ related:
 - /comparisons/retinol-vs-tretinoin/
 - /comparisons/retinal-vs-retinol/
 - /ingredients/sunscreen/
+references:
+- myung2025
+- kim2021retinal
 ---
 
 <div class="detail-section"><h2 class="detail-section__title">How to put it together</h2><div class="detail-section__body">
 <ol><li><strong>Morning:</strong> vitamin C or niacinamide, moisturiser, sunscreen SPF 30+.</li>
 <li><strong>Evening:</strong> one retinoid (retinol, retinal or prescription tretinoin), then moisturiser. Start 2 to 3 nights a week.</li>
 <li><strong>Optional:</strong> glycolic acid on a non-retinoid night once your skin is used to the retinoid.</li>
-<li><strong>Give it 3 to 6 months.</strong> Retinoid benefits build slowly and keep improving for a year or more.</li></ol>
+<li><strong>Give it 3 to 6 months.</strong> Retinoid benefits build slowly and can keep improving with continued use.</li></ol>
 <p>See the <a href="/protocols/anti-ageing/">Anti-Ageing Protocol</a> for the full plan, and <a href="/comparisons/retinol-vs-tretinoin/">Retinol vs Tretinoin</a> if you're choosing a retinoid.</p></div></div>

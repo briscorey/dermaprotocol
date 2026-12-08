@@ -1,12 +1,13 @@
 ---
 date: 2026-03-18
+reviewed: '2026-12-08'
 title: "Rosacea Protocol"
 seo_title: "Rosacea Protocol: Gentle Routine, Triggers & Supplements"
 description: "A careful, minimal approach to managing rosacea-prone skin — protecting the barrier, reducing triggers, and using the few evidence-backed actives that are tolerated."
 seo_description: "A minimal rosacea routine: gentle cleanser, azelaic acid 10–15%, barrier moisturiser and mineral SPF 30+, plus tracking your triggers, based on the evidence."
-short_answer: "Keep it minimal: gentle cleanser, azelaic acid 10\u201315%, a barrier moisturiser and mineral SPF 30+, and track your triggers. Azelaic acid has the strongest evidence of the options you can start yourself."
+short_answer: "Keep it minimal: gentle cleanser, azelaic acid 10\u201315%, a barrier moisturiser and mineral SPF 30+, and track your triggers. Prescription azelaic acid 15% has strong evidence; the 10% products sold without prescription are less studied."
 goal: "Calm & Control"
-references: [vanzuuren2011, liu2006, thiboutot2020, schaller2020, chen2015]
+references: [vanzuuren2015rosacea, liu2006, thiboutot2020, schaller2020, chen2015]
 safety:
   pregnancy: "Azelaic acid is generally considered one of the more suitable rosacea treatments in pregnancy, but check with your doctor or midwife first."
   medications: "Supplements can interact with medicines: omega-3 with blood thinners, vitamin D with some heart and water tablets, magnesium and zinc with some antibiotics and thyroid medicine. Check with a pharmacist."
@@ -16,7 +17,7 @@ safety:
 <div class="detail-section">
 <h2 class="detail-section__title">Who This Is For</h2>
 <div class="detail-section__body">
-<p>This protocol targets people with mild to moderate rosacea — persistent facial redness, visible blood vessels, and occasional inflammatory papules/pustules. It focuses on the subtype 1 (erythematotelangiectatic) and subtype 2 (papulopustular) presentations that are most responsive to topical management.</p>
+<p>This protocol targets people with mild to moderate rosacea — persistent facial redness, visible blood vessels, and occasional inflammatory papules/pustules. It focuses on persistent redness and inflamed bumps (once called the erythematotelangiectatic and papulopustular subtypes; current guidelines describe rosacea by its features instead), which respond best to topical care.</p>
 <p>Severe rosacea, ocular rosacea, or rhinophyma (thickened skin, usually on the nose) require professional dermatological care and often prescription treatments beyond what OTC products can address.</p>
 </div>
 </div>
@@ -50,9 +51,9 @@ Rosacea skin is simultaneously inflamed and fragile. Most acne and anti-ageing a
 <div class="routine-block__header">&#9728;&#65039; AM Routine</div>
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Gentle cream or micellar cleanser</div><div class="routine-step__detail">No foaming, no fragrance, no SLS. Lukewarm water only — never hot.</div></div></div>
-<div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Azelaic acid 10–15%</div><div class="routine-step__detail">The best-tolerated active for rosacea. Anti-inflammatory + reduces papules. Apply when skin is fully dry.</div></div></div>
+<div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Azelaic acid 10–15%</div><div class="routine-step__detail">The strong trial evidence is for the 15% gel (usually prescription). The 10% products sold without prescription in many countries are a reasonable start but are less studied. Reduces bumps and some redness. It can sting or itch at first. Apply when skin is fully dry.</div></div></div>
 <div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Barrier moisturiser</div><div class="routine-step__detail">Ceramide-rich, fragrance-free. Look for ceramides, cholesterol, and fatty acids.</div></div></div>
-<div class="routine-step"><div class="routine-step__order">4</div><div><div class="routine-step__name">Mineral sunscreen SPF 30+</div><div class="routine-step__detail">Zinc oxide-based preferred — zinc is anti-inflammatory and less likely to irritate than chemical filters.</div></div></div>
+<div class="routine-step"><div class="routine-step__order">4</div><div><div class="routine-step__name">Mineral sunscreen SPF 30+</div><div class="routine-step__detail">Zinc oxide-based is often tolerated best on reactive skin. Any sunscreen you can wear daily without stinging is fine.</div></div></div>
 </div>
 </div>
 <div class="routine-block routine-block--pm">
@@ -72,10 +73,10 @@ Rosacea skin is simultaneously inflamed and fragile. Most acne and anti-ageing a
 <h2 class="detail-section__title">Optional Additions (proceed with extreme caution)</h2>
 <div class="detail-section__body">
 <ul>
-<li><strong>Centella asiatica / madecassoside</strong> — One of the few botanicals with genuine calming evidence. Can be layered under moisturiser.</li>
-<li><strong>Prescription metronidazole 0.75–1%</strong> — First-line prescription for papulopustular rosacea. Requires a dermatologist.</li>
+<li><strong>Centella asiatica / madecassoside</strong> — Limited evidence for calming the skin, but generally well tolerated. Can be layered under moisturiser.</li>
+<li><strong>Prescription metronidazole 0.75–1%</strong> — A first-line prescription treatment for inflamed bumps. Needs a prescription from a GP or dermatologist.</li>
 <li><strong>Prescription ivermectin 1% (Soolantra)</strong> — Effective for papulopustular rosacea, particularly when Demodex mites are a factor. Requires prescription.</li>
-<li><strong>Prescription brimonidine (Mirvaso) / oxymetazoline (Rhofade)</strong> — For persistent background redness. Prescription only. Can cause rebound redness — discuss risks with your dermatologist.</li>
+<li><strong>Prescription brimonidine (Mirvaso) / oxymetazoline (Rhofade)</strong> — For persistent background redness. Prescription only. Some people notice redness returning or flaring as the effect wears off, although trials found this uncommon — discuss with your dermatologist.</li>
 </ul>
 </div>
 </div>
@@ -94,7 +95,7 @@ This is where DermaProtocol's approach is different. We consider what you take i
 <li><strong>Vitamin D (1,000–2,000 IU daily)</strong> — <a href="/supplements/vitamin-d/">Only worth taking</a> if your levels are low or you get little sun. There is no good evidence it treats rosacea.</li>
 <li><strong>Nicotinamide (500mg twice daily)</strong> — <a href="/supplements/nicotinamide/">Studied for skin cancer prevention</a> in high-risk people, not for rosacea. Any benefit for redness is unproven.</li>
 </ul>
-<p>Probiotics (particularly <em>Lactobacillus</em> strains) have emerging but inconclusive evidence for rosacea. If gut health is a concern, this is worth discussing with a gastroenterologist.</p>
+<p>Probiotics (particularly <em>Lactobacillus</em> strains) have emerging but inconclusive evidence for rosacea. They aren't a rosacea treatment.</p>
 </div>
 </div>
 
@@ -108,7 +109,7 @@ This is where DermaProtocol's approach is different. We consider what you take i
 <li><strong>Spicy food</strong> — Capsaicin is a vasodilator. If you notice flushing after spicy meals, reduce intake.</li>
 <li><strong>Alcohol</strong> — Red wine is the most commonly reported trigger, but any alcohol can cause vasodilation.</li>
 <li><strong>Intense exercise</strong> — Counterintuitively, exercise is still recommended for overall health. Cool down strategies help: exercise in cooler environments, use a cool towel, and splash cold water on your face post-workout.</li>
-<li><strong>Emotional stress</strong> — Hard to avoid, but mindfulness and stress management have measurable effects on rosacea flares.</li>
+<li><strong>Emotional stress</strong> — A commonly reported trigger. Stress management may help some people, though it hasn't been well tested for rosacea.</li>
 </ul>
 <p>Keep a trigger diary for 4 weeks to identify your personal pattern. Not all triggers affect everyone equally.</p>
 </div>
