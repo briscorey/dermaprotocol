@@ -1,6 +1,6 @@
 {{/* Evidence strength visual bar. Shows the grade for the best-supported outcome.
      Usage: partial "evidence-bar.html" (dict "strength" "strong" "outcome" "acne")
-     Drawn as a colour meter (strong green, moderate teal, limited amber, emerging grey, against coral);
+     Drawn as a colour meter (strong green, moderate yellow, limited orange, emerging grey, against coral);
      the blocks fill on scroll into view when JS runs, and are simply shown filled otherwise. */}}
 {{ $strength := .strength | default "emerging" }}
 {{ $filled := 1 }}{{ $labelText := "Emerging evidence" }}
