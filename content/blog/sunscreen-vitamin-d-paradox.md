@@ -5,7 +5,7 @@ description: "Sunscreen blocks vitamin D production in the lab, but real-world s
 seo_description: "Does sunscreen cause vitamin D deficiency? In real-life use, daily sunscreen doesn't seem to. What the research shows, and when to take vitamin D."
 short_answer: "In real-life use, daily sunscreen doesn't seem to cause vitamin D deficiency. Keep wearing it, and if you're at risk of low vitamin D, take a supplement rather than skipping sunscreen."
 date: 2026-03-18
-reviewed: 2026-12-03
+reviewed: 2026-12-08
 tags: ["sunscreen", "vitamin D", "supplements", "oral-topical"]
 read_time: 6
 references: [neale2019, hughes2013, green2011, ross2011, wang2021vitd]
@@ -41,7 +41,7 @@ For most adults, 400–1,000 IU (10–25mcg) of vitamin D3 a day is a common mai
 
 ## What about vitamin D and skin conditions?
 
-People with acne, eczema and psoriasis tend to have lower vitamin D levels, and small trials suggest correcting a deficiency may help some of them.<sup class="cite"><a href="#ref-5">5</a></sup> That's a reason to check your levels if you have one of these conditions, but vitamin D isn't a treatment in its own right. See our [vitamin D profile](/supplements/vitamin-d/) for the evidence by outcome.
+People with acne tend to have lower vitamin D levels, and small trials suggest correcting a deficiency may help some of them;<sup class="cite"><a href="#ref-5">5</a></sup> similar links have been reported for eczema and psoriasis. That's a reason to check your levels if you have one of these conditions, but vitamin D isn't a treatment in its own right. See our [vitamin D profile](/supplements/vitamin-d/) for the evidence by outcome.
 
 ## The bottom line
 

@@ -4,6 +4,7 @@ seo_title: Can You Mix Vitamin C and Niacinamide?
 description: Yes. The old warning that they cancel each other out doesn't apply to modern products at room temperature. Use them together, or split them morning and night if your skin flushes.
 seo_description: 'Yes. The old warning that they cancel out doesn''t apply to modern products. Layer them in the morning, or split them morning and night if you flush.'
 date: '2026-12-04'
+reviewed: '2026-12-08'
 a: vitamin-c
 b: niacinamide
 a_name: Vitamin C
@@ -21,7 +22,7 @@ how_to:
 why: 'The concern comes from old chemistry at high temperatures. Both are well studied on their own: niacinamide for blotchiness and dark spots,<sup class="cite"><a href="#ref-1">1</a></sup><sup class="cite"><a href="#ref-2">2</a></sup> vitamin C for photoageing.<sup class="cite"><a href="#ref-3">3</a></sup> See our [full comparison](/comparisons/niacinamide-vs-vitamin-c/).'
 watch_out:
 - 'Very sensitive skin: split them to see which causes any reaction.'
-evidence_note: No trial has tested this exact pair. The advice is based on how each ingredient works and on irritation seen with each one alone.
+evidence_note: Based on formulation chemistry and the many products that combine them. No clinical trial has tested the pair head to head.
 references:
 - bissett2005
 - hakozaki2002

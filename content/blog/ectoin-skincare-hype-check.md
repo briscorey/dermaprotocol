@@ -5,7 +5,7 @@ description: "Ectoin is the barrier-care ingredient of 2026. What ectoin is, wha
 seo_description: "Ectoin: what it is, what the clinical trials show for hydration and sensitive skin, and whether it beats a good ordinary moisturiser. Grade: limited."
 short_answer: "A pleasant, gentle hydrating ingredient with a small amount of trial evidence. A 2% ectoin cream improved skin moisture in one randomised trial, and an ectoin emollient was well liked by children with eczema. There's no evidence it beats a good ceramide or glycerol moisturiser. Grade: limited."
 date: 2026-12-04
-reviewed: 2026-12-04
+reviewed: 2026-12-08
 tags: ["hype check", "barrier", "trending"]
 read_time: 4
 hype:
@@ -24,13 +24,13 @@ related: ["/protocols/eczema/", "/protocols/barrier-repair/", "/ingredients/cera
 
 ## What ectoin is
 
-Ectoin (also spelled ectoine) is a small molecule that some bacteria make to survive harsh conditions such as high salt, heat and dryness. It holds water around itself and around proteins, which is why it is marketed as a **skin-barrier protector**. Searches for it have climbed sharply as barrier care has become a trend.
+Ectoin (also spelled ectoine) is a small molecule that some bacteria make to survive harsh conditions such as high salt, heat and dryness. It holds water around itself and around proteins, which is why it is marketed as a **skin-barrier protector**. It has become popular as barrier care has become a trend.
 
 ## What the trials show
 
 **Hydration and ageing signs.** In a randomised, double-blind trial, 104 women used either a cream with 2% ectoin or the same cream without it. Ectoin improved skin moisture and some measures of skin ageing compared with the plain cream and with untreated skin, and nobody had side effects.<sup class="cite"><a href="#ref-1">1</a></sup>
 
-**Eczema.** In a study of 30 children with moderate or severe eczema who used an ectoin emollient for four weeks, most rated it well and used it daily, though some reported a tingling feeling on inflamed skin.<sup class="cite"><a href="#ref-2">2</a></sup> The study had no comparison group, so it can't show ectoin works better than any other emollient.
+**Eczema.** In a study of 30 children with moderate or severe eczema who used an ectoin emollient for four weeks, most rated it well and used it daily, though some reported a tingling feeling on inflamed skin, and eczema severity scores improved over the four weeks.<sup class="cite"><a href="#ref-2">2</a></sup> The study had no randomised comparison group (only past data on other emollients, which did about as well), so it can't show ectoin works better than any other emollient.
 
 ## The context that matters
 

@@ -4,6 +4,7 @@ seo_title: Can You Mix Vitamin C and Benzoyl Peroxide?
 description: Use them at different times. Benzoyl peroxide is an oxidiser and can break down vitamin C. Try benzoyl peroxide at night and vitamin C in the morning, or use a rinse-off wash.
 seo_description: 'Use them at different times: benzoyl peroxide is an oxidiser and can break down vitamin C. Use vitamin C in the morning, benzoyl peroxide at night.'
 date: '2026-12-04'
+reviewed: '2026-12-08'
 a: vitamin-c
 b: benzoyl-peroxide
 a_name: Vitamin C
@@ -18,10 +19,10 @@ short_answer: Use them at different times. Benzoyl peroxide is an oxidiser and c
 how_to:
 - '[AM] Vitamin C serum, SPF 30+.'
 - '[PM] Benzoyl peroxide gel, or a benzoyl peroxide wash in the morning before vitamin C (rinsed off).'
-why: Vitamin C is easily oxidised, and benzoyl peroxide is an oxidising agent,<sup class="cite"><a href="#ref-1">1</a></sup><sup class="cite"><a href="#ref-2">2</a></sup> so applying them together is likely to waste the vitamin C.
+why: Vitamin C (L-ascorbic acid) is easily oxidised,<sup class="cite"><a href="#ref-1">1</a></sup> and benzoyl peroxide is an oxidising agent, so applying them together may waste some of the vitamin C. This comes from chemistry; no study has measured it on skin. Benzoyl peroxide is the proven acne treatment of the two.<sup class="cite"><a href="#ref-2">2</a></sup>
 watch_out:
 - Benzoyl peroxide bleaches fabric.
-evidence_note: No trial has tested this exact pair. The advice is based on how each ingredient works and on irritation seen with each one alone.
+evidence_note: Based on formulation chemistry. No clinical or lab study has tested this pair on skin; separating them is a low-cost precaution.
 references:
 - telang2013
 - reynolds2024

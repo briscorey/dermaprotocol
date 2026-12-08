@@ -1449,3 +1449,51 @@ odszinc:
   type: Fact sheet
   url: https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/
   year: 2026
+# --- added by audit-protocols-mix-blog ---
+myung2025collagen:
+  authors: Myung SK, Park Y
+  doi: 10.1016/j.amjmed.2025.04.034
+  journal: Am J Med
+  pmid: '40324552'
+  title: 'Effects of Collagen Supplements on Skin Aging: A Systematic Review and Meta-Analysis of Randomized Controlled Trials'
+  type: Systematic Review and Meta-Analysis
+  year: 2025
+delrosso2023ebpo:
+  authors: Del Rosso J, et al.
+  doi: 10.1016/j.jaad.2023.05.093
+  journal: J Am Acad Dermatol
+  pmid: '37356627'
+  title: 'Efficacy and safety of microencapsulated benzoyl peroxide and microencapsulated tretinoin for the treatment of acne vulgaris: Results from two phase 3 double-blind, randomized, vehicle-controlled studies'
+  type: Randomized Controlled Trial
+  year: 2023
+breglio2025:
+  authors: Breglio KF, et al.
+  doi: 10.1001/jamadermatol.2025.3238
+  journal: JAMA Dermatol
+  pmid: '40960808'
+  title: Nicotinamide for Skin Cancer Chemoprevention
+  type: Cohort study
+  year: 2025
+tan2026nicotinamide:
+  authors: Tan E, Williams HC
+  doi: 10.1007/s40257-025-01005-y
+  journal: Am J Clin Dermatol
+  pmid: '41505062'
+  title: 'Nicotinamide for Skin Cancer Chemoprevention: The Jury Was Out and Still is'
+  type: Review
+  year: 2026
+flament2013:
+  authors: Flament F, et al.
+  doi: 10.2147/CCID.S44686
+  journal: Clin Cosmet Investig Dermatol
+  pmid: '24101874'
+  title: Effect of the sun on visible clinical signs of aging in Caucasian skin
+  type: Observational study
+  year: 2013
+eu2024996:
+  authors: European Commission
+  journal: Official Journal of the European Union
+  title: 'Commission Regulation (EU) 2024/996 amending the Cosmetics Regulation (EC) No 1223/2009 as regards vitamin A, alpha-arbutin and arbutin and certain substances with potential endocrine disrupting properties'
+  type: Regulation
+  url: https://eur-lex.europa.eu/eli/reg/2024/996/oj
+  year: 2024
