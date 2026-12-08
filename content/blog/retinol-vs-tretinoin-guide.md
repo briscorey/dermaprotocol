@@ -4,9 +4,10 @@ seo_title: "Starting a Retinoid: Retinol or Tretinoin? Beginner's Guide"
 description: "New to retinoids? A beginner's guide to when over-the-counter retinol is enough, when to step up to prescription tretinoin, and how to start low and go slow."
 short_answer: "Retinol is enough for many people with early signs of ageing. Tretinoin, by prescription, is stronger and has more evidence, so it's the step up if retinol isn't working after about three months or for more than mild acne."
 date: 2026-03-17
+reviewed: '2026-12-08'
 tags: ["retinoids", "anti-ageing", "guide"]
 read_time: 8
-references: [weiss1988, kafi2007, milosheska2022, rau2024]
+references: [weiss1988, kafi2007, milosheska2022, rau2024, eu2024996]
 ---
 
 The retinol vs tretinoin question is one of the most common in skincare. Both are vitamin A derivatives. Both promote cell turnover and collagen production. But they differ significantly in potency, irritation profile, accessibility, and evidence base. Here is a practical framework for deciding which is right for you.
@@ -22,7 +23,7 @@ This is the beginner's guide to choosing your first retinoid. For the side-by-si
 
 [Retinol](/ingredients/retinol/) must undergo two enzymatic conversion steps in the skin: retinol → retinaldehyde → retinoic acid. Each conversion step involves some loss of potency. This makes retinol inherently weaker than tretinoin, but also less irritating — the slower delivery is a feature, not a bug.
 
-This is why our [Retinol vs Tretinoin comparison](/comparisons/retinol-vs-tretinoin/) shows tretinoin rated as "Strong" evidence (decades of FDA-approved research) while retinol is also "Strong" but with the caveat that it is studied at much higher concentrations and longer timeframes to achieve comparable results.
+This is why our [Retinol vs Tretinoin comparison](/comparisons/retinol-vs-tretinoin/) rates tretinoin's evidence for photoageing as "Strong" (decades of trials, starting with a 1988 controlled study)<sup class="cite"><a href="#ref-1">1</a></sup> and retinol's as "Moderate": its trials are fewer and smaller, though they do show real improvement.<sup class="cite"><a href="#ref-2">2</a>,<a href="#ref-3">3</a></sup>
 
 ## When retinol is enough
 
@@ -32,7 +33,7 @@ For most people starting retinoids, retinol is the right entry point. Here is wh
 
 **Sensitive skin.** If you have reactive skin, rosacea tendencies, or a history of irritation with actives, retinol's gentler delivery is an advantage. You can also consider [retinaldehyde](/comparisons/retinal-vs-retinol/) as a middle ground — one conversion step closer to retinoic acid than retinol, potentially faster-acting with similar tolerability.
 
-**No prescriber access.** Retinol is available OTC worldwide. Tretinoin requires a prescription in most countries. If accessing a dermatologist is difficult or expensive, retinol is a practical alternative.
+**No prescriber access.** Retinol is widely available without a prescription (in the EU, face products are now capped at 0.3%).<sup class="cite"><a href="#ref-5">5</a></sup> Tretinoin requires a prescription in most countries. If accessing a dermatologist is difficult or expensive, retinol is a practical alternative.
 
 **Combination with other actives.** If your routine includes [glycolic acid](/ingredients/glycolic-acid/) or [vitamin C](/ingredients/vitamin-c/), the lower potency of retinol creates more room for layering without overwhelming your barrier. Check combinations with the [Stack Checker](/stack-checker/).
 
@@ -40,11 +41,11 @@ For most people starting retinoids, retinol is the right entry point. Here is wh
 
 Tretinoin becomes the better choice when retinol's limitations are holding you back:
 
-**Moderate-to-severe photoageing.** If you have visible wrinkles, significant sun damage, or textural changes that retinol has not meaningfully improved after 6+ months, tretinoin's direct receptor activation provides a stronger signal for collagen remodelling.
+**Moderate-to-severe photoageing.** If you have visible wrinkles, significant sun damage, or textural changes that retinol has not meaningfully improved after about 3 months of consistent use, tretinoin's direct receptor activation provides a stronger signal for collagen remodelling.
 
 **Acne treatment.** Tretinoin has been FDA-approved for acne since 1971. While retinol can help mild comedonal acne, tretinoin's potency makes it more effective for persistent breakouts. See our [Acne Protocol](/protocols/acne/) for where it fits.
 
-**You have adapted to retinol.** If you have used retinol consistently for 6+ months, tolerate it well, and want to escalate, tretinoin is the logical next step. Your skin's retinoid tolerance translates — you may experience less retinisation than someone starting tretinoin cold.
+**You have adapted to retinol.** If you have used retinol consistently for 6+ months, tolerate it well, and want to escalate, tretinoin is the logical next step. Your skin may cope better with tretinoin than if you started it cold, though expect some dryness again at first.
 
 **Prescription supervision available.** Tretinoin is best used with dermatologist guidance for concentration selection (0.025%, 0.05%, 0.1%), formulation choice (cream vs gel vs microsphere), and monitoring for irritation.
 
@@ -54,18 +55,20 @@ Regardless of which retinoid you choose, these principles apply:
 
 **Start low, go slow.** Retinol: begin at 0.25–0.3%, 2–3 nights per week. Tretinoin: begin at 0.025%, same frequency. Increase over 2–3 months.
 
-**Apply to dry skin.** Damp skin increases penetration and irritation. Wait 10–20 minutes after cleansing, or use the sandwich method: moisturiser → retinoid → moisturiser.
+**Apply to dry skin.** Damp skin increases penetration and irritation. Make sure your skin is fully dry after cleansing, or use the sandwich method: moisturiser → retinoid → moisturiser.
 
 **Sunscreen is non-negotiable.** Both retinol and tretinoin increase photosensitivity. Daily SPF 30+ is essential — without it, you risk hyperpigmentation and are undermining the anti-ageing benefits. See our [sunscreen profile](/ingredients/sunscreen/) for guidance.
 
 **Support your barrier.** [Ceramides](/ingredients/ceramides/), [hyaluronic acid](/ingredients/hyaluronic-acid/), and [niacinamide](/ingredients/niacinamide/) help manage the dryness and peeling that retinoids can cause. Build a supportive base routine before introducing retinoids.
 
-**Consider oral support.** [Oral collagen peptides](/supplements/collagen-peptides/) combined with a topical retinoid is a complementary inside-out approach to collagen support. [Omega-3s](/supplements/omega-3/) may also help manage retinoid-related dryness by supporting barrier lipids from within.
+**Not in pregnancy.** Don't use retinol or tretinoin if you are pregnant or trying to conceive; ask your doctor about safer options such as azelaic acid.<sup class="cite"><a href="#ref-4">4</a></sup> If you're breastfeeding, check with your doctor first.
+
+**Supplements are optional.** No supplement has been shown to boost a retinoid's effect, and there's no good evidence that omega-3 eases retinoid dryness; a plain moisturiser does that job.
 
 ## The bottom line
 
 Retinol is where most people should start. It is effective, accessible, and forgiving. Tretinoin is where you go when you need more — more potency, more evidence, and more results, with the trade-off of more irritation and a prescription requirement.
 
-Neither is wasted time. Retinol builds tolerance that prepares your skin for tretinoin if you eventually want to escalate. And for many people, well-formulated retinol at 0.5% used consistently is enough to achieve their goals without ever needing a prescription.
+Neither is wasted time. Retinol builds tolerance that prepares your skin for tretinoin if you eventually want to escalate. And for many people, well-formulated retinol at 0.3–0.5% used consistently is enough to achieve their goals without ever needing a prescription.
 
 See our full profiles: [Retinol](/ingredients/retinol/) | [Tretinoin](/ingredients/tretinoin/) | [Retinal vs Retinol](/comparisons/retinal-vs-retinol/) | [Retinol vs Tretinoin](/comparisons/retinol-vs-tretinoin/)

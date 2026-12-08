@@ -5,10 +5,10 @@ seo_title: "Acne Skincare Protocol: Complete Routine, Supplements & Diet"
 description: "A guideline-based routine for mild to moderate acne built on benzoyl peroxide and adapalene, plus what the evidence says about supplements and diet."
 short_answer: "Morning: benzoyl peroxide 2.5\u20135% wash, light moisturiser, SPF 30+. Evening: gentle cleanser, adapalene 0.1% (from week 3, every other night at first), moisturiser. Give it 12 weeks; see a doctor for painful, scarring or worsening acne."
 goal: "Fewer breakouts"
-reviewed: 2026-12-03
+reviewed: 2026-12-08
 references: [reynolds2024, mavranezouli2022, meixiong2022, shields2023, dreno2022, ly2023, rau2024]
 safety:
-  pregnancy: "Do not use adapalene or other retinoids in pregnancy. Azelaic acid and benzoyl peroxide are generally considered more suitable, but check with your doctor or midwife first."
+  pregnancy: "Do not use adapalene or other retinoids in pregnancy or while trying to conceive. Azelaic acid and benzoyl peroxide are generally considered more suitable, but check with your doctor or midwife first."
   medications: "If you take a tetracycline antibiotic (doxycycline, minocycline, lymecycline), take zinc, iron, calcium, magnesium and antacids at least 2 hours apart. Never take vitamin A supplements with isotretinoin."
   stop_if: "you develop swelling, hives, blistering, or burning that doesn't settle, or a rash spreading beyond where you usually break out."
   see_a_doctor: "acne is painful, deep, scarring, spreading quickly, affecting your mood, or not improving after 12 weeks."

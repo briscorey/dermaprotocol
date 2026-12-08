@@ -7,7 +7,7 @@ seo_description: "Stinging or tight skin after too many acids or retinoids? Stri
 short_answer: "Strip the routine back: gentle cleanser, ceramide moisturiser twice a day and SPF 30+. Stop all acids and retinoids until stinging and redness settle (usually 2\u20136 weeks), then add them back one at a time, 1\u20132 weeks apart."
 goal: "Barrier Health"
 references: [rajkumar2023, draelos2018, vansmeden2016, poelhekken2026, patel2022]
-reviewed: 2026-12-04
+reviewed: 2026-12-08
 safety:
   pregnancy: "This routine (gentle cleanser, ceramide moisturiser, sunscreen) is suitable in pregnancy."
   see_a_doctor: "skin is cracked, weeping, crusting or very itchy, or doesn't improve after 4 weeks of a gentle routine. These can be signs of eczema, infection or contact allergy."
@@ -27,7 +27,7 @@ related: ["/protocols/perioral-dermatitis/", "/protocols/eczema/", "/ingredients
 <h2 class="detail-section__title">Who This Is For</h2>
 <div class="detail-section__body">
 <p>This protocol is for people experiencing signs of a damaged skin barrier: persistent dryness, tightness, stinging with products that did not previously sting, redness, and increased sensitivity. Common causes include over-exfoliation, too many actives, harsh products, and environmental stress.</p>
-<p>It is the skincare problem dermatologists see most. In a 2026 survey of 168 dermatologists, 69.6% regularly saw irritant eczema caused by skincare, more than any other complaint, with retinoids and exfoliating acids often to blame. Doctors call it <strong>irritant contact dermatitis</strong>, and the treatment is the same as below: remove the irritant and protect the barrier while it heals.</p>
+<p>It is the skincare-caused problem dermatologists report most often. In a 2026 survey of 168 Dutch dermatologists and trainees, 69.6% regularly saw irritant eczema caused by skincare, more than any other complaint, and retinoids were the ingredient most strongly linked to it. Doctors call it <strong>irritant contact dermatitis</strong>, and the treatment is the same as below: remove the irritant and protect the barrier while it heals.</p>
 <h3 style="margin-top:var(--sp-6)">Signs you've over-done it</h3>
 <ul>
 <li>Moisturiser or sunscreen suddenly stings or burns</li>
@@ -62,7 +62,7 @@ Stop all actives. Simplify radically. Let your skin recover before reintroducing
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Gentle cleanser</div><div class="routine-step__detail">Cream or oil-based</div></div></div>
 <div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Ceramide-rich moisturiser</div><div class="routine-step__detail">Apply to slightly damp skin</div></div></div>
-<div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Occlusive layer (optional)</div><div class="routine-step__detail">Petrolatum or squalane to seal in moisture overnight</div></div></div>
+<div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Occlusive layer (optional)</div><div class="routine-step__detail">A thin layer of petrolatum (or a balm containing it) to seal in moisture overnight. Squalane is lighter and softens skin but seals in less.</div></div></div>
 </div>
 </div>
 </div>

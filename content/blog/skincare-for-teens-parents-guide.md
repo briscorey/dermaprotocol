@@ -5,7 +5,7 @@ description: "Your 11-year-old wants a 10-step routine from TikTok. What dermato
 seo_description: "What children and teenagers really need for their skin, which products to avoid, and how to treat teen acne properly. A parent's guide to tween skincare."
 short_answer: "Most children need nothing beyond soap-free washing and sunscreen. From the early teens, three steps are enough: a gentle cleanser, a light moisturiser and SPF 30+. Treat acne with benzoyl peroxide or adapalene. Anti-ageing products, retinol, strong acids and fragranced 'glow' serums aren't for young skin."
 date: 2026-12-04
-reviewed: 2026-12-04
+reviewed: 2026-12-08
 tags: ["teens", "parents", "acne", "routines"]
 read_time: 6
 references: [poelhekken2026, reynolds2024, hughes2013]
@@ -23,7 +23,7 @@ related: ["/protocols/acne/", "/best-for/blackheads/", "/ingredients/benzoyl-per
 
 ## Why this is suddenly a big deal
 
-If your child has asked for a basket of serums, you are not alone. In a 2026 survey of 168 dermatologists, **89% said they had noticed adolescents starting skincare routines at younger ages**, and **81% believed social media encourages inappropriate self-treatment**. All of them had come across skincare misinformation, and nearly a quarter had seen medical appointments delayed because of online advice.<sup class="cite"><a href="#ref-1">1</a></sup>
+If your child has asked for a basket of serums, you are not alone. In a 2026 survey of 168 Dutch dermatologists and trainees, **89% said they had noticed adolescents starting skincare routines at younger ages**, and **81% believed social media encourages inappropriate self-treatment**. All of them had come across skincare misinformation, and nearly a quarter had seen medical appointments delayed because of online advice.<sup class="cite"><a href="#ref-1">1</a></sup>
 
 The same dermatologists regularly see problems caused by skincare: irritated, eczema-like skin, [perioral dermatitis](/protocols/perioral-dermatitis/), allergic reactions and acne triggered by products. Retinoids, exfoliating acids, fragrances and "natural" products were most often blamed.<sup class="cite"><a href="#ref-1">1</a></sup> Only 12.5% actively recommended multi-step routines; nearly all agreed that daily sunscreen is essential.
 

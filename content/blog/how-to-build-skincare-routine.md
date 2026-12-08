@@ -5,6 +5,7 @@ description: "Most routine guides overcomplicate things. Here is how to build a 
 seo_description: "Build a simple, evidence-based routine: cleanser, moisturiser and SPF 30+, then one active for your main goal, given 8–12 weeks before adding another."
 short_answer: "Start with three steps: gentle cleanser, moisturiser and SPF 30+ every morning. Then add one active for your main goal, such as a retinoid for ageing or benzoyl peroxide for acne, and give it 8\u201312 weeks before adding another."
 date: 2026-03-15
+reviewed: '2026-12-08'
 tags: ["routine building", "beginners", "guide"]
 read_time: 10
 references: [hughes2013, reynolds2024, rajkumar2023, neale2019]
@@ -24,7 +25,7 @@ Regardless of age, skin type, or concern, the evidence supports three non-negoti
 
 **Step 2: Moisturiser.** Maintains the skin barrier, reduces transepidermal water loss (TEWL), and provides a base for active ingredients. Look for [ceramides](/ingredients/ceramides/), cholesterol, and fatty acids — these mimic the skin's natural lipid barrier. Apply to slightly damp skin for better absorption.
 
-**Step 3: Sunscreen SPF 30+ (morning).** The single most evidence-backed step in any routine. [Sunscreen](/ingredients/sunscreen/) prevents the majority of photoageing, hyperpigmentation, and skin cancer risk from UV exposure. Apply as the last step of your morning routine, before makeup if applicable. Reapply every 2 hours of direct sun exposure.
+**Step 3: Sunscreen SPF 30+ (morning).** The single most evidence-backed step in any routine. [Sunscreen](/ingredients/sunscreen/) reduces photoageing, dark spots and skin cancer risk from UV exposure; in a four-and-a-half-year trial, daily users showed no detectable increase in skin ageing.<sup class="cite"><a href="#ref-1">1</a></sup> Apply as the last step of your morning routine, before makeup if applicable. Reapply every 2 hours of direct sun exposure.
 
 That is the complete foundation. If you have no specific concerns and just want healthy skin, you can stop here and be ahead of most people.
 
@@ -36,7 +37,7 @@ Once your foundation is stable and comfortable for 2–4 weeks (no irritation, n
 
 ### For acne and breakouts
 
-Start with [azelaic acid 10%](/ingredients/azelaic-acid/) in the evening. It is anti-inflammatory, antibacterial, reduces pigmentation from old spots, and is one of the best-tolerated actives for acne. If you need additional pore clearance, add [salicylic acid 2%](/ingredients/salicylic-acid/) 2–3 times per week after establishing tolerance. See the full [Acne Protocol](/protocols/acne/) for a complete plan.
+Start with [benzoyl peroxide](/ingredients/benzoyl-peroxide/) 2.5–5% (a wash in the morning is gentlest), then add a retinoid such as [adapalene](/ingredients/adapalene/) at night a few weeks later: guidelines strongly recommend both.<sup class="cite"><a href="#ref-2">2</a></sup> [Azelaic acid](/ingredients/azelaic-acid/) is a gentler option, and the usual choice in pregnancy instead of a retinoid. If you need additional pore clearance, add [salicylic acid 2%](/ingredients/salicylic-acid/) 2–3 times per week after establishing tolerance. See the full [Acne Protocol](/protocols/acne/) for a complete plan.
 
 ### For pigmentation and dark spots
 
@@ -44,19 +45,19 @@ Start with a [vitamin C serum (10–15%)](/ingredients/vitamin-c/) in the mornin
 
 ### For wrinkles and ageing
 
-Start with a [retinoid](/ingredients/retinol/) — the most evidence-backed anti-ageing topical. Begin with retinol 0.25–0.3% two nights per week and increase gradually. In the morning, a [vitamin C serum](/ingredients/vitamin-c/) provides antioxidant protection. See the full [Anti-Ageing Protocol](/protocols/anti-ageing/).
+Start with a [retinoid](/ingredients/retinol/) — the most evidence-backed anti-ageing topical. Begin with retinol 0.25–0.3% two nights per week and increase gradually. Don't use retinoids if you are pregnant or trying to conceive. In the morning, a [vitamin C serum](/ingredients/vitamin-c/) provides antioxidant protection. See the full [Anti-Ageing Protocol](/protocols/anti-ageing/).
 
 ### For sensitive or reactive skin
 
 Start with [niacinamide 4–5%](/ingredients/niacinamide/) — the gentlest effective active. It supports the barrier, reduces inflammation, and is tolerated by almost everyone. If you need calming support, [centella asiatica](/ingredients/centella-asiatica/) is an excellent addition. See the full [Sensitive Skin Protocol](/protocols/sensitive-skin/).
 
-## The supplement layer (what most sites miss)
+## Supplements: optional
 
-This is where DermaProtocol differs from every other skincare site. Your skin is an organ, and like all organs, it functions best when systemic nutrition is adequate. Two supplements have broad enough evidence to be worth considering alongside any skincare routine:
+Supplements are optional, and their evidence for skin is weaker than for the topical steps above. Two come up most often:
 
 **[Vitamin D](/supplements/vitamin-d/)** — Only needed if you get little sun, have darker skin, live far from the equator or have tested low. Real-world studies mostly find daily sunscreen does not cause deficiency, so you don't need to choose. [More on sunscreen and vitamin D](/blog/sunscreen-vitamin-d-paradox/).
 
-**[Omega-3 (1–2g EPA+DHA daily)](/supplements/omega-3/)** — Supports skin barrier lipid composition from the inside and reduces systemic inflammation. Particularly relevant for inflammatory conditions (acne, rosacea) and dry/barrier-compromised skin.
+**[Omega-3 (1–2g EPA+DHA daily)](/supplements/omega-3/)** — Limited evidence for skin, from small trials in acne. Oily fish twice a week is a good alternative. Check with a pharmacist first if you take blood thinners.
 
 Beyond these two, additional supplements depend on your specific concern and are covered in each protocol page.
 
