@@ -9,6 +9,12 @@ reviewed: '2026-12-08'
 tags: ["retinoids", "anti-ageing", "beginners", "guide"]
 read_time: 9
 references: [kafi2007, milosheska2022, neale2019, rau2024, martin1998, myung2025, eu2024996]
+story:
+  - {t: "Retinol works, if you start right", x: "One of the best-studied anti-ageing ingredients you can buy (moderate evidence). Most people struggle because they introduce it badly.", i: moon, c: purple}
+  - {t: "First: the basics", x: "Gentle cleanser, moisturiser (ideally with ceramides) and daily sunscreen for at least 2 weeks before retinol.", i: bricks, c: teal}
+  - {t: "Start low, go slow", x: "0.25–0.3% retinol, two or three nights a week, a pea-sized amount on dry skin. Increase slowly over 8–12 weeks.", i: clock, c: yellow}
+  - {t: "Expect an adjustment", x: "Mild dryness and flaking are normal at first. Persistent stinging, peeling or redness means slow down.", i: warning, c: orange}
+  - {t: "Sunscreen every morning", x: "Skipping SPF on retinol is the most counterproductive thing you can do. Not for pregnancy or when trying to conceive. Wait 12 weeks before judging.", i: sun, c: pink}
 ---
 
 ## Why retinol works (and why people struggle with it)

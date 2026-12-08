@@ -20,6 +20,12 @@ faq:
   - q: "Does beta-glucan help stretch marks?"
     a: "One randomised study found a topical beta-glucan regimen mildly improved pregnancy stretch marks compared with a plain cream, as judged by the participants. A laser treatment worked better."
 related: ["/blog/ectoin-skincare-hype-check/", "/protocols/barrier-repair/", "/ingredients/hyaluronic-acid/", "/best-for/redness/"]
+story:
+  - {t: "Beta-glucan: hype check", x: "Sold as 2026's barrier-repair hero. It's a sugar-based molecule from oats, barley, yeast or mushrooms that holds water.", i: leaf, c: teal}
+  - {t: "Lab and mice: promising", x: "It sped up wound closure in mice and made skin cells move faster in a dish. But mice and dishes of cells are not faces.", i: microbe, c: purple}
+  - {t: "People: one trial", x: "A beta-glucan regimen mildly improved pregnancy stretch marks compared with a plain cream; a laser worked better. No good human trials for redness or barrier repair.", i: magnifier, c: yellow}
+  - {t: "Grade: emerging", x: "Gentle, hydrating and probably harmless, but the human evidence is thin. Nice to have in a moisturiser, not worth a special purchase.", i: scales, c: orange}
+  - {t: "What matters more", x: "Using a moisturiser regularly matters more than which one. Skin stinging or tight? Start with the Barrier Repair Protocol.", i: bricks, c: pink}
 ---
 
 ## What beta-glucan is

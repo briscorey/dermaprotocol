@@ -19,6 +19,12 @@ faq:
   - q: "Are viral 'kids skincare' products harmful?"
     a: "Many contain fragrance, exfoliating acids or retinoids. Dermatologists report seeing irritated skin, perioral dermatitis and allergic reactions from routines like these, including in younger users."
 related: ["/protocols/acne/", "/best-for/blackheads/", "/ingredients/benzoyl-peroxide/", "/ingredients/adapalene/"]
+story:
+  - {t: "Routines are starting younger", x: "89% of surveyed dermatologists noticed teens starting skincare younger; 81% think social media encourages inappropriate self-treatment.", i: warning, c: pink}
+  - {t: "Under about 12", x: "Water or a soap-free cleanser, SPF 30+ outdoors with hats and shade, and a plain moisturiser if skin is dry.", i: sun, c: yellow}
+  - {t: "Teens: three steps", x: "A gentle cleanser, a light fragrance-free moisturiser and SPF 30+ every morning.", i: list, c: teal}
+  - {t: "Acne? Treat it properly", x: "Benzoyl peroxide 2.5–5% and adapalene 0.1% work better together. Give it 8–12 weeks; see a doctor if it's painful, scarring or affecting mood.", i: microbe, c: blue}
+  - {t: "Skip", x: "Anti-ageing products and retinol, daily strong acids, fragranced 'glow' serums and ten-step routines.", i: cross, c: red}
 ---
 
 ## Why this is suddenly a big deal

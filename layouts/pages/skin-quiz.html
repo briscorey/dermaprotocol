@@ -1,0 +1,123 @@
+{{ define "main" }}
+{{- /* Skin Quiz: 4 tap-card questions -> a morning/evening routine taken from the protocols and best-for pages.
+  The routine steps live in static/js/skin-quiz.js (each one copied from a protocol's routine table, with its source noted);
+  the summaries, pregnancy notes and "see a doctor" lines below come straight from those pages' front matter,
+  so a fact-check edit there flows through here. Nothing is stored or sent. */ -}}
+{{- $src := dict -}}
+{{- range where site.RegularPages "Section" "in" (slice "protocols" "best-for") -}}
+  {{- $s := .Params.safety | default dict -}}
+  {{- $src = merge $src (dict (printf "%s/%s" .Section .File.ContentBaseName) (dict "t" (replace .Title " Protocol" "") "u" .RelPermalink "sa" (.Params.short_answer | default "") "preg" ($s.pregnancy | default "") "doc" ($s.see_a_doctor | default ""))) -}}
+{{- end -}}
+{{- $avoid := slice -}}
+{{- range $k, $v := site.Data.meta }}{{ if and (reflect.IsMap $v) (eq $v.preg "avoid") }}{{ $avoid = $avoid | append $k }}{{ end }}{{ end -}}
+{{- $preg := site.GetPage "/pages/pregnancy-safe-skincare" -}}
+{{- $data := dict "src" $src "avoid" $avoid "pregSa" ($preg.Params.short_answer | default "") -}}
+<div class="hero-v3 bf-hero tool-hero sq-hero">
+  <div class="container--narrow">
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "check" }}</span>Free tool</span>
+    <h1 class="display display--lg">Your skin routine <span class="bf-hl" style="--c:var(--pl-pink)">in 4 taps</span></h1>
+    <p class="body body--lg" style="margin-top:var(--sp-3)">Four quick questions. Then a morning and evening routine built from our evidence-checked protocols. Nothing is saved or sent anywhere.</p>
+    {{ partial "polish/tool-art.html" "skin-quiz" }}
+  </div>
+</div>
+<div class="section--sm">
+  <div class="container--narrow">
+    {{ partial "quick-answer.html" . }}
+    <div class="sq" id="sq" data-sq>
+      <div class="sq-top" hidden>
+        <ol class="sq-dots" aria-label="Quiz progress">
+          <li class="sq-dot" style="--c:var(--pl-pink)"><span class="sr-only">Question 1: goal</span></li>
+          <li class="sq-dot" style="--c:var(--pl-blue)"><span class="sr-only">Question 2: skin type</span></li>
+          <li class="sq-dot" style="--c:var(--pl-purple)"><span class="sr-only">Question 3: pregnancy</span></li>
+          <li class="sq-dot" style="--c:var(--pl-green)"><span class="sr-only">Question 4: steps</span></li>
+          <li class="sq-dot sq-dot--end" style="--c:var(--pl-yellow)"><span class="sr-only">Your routine</span></li>
+        </ol>
+        <button type="button" class="sq-back" data-sq-back hidden>← Back</button>
+      </div>
+      <p class="sr-only" aria-live="polite" data-sq-live></p>
+
+      <section class="sq-screen" data-q="goal" aria-labelledby="sqQ1">
+        <h2 class="sq-q" id="sqQ1"><span class="sq-q__n">1/4</span> What's your main goal?</h2>
+        <div class="sq-cards">
+          {{ range slice
+            (dict "v" "spots" "t" "Spots" "d" "Breakouts and blackheads" "i" "spots" "c" "pink")
+            (dict "v" "marks" "t" "Dark marks" "d" "Dark spots and patches" "i" "gem" "c" "orange")
+            (dict "v" "dry" "t" "Dryness" "d" "Tight, flaky or rough" "i" "droplet" "c" "blue")
+            (dict "v" "red" "t" "Redness" "d" "Flushing, bumps, rosacea" "i" "flame" "c" "red")
+            (dict "v" "ageing" "t" "Ageing" "d" "Fine lines and texture" "i" "waves" "c" "purple")
+            (dict "v" "basics" "t" "Just the basics" "d" "Healthy skin, no fuss" "i" "check" "c" "green") }}
+          <button type="button" class="sq-card" data-v="{{ .v }}" style="--c:var(--pl-{{ .c }})"><span class="sq-card__ico">{{ partial "doodle.html" (dict "n" .i "size" 56) }}</span><span class="sq-card__t">{{ .t }}</span><span class="sq-card__d">{{ .d }}</span></button>
+          {{ end }}
+        </div>
+      </section>
+
+      <section class="sq-screen" data-q="skin" aria-labelledby="sqQ2" hidden>
+        <h2 class="sq-q" id="sqQ2"><span class="sq-q__n">2/4</span> How does your skin usually feel?</h2>
+        <div class="sq-cards sq-cards--4">
+          {{ range slice
+            (dict "v" "oily" "t" "Oily" "d" "Shiny by lunchtime" "i" "sparkle" "c" "yellow")
+            (dict "v" "dry" "t" "Dry" "d" "Tight after washing" "i" "droplet" "c" "blue")
+            (dict "v" "combo" "t" "Combination" "d" "Oily T-zone, dry cheeks" "i" "grid" "c" "teal")
+            (dict "v" "sensitive" "t" "Sensitive" "d" "Stings or reacts easily" "i" "leaf" "c" "pink") }}
+          <button type="button" class="sq-card" data-v="{{ .v }}" style="--c:var(--pl-{{ .c }})"><span class="sq-card__ico">{{ partial "doodle.html" (dict "n" .i "size" 56) }}</span><span class="sq-card__t">{{ .t }}</span><span class="sq-card__d">{{ .d }}</span></button>
+          {{ end }}
+        </div>
+      </section>
+
+      <section class="sq-screen" data-q="preg" aria-labelledby="sqQ3" hidden>
+        <h2 class="sq-q" id="sqQ3"><span class="sq-q__n">3/4</span> Pregnant or trying for a baby?</h2>
+        <p class="sq-sub">Some ingredients, such as retinoids, are avoided in pregnancy. Your answer stays on this page.</p>
+        <div class="sq-cards sq-cards--3">
+          {{ range slice
+            (dict "v" "yes" "t" "Yes" "d" "Pregnant or trying" "i" "heart" "c" "purple")
+            (dict "v" "no" "t" "No" "d" "" "i" "cross" "c" "green")
+            (dict "v" "skip" "t" "Prefer not to say" "d" "" "i" "question" "c" "orange") }}
+          <button type="button" class="sq-card" data-v="{{ .v }}" style="--c:var(--pl-{{ .c }})"><span class="sq-card__ico">{{ partial "doodle.html" (dict "n" .i "size" 56) }}</span><span class="sq-card__t">{{ .t }}</span>{{ with .d }}<span class="sq-card__d">{{ . }}</span>{{ end }}</button>
+          {{ end }}
+        </div>
+      </section>
+
+      <section class="sq-screen" data-q="effort" aria-labelledby="sqQ4" hidden>
+        <h2 class="sq-q" id="sqQ4"><span class="sq-q__n">4/4</span> How many steps can you be bothered with?</h2>
+        <div class="sq-cards sq-cards--2">
+          {{ range slice
+            (dict "v" "quick" "t" "2–3 steps" "d" "Just the essentials" "i" "clock" "c" "teal")
+            (dict "v" "full" "t" "3–4 steps" "d" "The full plan" "i" "list" "c" "purple") }}
+          <button type="button" class="sq-card" data-v="{{ .v }}" style="--c:var(--pl-{{ .c }})"><span class="sq-card__ico">{{ partial "doodle.html" (dict "n" .i "size" 56) }}</span><span class="sq-card__t">{{ .t }}</span><span class="sq-card__d">{{ .d }}</span></button>
+          {{ end }}
+        </div>
+      </section>
+
+      <section class="sq-screen sq-result" data-q="result" aria-labelledby="sqR" tabindex="-1" hidden>
+        <div class="sq-confetti" aria-hidden="true"></div>
+        <h2 class="sq-q" id="sqR">Your routine</h2>
+        <div data-sq-out></div>
+      </section>
+
+      <div class="sq-nojs">
+        <p><b>The quiz needs JavaScript.</b> Pick the protocol for your main goal instead; each one has a morning and evening routine:</p>
+        <ul class="sq-nojs__list">
+          <li><a href="/protocols/acne/">Spots: Acne Protocol</a></li>
+          <li><a href="/protocols/pigmentation/">Dark marks: Pigmentation Protocol</a></li>
+          <li><a href="/protocols/barrier-repair/">Dryness: Barrier Repair Protocol</a></li>
+          <li><a href="/protocols/rosacea/">Redness: Rosacea Protocol</a></li>
+          <li><a href="/protocols/anti-ageing/">Ageing: Anti-Ageing Protocol</a></li>
+          <li><a href="/protocols/general-maintenance/">Just the basics: General Maintenance Protocol</a></li>
+        </ul>
+        <p>Pregnant or trying? See <a href="/pregnancy-safe-skincare/">pregnancy-safe skincare</a>.</p>
+      </div>
+    </div>
+    <script type="application/json" id="sqData">{{ $data | jsonify | safeJS }}</script>
+    {{- /* Icons the result cards use, so the doodle sprite includes them */ -}}
+    <div hidden>{{ range slice "microbe" "moon" "sun" "bricks" "droplet" "citrus" "gem" "layers" "shield" "heart" "warning" "flasks" "sparkle" "leaf" "grid" "check" }}{{ partial "doodle.html" . }}{{ end }}</div>
+
+    <div class="disclaimer" style="margin-top:var(--sp-12)">
+      <div class="disclaimer__title">Disclaimer</div>
+      <p class="disclaimer__text">This quiz gives educational suggestions taken from our protocols. It is not medical advice or a treatment plan. Introduce one product at a time, and see a doctor, dermatologist or pharmacist if your skin is painful, worsening, or not improving, or if you're unsure what you have.</p>
+    </div>
+    {{ partial "faq.html" . }}
+    {{ partial "author-box.html" . }}
+  </div>
+</div>
+{{ end }}
+{{ define "scripts" }}<script src="/js/skin-quiz.js" defer></script>{{ end }}
