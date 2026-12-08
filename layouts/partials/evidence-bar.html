@@ -1,14 +1,18 @@
 {{/* Evidence strength visual bar. Shows the grade for the best-supported outcome.
-     Usage: partial "evidence-bar.html" (dict "strength" "strong" "outcome" "acne") */}}
+     Usage: partial "evidence-bar.html" (dict "strength" "strong" "outcome" "acne")
+     Drawn as a colour meter (strong green, moderate yellow, limited orange, emerging grey, against coral);
+     the blocks fill on scroll into view when JS runs, and are simply shown filled otherwise. */}}
 {{ $strength := .strength | default "emerging" }}
 {{ $filled := 1 }}{{ $labelText := "Emerging evidence" }}
 {{ if eq $strength "strong" }}{{ $filled = 8 }}{{ $labelText = "Strong evidence" }}
 {{ else if eq $strength "moderate" }}{{ $filled = 6 }}{{ $labelText = "Moderate evidence" }}
-{{ else if eq $strength "limited" }}{{ $filled = 3 }}{{ $labelText = "Limited evidence" }}{{ end }}
-<div class="evidence-bar evidence-bar--{{ $strength }}" role="img" aria-label="{{ $labelText }}{{ with .outcome }} for {{ . }}{{ end }}">
+{{ else if eq $strength "limited" }}{{ $filled = 3 }}{{ $labelText = "Limited evidence" }}
+{{ else if eq $strength "against" }}{{ $filled = 10 }}{{ $labelText = "Evidence against" }}{{ end }}
+<div class="evidence-bar evidence-bar--{{ $strength }}" role="img" aria-label="{{ $labelText }}{{ with .outcome }} for {{ . }}{{ end }}" data-meter>
   <div class="evidence-bar__blocks" aria-hidden="true">
     {{ range seq 10 }}<span class="evidence-bar__block{{ if le . $filled }} evidence-bar__block--filled{{ end }}"></span>{{ end }}
   </div>
   <span class="evidence-bar__label">{{ $labelText }}{{ with .outcome }} for {{ . }}{{ end }}</span>
 </div>
 {{ if .outcome }}<p class="byline" style="margin-top:var(--sp-1)">Best-supported outcome shown. <a href="#evidence-by-outcome">See every outcome</a>.</p>{{ end }}
+{{ partial "meters-js.html" . }}

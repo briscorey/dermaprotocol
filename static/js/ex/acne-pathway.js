@@ -10,7 +10,7 @@ sal:{m:[0,2,0,1],t:'Salicylic acid dissolves in oil, so it gets into the oily po
 nia:{m:[1,0,0,1],t:'Niacinamide may reduce oil and calm inflammation, but evidence for acne itself is limited and guidelines do not list it as an acne treatment. So: a gentle extra for redness and dark marks, not a main treatment.'},
 iso:{m:[2,2,2,2],t:'Isotretinoin tablets act on all four steps and shrink the oil glands, so they make much less oil. It is a prescription medicine for severe or scarring acne, or acne that has not cleared with other treatment. It causes birth defects, so it needs strict pregnancy prevention, plus checks for mood changes, under a doctor’s care.'}};
 var W=['not targeted','some effect','acts here'],C=['is-none','is-some','is-main'];
-var F={'benzoyl-peroxide':'bpo','adapalene':'ada','tretinoin':'ada','azelaic-acid':'aza','salicylic-acid':'sal','niacinamide':'nia','acne':'combo','adapalene-and-benzoyl-peroxide':'combo','azelaic-acid-vs-benzoyl-peroxide':'aza','isotretinoin-and-vitamin-a':'iso'};
+var F={'benzoyl-peroxide':'bpo','adapalene':'ada','tretinoin':'ada','azelaic-acid':'aza','salicylic-acid':'sal','niacinamide':'nia','acne':'combo','adapalene-and-benzoyl-peroxide':'combo','azelaic-acid-vs-benzoyl-peroxide':'aza','isotretinoin-and-vitamin-a':'iso','blackheads':'ada','skincare-for-teens-parents-guide':'combo'};
 document.querySelectorAll('.ex--acne-pathway').forEach(function(fig){
 var st=fig.querySelector('.ap-stage'),out=fig.querySelector('[data-ap-out]'),btns=fig.querySelectorAll('[data-ap]'),steps=fig.querySelectorAll('.ap-step');
 var def=[].map.call(steps,function(g){return g.querySelector('.ap-st').textContent});

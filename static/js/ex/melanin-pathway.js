@@ -9,7 +9,7 @@ nia:[[3],'tra','Step 3. Niacinamide does not slow tyrosinase. In lab studies it 
 txa:[[1],'sig','Between steps 1 and 2. Tranexamic acid stops plasmin forming; plasmin is part of the signalling that switches melanocytes on. The best evidence is for tablets in melasma, which are prescription-only and not safe for everyone because of clot risk; creams have weaker evidence. So: tablets are a decision for a doctor.'],
 ret:[[4],'shed','Step 4. Retinoids speed up the turnover of skin cells, so pigmented cells reach the surface and shed sooner; they may also reduce melanosome hand-over. They can irritate, and irritation can darken marks, so build up slowly. Not for use in pregnancy.'],
 aha:[[4],'shed','Step 4. AHAs such as glycolic acid loosen the outermost cells so they peel away faster, taking some pigment with them. Peels have mixed results in melasma trials, and irritation can make marks worse. So: go gently and keep using sunscreen.']};
-var F=[['vitamin-c','vitc'],['alpha-arbutin','arb'],['azelaic-acid','aza'],['niacinamide','nia'],['tranexamic-acid','txa'],['sunscreen','sun'],['retin','ret'],['tretinoin','ret'],['adapalene','ret'],['glycolic','aha'],['lactic','aha'],['mandelic','aha']];
+var F=[['acne-marks','aza'],['vitamin-c','vitc'],['alpha-arbutin','arb'],['azelaic-acid','aza'],['niacinamide','nia'],['tranexamic-acid','txa'],['sunscreen','sun'],['retin','ret'],['tretinoin','ret'],['adapalene','ret'],['glycolic','aha'],['lactic','aha'],['mandelic','aha']];
 document.querySelectorAll('.ex--melanin-pathway').forEach(function(fig){
 var out=fig.querySelector('[data-mp-out]'),btns=fig.querySelectorAll('[data-mp]'),svg=fig.querySelector('svg');
 function pick(k){var d=D[k]||D.how;

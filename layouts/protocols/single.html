@@ -11,7 +11,9 @@
 <div class="detail-content">
   <div class="container--narrow fam--barrier">
     {{ partial "quick-answer.html" . }}
+    {{ partial "quick-view.html" . }}
     {{ partial "page-explainers.html" . }}
+    <div id="the-science"></div>
     {{ .Content }}
 
     {{ partial "evidence-table.html" . }}

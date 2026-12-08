@@ -1,0 +1,149 @@
+{{- /* Builds the "60-second view" for a page, ONLY from data that already exists in front matter (and data/meta.yaml).
+  Text is shortened by selecting whole sentences (partial "quick-view/take.html"); nothing is reworded or added.
+  A step with no data is left out. Optional per-page front matter:
+    quick:
+      what_from: what_it_does   # use the first sentence(s) of what_it_does instead of summary for step 1
+  Returns dict {scene, fam, steps, more, moreText}; each step is a dict {kind, label, ...}. */ -}}
+{{- $p := . -}}
+{{- $sec := .Section -}}
+{{- $key := .File.ContentBaseName -}}
+{{- $meta := index site.Data.meta $key | default dict -}}
+{{- $facts := $meta.facts | default dict -}}
+{{- $quick := .Params.quick | default dict -}}
+{{- $s := .Params.safety | default dict -}}
+{{- $lvl := dict "strong" 100 "moderate" 75 "limited" 50 "emerging" 28 "against" 14 -}}
+{{- $gname := dict "strong" "Strong" "moderate" "Moderate" "limited" "Limited" "emerging" "Emerging" "against" "Evidence against" -}}
+{{- $steps := slice -}}
+{{- $scene := dict "kind" "barrier" -}}
+{{- $fam := "barrier" -}}
+{{- $more := "#evidence-by-outcome" -}}{{- $moreText := "Full evidence below" -}}
+
+{{- if or (eq $sec "ingredients") (eq $sec "supplements") -}}
+  {{- $fam = (partial "family.html" .).key -}}
+  {{- $scene = dict "kind" $fam -}}
+  {{- /* 1. What it does */ -}}
+  {{- $src := .Params.summary -}}
+  {{- if eq $quick.what_from "what_it_does" }}{{ $src = .Params.what_it_does }}{{ end -}}
+  {{- with $src }}{{ with partial "quick-view/take.html" (dict "t" . "max" 170) -}}
+    {{- $steps = $steps | append (dict "kind" "what" "label" "What it does" "text" .) -}}
+  {{- end }}{{ end -}}
+  {{- /* 2. Does it work? */ -}}
+  {{- with .Params.evidence -}}
+    {{- $items := slice -}}
+    {{- range first 5 . }}{{ $items = $items | append (dict "label" .outcome "grade" .grade "w" (index $lvl .grade) "g" (index $gname .grade)) }}{{ end -}}
+    {{- $steps = $steps | append (dict "kind" "meters" "label" "Does it work?" "groups" (slice (dict "name" "" "items" $items)) "extra" (sub (len .) (len $items))) -}}
+  {{- end -}}
+  {{- /* 3. How to use */ -}}
+  {{- $tiles := slice -}}
+  {{- if eq $sec "ingredients" -}}
+    {{- with $facts.strength }}{{ $tiles = $tiles | append (dict "icon" "flask" "k" "Typical strength" "v" .) }}{{ end -}}
+    {{- with $facts.when }}{{ $tiles = $tiles | append (dict "icon" "clock" "k" "When to use" "v" .) }}{{ end -}}
+    {{- with .Params.timeline }}{{ $tiles = $tiles | append (dict "icon" "sparkle" "k" "Realistic timeline" "v" (partial "quick-view/take.html" (dict "t" . "max" 120))) }}{{ end -}}
+    {{- with .Params.combines_well }}{{ $tiles = $tiles | append (dict "icon" "flasks" "k" "Combines well with" "v" (index . 0)) }}{{ end -}}
+  {{- else -}}
+    {{- with $facts.dose }}{{ $tiles = $tiles | append (dict "icon" "scales" "k" "Typical dose" "v" .) }}{{ end -}}
+    {{- with $facts.take }}{{ $tiles = $tiles | append (dict "icon" "glass" "k" "How to take" "v" .) }}{{ end -}}
+    {{- with .Params.timeline }}{{ $tiles = $tiles | append (dict "icon" "clock" "k" "Realistic timeline" "v" (partial "quick-view/take.html" (dict "t" . "max" 120))) }}{{ end -}}
+  {{- end -}}
+  {{- with $tiles }}{{ $steps = $steps | append (dict "kind" "tiles" "label" "How to use" "tiles" (first 4 .)) }}{{ end -}}
+  {{- /* 4. Careful if… */ -}}
+  {{- $chips := slice -}}
+  {{- with $s.pregnancy -}}
+    {{- $k := "Pregnancy" }}{{ with $facts.pregnancy }}{{ $k = printf "Pregnancy: %s" . }}{{ end -}}
+    {{- $chips = $chips | append (dict "icon" "heart" "k" $k "v" (partial "quick-view/take.html" (dict "t" . "max" 150)) "tone" ($meta.preg | default "caution")) -}}
+  {{- end -}}
+  {{- $rest := slice -}}
+  {{- if eq $sec "ingredients" -}}
+    {{- with .Params.combines_poorly }}{{ $x := index . 0 }}{{ if not (findRE `^(Nothing|Rarely|No known)` $x) }}{{ $rest = $rest | append (dict "icon" "cross" "k" "May combine poorly with" "v" $x "tone" "limited") }}{{ end }}{{ end -}}
+    {{- with $s.conditions }}{{ $rest = $rest | append (dict "icon" "warning" "k" "Who should take extra care" "v" (partial "quick-view/take.html" (dict "t" . "max" 130)) "tone" "info") }}{{ end -}}
+    {{- with $s.medications }}{{ $rest = $rest | append (dict "icon" "pill" "k" "Medicines and interactions" "v" (partial "quick-view/take.html" (dict "t" . "max" 150)) "tone" "info") }}{{ end -}}
+    {{- with $facts.irritation }}{{ $rest = $rest | append (dict "icon" "flame" "k" "Irritation" "v" . "tone" "limited") }}{{ end -}}
+  {{- else -}}
+    {{- with $s.medications }}{{ $rest = $rest | append (dict "icon" "pill" "k" "Medicines and interactions" "v" (partial "quick-view/take.html" (dict "t" . "max" 150)) "tone" "limited") }}{{ end -}}
+    {{- with $s.conditions }}{{ $rest = $rest | append (dict "icon" "warning" "k" "Who should take extra care" "v" (partial "quick-view/take.html" (dict "t" . "max" 130)) "tone" "info") }}{{ end -}}
+    {{- with $facts.watch }}{{ $rest = $rest | append (dict "icon" "warning" "k" "Watch out for" "v" . "tone" "info") }}{{ end -}}
+  {{- end -}}
+  {{- $chips = $chips | append (first (sub 3 (len $chips)) $rest) -}}
+  {{- with $chips }}{{ $steps = $steps | append (dict "kind" "chips" "label" "Careful if…" "chips" .) }}{{ end -}}
+  {{- if not .Params.evidence }}{{ $more = "#safety" }}{{ end -}}
+
+{{- else if eq $sec "protocols" -}}
+  {{- $icons := dict "acne" "spots" "anti-ageing" "waves" "barrier-repair" "bricks" "eczema" "leaf" "general-maintenance" "check" "perioral-dermatitis" "shield" "pigmentation" "droplet" "rosacea" "flame" "seborrheic-dermatitis" "microbe" "sensitive-skin" "leaf" -}}
+  {{- $scene = dict "kind" "plan" "icon" (index $icons $key | default "list") -}}
+  {{- with .Description -}}
+    {{- $steps = $steps | append (dict "kind" "what" "label" "The goal" "text" (partial "quick-view/take.html" (dict "t" . "max" 230)) "badge" $p.Params.goal) -}}
+  {{- end -}}
+  {{- /* no graded evidence list on protocol pages: step 2 is left out */ -}}
+  {{- with .Params.short_answer -}}
+    {{- $tiles := slice }}{{ $cyc := slice "check" "shield" "clock" "heart" -}}
+    {{- range $i, $sn := first 4 (partial "quick-view/split.html" .) -}}
+      {{- $k := "" }}{{ $v := $sn }}{{ $ic := index $cyc $i -}}
+      {{- with findRESubmatch `^([A-Z][a-z]{2,11}): (.+)$` $sn 1 }}{{ $k = index (index . 0) 1 }}{{ $v = index (index . 0) 2 }}{{ $v = printf "%s%s" (upper (substr $v 0 1)) (substr $v 1) }}{{ end -}}
+      {{- if eq $k "Morning" }}{{ $ic = "sun" }}{{ else if eq $k "Evening" }}{{ $ic = "moon" }}{{ end -}}
+      {{- $tiles = $tiles | append (dict "icon" $ic "k" $k "v" $v) -}}
+    {{- end -}}
+    {{- $steps = $steps | append (dict "kind" "tiles" "label" "The routine" "tiles" $tiles) -}}
+  {{- end -}}
+  {{- $chips := slice -}}
+  {{- with $s.pregnancy -}}
+    {{- $tone := "caution" }}{{ if findRE `(?i)^(do not|avoid|never)` . }}{{ $tone = "avoid" }}{{ else if and (findRE `(?i)(suitable|safe)` .) (not (findRE `(?i)(not suitable|unsafe|check with)` .)) }}{{ $tone = "ok" }}{{ end -}}
+    {{- $chips = $chips | append (dict "icon" "heart" "k" "Pregnancy and breastfeeding" "v" (partial "quick-view/take.html" (dict "t" . "max" 150)) "tone" $tone) -}}
+  {{- end -}}
+  {{- with $s.see_a_doctor }}{{ $chips = $chips | append (dict "icon" "magnifier" "k" "See a doctor if" "v" (partial "quick-view/take.html" (dict "t" . "max" 150)) "tone" "against") }}{{ end -}}
+  {{- with $s.stop_if }}{{ $chips = $chips | append (dict "icon" "cross" "k" "Stop and get advice if" "v" (partial "quick-view/take.html" (dict "t" . "max" 150)) "tone" "limited") }}{{ end -}}
+  {{- with $s.medications }}{{ $chips = $chips | append (dict "icon" "pill" "k" "Medicines and interactions" "v" (partial "quick-view/take.html" (dict "t" . "max" 150)) "tone" "info") }}{{ end -}}
+  {{- with first 3 $chips }}{{ $steps = $steps | append (dict "kind" "chips" "label" "Careful if…" "chips" .) }}{{ end -}}
+  {{- $more = "#the-science" }}{{ $moreText = "Full evidence below" -}}
+
+{{- else if eq $sec "comparisons" -}}
+  {{- $sides := partial "polish/vs-sides.html" . -}}
+  {{- $scene = dict "kind" "vs" "sides" $sides -}}
+  {{- $ss := partial "quick-view/split.html" .Params.short_answer -}}
+  {{- /* verdict = opening sentence(s) of the short answer, up to ~150 characters; the rest feeds step 3 */ -}}
+  {{- $lead := "" }}{{ $used := 0 -}}
+  {{- $stop := false -}}
+  {{- range $ss }}{{ if not $stop }}{{ if or (not $lead) (and (eq $used 1) (le (add (strings.RuneCount $lead) (strings.RuneCount .) 1) 150)) }}{{ $lead = trim (printf "%s %s" $lead .) " " }}{{ $used = add $used 1 }}{{ else }}{{ $stop = true }}{{ end }}{{ end }}{{ end -}}
+  {{- with $lead }}{{ $steps = $steps | append (dict "kind" "what" "label" "The verdict" "text" .) }}{{ end -}}
+  {{- /* 2. evidence grades straight from each side's own page; shown only when both sides have them */ -}}
+  {{- $groups := slice -}}
+  {{- range $i, $sd := $sides }}{{ with $sd.page }}{{ with .Params.evidence -}}
+    {{- $items := slice }}{{ range first 3 . }}{{ $items = $items | append (dict "label" .outcome "grade" .grade "w" (index $lvl .grade) "g" (index $gname .grade)) }}{{ end -}}
+    {{- $groups = $groups | append (dict "name" $sd.name "side" (cond (eq $i 0) "a" "b") "items" $items "url" $sd.page.RelPermalink) -}}
+  {{- end }}{{ end }}{{ end -}}
+  {{- if eq (len $groups) 2 }}{{ $steps = $steps | append (dict "kind" "meters" "label" "Does it work?" "groups" $groups "extra" 0 "from" true) }}{{ end -}}
+  {{- /* 3. the rest of the short answer, sentence by sentence */ -}}
+  {{- with after $used $ss -}}
+    {{- $tiles := slice }}{{ $cyc := slice "scales" "check" "flasks" -}}
+    {{- range $i, $sn := first 3 . -}}
+      {{- $tiles = $tiles | append (dict "icon" (index $cyc $i) "k" "" "v" $sn) -}}
+    {{- end -}}
+    {{- $steps = $steps | append (dict "kind" "tiles" "label" "Which to pick" "tiles" $tiles) -}}
+  {{- end -}}
+  {{- /* 4. pregnancy line from each side's own safety box */ -}}
+  {{- $chips := slice -}}
+  {{- range $sides }}{{ $sd := . }}{{ with .page }}{{ with .Params.safety }}{{ with .pregnancy -}}
+    {{- $m2 := index site.Data.meta $sd.page.File.ContentBaseName | default dict -}}
+    {{- $chips = $chips | append (dict "icon" "heart" "k" (printf "%s in pregnancy" $sd.name) "v" (partial "quick-view/take.html" (dict "t" . "max" 120)) "tone" ($m2.preg | default "caution")) -}}
+  {{- end }}{{ end }}{{ end }}{{ end -}}
+  {{- with $chips }}{{ $steps = $steps | append (dict "kind" "chips" "label" "Careful if…" "chips" .) }}{{ end -}}
+  {{- $more = "#the-science" }}{{ $moreText = "Full evidence below" -}}
+
+{{- else if eq $sec "best-for" -}}
+  {{- $picks := partial "best-for-picks.html" . -}}
+  {{- $scene = dict "kind" "podium" "picks" (first 3 $picks) -}}
+  {{- with .Params.short_answer }}{{ with partial "quick-view/split.html" . }}{{ $steps = $steps | append (dict "kind" "what" "label" "The big idea" "text" (index . 0)) }}{{ end }}{{ end -}}
+  {{- with $picks -}}
+    {{- $items := slice }}{{ range first 6 . }}{{ $items = $items | append (dict "label" .page.Title "sub" .ev.outcome "grade" .grade "w" (index $lvl .grade) "g" (index $gname .grade)) }}{{ end -}}
+    {{- $steps = $steps | append (dict "kind" "meters" "label" "What works best" "groups" (slice (dict "name" "" "items" $items)) "extra" (sub (len .) (len $items))) -}}
+    {{- $tiles := slice }}{{ range first 3 . }}{{ $tiles = $tiles | append (dict "fam" .family "k" .page.Title "v" (partial "quick-view/take.html" (dict "t" .how "max" 110))) }}{{ end -}}
+    {{- $steps = $steps | append (dict "kind" "tiles" "label" "How to use" "tiles" $tiles) -}}
+    {{- $pregName := dict "ok" "Usually fine in pregnancy" "caution" "Pregnancy: ask first" "avoid" "Avoid in pregnancy" -}}
+    {{- $chips := slice -}}
+    {{- range slice "avoid" "caution" "ok" }}{{ $t := . }}{{ $names := slice }}{{ range where $picks "preg" $t }}{{ $names = $names | append .page.Title }}{{ end -}}
+      {{- with $names }}{{ $chips = $chips | append (dict "icon" "heart" "k" (index $pregName $t) "v" (delimit . ", ") "tone" $t) }}{{ end -}}
+    {{- end -}}
+    {{- with $chips }}{{ $steps = $steps | append (dict "kind" "chips" "label" "Careful if…" "chips" .) }}{{ end -}}
+  {{- end -}}
+  {{- $more = "#ranking" }}{{ $moreText = "Full evidence below" -}}
+{{- end -}}
+{{- return (dict "scene" $scene "fam" $fam "steps" $steps "more" $more "moreText" $moreText) -}}

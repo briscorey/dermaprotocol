@@ -8,6 +8,12 @@ reviewed: '2026-12-08'
 tags: ["retinoids", "anti-ageing", "guide"]
 read_time: 8
 references: [weiss1988, kafi2007, milosheska2022, rau2024, eu2024996]
+story:
+  - {t: "Retinol or tretinoin?", x: "Both are vitamin A derivatives that speed cell turnover and support collagen. They differ in strength, irritation, access and evidence.", i: moon, c: purple}
+  - {t: "Retinol: the starting point", x: "Enough for many people with early signs of ageing. Gentler, no prescription needed, and graded Moderate for photoageing.", i: check, c: green}
+  - {t: "Tretinoin: the step up", x: "Prescription, stronger, graded Strong. Consider it if retinol isn't working after about three months, or for more than mild acne.", i: flask, c: blue}
+  - {t: "Rules for both", x: "Start low, 2–3 nights a week, on dry skin. Daily SPF 30+ is non-negotiable. Support your barrier with moisturiser.", i: sun, c: yellow}
+  - {t: "Not in pregnancy", x: "Don't use either if you're pregnant or trying to conceive. Ask your doctor about safer options such as azelaic acid.", i: heart, c: pink}
 ---
 
 The retinol vs tretinoin question is one of the most common in skincare. Both are vitamin A derivatives. Both promote cell turnover and collagen production. But they differ significantly in potency, irritation profile, accessibility, and evidence base. Here is a practical framework for deciding which is right for you.

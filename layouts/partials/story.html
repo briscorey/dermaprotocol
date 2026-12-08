@@ -1,0 +1,37 @@
+{{- /* Story summary: a tap/swipe 5-panel recap at the top of a blog post, from front matter `story:`
+  (list of {t: title, x: text, i: doodle name, c: pink|orange|yellow|green|blue|purple|teal|red}).
+  The text only condenses what the post already says. Without JS it is a stacked list of cards;
+  static/js/story.js turns it into one panel at a time (tap, swipe, arrow keys, buttons; no auto-advance). */ -}}
+{{- with .Params.story -}}
+{{- $n := len . -}}
+<section class="story" data-story aria-roledescription="carousel" aria-label="Story summary of this article">
+  <p class="story__k"><b>In {{ $n }} cards</b> <span>The article at a glance</span></p>
+  <div class="story__frame">
+    <div class="story__bars" aria-hidden="true">{{ range . }}<span><i></i></span>{{ end }}</div>
+    <ol class="story__panels">
+      {{- range $i, $p := . }}
+      <li class="story__panel" style="--c:var(--pl-{{ $p.c | default "yellow" }})" role="group" aria-roledescription="slide" aria-label="{{ add $i 1 }} of {{ $n }}">
+        <span class="story__n" aria-hidden="true">{{ add $i 1 }}/{{ $n }}</span>
+        <span class="story__ico">{{ partial "doodle.html" (dict "n" ($p.i | default "sparkle") "size" 34) }}</span>
+        <p class="story__t">{{ $p.t }}</p>
+        <p class="story__x">{{ $p.x }}</p>
+        {{- if eq (add $i 1) $n }}
+        <a class="story__go" href="#read-full">Read the full article ↓</a>
+        {{- end }}
+      </li>
+      {{- end }}
+    </ol>
+    <button type="button" class="story__tap story__tap--prev" tabindex="-1" aria-hidden="true"></button>
+    <button type="button" class="story__tap story__tap--next" tabindex="-1" aria-hidden="true"></button>
+  </div>
+  <div class="story__ctl">
+    <button type="button" class="story__btn" data-story-prev aria-label="Previous card">←</button>
+    <span class="story__pos" aria-live="polite" data-story-pos></span>
+    <button type="button" class="story__btn" data-story-next aria-label="Next card">→</button>
+    <a class="story__btn story__btn--skip" href="#read-full">Skip to article</a>
+  </div>
+  <p class="story__hint">Tap the right side or swipe for the next card. Arrow keys work too.</p>
+</section>
+<div id="read-full" tabindex="-1"></div>
+<script src="/js/story.js" defer></script>
+{{- end -}}

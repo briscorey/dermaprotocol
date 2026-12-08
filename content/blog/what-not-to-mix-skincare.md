@@ -7,6 +7,12 @@ reviewed: '2026-12-08'
 tags: ["ingredients", "routine building", "safety"]
 read_time: 8
 references: [reynolds2024, tang2018, dreno2022, martin1998, delrosso2023ebpo]
+story:
+  - {t: "Few real clashes", x: "Only a few combinations genuinely clash. Most 'don't mix' rules are about irritation, and some are myths.", i: flasks, c: purple}
+  - {t: "Real clash: BP + tretinoin", x: "Benzoyl peroxide broke down over half of tretinoin in a lab test. Use BP in the morning, the retinoid at night. Adapalene is stable with BP.", i: warning, c: red}
+  - {t: "Also keep apart", x: "BP and vitamin C; copper peptides and vitamin C. Based on chemistry, not skin tests, but separating them costs nothing.", i: clock, c: orange}
+  - {t: "Irritation stacking", x: "A retinoid with AHA or BHA, or several low-pH acids at once, adds irritation, not results. Use them on alternate nights.", i: flame, c: yellow}
+  - {t: "Myth: niacinamide + vitamin C", x: "The reaction needs temperatures far above skin. Simple rule: one main active per evening at first.", i: check, c: green}
 ---
 
 If you have ever searched for skincare ingredient combinations, you have encountered contradictory advice. One source says niacinamide and vitamin C cannot be combined; another says they are fine together. One says retinol and AHA should never touch; another says alternate nights are acceptable.

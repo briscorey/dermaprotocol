@@ -1,5 +1,5 @@
 {{/* Skin barrier: brick-and-mortar model, water loss and the three kinds of moisturiser ingredient. */}}
-{{ $map := dict "ceramides" "cer" "barrier-repair" "cer" "hyaluronic-acid" "hum" "hyaluronic-acid-vs-ceramides" "hum" "squalane" "emo" "centella-asiatica" "bad" "sensitive-skin" "bad" }}
+{{ $map := dict "ceramides" "cer" "barrier-repair" "cer" "hyaluronic-acid" "hum" "hyaluronic-acid-vs-ceramides" "hum" "squalane" "emo" "centella-asiatica" "bad" "sensitive-skin" "bad" "niacinamide-and-hyaluronic-acid" "hum" "retinol-and-hyaluronic-acid" "hum" "vitamin-c-and-hyaluronic-acid" "hum" }}
 {{ $f := .focus | default "" }}
 {{ $k := index $map $f | default "bad" }}
 {{ $state := slice

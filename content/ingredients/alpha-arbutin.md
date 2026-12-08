@@ -62,4 +62,6 @@ faq:
     a: "Yes. Alpha arbutin rarely conflicts with other actives and pairs well with niacinamide, vitamin C and azelaic acid. Just avoid combining it with high-strength hydroquinone."
   - q: "Can I use alpha arbutin in pregnancy?"
     a: "There is little safety data in pregnancy or breastfeeding, so ask your doctor or pharmacist before using it."
+quick:
+  what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
 ---

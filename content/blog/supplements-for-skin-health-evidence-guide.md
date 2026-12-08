@@ -7,6 +7,12 @@ tags: ["supplements", "evidence review", "oral-topical integration"]
 read_time: 10
 reviewed: 2026-12-08
 references: [neale2019, ross2011, demiranda2021, chen2015, li2017, pullar2017, jung2014, shields2023, yee2020, myung2025, breglio2025, tan2026nicotinamide, fda2019biotin, dreno2001]
+story:
+  - {t: "Most skin supplements aren't worth it", x: "Only a few have useful skin evidence, and none replace sunscreen or topical treatments.", i: pill, c: purple}
+  - {t: "Nicotinamide: narrow use", x: "Cut new non-melanoma skin cancers by 23% in people who'd had at least two. One to discuss with your doctor if you're high risk, not a general supplement.", i: shield, c: blue}
+  - {t: "Collagen: mixed", x: "Trials found better hydration and elasticity, mostly industry-funded. The benefit disappeared in independent or high-quality trials.", i: scales, c: yellow}
+  - {t: "Vitamin D, omega-3, zinc", x: "Vitamin D is worth taking if your levels are low. Omega-3 and zinc for acne: limited evidence.", i: flask, c: teal}
+  - {t: "Overhyped", x: "No evidence biotin helps skin unless you're deficient, and it can interfere with blood tests. 'Beauty multivitamins' tend to underdose. Fix your topical routine first.", i: cross, c: red}
 ---
 
 Supplements are a huge industry. A growing portion of that targets skin health — collagen powders, "beauty vitamins," glow supplements, and skin-specific multivitamins. Most of these products make claims that far exceed their evidence base.
@@ -69,7 +75,7 @@ Most combination supplements marketed for skin health contain subtherapeutic dos
 
 ### Glutathione
 
-While glutathione is a potent endogenous antioxidant, oral glutathione has poor bioavailability — it is largely degraded in the GI tract. Claims about skin lightening from oral glutathione are based on limited, low-quality studies. The evidence does not justify the typically high price.
+Glutathione is an antioxidant the body makes itself. It was long assumed that swallowed glutathione is simply digested, but a 6-month randomised trial found that 250 mg or 1,000 mg a day did raise blood levels, which fell back within a month of stopping (see our [glutathione page](/supplements/glutathione/)). Claims about skin lightening from oral glutathione are based on limited, low-quality studies. The evidence does not justify the typically high price.
 
 ## How supplements interact with your topical routine
 

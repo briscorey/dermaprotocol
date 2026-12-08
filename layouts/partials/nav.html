@@ -10,12 +10,14 @@
 {{- $fams := slice "retinoid" "exfoliant" "antimicrobial" "brightener" "antioxidant" "barrier" "sun" -}}
 {{- $famLabel := dict "retinoid" "Retinoids" "exfoliant" "Exfoliating acids" "antioxidant" "Antioxidants" "barrier" "Barrier & hydration" "brightener" "Brighteners" "antimicrobial" "Acne fighters" "sun" "Sun protection" -}}
 {{- $tools := slice
+  (dict "u" "/skin-quiz/" "n" "Skin Quiz" "d" "4 taps, one morning and evening routine" "i" "question")
   (dict "u" "/best-for/" "n" "Ingredient Finder" "d" "Best ingredients for your concern, ranked" "i" "sparkle")
   (dict "u" "/pregnancy-safe-skincare/" "n" "Pregnancy-Safe List" "d" "Every ingredient: fine, ask first or avoid" "i" "heart")
   (dict "u" "/ingredient-decoder/" "n" "Ingredient Checker" "d" "Is this product OK for me? Paste or snap a label" "i" "list")
   (dict "u" "/my-routine/" "n" "My Routine" "d" "Order, clashes and a weekly plan, saved" "i" "check")
   (dict "u" "/how-skin-works/" "n" "How Skin Works" "d" "13 animated science diagrams" "i" "layers")
   (dict "u" "/routine-builder/" "n" "Routine Builder" "d" "A simple AM and PM routine for your goal" "i" "sun")
+  (dict "u" "/can-i-mix/" "n" "Can I Mix These?" "d" "Pick two, get a green, amber or red light" "i" "check")
   (dict "u" "/stack-checker/" "n" "Stack Checker" "d" "Spot overlaps and irritation risk" "i" "flasks")
   (dict "u" "/protocol-generator/" "n" "Protocol Generator" "d" "10 questions, one personal plan" "i" "flask")
   (dict "u" "/interaction-matrix/" "n" "Interaction Matrix" "d" "Which actives clash, at a glance" "i" "grid")
@@ -31,7 +33,7 @@
   (dict "k" "sup" "n" "Supplements" "u" "/supplements/" "c" "var(--hl-moderate)" "panel" true)
   (dict "k" "pro" "n" "Protocols" "u" "/protocols/" "c" "var(--hl-limited)" "panel" true)
   (dict "k" "cmp" "n" "Compare" "u" "/comparisons/" "c" "var(--dn-blue)" "panel" true "also" (slice "/mix/" "/evidence-scorecard/"))
-  (dict "k" "tools" "n" "Tools" "u" "/best-for/" "c" "var(--dn-lilac)" "panel" true "also" (slice "/how-skin-works/" "/pregnancy-safe-skincare/" "/my-routine/" "/sunscreen-helper/" "/skin-diary/" "/cost-per-active/" "/routine-builder/" "/stack-checker/" "/protocol-generator/" "/ingredient-decoder/" "/interaction-matrix/" "/timeline-tracker/" "/nutrition-scorer/" "/meal-guide/"))
+  (dict "k" "tools" "n" "Tools" "u" "/best-for/" "c" "var(--dn-lilac)" "panel" true "also" (slice "/skin-quiz/" "/how-skin-works/" "/pregnancy-safe-skincare/" "/my-routine/" "/sunscreen-helper/" "/skin-diary/" "/cost-per-active/" "/routine-builder/" "/can-i-mix/" "/stack-checker/" "/protocol-generator/" "/ingredient-decoder/" "/interaction-matrix/" "/timeline-tracker/" "/nutrition-scorer/" "/meal-guide/"))
   (dict "k" "teach" "n" "Teach" "u" "/teach/" "c" "var(--f-barrier-w)")
   (dict "k" "blog" "n" "Blog" "u" "/blog/" "c" "var(--dn-teal)")
   (dict "k" "about" "n" "About" "u" "/about/" "c" "var(--hl-against)" "also" (slice "/methodology/" "/contact/" "/corrections/" "/ask/"))

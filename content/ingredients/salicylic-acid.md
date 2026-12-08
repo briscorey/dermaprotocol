@@ -28,7 +28,7 @@ common_mistakes:
   - "Not moisturising because skin is oily"
 combines_well:
   - "Niacinamide (oil control plus barrier support)"
-  - "Benzoyl peroxide (on alternate applications or different areas)"
+  - "Benzoyl peroxide (at different times of day, as the pair is drying: for example a BP wash in the morning, salicylic acid at night)"
   - "Ceramide moisturiser (to offset potential dryness)"
   - "Sunscreen (essential)"
 combines_poorly:

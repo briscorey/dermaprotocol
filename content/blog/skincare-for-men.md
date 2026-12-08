@@ -8,6 +8,12 @@ reviewed: '2026-12-08'
 tags: ["routine", "guide", "men"]
 read_time: 9
 references: [hughes2013, kafi2007, neale2019, flament2013, myung2025, penttila1975]
+story:
+  - {t: "Three steps, that's it", x: "A gentle cleanser, a moisturiser and SPF 30+ every morning. No 12-step routine needed.", i: list, c: blue}
+  - {t: "Cleanser", x: "Every night, and mornings too if you're oily. Normal or dry skin? A water rinse in the morning is fine. Skip harsh soap bars and menthol.", i: droplet, c: teal}
+  - {t: "Sunscreen every day", x: "The highest-impact step for preventing wrinkles, dark spots and skin cancer. SPF 30–50, last step of the morning.", i: sun, c: yellow}
+  - {t: "Then one active", x: "Once the basics are a habit: niacinamide, retinol, vitamin C or azelaic acid, added one at a time.", i: flask, c: orange}
+  - {t: "Supplements: optional", x: "None are needed for healthy skin. Give your routine 8–12 weeks before judging it.", i: pill, c: green}
 ---
 
 Men's skincare has grown fast. But most men entering skincare face the same problem: an industry optimised for selling 12-step routines, not for explaining what actually works.

@@ -9,6 +9,12 @@ reviewed: '2026-12-08'
 tags: ["routine building", "beginners", "guide"]
 read_time: 10
 references: [hughes2013, reynolds2024, rajkumar2023, neale2019]
+story:
+  - {t: "Start with three steps", x: "Gentle cleanser, moisturiser and SPF 30+ every morning. That's the whole foundation.", i: list, c: teal}
+  - {t: "Sunscreen matters most", x: "The most evidence-backed step. In a four-and-a-half-year trial, daily users showed no detectable increase in skin ageing.", i: sun, c: yellow}
+  - {t: "Then one active for your goal", x: "Retinoid for ageing, benzoyl peroxide for acne, vitamin C and azelaic acid for dark spots, niacinamide for sensitive skin.", i: flask, c: purple}
+  - {t: "One at a time", x: "Give each new active 8–12 weeks before adding another. Add two at once and you can't tell which caused a reaction.", i: clock, c: blue}
+  - {t: "Be patient", x: "4–6 weeks for first changes, 8–12 weeks for real improvement, 3–6+ months for anti-ageing.", i: check, c: pink}
 ---
 
 ## The problem with most skincare advice

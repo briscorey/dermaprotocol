@@ -33,7 +33,7 @@ common_mistakes:
 combines_well:
   - "Hyaluronic acid (hydration + peptide signalling)"
   - "Niacinamide (barrier support + peptide signalling)"
-  - "Retinoids (different collagen pathways — on alternate nights or AM peptide / PM retinoid)"
+  - "Retinoids (different collagen pathways; fine in the same routine, or peptides in the morning and the retinoid at night if your skin is sensitive)"
   - "Ceramide moisturisers (seal peptides in)"
 combines_poorly:
   - "Vitamin C (specifically with copper peptides — copper can oxidise L-ascorbic acid)"

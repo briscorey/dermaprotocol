@@ -1,21 +1,27 @@
-{{/* Evidence graded per outcome (front matter `evidence:` list of {outcome, grade, note, refs}) */}}
+{{/* Evidence graded per outcome (front matter `evidence:` list of {outcome, grade, note, refs}).
+     Each grade is shown as its label plus a colour meter (strong green, moderate yellow, limited orange,
+     emerging grey, against coral). Meters are drawn full by CSS and only animate (fill on scroll into view)
+     when JS runs and the reader has not asked for reduced motion; see assets/css/meters.css. */}}
 {{ $page := . }}
+{{ $lvl := dict "strong" 4 "moderate" 3 "limited" 2 "emerging" 1 "against" 4 }}
 {{ with .Params.evidence }}
 <div class="detail-section reveal" id="evidence-by-outcome">
   <h2 class="detail-section__title">Evidence by Outcome</h2>
   <div class="detail-section__body">
     <p class="body--sm" style="color:var(--text-muted);margin-bottom:var(--sp-4)">Grades apply to each outcome, not to the ingredient as a whole. <a href="/methodology/#our-evidence-grading-system">What the grades mean</a>.</p>
-    <table class="ev-table">
+    <table class="ev-table ev-table--meters">
       <thead><tr><th scope="col">Outcome</th><th scope="col">Evidence</th></tr></thead>
       <tbody>
       {{ range . }}
-        <tr>
+        {{ $n := index $lvl .grade | default 1 }}{{ $label := cond (eq .grade "against") "Evidence against" (.grade | humanize) }}
+        <tr class="ev-row ev-row--{{ .grade }}">
           <td><strong>{{ .outcome }}</strong>{{ partial "cite.html" (dict "page" $page "keys" .refs) }}{{ with .note }}<br><span style="color:var(--text-secondary)">{{ . | markdownify }}</span>{{ end }}</td>
-          <td><span class="grade grade--{{ .grade }}">{{ if eq .grade "against" }}Evidence against{{ else }}{{ .grade | humanize }}{{ end }}</span></td>
+          <td class="ev-cell"><span class="ev-meter ev-meter--{{ .grade }}" data-meter><span class="grade grade--{{ .grade }}">{{ $label }}</span><span class="ev-meter__track" aria-hidden="true">{{ range seq 4 }}<span class="ev-meter__seg{{ if le . $n }} is-on{{ end }}"></span>{{ end }}</span></span></td>
         </tr>
       {{ end }}
       </tbody>
     </table>
   </div>
 </div>
+{{ partial "meters-js.html" . }}
 {{ end }}

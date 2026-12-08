@@ -15,6 +15,7 @@
 <div class="detail-content">
   <div class="container--narrow prose fam--retinoid">
     {{ partial "quick-answer.html" . }}
+    {{ partial "story.html" . }}
     {{ with .Params.hype }}{{ $names := dict "strong" "Strong" "moderate" "Moderate" "limited" "Limited" "emerging" "Emerging" "against" "Evidence against" }}{{ $lv := index (dict "strong" 4 "moderate" 3 "limited" 2 "emerging" 1 "against" 0) .grade }}
     <div class="hype" style="--g:var(--hl-{{ .grade }})">
       <span class="hype__stamp">Hype check</span>

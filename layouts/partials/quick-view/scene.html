@@ -1,0 +1,65 @@
+{{- /* Small animated illustration for step 1 of the 60-second view. Decorative only (aria-hidden).
+  Input: the model's scene dict {kind, icon?, sides?, picks?}. Motion is CSS-only and switched off under prefers-reduced-motion;
+  every scene's resting frame is a complete picture. */ -}}
+{{- $k := .kind -}}
+{{- $icons := dict "retinoid" "moon" "exfoliant" "sparkle" "antioxidant" "citrus" "barrier" "bricks" "brightener" "gem" "antimicrobial" "microbe" "sun" "sun" "supplement" "pill" -}}
+<div class="qs qs--{{ $k }}" aria-hidden="true">
+{{- if eq $k "vs" -}}
+  {{- $a := index .sides 0 }}{{ $b := index .sides 1 | default $a -}}
+  <div class="qs-vs">
+    <span class="qs-vs__side"><span class="qs-vs__blob qs-vs__blob--a">{{ partial "doodle.html" (dict "n" $a.icon "size" 40) }}</span><span class="qs-vs__n">{{ $a.name }}</span></span>
+    <span class="qs-vs__x">vs</span>
+    <span class="qs-vs__side"><span class="qs-vs__blob qs-vs__blob--b">{{ partial "doodle.html" (dict "n" $b.icon "size" 40) }}</span><span class="qs-vs__n">{{ $b.name }}</span></span>
+  </div>
+{{- else if eq $k "podium" -}}
+  <div class="qs-pod">
+    {{- $order := slice 1 0 2 }}{{ $h := slice 62 84 46 -}}
+    {{- range $j, $i := $order }}{{ with index $.picks $i -}}
+    <span class="qs-pod__bar" style="--h:{{ index $h $j }}%;--g:var(--hl-{{ .grade }});--d:{{ mul $j 120 }}ms"><b>{{ add $i 1 }}</b></span>
+    {{- end }}{{ end -}}
+  </div>
+{{- else -}}
+  <svg class="qs-svg" viewBox="0 0 200 130" preserveAspectRatio="xMidYMax meet">
+    {{- if eq $k "plan" -}}
+      <rect class="qs-card" x="38" y="10" width="124" height="112" rx="12"/>
+      <rect class="qs-clip" x="80" y="4" width="40" height="14" rx="6"/>
+      {{- range $i, $y := slice 38 66 94 }}
+      <rect class="qs-box" x="54" y="{{ $y }}" width="18" height="18" rx="5"/>
+      <path class="qs-tick" style="--d:{{ mul $i 500 }}ms" d="M57 {{ add $y 9 }} l5 5 l9 -11"/>
+      <rect class="qs-line" x="82" y="{{ add $y 6 }}" width="{{ index (slice 64 52 58) $i }}" height="6" rx="3"/>
+      {{- end -}}
+    {{- else -}}
+      {{- /* skin, three layers */ -}}
+      <rect class="qs-l3" x="0" y="108" width="200" height="22"/>
+      <path class="qs-l2" d="M0 94 Q50 88 100 94 T200 94 V110 H0Z"/>
+      <path class="qs-l1" d="M0 80 Q25 74 50 80 T100 80 T150 80 T200 80 V96 H0Z"/>
+      {{- if eq $k "retinoid" -}}
+        {{- range $i, $x := slice 30 70 110 150 }}<circle class="qs-cell" style="--d:{{ mul $i 450 }}ms" cx="{{ $x }}" cy="118" r="7"/>{{ end -}}
+      {{- else if eq $k "exfoliant" -}}
+        {{- range $i, $x := slice 22 62 102 142 }}<rect class="qs-flake" style="--d:{{ mul $i 380 }}ms" x="{{ $x }}" y="70" width="20" height="8" rx="4"/>{{ end -}}
+      {{- else if eq $k "antioxidant" -}}
+        <path class="qs-shield" d="M8 66 Q100 34 192 66"/>
+        {{- range $i, $x := slice 40 92 144 }}<path class="qs-rad" style="--d:{{ mul $i 520 }}ms" d="M{{ $x }} 6 l6 7 l-6 7 l6 7"/>{{ end -}}
+      {{- else if eq $k "barrier" -}}
+        {{- range $i, $x := slice 6 54 102 150 }}<rect class="qs-brick" style="--d:{{ mul $i 160 }}ms" x="{{ $x }}" y="62" width="44" height="14" rx="4"/>{{ end -}}
+        {{- range $i, $x := slice 30 78 126 }}<rect class="qs-brick qs-brick--2" style="--d:{{ add 640 (mul $i 160) }}ms" x="{{ $x }}" y="45" width="44" height="14" rx="4"/>{{ end -}}
+        {{- range $i, $x := slice 40 100 160 }}<circle class="qs-drop" style="--d:{{ mul $i 300 }}ms" cx="{{ $x }}" cy="102" r="5"/>{{ end -}}
+      {{- else if eq $k "brightener" -}}
+        {{- range $i, $p := slice (slice 36 86 8) (slice 84 82 6) (slice 128 88 9) (slice 168 83 5) }}<circle class="qs-spot" style="--d:{{ mul $i 300 }}ms" cx="{{ index $p 0 }}" cy="{{ index $p 1 }}" r="{{ index $p 2 }}"/>{{ end -}}
+        <path class="qs-glint" d="M100 18 l4 12 l12 4 l-12 4 l-4 12 l-4 -12 l-12 -4 l12 -4z"/>
+      {{- else if eq $k "antimicrobial" -}}
+        <path class="qs-pore" d="M78 79 Q84 80 86 92 Q90 116 100 116 Q110 116 114 92 Q116 80 122 79"/>
+        {{- range $i, $p := slice (slice 96 102) (slice 106 96) (slice 100 88) }}<circle class="qs-bug" style="--d:{{ mul $i 350 }}ms" cx="{{ index $p 0 }}" cy="{{ index $p 1 }}" r="6"/>{{ end -}}
+      {{- else if eq $k "sun" -}}
+        <rect class="qs-spf" x="0" y="64" width="200" height="12" rx="6"/>
+        <circle class="qs-sunb" cx="34" cy="26" r="14"/>
+        {{- range $i, $x := slice 70 110 150 }}<circle class="qs-ray" style="--d:{{ mul $i 400 }}ms" cx="{{ $x }}" cy="20" r="5"/>{{ end -}}
+      {{- else if eq $k "supplement" -}}
+        <g class="qs-pill"><rect x="18" y="16" width="46" height="22" rx="11"/><path d="M41 16 V38"/></g>
+        {{- range $i, $x := slice 0 1 2 3 }}<circle class="qs-dot" style="--d:{{ mul $i 420 }}ms;--x:{{ add 30 (mul $i 32) }}px" cx="41" cy="44" r="4.5"/>{{ end -}}
+      {{- end -}}
+    {{- end -}}
+  </svg>
+  <span class="qs__ico">{{ partial "doodle.html" (dict "n" (.icon | default (index $icons $k) | default "magnifier") "size" 34) }}</span>
+{{- end -}}
+</div>

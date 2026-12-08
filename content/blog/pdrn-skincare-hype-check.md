@@ -22,6 +22,12 @@ faq:
   - q: "Are PDRN injections the same as PDRN serum?"
     a: "No. Injections put polynucleotides straight into the skin, and most of the cosmetic evidence comes from them. A serum has to get large DNA fragments through the skin barrier first."
 related: ["/best-for/fine-lines/", "/ingredients/retinal/", "/blog/exosomes-skincare-hype-check/", "/ingredients/peptides/"]
+story:
+  - {t: "PDRN: hype check", x: "'Salmon DNA': short DNA fragments, usually from salmon or trout, now in serums, creams, eye creams and masks.", i: molecule, c: pink}
+  - {t: "Real medical history", x: "Doctors use it, mostly by injection, for wounds that heal poorly. Injected polynucleotides look promising, but in only nine low or moderate quality studies.", i: flask, c: blue}
+  - {t: "Creams: one study", x: "A 28-day eye cream trial beat 0.1% retinol. But it's one short study, several authors work for the makers, and retinol needs months to work.", i: magnifier, c: yellow}
+  - {t: "Grade: emerging", x: "Not snake oil, and it seems well tolerated. For creams and serums, the evidence is one short, company-linked trial.", i: scales, c: orange}
+  - {t: "Don't swap your basics", x: "Like it and can afford it? No evidence of harm. Just don't drop a retinoid or sunscreen for it: they have decades of evidence.", i: sun, c: green}
 ---
 
 ## What PDRN is
