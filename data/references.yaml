@@ -83,6 +83,7 @@ chen2015:
   year: 2015
 clark1996:
   authors: Clark LC, et al.
+  doi: 10.1001/jama.1996.03540240035027
   journal: JAMA
   pmid: '8971064'
   title: Effects of selenium supplementation for cancer prevention in patients with carcinoma of the skin. A randomized controlled trial. Nutritional Prevention of Cancer Study Group
@@ -733,7 +734,7 @@ sorg2006:
   type: Review
   year: 2006
 creidi1999:
-  authors: Creidi P, et al.
+  authors: Creidi P, Humbert P
   doi: 10.1159/000051379
   journal: Dermatology
   pmid: '10473961'
