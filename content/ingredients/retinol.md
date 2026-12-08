@@ -15,7 +15,7 @@ best_use_cases:
   - "Mild acne (comedonal)"
   - "Some improvement in pigmentation over time"
 who_benefits: "Adults concerned with signs of ageing, rough texture, or mild acne. Not ideal for very sensitive or barrier-compromised skin without careful introduction. Wondering about bakuchiol, the plant-based alternative? See [Retinol vs Bakuchiol](/comparisons/retinol-vs-bakuchiol/)."
-caution_profile: "Retinol causes irritation, dryness, and peeling during the adjustment period (retinisation). Start with a low concentration (0.25-0.3%) 2-3 nights per week. Always use sunscreen the following day. Not recommended during pregnancy."
+caution_profile: "In the EU, cosmetics have been limited since 2025 to 0.3% retinol (0.05% in body lotions), so stronger products are not sold there. Retinol causes irritation, dryness, and peeling during the adjustment period (retinisation). Start with a low concentration (0.25-0.3%) 2-3 nights per week. Always use sunscreen the following day. Not recommended during pregnancy."
 common_mistakes:
   - "Starting with a high concentration too quickly"
   - "Applying to damp or freshly-exfoliated skin"
@@ -31,16 +31,17 @@ combines_poorly:
   - "Vitamin C at low pH in the same step (use AM/PM split instead)"
 timeline: "Initial retinisation (dryness, peeling) may occur in weeks 1-4. Texture improvements often visible by 8-12 weeks. Anti-ageing benefits build over 3-6+ months of consistent use."
 disclaimer: "Retinol can cause significant irritation if misused. Start low and slow. Consult a dermatologist, especially if you have sensitive skin or are considering prescription retinoids."
-reviewed: 2026-12-03
+reviewed: 2026-12-08
 evidence:
   - outcome: "Fine wrinkles and rough texture"
     grade: moderate
-    note: "Good-quality trials exist, but fewer and smaller than for prescription tretinoin."
-    refs: [kafi2007, milosheska2022]
+    note: "Good-quality trials exist (for example 36 older adults, 0.4% on the arms for 24 weeks), but they are fewer and smaller than for prescription tretinoin."
+    refs: [kafi2007, milosheska2022, mambwe2025]
   - outcome: "Acne"
     grade: limited
-    refs: [milosheska2022]
-references: [kafi2007, milosheska2022, rau2024]
+    note: "Very few trials. Acne guidelines recommend prescription retinoids (tretinoin, adapalene, tazarotene, trifarotene), not retinol."
+    refs: [reynolds2024]
+references: [kafi2007, milosheska2022, mambwe2025, reynolds2024, eu2024996, rau2024]
 safety:
   pregnancy: "Not recommended. Topical retinoids are avoided in pregnancy as a precaution: oral retinoids cause birth defects, and although very little of a topical retinoid is absorbed, safety has not been proven. If you become pregnant while using it, stop and tell your doctor. Ask before using it while breastfeeding."
   conditions: "Rosacea, eczema or very sensitive skin. Avoid the eye area at first, and broken or sunburned skin."

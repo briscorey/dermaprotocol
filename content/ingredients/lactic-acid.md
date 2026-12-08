@@ -33,15 +33,17 @@ combines_poorly:
   - "Benzoyl peroxide in the same step"
 timeline: "Smoother texture within 2–4 weeks. Brightness and mild pigmentation improvement at 6–8 weeks. Consistent use over 3+ months for best results."
 disclaimer: "Lactic acid increases sun sensitivity. Always use broad-spectrum SPF 30+ when using AHA products. Discontinue if persistent irritation, redness, or peeling occurs."
-reviewed: 2026-12-03
+reviewed: 2026-12-08
 evidence:
   - outcome: "Gentle exfoliation and smoother texture"
     grade: moderate
-    refs: [tang2018]
+    note: "A 22-week randomised trial of 8% cream in 74 women found modest improvement in sun-damaged skin."
+    refs: [stiller1996, tang2018]
   - outcome: "Hydration of dry skin"
     grade: moderate
-    refs: [tang2018]
-references: [tang2018, ly2023]
+    note: "Trials are mostly of 5–12% lactate body lotions for very dry skin, not facial exfoliating serums."
+    refs: [dahl1983, tang2018]
+references: [stiller1996, dahl1983, tang2018, ly2023]
 safety:
   pregnancy: "Low-strength lactic acid products are generally considered low risk in pregnancy. Check with your doctor or midwife before peels."
   conditions: "Rosacea, eczema, darker skin tones prone to dark marks, and anyone already using a retinoid."

@@ -31,11 +31,11 @@ combines_poorly:
   - "Benzoyl peroxide (may oxidise vitamin C on contact)"
 timeline: "Brightening effects may be noticeable within 4-8 weeks. Full antioxidant and collagen benefits develop over 3-6+ months of consistent AM use."
 disclaimer: "Vitamin C is not a sunscreen replacement. Always use broad-spectrum SPF alongside vitamin C for photoprotection."
-reviewed: 2026-12-03
+reviewed: 2026-12-08
 evidence:
   - outcome: "Photoageing (fine lines, roughness)"
     grade: moderate
-    note: "Small trials (139 people across seven trials in one review), but fairly consistent."
+    note: "Small trials (one review found seven, with 139 people in total, covering photoageing and melasma), but fairly consistent."
     refs: [humbert2003, correia2023]
   - outcome: "Dark spots and melasma"
     grade: limited

@@ -2,10 +2,10 @@
 date: 2026-03-18
 title: "Salicylic Acid (BHA)"
 seo_title: "Salicylic Acid (BHA) for Blackheads and Pores: What It Does"
-description: "The oil-soluble exfoliant that penetrates pores. First-line OTC treatment for blackheads and oily skin."
+description: "The oil-soluble exfoliant that penetrates pores. A go-to over-the-counter option for blackheads and oily skin."
 seo_description: "Salicylic acid (BHA) is an oil-soluble exfoliant that gets into pores: moderate evidence for blackheads and whiteheads, limited for inflamed acne."
 category: "Beta Hydroxy Acid"
-summary: "Salicylic acid is the beta hydroxy acid (BHA) used in skincare and a first-line over-the-counter treatment for blackheads. It is lipophilic (oil-soluble), so it can penetrate into pores to dissolve sebum plugs and dead cell buildup. It has moderate evidence for comedonal acne (blackheads, whiteheads) and limited evidence for inflammatory acne."
+summary: "Salicylic acid is the beta hydroxy acid (BHA) used in skincare and a common over-the-counter treatment for blackheads, conditionally recommended in acne guidelines. It is lipophilic (oil-soluble), so it can penetrate into pores to dissolve sebum plugs and dead cell buildup. It has moderate evidence for comedonal acne (blackheads, whiteheads) and limited evidence for inflammatory acne."
 evidence_strength: "moderate"
 tags: ["topical", "acne", "exfoliant"]
 what_it_does: |
@@ -37,7 +37,7 @@ combines_poorly:
   - "Multiple low-pH actives simultaneously"
 timeline: "Blackhead reduction may be visible within 2–4 weeks. Ongoing use is required to maintain results — comedones return when salicylic acid is stopped. Inflammatory acne improvement at 4–8 weeks."
 disclaimer: "This is educational content. For persistent or severe acne, consult a dermatologist. OTC salicylic acid is generally safe but may not be sufficient for all acne types."
-reviewed: 2026-12-03
+reviewed: 2026-12-08
 evidence:
   - outcome: "Blackheads and whiteheads"
     grade: moderate
@@ -57,7 +57,7 @@ faq:
   - q: "Is salicylic acid a BHA?"
     a: "Yes. Salicylic acid is the beta hydroxy acid (BHA) used in skincare, so \"BHA\" on a label almost always means salicylic acid. Unlike AHAs such as glycolic acid, it is oil-soluble, so it can get into the oily lining of pores."
   - q: "Does salicylic acid remove blackheads?"
-    a: "Yes. It is a first-line over-the-counter treatment for blackheads, with moderate evidence: it dissolves the plug of oil and dead cells inside the pore. Reduction is often visible in 2–4 weeks, but blackheads return if you stop, so it needs ongoing use."
+    a: "Yes. It is a common over-the-counter treatment for blackheads, with moderate evidence: it dissolves the plug of oil and dead cells inside the pore. Reduction is often visible in 2–4 weeks, but blackheads return if you stop, so it needs ongoing use."
   - q: "What concentration of salicylic acid works best for blackheads?"
     a: "0.5–2%, the standard over-the-counter range; 2% is the usual maximum and there is no need to go higher at home. Once a day is usually enough, and a few times a week is a sensible start if your skin is dry or sensitive."
   - q: "Does salicylic acid help with whiteheads?"

@@ -15,7 +15,7 @@ what_it_does: |
   - **Chemical (organic) filters** — Absorb UV radiation and convert it to heat. Examples: avobenzone, homosalate, octisalate, newer generation filters like Tinosorb S/M, Uvinul A Plus, mexoryl SX/XL.
   - **Mineral (inorganic) filters** — Zinc oxide and titanium dioxide. Despite the "physical blocker" label, they protect mainly by absorbing UV; lab measurements show they reflect only about 4–5% of it ([Mineral vs Chemical Sunscreen](/comparisons/mineral-vs-chemical-sunscreen/)). Better tolerated by sensitive/reactive skin. Zinc oxide provides the broadest single-filter UVA protection.
 
-  Modern European and Asian sunscreens typically offer superior UVA protection compared to US-market products, due to access to newer-generation filters (Tinosorb S, Tinosorb M, Uvinul A Plus) not yet approved by the FDA.
+  Modern European and Asian sunscreens typically offer stronger UVA protection than US-market products because they can use newer filters. In June 2026 the FDA added bemotrizinol (Tinosorb S, up to 6%) to its permitted list, the first new US sunscreen filter since the late 1990s; others such as Tinosorb M and Uvinul A Plus are still not permitted in the US.
 
   **The single most important variable is application amount and reapplication frequency**, not SPF number. Most people apply 25–50% of the tested amount, dramatically reducing actual protection.
 best_use_cases:
@@ -42,14 +42,15 @@ combines_poorly:
   - "Nothing — sunscreen is universally compatible. Apply as the LAST step of skincare, before makeup"
 timeline: "Protection is immediate upon application. Photoageing prevention is cumulative — consistent daily use for years produces dramatically less ageing than inconsistent use. In a randomised trial in Australia, adults who applied sunscreen daily for four and a half years showed no detectable increase in skin ageing, unlike those who used it only when they chose to."
 disclaimer: "Sunscreen reduces but does not eliminate UV exposure. Seek shade during peak UV hours (10am–4pm). Wear protective clothing when possible. No sunscreen provides 100% protection. Examine unusual moles or skin changes with a dermatologist."
-reviewed: 2026-12-03
+reviewed: 2026-12-08
 evidence:
   - outcome: "Preventing photoageing"
     grade: strong
     refs: [hughes2013]
   - outcome: "Preventing squamous cell skin cancer"
-    grade: strong
-    refs: [green2011]
+    grade: moderate
+    note: "One large Australian trial (1,621 adults): daily sunscreen cut the number of squamous cell cancers by about 40%, an effect still seen 8 years later. Guidelines agree, but it is the only randomised trial."
+    refs: [green1999, vanderpols2006]
   - outcome: "Preventing melanoma"
     grade: moderate
     note: "Daily use halved melanoma in a long-term trial, though the result was borderline for melanoma overall."
@@ -58,7 +59,7 @@ evidence:
     grade: against
     note: "Real-world studies mostly find no effect on vitamin D levels."
     refs: [neale2019]
-references: [hughes2013, green2011, neale2019]
+references: [hughes2013, green1999, vanderpols2006, green2011, neale2019, fdabemotrizinol2026]
 safety:
   pregnancy: "Sunscreen is safe and recommended in pregnancy, when pigmentation (melasma) is more likely. Mineral filters suit sensitive skin."
   conditions: "Babies under 6 months should be kept out of direct sun rather than relying on sunscreen."

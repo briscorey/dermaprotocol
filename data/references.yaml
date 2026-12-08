@@ -1450,3 +1450,111 @@ odszinc:
   type: Fact sheet
   url: https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/
   year: 2026
+# --- added by audit-ingredients ---
+draelos2006niacinamide:
+  authors: Draelos ZD, Matsubara A, Smiles K
+  doi: 10.1080/14764170600717704
+  journal: J Cosmet Laser Ther
+  pmid: '16766489'
+  title: The effect of 2% niacinamide on facial sebum production
+  type: Randomized Controlled Trial
+  year: 2006
+green1999:
+  authors: Green A, et al.
+  doi: 10.1016/S0140-6736(98)12168-2
+  journal: Lancet
+  pmid: '10475183'
+  title: 'Daily sunscreen application and betacarotene supplementation in prevention of basal-cell and squamous-cell carcinomas of the skin: a randomised controlled trial'
+  type: Randomized Controlled Trial
+  year: 1999
+vanderpols2006:
+  authors: van der Pols JC, et al.
+  doi: 10.1158/1055-9965.EPI-06-0352
+  journal: Cancer Epidemiol Biomarkers Prev
+  pmid: '17132769'
+  title: Prolonged prevention of squamous cell carcinoma of the skin by regular sunscreen use
+  type: Randomized Controlled Trial
+  year: 2006
+stiller1996:
+  authors: Stiller MJ, et al.
+  journal: Arch Dermatol
+  pmid: '8651713'
+  title: 'Topical 8% glycolic acid and 8% L-lactic acid creams for the treatment of photodamaged skin. A double-blind vehicle-controlled clinical trial'
+  type: Randomized Controlled Trial
+  year: 1996
+dahl1983:
+  authors: Dahl MV, Dahl AC
+  journal: Arch Dermatol
+  pmid: '6336928'
+  title: '12% lactate lotion for the treatment of xerosis. A double-blind clinical evaluation'
+  type: Randomized Controlled Trial
+  year: 1983
+mills1986:
+  authors: Mills OH, et al.
+  doi: 10.1111/j.1365-4362.1986.tb04534.x
+  journal: Int J Dermatol
+  pmid: '2948929'
+  title: Comparing 2.5%, 5%, and 10% benzoyl peroxide on inflammatory acne vulgaris
+  type: Controlled Clinical Trial
+  year: 1986
+sarkar2016:
+  authors: Sarkar R, et al.
+  doi: 10.1097/DSS.0000000000000642
+  journal: Dermatol Surg
+  pmid: '26859648'
+  title: Comparative Evaluation of Efficacy and Tolerability of Glycolic Acid, Salicylic Mandelic Acid, and Phytic Acid Combination Peels in Melasma
+  type: Randomized Controlled Trial
+  year: 2016
+calacattawi2024:
+  authors: Calacattawi R, et al.
+  doi: 10.1080/09546634.2024.2361106
+  journal: J Dermatolog Treat
+  pmid: '38843906'
+  title: 'Tranexamic acid as a therapeutic option for melasma management: meta-analysis and systematic review of randomized controlled trials'
+  type: Meta-Analysis
+  year: 2024
+liang2024txa:
+  authors: Liang R, et al.
+  doi: 10.1111/jocd.16104
+  journal: J Cosmet Dermatol
+  pmid: '38059683'
+  title: 'Comparative efficacy and safety of tranexamic acid for melasma by different administration methods: A systematic review and network meta-analysis'
+  type: Network Meta-Analysis
+  year: 2024
+lactmedtretinoin:
+  authors: Drugs and Lactation Database (LactMed)
+  journal: National Institute of Child Health and Human Development (revised 15 October 2024)
+  pmid: '30000479'
+  title: Tretinoin
+  type: Drug information database
+  url: https://www.ncbi.nlm.nih.gov/books/NBK501419/
+  year: 2024
+fdabenzene2025:
+  authors: US Food and Drug Administration
+  journal: FDA Drug Alerts and Statements (11 March 2025)
+  title: Limited number of voluntary recalls initiated after FDA testing of acne products for benzene; findings show
+  type: Regulatory safety communication
+  url: https://www.fda.gov/drugs/drug-alerts-and-statements/limited-number-voluntary-recalls-initiated-after-fda-testing-acne-products-benzene-findings-show
+  year: 2025
+fdabemotrizinol2026:
+  authors: US Food and Drug Administration
+  journal: FDA press announcement (9 June 2026)
+  title: FDA expands sunscreen options for the first time in 20 years
+  type: Regulatory information
+  url: https://www.fda.gov/news-events/press-announcements/fda-expands-sunscreen-options-first-time-20-years
+  year: 2026
+eu2024996:
+  authors: European Commission
+  journal: Official Journal of the European Union
+  title: Commission Regulation (EU) 2024/996 amending Regulation (EC) No 1223/2009 as regards the use of Vitamin A, Alpha-Arbutin and Arbutin and certain substances with potential endocrine disrupting properties in cosmetic products
+  type: Regulation
+  url: https://eur-lex.europa.eu/eli/reg/2024/996/oj
+  year: 2024
+vanzuuren2015rosacea:
+  authors: van Zuuren EJ, et al.
+  doi: 10.1002/14651858.CD003262.pub5
+  journal: Cochrane Database Syst Rev
+  pmid: '25919144'
+  title: Interventions for rosacea
+  type: Systematic Review
+  year: 2015

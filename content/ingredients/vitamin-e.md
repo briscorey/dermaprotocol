@@ -10,14 +10,14 @@ tags: ["topical", "antioxidant", "barrier support"]
 what_it_does: |
   Vitamin E sits within cell membranes where it neutralises lipid peroxyl radicals, protecting polyunsaturated fatty acids from oxidative chain reactions. This is particularly relevant for UV-induced damage, as UV radiation generates free radicals that attack cell membrane lipids.
 
-  The most important mechanism for skincare: vitamin E and vitamin C regenerate each other. Vitamin C (water-soluble) donates an electron to oxidised vitamin E (fat-soluble), restoring its antioxidant capacity. This is why the combination of vitamin C + vitamin E + ferulic acid (the "CE Ferulic" approach, originally patented by SkinCeuticals) provides significantly greater photoprotection than any of these ingredients alone. The classic Duke University study showed this combination increased UV protection eightfold.
+  The most important mechanism for skincare: vitamin E and vitamin C regenerate each other. Vitamin C (water-soluble) donates an electron to oxidised vitamin E (fat-soluble), restoring its antioxidant capacity. This is the idea behind vitamin C + vitamin E + ferulic acid serums (a formula developed at Duke University). In the classic Duke study on pig skin, 15% vitamin C with 1% vitamin E gave about fourfold protection against UV redness, and adding ferulic acid raised this to about eightfold; this is not the same as an SPF, and human trials are scarce.
 best_use_cases:
   - "Synergistic photoprotection when combined with vitamin C and ferulic acid"
   - "Barrier protection and moisturisation"
   - "Post-inflammatory skin recovery"
   - "Scar maturation support (mixed evidence)"
 who_benefits: "Virtually everyone — vitamin E is a beneficial supporting ingredient in most routines. Particularly valuable for those using a vitamin C + E + ferulic acid serum for maximum antioxidant photoprotection."
-caution_profile: "Generally well tolerated. Pure tocopherol at high concentrations can cause contact dermatitis in a small subset of people (a small minority of people). Tocopheryl acetate (a common derivative) has occasionally been associated with irritation in some formulations. If vitamin E products consistently cause breakouts, you may be in this minority."
+caution_profile: "Generally well tolerated. Pure tocopherol at high concentrations can cause contact dermatitis in a small minority of people. Tocopheryl acetate (a common derivative) has occasionally been associated with irritation in some formulations. If vitamin E products consistently irritate your skin or cause breakouts, choose products without it."
 common_mistakes:
   - "Using vitamin E oil directly on fresh wounds or surgical scars (evidence does not support this, and may worsen outcomes)"
   - "Applying pure vitamin E oil as a standalone facial treatment (too heavy for most skin types, not well-absorbed at high concentrations)"
@@ -32,16 +32,17 @@ combines_poorly:
   - "Pure vitamin E oil may cause breakouts in comedogenic-prone individuals"
 timeline: "Antioxidant protection is immediate when applied. Vitamin E does not produce visible 'results' like a retinoid or brightening agent — its value is in protecting skin from damage over time. Think of it as insurance rather than treatment."
 disclaimer: "Vitamin E is a supporting antioxidant ingredient. It does not treat specific skin conditions. For optimal photoprotection, combine with vitamin C and sunscreen."
-reviewed: 2026-12-03
+reviewed: 2026-12-08
 evidence:
   - outcome: "Antioxidant protection, combined with vitamin C"
     grade: limited
-    refs: [keen2016]
+    note: "The best-known evidence is from pig skin; there are few human trials."
+    refs: [keen2016, lin2005]
   - outcome: "Improving scars"
     grade: against
     note: "Trials have not shown a benefit, and vitamin E can cause contact dermatitis."
     refs: [keen2016]
-references: [keen2016]
+references: [keen2016, lin2005]
 safety:
   pregnancy: "Topical vitamin E is considered low risk in pregnancy."
 faq:

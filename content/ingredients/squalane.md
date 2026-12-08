@@ -8,7 +8,7 @@ summary: "Squalane is the hydrogenated (stable) form of squalene, a lipid natura
 evidence_strength: "limited"
 tags: ["topical", "barrier support", "hydration", "beginner-friendly"]
 what_it_does: |
-  Squalane works as an emollient — it fills the spaces between skin cells, smoothing the surface and reducing transepidermal water loss (TEWL). Because squalane is bioidentical to squalene (which constitutes 10–12% of skin surface lipids), it integrates seamlessly into the skin's existing lipid structure without disrupting barrier function.
+  Squalane works as an emollient — it fills the spaces between skin cells, smoothing the surface and reducing transepidermal water loss (TEWL). Because squalane closely resembles squalene (which makes up about 13% of human sebum), it blends well into the skin's existing lipid structure without disrupting barrier function.
 
   Key distinction: squalene (with an 'e') is the naturally occurring, unsaturated form that oxidises quickly. Squalane (with an 'a') is the hydrogenated, fully saturated version used in skincare — it is shelf-stable and does not oxidise on skin. Modern squalane is typically derived from sugarcane or olives rather than shark liver oil.
 best_use_cases:
@@ -35,7 +35,7 @@ combines_poorly:
   - "Silicone-heavy products (may pill when layered)"
 timeline: "Barrier support and moisture retention improvements are often noticeable within days. Squalane is not an active — it does not 'treat' anything. Its value is in maintaining the conditions that allow active ingredients to work and keeping the barrier healthy."
 disclaimer: "Squalane is a cosmetic emollient, not an active treatment. It supports skin barrier function but does not treat specific skin conditions. It is a vehicle and protector, not a cure."
-reviewed: 2026-12-03
+reviewed: 2026-12-08
 evidence:
   - outcome: "Moisturising and softening skin"
     grade: limited

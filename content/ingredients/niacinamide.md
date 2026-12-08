@@ -30,13 +30,14 @@ combines_poorly:
   - "Vitamin C at very low pH (older concern, generally fine in modern formulations)"
 timeline: "Visible improvements in texture (and, for some people, oiliness) may appear within 4–8 weeks. Pigmentation changes are typically slower, often 8-12+ weeks."
 disclaimer: "This is educational content. Results vary between individuals. Consult a dermatologist for personalised advice."
-reviewed: 2026-12-03
+reviewed: 2026-12-08
 evidence:
   - outcome: "Signs of ageing (fine lines, blotchiness, texture)"
     grade: moderate
     refs: [bissett2005]
   - outcome: "Dark spots"
     grade: moderate
+    note: "Small trials in Japanese women (18 and 120 people), run by the manufacturer."
     refs: [hakozaki2002]
   - outcome: "Acne"
     grade: limited
@@ -44,8 +45,9 @@ evidence:
     refs: [liu2020cochrane, reynolds2024]
   - outcome: "Oil control"
     grade: limited
-    refs: [bissett2005]
-references: [bissett2005, hakozaki2002, liu2020cochrane, reynolds2024]
+    note: "One manufacturer-linked study of 2% niacinamide over 4–6 weeks: sebum fell in the Japanese group, while in the US group only surface oil (not sebum output) fell."
+    refs: [draelos2006niacinamide]
+references: [bissett2005, hakozaki2002, liu2020cochrane, reynolds2024, draelos2006niacinamide]
 safety:
   pregnancy: "Topical niacinamide is considered low risk in pregnancy and breastfeeding."
 ---
