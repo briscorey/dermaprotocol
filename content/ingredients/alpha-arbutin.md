@@ -64,4 +64,7 @@ faq:
     a: "There is little safety data in pregnancy or breastfeeding, so ask your doctor or pharmacist before using it."
 quick:
   what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
+classroom:
+  analogy: "Melanin is made on a tiny production line, and an enzyme called tyrosinase is the worker at the start of it. Alpha arbutin is hydroquinone wearing a sugar backpack: it can still get in the worker's way, but it is much gentler than hydroquinone on its own. If the backpack comes off, for example as a product ages, free hydroquinone is released, which is why the rules limit how much a product may contain."
+  science: "Alpha arbutin is hydroquinone bound to glucose, and it inhibits tyrosinase, the key enzyme in melanin production."
 ---

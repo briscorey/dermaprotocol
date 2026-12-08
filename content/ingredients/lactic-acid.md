@@ -62,4 +62,7 @@ faq:
     a: "Don't use it in the same step as retinoids, other exfoliating acids or benzoyl peroxide; use retinoids on alternate nights. Hyaluronic acid, niacinamide and ceramide moisturisers pair well with it."
   - q: "Is lactic acid safe in pregnancy?"
     a: "Low-strength lactic acid products are generally considered low risk in pregnancy. Check with your doctor or midwife before peels."
+classroom:
+  analogy: "Lactic acid does two jobs at once, like a cloth that both wipes and polishes. It loosens the bonds between dead skin cells so they shed, and because it is a bigger molecule than glycolic acid it works its way in more slowly. It also helps the skin hold water, because lactic acid is one of the skin's own natural moisturising ingredients."
+  science: "Lactic acid is an alpha hydroxy acid that loosens the bonds between corneocytes and is also part of the skin's natural moisturising factor (NMF)."
 ---

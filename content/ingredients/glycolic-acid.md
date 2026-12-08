@@ -74,4 +74,7 @@ faq:
     a: "Low-strength glycolic acid products are generally considered low risk in pregnancy. Avoid strong peels and check with your doctor or midwife."
 quick:
   what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
+classroom:
+  analogy: "The dead cells on the skin's surface are held together by tiny press studs. Glycolic acid loosens those studs so the old cells come away sooner and the newer cells underneath are uncovered. It is the smallest acid in its family, so it slips in further than its bigger cousins, which is also why it can sting more."
+  science: "Glycolic acid is an alpha hydroxy acid that weakens desmosomes, the junctions holding corneocytes together, so they shed faster (chemical exfoliation)."
 ---

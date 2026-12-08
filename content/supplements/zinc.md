@@ -91,4 +91,7 @@ faq:
     a: "Zinc gluconate and citrate are well absorbed and widely available, and gluconate was used in the largest acne trial. Picolinate and bisglycinate are often marketed as better absorbed, but there is no good evidence they work better for skin. Zinc sulfate causes more stomach upset; take any form with food and check the label for elemental zinc."
   - q: "Can I take zinc with doxycycline?"
     a: "Keep them apart: take the antibiotic first and minerals at least 2 hours later, as medicine leaflets advise, and check with your pharmacist."
+classroom:
+  analogy: "Zinc is like a key tool in the toolkits of more than 300 enzymes, used for jobs such as building new cells and healing wounds. In skin it also helps calm inflammation and acts directly against acne bacteria."
+  science: "Zinc is a cofactor for enzymes involved in cell division, wound healing and immune function, and it has direct antibacterial activity against Cutibacterium acnes."
 ---

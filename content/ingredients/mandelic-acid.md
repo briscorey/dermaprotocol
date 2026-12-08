@@ -49,4 +49,7 @@ evidence:
 references: [mavranezouli2022, sarkar2016]
 safety:
   pregnancy: "Low-strength products are generally considered low risk, but there is little specific data. Ask your doctor or midwife."
+classroom:
+  analogy: "Think of watering a garden with a gentle sprinkler instead of a hose: the water spreads out evenly instead of blasting one spot. Mandelic acid is the biggest molecule in the AHA family, so it soaks in slowly and evenly and is less likely to cause small hotspots of irritation."
+  science: "Mandelic acid is an alpha hydroxy acid with a larger molecular size than glycolic or lactic acid, so it penetrates the stratum corneum more slowly."
 ---

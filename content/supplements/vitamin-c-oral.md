@@ -70,4 +70,7 @@ safety:
   pregnancy: "Getting enough from food is fine in pregnancy. Avoid high-dose supplements unless advised."
   medications: "High doses can affect some blood tests (including blood sugar readings on some meters) and may interact with some chemotherapy. Tell your doctor or pharmacist."
   conditions: "Kidney stones, kidney disease, or haemochromatosis (iron overload)."
+classroom:
+  analogy: "Collagen is built like a rope of three strands twisted together. Vitamin C is the helper that lets enzymes put in the stitches that keep the twist tight, which is why a severe shortage causes scurvy. Once the body has enough, extra vitamin C has shown much smaller and less consistent effects on skin."
+  science: "Vitamin C is a cofactor for prolyl and lysyl hydroxylases, the enzymes that stabilise collagen's triple helix."
 ---

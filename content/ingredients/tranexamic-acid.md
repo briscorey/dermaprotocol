@@ -69,4 +69,7 @@ faq:
     a: "Yes, for most people. Topical tranexamic acid (2–5%) is generally well tolerated with minimal irritation and does not carry the clotting risks of the tablets. There is little data on topical use in pregnancy, so ask your doctor or midwife."
   - q: "Can I use tranexamic acid with vitamin C or niacinamide?"
     a: "Yes. They work in different ways and are often combined, and tranexamic acid has no known significant topical incompatibilities. Azelaic acid and alpha arbutin also pair well with it."
+classroom:
+  analogy: "Picture the pigment cells as a factory that only starts work when a message arrives. UV light and inflammation create that message by turning a molecule called plasminogen into plasmin. Tranexamic acid blocks that switch, so it works upstream of brighteners like hydroquinone, which slow down the factory's machines instead."
+  science: "Tranexamic acid blocks the conversion of plasminogen to plasmin in keratinocytes, interrupting a signal that stimulates melanocytes."
 ---

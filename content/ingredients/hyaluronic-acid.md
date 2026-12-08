@@ -56,4 +56,7 @@ safety:
 faq:
   - q: Can I use hyaluronic acid with ceramides?
     a: Yes. Apply hyaluronic acid on damp skin, then a ceramide moisturiser to seal it in.
+classroom:
+  analogy: "Hyaluronic acid works like a sponge: it soaks up water and holds on to it. On the skin it pulls water into the outer layers, but a wet sponge left out in the air dries out, so it needs a moisturiser on top to stop that water evaporating."
+  science: "Hyaluronic acid is a humectant, a molecule that attracts and binds water."
 ---

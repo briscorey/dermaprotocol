@@ -74,4 +74,7 @@ safety:
   pregnancy: "Omega-3 from food is encouraged in pregnancy. For supplements, choose a pregnancy-appropriate product and avoid cod liver oil (high in vitamin A). Ask your midwife or pharmacist."
   medications: "If you take blood thinners (warfarin, apixaban, aspirin, clopidogrel), check with your doctor first: overall bleeding risk was not raised in trials, but high-dose EPA caused a small increase. Tell your doctor or dentist before surgery."
   conditions: "Atrial fibrillation or other heart rhythm problems (higher doses were linked with more atrial fibrillation in heart trials); fish or shellfish allergy (choose algae-based)."
+classroom:
+  analogy: "Inflammation signals are made by enzymes that act like a factory machine fed with fats. Usually the machine is fed mostly omega-6 fats, which it turns into strong 'alarm' signals. Omega-3 fats compete for the same machine, and what it makes from them is a calmer set of signals."
+  science: "EPA and DHA compete with arachidonic acid (an omega-6 fat) for cyclooxygenase and lipoxygenase enzymes, shifting production towards less inflammatory mediators."
 ---

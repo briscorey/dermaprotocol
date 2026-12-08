@@ -59,4 +59,7 @@ safety:
 faq:
   - q: Can I use ceramides with hyaluronic acid?
     a: 'Yes. They work well together: hyaluronic acid draws water into the skin and ceramides help the barrier hold onto it. Many moisturisers contain both.'
+classroom:
+  analogy: "Think of the outer layer of skin as a brick wall: the skin cells are the bricks and ceramides are part of the mortar. When there isn't enough mortar, water escapes through the gaps and irritants get in."
+  science: "Ceramides are lipids (fats) that fill the spaces between cells in the stratum corneum."
 ---
