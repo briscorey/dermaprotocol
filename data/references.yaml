@@ -1449,3 +1449,110 @@ odszinc:
   type: Fact sheet
   url: https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/
   year: 2026
+# --- added by audit-supplements ---
+odsvitamina:
+  authors: NIH Office of Dietary Supplements
+  journal: National Institutes of Health (accessed 8 December 2026)
+  title: 'Vitamin A and Carotenoids: Fact Sheet for Health Professionals'
+  type: Fact sheet
+  url: https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/
+  year: 2026
+odsselenium:
+  authors: NIH Office of Dietary Supplements
+  journal: National Institutes of Health (accessed 8 December 2026)
+  title: 'Selenium: Fact Sheet for Health Professionals'
+  type: Fact sheet
+  url: https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/
+  year: 2026
+odsniacin:
+  authors: NIH Office of Dietary Supplements
+  journal: National Institutes of Health (accessed 8 December 2026)
+  title: 'Niacin: Fact Sheet for Health Professionals'
+  type: Fact sheet
+  url: https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/
+  year: 2026
+odsmagnesium:
+  authors: NIH Office of Dietary Supplements
+  journal: National Institutes of Health (accessed 8 December 2026)
+  title: 'Magnesium: Fact Sheet for Health Professionals'
+  type: Fact sheet
+  url: https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/
+  year: 2026
+efsaul2024:
+  authors: European Food Safety Authority
+  journal: EFSA (accessed 8 December 2026)
+  title: 'Overview on Tolerable Upper Intake Levels as derived by the Scientific Committee on Food (SCF) and the EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA)'
+  type: Summary report
+  url: https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf
+  year: 2024
+nhspregnancy:
+  authors: NHS
+  journal: NHS website (accessed 8 December 2026)
+  title: 'Vitamins, supplements and nutrition in pregnancy'
+  type: Health guidance
+  url: https://www.nhs.uk/pregnancy/keeping-well/vitamins-supplements-and-nutrition/
+  year: 2026
+allen2023:
+  authors: Allen NC, et al.
+  doi: 10.1056/NEJMoa2203086
+  journal: N Engl J Med
+  pmid: '36856616'
+  title: Nicotinamide for Skin-Cancer Chemoprevention in Transplant Recipients
+  type: Clinical Trial, Phase III
+  year: 2023
+tosti2023:
+  authors: Tosti G, et al.
+  doi: 10.3390/nu16010100
+  journal: Nutrients
+  pmid: '38201930'
+  title: 'The Role of Nicotinamide as Chemo-Preventive Agent in NMSCs: A Systematic Review and Meta-Analysis'
+  type: Meta-Analysis
+  year: 2023
+breglio2025:
+  authors: Breglio KF, et al.
+  doi: 10.1001/jamadermatol.2025.3238
+  journal: JAMA Dermatol
+  pmid: '40960808'
+  title: Nicotinamide for Skin Cancer Chemoprevention
+  type: Cohort study
+  year: 2025
+tan2026:
+  authors: Tan E, Williams HC
+  doi: 10.1007/s40257-025-01005-y
+  journal: Am J Clin Dermatol
+  pmid: '41505062'
+  title: 'Nicotinamide for Skin Cancer Chemoprevention: The Jury Was Out and Still is'
+  type: Review
+  year: 2026
+klein2011:
+  authors: Klein EA, et al.
+  doi: 10.1001/jama.2011.1437
+  journal: JAMA
+  pmid: '21990298'
+  title: 'Vitamin E and the risk of prostate cancer: the Selenium and Vitamin E Cancer Prevention Trial (SELECT)'
+  type: Randomized Controlled Trial
+  year: 2011
+gencer2021:
+  authors: Gencer B, et al.
+  doi: 10.1161/CIRCULATIONAHA.121.055654
+  journal: Circulation
+  pmid: '34612056'
+  title: 'Effect of Long-Term Marine Omega-3 Fatty Acids Supplementation on the Risk of Atrial Fibrillation in Randomized Controlled Trials of Cardiovascular Outcomes: A Systematic Review and Meta-Analysis'
+  type: Meta-Analysis
+  year: 2021
+myung2025:
+  authors: Myung SK, Park Y
+  doi: 10.1016/j.amjmed.2025.04.034
+  journal: Am J Med
+  pmid: '40324552'
+  title: 'Effects of Collagen Supplements on Skin Aging: A Systematic Review and Meta-Analysis of Randomized Controlled Trials'
+  type: Meta-Analysis
+  year: 2025
+efsa2020astaxanthin:
+  authors: EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA)
+  doi: 10.2903/j.efsa.2020.5993
+  journal: EFSA J
+  pmid: '32874213'
+  title: Safety of astaxanthin for its use as a novel food in food supplements
+  type: Scientific opinion
+  year: 2020

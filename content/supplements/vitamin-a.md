@@ -12,7 +12,7 @@ what_it_does: |
 
   The relationship between oral and topical vitamin A is direct: tretinoin (topical retinoic acid) works by activating the same RAR/RXR receptors that systemic vitamin A uses. However, topical application delivers much higher local concentrations to skin than oral supplementation can achieve, which is why topical retinoids are far more effective for cosmetic and dermatological skin concerns.
 
-  **Oral vitamin A is a medical supplement, not a cosmetic one.** Unlike vitamin C or omega-3, where supplementation beyond adequacy is generally harmless, vitamin A has a well-defined toxicity profile. Chronic intake above 10,000 IU (3,000mcg RAE) daily causes hypervitaminosis A — liver damage, bone loss, headaches, and skin changes including dryness and peeling.
+  **Oral vitamin A is a medical supplement, not a cosmetic one.** Unlike vitamin C or omega-3, where supplementation beyond adequacy is generally harmless, vitamin A has a well-defined toxicity profile. The tolerable upper intake level for preformed vitamin A is 3,000mcg RAE (10,000 IU) a day; regularly going above it can cause hypervitaminosis A, with liver damage, headaches, and skin changes including dryness and peeling. High retinol intake has also been linked with lower bone density and more hip fractures in observational studies.
 skin_benefits:
   - "Essential for normal keratinocyte differentiation (correcting deficiency)"
   - "Supports immune function relevant to skin infection resistance"
@@ -22,28 +22,28 @@ skin_benefits:
 dosing: |
   **RDA:** 900mcg RAE (3,000 IU) for men, 700mcg RAE (2,333 IU) for women. Most people eating a varied diet meet this through food.
 
-  **Upper tolerable limit:** 3,000mcg RAE (10,000 IU) daily for preformed vitamin A. This is a hard limit — chronic excess causes liver toxicity.
+  **Upper tolerable limit:** 3,000mcg RAE (10,000 IU) daily for preformed vitamin A (retinol and retinyl esters) from food and supplements combined, for adults; 2,800mcg for 14–18-year-olds. It was set mainly to avoid liver abnormalities and birth defects. Beta-carotene does not count towards it.
 
-  **Beta-carotene exception:** Provitamin A from plant sources (beta-carotene in carrots, sweet potatoes, leafy greens) is converted to retinol as needed and does not cause hypervitaminosis A. However, very high beta-carotene intake can cause harmless but noticeable orange skin discolouration (carotenodermia).
+  **Beta-carotene exception:** Provitamin A from plant sources (beta-carotene in carrots, sweet potatoes, leafy greens) is converted to retinol as the body needs it and is not known to cause hypervitaminosis A. However, very high beta-carotene intake can cause harmless but noticeable orange skin discolouration (carotenodermia).
 
-  **Supplementation guidance:** Most people do not need an oral vitamin A supplement. A standard multivitamin typically provides 750–1,500mcg RAE, which is sufficient. Additional supplementation above this level is rarely justified and increases toxicity risk.
+  **Supplementation guidance:** Most people do not need an oral vitamin A supplement. Many multivitamins already contain vitamin A, often partly as beta-carotene: check the label for how much is preformed (retinol or retinyl esters). Adding more on top is rarely justified and increases toxicity risk.
 
-  **Pregnancy warning:** Oral vitamin A above 3,000mcg RAE is teratogenic (causes birth defects). This is one of the strongest supplementation contraindications in nutrition. Pregnant women should not supplement vitamin A beyond what is in a standard prenatal vitamin.
+  **Pregnancy warning:** High intakes of preformed vitamin A cause birth defects. In a study of over 22,000 pregnancies, defects were more common in babies of women taking more than 10,000 IU (3,000mcg RAE) a day from supplements, especially early in pregnancy. The NHS advises not taking cod liver oil or any supplement containing vitamin A (retinol) in pregnancy, and avoiding liver. Choose a pregnancy-specific supplement.
 forms: |
   **From food (safest):** Preformed vitamin A from liver, eggs, dairy. Provitamin A (beta-carotene) from orange and green vegetables. A varied diet provides adequate vitamin A for most people.
 
-  **If supplementing:** Retinyl palmitate or retinyl acetate in a multivitamin at 750–1,500mcg RAE. Do not add a standalone vitamin A supplement on top of a multivitamin.
+  **If supplementing:** Only on medical advice, usually as part of a multivitamin that keeps total preformed vitamin A well below the upper limit. Do not add a standalone vitamin A supplement on top of a multivitamin.
 
-  **Beta-carotene supplements:** Safer from a toxicity perspective but linked to increased lung cancer risk in smokers (ATBC trial, CARET trial). Non-smokers do not appear to face this risk, but dietary beta-carotene is still preferred over supplements.
+  **Beta-carotene supplements:** Safer from a toxicity perspective but increased lung cancer risk in smokers (ATBC trial) and in smokers and asbestos-exposed workers (CARET trial). Non-smokers do not appear to face this risk, but dietary beta-carotene is still preferred over supplements.
 topical_interaction: |
   **Oral vitamin A does NOT replace topical retinoids for skin.** Topical tretinoin, retinol, and other retinoids deliver concentrations to skin tissue that oral vitamin A cannot match. The mechanisms are related (both work through RAR/RXR receptors), but the dose at the tissue level is completely different.
 
   **If you are already using topical retinoids**, you are getting far more vitamin A activity in your skin than any oral supplement could provide. Additional oral vitamin A supplementation offers no cosmetic skin benefit and only adds toxicity risk.
 
-  **Isotretinoin (Accutane) is different:** This is prescription systemic retinoid therapy for severe acne. It works by suppressing sebaceous gland activity systemically at pharmacological doses. It is a drug with significant side effects and monitoring requirements, not a supplement. Never combine isotretinoin with vitamin A supplements (risk of hypervitaminosis A).
+  **Isotretinoin (Accutane) is different:** This is prescription systemic retinoid therapy for severe acne. It works by suppressing sebaceous gland activity systemically at pharmacological doses. It is a drug with significant side effects and monitoring requirements, not a supplement. Do not take vitamin A supplements with isotretinoin unless your prescriber says so: the combination adds to the risk of vitamin A toxicity.
 
   **The practical recommendation:** Ensure dietary vitamin A adequacy (easily achieved through a varied diet), use topical retinoids for skin-specific benefits, and avoid supplemental vitamin A unless a deficiency has been diagnosed. This gives you the best of both worlds without toxicity risk.
-caution_profile: "Preformed vitamin A (retinol, retinyl palmitate) has well-documented toxicity at chronic intakes above 3,000mcg RAE (10,000 IU) daily: liver damage, bone loss (increased fracture risk), headaches, nausea, skin dryness. Acute toxicity at very high single doses causes severe headache, vomiting, and in extreme cases, death. Teratogenic in pregnancy above 3,000mcg RAE. Do not supplement if you are taking isotretinoin or any other systemic retinoid."
+caution_profile: "Preformed vitamin A (retinol, retinyl palmitate) has well-documented toxicity. Regular intakes above the 3,000mcg RAE (10,000 IU) upper limit can cause liver damage, headaches, nausea and dry skin, and high retinol intake has been linked with bone loss and hip fractures. Acute toxicity, usually from doses over 100 times the daily requirement, causes severe headache, blurred vision, nausea and dizziness, and in extreme cases coma or death. High intakes in pregnancy cause birth defects. Do not supplement if you are taking isotretinoin or any other systemic retinoid."
 who_benefits: "People with diagnosed vitamin A deficiency (rare in developed countries), individuals with malabsorption conditions (Crohn's, coeliac, cystic fibrosis), those with extremely restrictive diets excluding all animal products and orange/green vegetables, and populations in developing countries where vitamin A deficiency is endemic. Most people reading this page do not need an oral vitamin A supplement."
 common_mistakes:
   - "Taking standalone vitamin A supplements on top of a multivitamin (risk of exceeding upper limit)"
@@ -57,8 +57,8 @@ key_studies: |
   **Melhus et al. (1998):** Swedish study linking high dietary vitamin A intake with lower bone density and more hip fractures. (*Annals of Internal Medicine*)
 
   **ATBC Study Group (1994):** In over 29,000 male smokers, 20mg beta-carotene daily increased lung cancer, rather than preventing it. (*New England Journal of Medicine*)
-timeline: "Correcting a deficiency shows improvements in skin health within 2–4 weeks. In adequate individuals, supplementation provides no additional skin benefit at any timeframe. Topical retinoids are the appropriate route for dermatological skin improvements."
-reviewed: 2026-12-03
+timeline: "When a genuine deficiency is corrected under medical care, skin and other symptoms improve over weeks to months. In adequate individuals, supplementation provides no additional skin benefit at any timeframe. Topical retinoids are the appropriate route for dermatological skin improvements."
+reviewed: 2026-12-08
 evidence:
   - outcome: "Improving skin in people who already get enough"
     grade: emerging
@@ -66,10 +66,10 @@ evidence:
   - outcome: "Harm from high doses (birth defects, bone loss)"
     grade: strong
     note: "This grade is for the risk, not a benefit."
-    refs: [rothman1995, melhus1998]
-references: [rothman1995, melhus1998, atbc1994]
+    refs: [rothman1995, melhus1998, odsvitamina]
+references: [rothman1995, melhus1998, atbc1994, odsvitamina, nhspregnancy]
 safety:
-  pregnancy: "Do not take vitamin A supplements (or cod liver oil, or eat liver regularly) if you are pregnant or trying to conceive, unless your doctor advises it. High intakes cause birth defects."
+  pregnancy: "Do not take vitamin A (retinol) supplements or cod liver oil, and avoid liver, if you are pregnant or trying to conceive, unless your doctor advises it. High intakes cause birth defects."
   medications: "Never combine with isotretinoin, acitretin or other oral retinoids. Smokers should avoid high-dose beta-carotene supplements."
   conditions: "Liver disease, osteoporosis, or heavy alcohol use."
 faq:
@@ -84,7 +84,7 @@ faq:
   - q: "Is isotretinoin the same as vitamin A?"
     a: "No. Isotretinoin (Accutane) is a prescription retinoid drug for severe acne, used at pharmacological doses with significant side effects and monitoring. Never take vitamin A supplements alongside it, because the combination risks vitamin A toxicity."
   - q: "What happens if you take too much vitamin A?"
-    a: "Long-term intake above 3,000 mcg RAE (10,000 IU) a day can cause liver damage, bone loss, headaches, nausea and dry, peeling skin. Beta-carotene from vegetables does not cause this, though very high intakes can turn skin orange (harmless)."
+    a: "Regular intake above the upper limit of 3,000 mcg RAE (10,000 IU) a day can cause liver damage, headaches, nausea and dry, peeling skin, and high intakes have been linked with bone loss. Beta-carotene from vegetables is not known to cause this, though very high intakes can turn skin orange (harmless)."
   - q: "Is oral vitamin A better than topical retinoids for skin?"
     a: "No. Topical retinoids deliver far more vitamin A activity to the skin than oral supplements can, so if you already eat enough, oral vitamin A adds toxicity risk without cosmetic benefit."
   - q: "Can I take vitamin A in pregnancy?"

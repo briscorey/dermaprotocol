@@ -12,53 +12,55 @@ what_it_does: |
 
   For skin specifically, omega-3s may reduce UV-induced inflammation (sunburn threshold), support the lipid component of the skin barrier, modulate sebaceous gland activity (relevant to acne), and reduce systemic markers of inflammation that contribute to chronic skin conditions.
 skin_benefits:
-  - "Reduced UV-induced inflammation and sunburn sensitivity (limited evidence)"
-  - "Support for skin barrier lipid composition"
-  - "Anti-inflammatory effects relevant to acne, rosacea, and psoriasis"
-  - "Improved skin hydration via barrier support (some evidence)"
-  - "Possible reduction in acne severity through inflammatory pathway modulation"
+  - "Reduced sunburn sensitivity in one small trial of high-dose EPA (limited evidence)"
+  - "Possible reduction in acne spots (small trials)"
+  - "Anti-inflammatory effects in laboratory studies; skin benefits for rosacea or psoriasis not established"
 dosing: |
-  **Effective range for skin outcomes:** 1–4g combined EPA+DHA daily. Most skin-specific studies use 1–2g EPA+DHA.
+  **Doses used in skin studies:** 1–4g EPA and/or DHA a day; the acne trial used 2g EPA+DHA, and the sunburn study 4g of purified EPA. These are studied doses, not proven effective ones. In heart trials, doses above 1g a day were linked with a higher risk of atrial fibrillation (see Safety).
 
-  **EPA vs DHA ratio:** For inflammatory skin conditions, higher EPA formulations may be more effective, as EPA is the primary anti-inflammatory omega-3. A 2:1 or 3:1 EPA:DHA ratio is commonly recommended for inflammatory conditions.
+  **EPA vs DHA ratio:** Higher-EPA products are often recommended for inflammation, but no skin trial has compared ratios.
 
-  **Timing:** Take with a fat-containing meal to improve absorption. Omega-3s are fat-soluble; taking them on an empty stomach significantly reduces bioavailability.
+  **Timing:** Take with a meal that contains some fat; absorption, especially of ethyl ester products, is better with food.
 
   **Duration:** Anti-inflammatory effects build over 4–8 weeks as cell membrane fatty acid composition shifts. Skin-specific outcomes may take 8–12 weeks.
 forms: |
-  **Preferred:** Triglyceride-form fish oil or re-esterified triglyceride (rTG) form. These have approximately 70% greater bioavailability than ethyl ester forms.
+  **Forms:** Triglyceride, re-esterified triglyceride (rTG) and ethyl ester fish oils are all common. Some short-term studies found triglyceride forms better absorbed than ethyl esters, especially without food; taken with a meal, the difference is smaller. No skin trial has compared forms.
 
   **Alternative:** Algae-derived EPA+DHA for vegetarians/vegans. Algal oil provides the same omega-3s without fish-derived sourcing.
 
-  **Avoid:** Cod liver oil at high doses (risk of excessive vitamin A intake). Flaxseed oil provides only ALA, which converts to EPA and DHA at very low rates (typically under 5%) — it is not an effective substitute.
+  **Avoid:** Cod liver oil at high doses (risk of excessive vitamin A intake). Flaxseed oil provides only ALA, which the body converts to EPA and DHA in only small amounts, so it is not a substitute for EPA and DHA.
 
   **Quality markers:** Third-party tested for heavy metals (mercury, lead), PCBs, and oxidation (peroxide and anisidine values). IFOS (International Fish Oil Standards) certification is the most rigorous.
 topical_interaction: |
-  **Oral omega-3s and topical barrier repair:** Omega-3s support barrier function systemically by improving the lipid composition of cell membranes. This complements topical ceramide-based moisturisers, which restore barrier lipids externally. Using both together addresses barrier repair from inside and outside simultaneously.
+  **Oral omega-3s and topical barrier repair:** No known interaction. Omega-3s are part of cell membranes, but trials have not shown that supplements repair the skin barrier; a ceramide moisturiser is the evidence-based first step for dry skin.
 
-  **With topical anti-inflammatory actives:** Oral omega-3s reduce systemic inflammation while topical azelaic acid or niacinamide target local inflammation. This dual approach may be particularly useful for inflammatory acne or rosacea.
+  **With topical anti-inflammatory actives:** No known interaction with azelaic acid or niacinamide. For acne or rosacea, topical treatments have much stronger evidence than omega-3.
 
-  **With sunscreen:** Omega-3s have been shown to modestly increase the minimal erythemal dose (MED) — the UV exposure needed to cause sunburn. This is supplementary photoprotection only and absolutely does not replace sunscreen. Think of it as raising your baseline tolerance while sunscreen provides the primary defence.
+  **With sunscreen:** In one small trial, 4g of EPA a day for 3 months modestly raised the UV dose needed to cause sunburn. This is a small effect and does not replace sunscreen.
 
-  **Omega-3 and retinoid tolerance:** Anecdotal reports suggest improved retinoid tolerance in people with adequate omega-3 status, possibly due to better barrier function. This is plausible but not confirmed by controlled studies.
-caution_profile: "Generally safe at recommended doses. High doses (above 3g EPA+DHA daily) may increase bleeding risk in people taking blood thinners — consult a physician. Fishy aftertaste and GI discomfort are common complaints; enteric-coated capsules and refrigeration may help. Stop 1–2 weeks before scheduled surgery."
-who_benefits: "People with inflammatory skin conditions (acne, rosacea), those with dry skin and impaired barrier function, anyone with a low dietary omega-3 intake (minimal fish consumption), and those seeking supplementary UV protection alongside sunscreen."
+  **Omega-3 and retinoid tolerance:** There is no trial evidence that omega-3 improves retinoid tolerance.
+caution_profile: "Generally well tolerated. Fishy aftertaste and stomach upset are common; taking capsules with meals may help. In a 2024 meta-analysis of 11 trials (over 120,000 people), omega-3 did not increase bleeding overall, though high-dose purified EPA caused a small rise; if you take blood thinners, check with your doctor before starting. In a 2021 meta-analysis of heart trials, omega-3 supplements were linked with a higher risk of atrial fibrillation (an irregular heartbeat), and the risk was greater at doses above 1g a day. Tell your surgeon or dentist what supplements you take before any procedure."
+who_benefits: "People with a low dietary omega-3 intake (little oily fish) and possibly people with acne, as an add-on (small trials). Eating oily fish regularly is a food-first alternative. Not a substitute for sunscreen."
 common_mistakes:
-  - "Taking omega-3 on an empty stomach (dramatically reduces absorption)"
+  - "Taking omega-3 on an empty stomach (absorption is better with a meal)"
   - "Using flaxseed oil and assuming equivalent benefits to EPA/DHA"
-  - "Choosing cheap ethyl ester forms without checking bioavailability"
-  - "Not checking for third-party testing — rancid or contaminated fish oil is common"
+  - "Taking high doses (over 1g a day) for skin without discussing heart rhythm risks with a doctor"
+  - "Not checking for third-party testing for freshness and contaminants"
   - "Expecting omega-3s to replace sunscreen for UV protection"
 key_studies: |
-  **Jung et al. (2014):** Randomised controlled trial in 45 people with mild to moderate acne. 2,000mg EPA+DHA daily for 10 weeks reduced inflammatory and non-inflammatory lesions compared with control. (*Acta Dermato-Venereologica*)
+  **Jung et al. (2014):** Randomised controlled trial in 45 people with mild to moderate acne, comparing 2,000mg EPA+DHA a day, borage oil (gamma-linolenic acid) and no supplement for 10 weeks. Inflamed and non-inflamed spots fell significantly in both supplement groups. (*Acta Dermato-Venereologica*)
 
   **Khayef et al. (2012):** Uncontrolled study of 13 people with inflammatory acne taking 3g fish oil (930mg EPA) daily for 12 weeks. There was no significant change overall: acne improved in 8 people, worsened in 4 and was unchanged in 1. (*Lipids in Health and Disease*)
 
   **Rhodes et al. (2003):** Randomised trial in 42 healthy volunteers. 4g of EPA daily for 3 months raised the amount of UV needed to cause sunburn and reduced a marker of UV-induced DNA damage (p53) in the skin. (*Carcinogenesis*)
 
   **Shields et al. (2023):** Systematic review of 42 randomised trials of supplements for acne. Omega-3 was among the supplements with possible benefit, but most studies were small. (*JAMA Dermatology*)
-timeline: "Systemic anti-inflammatory effects begin building within 2–4 weeks as membrane fatty acid composition shifts. Skin-specific improvements (barrier, inflammation reduction) typically become noticeable at 6–12 weeks of consistent supplementation."
-reviewed: 2026-12-03
+
+  **Javaid et al. (2024):** Meta-analysis of 11 randomised trials in over 120,000 people. Omega-3 did not increase bleeding overall; high-dose purified EPA was linked with a small absolute increase. (*Journal of the American Heart Association*)
+
+  **Gencer et al. (2021):** Meta-analysis of 7 large heart trials (81,210 people). Omega-3 supplements were linked with a 25% higher risk of atrial fibrillation, rising to 49% in trials using more than 1g a day. (*Circulation*)
+timeline: "In the acne trial, changes were measured at 10 weeks; in the sunburn study, at 3 months."
+reviewed: 2026-12-08
 evidence:
   - outcome: "Acne"
     grade: limited
@@ -67,9 +69,9 @@ evidence:
   - outcome: "Protection against UV damage"
     grade: limited
     refs: [rhodes2003]
-references: [jung2014, khayef2012, shields2023, rhodes2003, javaid2024]
+references: [jung2014, khayef2012, shields2023, rhodes2003, javaid2024, gencer2021]
 safety:
   pregnancy: "Omega-3 from food is encouraged in pregnancy. For supplements, choose a pregnancy-appropriate product and avoid cod liver oil (high in vitamin A). Ask your midwife or pharmacist."
-  medications: "Higher doses may slightly increase bleeding risk, especially with blood thinners (warfarin, apixaban, aspirin, clopidogrel). Tell your doctor or dentist before surgery."
-  conditions: "Fish or shellfish allergy (choose algae-based)."
+  medications: "If you take blood thinners (warfarin, apixaban, aspirin, clopidogrel), check with your doctor first: overall bleeding risk was not raised in trials, but high-dose EPA caused a small increase. Tell your doctor or dentist before surgery."
+  conditions: "Atrial fibrillation or other heart rhythm problems (higher doses were linked with more atrial fibrillation in heart trials); fish or shellfish allergy (choose algae-based)."
 ---

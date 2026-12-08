@@ -23,7 +23,7 @@ dosing: |
 
   **No official dose:** There is no recommended intake or upper limit set by a health authority.
 
-  **Molecular weight:** Trials tested different sizes of hyaluronic acid (from about 2,000 to 800,000 daltons). In the trials that compared two sizes, both did better than placebo, and there is no good evidence that one size is clearly better.
+  **Molecular weight:** Trials tested different sizes of hyaluronic acid (from about 2,000 to 800,000 daltons). In the two trials that compared sizes, both sizes tended to do better than placebo, but statistically significant differences from placebo were seen mainly with the 300,000-dalton form. There is no good evidence that one size is clearly better.
 
   **Timing:** No trials have compared times of day. Take it consistently, with or without food.
 forms: |
@@ -46,7 +46,7 @@ common_mistakes:
   - "Giving up after two weeks: trial effects appeared over 6–12 weeks"
   - "Paying a premium for a particular molecular weight without evidence it matters"
 key_studies: |
-  **Kawada et al. (2015):** Randomised, double-blind trial in 61 people with dry skin taking 120mg a day of hyaluronic acid (two molecular weights) or placebo for 6 weeks. Skin moisture rose more with hyaluronic acid than placebo, with no related adverse events. Run by the ingredient manufacturer. (*Journal of Clinical Biochemistry and Nutrition*)
+  **Kawada et al. (2015):** Randomised, double-blind trial in 61 people with dry skin taking 120mg a day of hyaluronic acid (two molecular weights) or placebo for 6 weeks. Skin moisture rose from baseline in both hyaluronic acid groups, but compared with placebo the difference was statistically significant only for the 300,000-dalton group, two weeks after stopping. Participants rated their skin better, and there were no related adverse events. All participants were Japanese women aged 35–60. Run by the ingredient manufacturer. (*Journal of Clinical Biochemistry and Nutrition*)
 
   **Oe et al. (2017):** Randomised trial in 60 Japanese adults with crow's feet wrinkles taking 120mg a day or placebo for 12 weeks. The 300,000-dalton group had significantly fewer wrinkles than placebo from week 8. Run by the ingredient manufacturer. (*Clinical, Cosmetic and Investigational Dermatology*)
 
@@ -54,7 +54,7 @@ key_studies: |
 
   **Amin et al. (2025):** Meta-analysis of 7 randomised trials. Oral hyaluronic acid significantly improved skin hydration, elasticity and wrinkle depth, but not firmness, wrinkle volume or water loss. The authors called for larger, more robust trials because of small samples and differences between studies. (*Journal of Drugs in Dermatology*)
 timeline: "In trials, improvements in skin moisture appeared within 6 weeks, and wrinkle differences from about 8 weeks. Give it at least 8–12 weeks before judging, and stop if you see no difference."
-reviewed: 2026-12-05
+reviewed: 2026-12-08
 evidence:
   - outcome: "Skin hydration"
     grade: moderate

@@ -8,31 +8,29 @@ summary: "Probiotics (live beneficial microorganisms) have limited evidence for 
 evidence_strength: "limited"
 tags: ["gut-skin axis", "acne", "anti-inflammatory"]
 what_it_does: |
-  The gut-skin axis refers to the bidirectional communication between gut microbiota and skin health, mediated primarily through immune modulation, systemic inflammation, and metabolite production. Gut dysbiosis (microbial imbalance) has been associated with increased intestinal permeability ("leaky gut"), elevated systemic inflammatory markers, and worsened skin conditions.
+  The gut-skin axis refers to the bidirectional communication between gut microbiota and skin health, mediated primarily through immune modulation, systemic inflammation, and metabolite production. Differences in gut bacteria have been found in people with some skin conditions, but whether they cause skin problems, or whether changing them helps, is not established.
 
   Specific probiotic strains may improve skin outcomes by restoring microbial diversity, reducing pro-inflammatory cytokine production (IL-6, TNF-α, IL-1β), strengthening intestinal barrier integrity, and modulating T-helper cell balance (Th1/Th2/Th17). However, the critical limitation is **strain specificity** — benefits demonstrated for *Lactobacillus rhamnosus GG* do not automatically apply to *Lactobacillus acidophilus* or any generic "probiotic blend."
 skin_benefits:
   - "Reduced acne severity in some studies (specific strains only)"
   - "Eczema: a Cochrane review found little or no benefit from current probiotics"
-  - "Possible reduction in rosacea flares (emerging evidence)"
-  - "Gut-skin axis effects (theoretical; not proven in people)"
-  - "Potential improvement in skin hydration and barrier function (limited data)"
+  - "Rosacea, skin hydration and barrier function: not established in good trials"
 dosing: |
   **There is no universal probiotic dose for skin.** Effective doses in studies vary enormously by strain and condition:
 
-  **For acne:** *Lactobacillus rhamnosus SP1* at 3×10⁹ CFU daily showed benefit in a 12-week RCT. *Lactobacillus plantarum* strains have also shown promise.
+  **For acne:** *Lactobacillus rhamnosus SP1* at 3×10⁹ CFU daily showed benefit in a 12-week pilot randomised trial of just 20 adults. Other strains have been tested in a handful of small trials with mixed results.
 
-  **For atopic dermatitis:** *Lactobacillus rhamnosus GG* and *Bifidobacterium lactis* at 10⁹-10¹⁰ CFU daily in some paediatric and adult studies.
+  **For atopic dermatitis (eczema):** Many strains have been tested, often at 10⁹–10¹⁰ CFU daily, but a Cochrane review of 39 trials found that currently available probiotics make little or no difference to eczema symptoms.
 
   **General guidance:** Look for products that specify the exact strain (species + strain designation, e.g. *L. rhamnosus GG*, not just "Lactobacillus"), provide a CFU count guaranteed at expiration (not just at manufacture), and have been stored appropriately (many strains require refrigeration).
 
-  **Duration:** Most studies showing benefit use 8–12 weeks of supplementation. Effects may not persist after discontinuation.
+  **Duration:** Acne trials have mostly run for 8–12 weeks. Effects may not persist after stopping.
 forms: |
   **Strain matters more than form.** The most important factor is choosing a product with clinically studied strains relevant to your skin concern.
 
   **Capsules** are the most common delivery format. Ensure they specify CFU count at expiration and list exact strain designations.
 
-  **Fermented foods** (yoghurt, kefir, kimchi, sauerkraut) provide diverse strains but at uncontrolled, variable doses. They support general gut diversity but are not a substitute for targeted supplementation when addressing specific skin conditions.
+  **Fermented foods** (yoghurt, kefir, kimchi, sauerkraut) provide varied strains at uncontrolled doses. They are a reasonable part of a varied diet, but neither they nor supplements have strong evidence for skin.
 
   **Avoid:** Products that list only genus and species without strain designations, products without CFU guarantees, and products making broad therapeutic claims without citing specific research.
 topical_interaction: |
@@ -44,15 +42,15 @@ topical_interaction: |
 
   **Topical probiotics:** An emerging product category (topical creams containing live or lysed bacteria). Early evidence suggests potential for barrier support and reduced sensitivity, but the field is immature. These are distinct from oral probiotics and should not be conflated.
 
-  **The honest assessment:** The gut-skin axis is real, and probiotics show genuine promise. But the hype substantially exceeds the current evidence. Most people would benefit more from optimising basics (diet diversity, fibre intake, sleep) than from specific probiotic supplements, unless they have a diagnosed condition with strain-specific evidence.
-caution_profile: "Generally safe for healthy adults. Immunocompromised individuals should consult a physician before starting probiotics — there are rare cases of probiotic-associated bacteraemia in severely immunosuppressed patients. GI effects (bloating, gas) are common initially and usually resolve within 1–2 weeks. If you have SIBO (small intestinal bacterial overgrowth), some probiotic strains may worsen symptoms — consult a gastroenterologist."
-who_benefits: "People with inflammatory skin conditions (acne, eczema, rosacea) who suspect a gut health component, those with GI symptoms alongside skin issues, people recovering from antibiotic courses (which disrupt gut microbiome), and anyone with poor dietary diversity who may have reduced gut microbial diversity."
+  **The honest assessment:** The gut-skin connection is an active research area, and a few strains show some promise for acne. But the hype substantially exceeds the current evidence. Most people would benefit more from optimising basics (diet diversity, fibre intake, sleep) than from specific probiotic supplements, unless they have a diagnosed condition with strain-specific evidence.
+caution_profile: "Generally safe for healthy adults. Immunocompromised or seriously ill people should consult a doctor before starting probiotics: rare cases of bloodstream infection from probiotic bacteria or yeasts have been reported, mainly in very ill or immunosuppressed patients. GI effects (bloating, gas) are common initially and usually resolve within 1–2 weeks. If you have SIBO (small intestinal bacterial overgrowth), some probiotic strains may worsen symptoms — consult a gastroenterologist."
+who_benefits: "Possibly some people with acne, using a strain that has been tested in trials, as an add-on to standard treatment. For eczema, a Cochrane review found little or no benefit. Most people would gain more from a varied, fibre-rich diet."
 common_mistakes:
   - "Choosing a 'probiotic blend' without checking for clinically studied strains"
   - "Expecting probiotics to work like a topical treatment — effects are systemic and gradual"
   - "Not addressing diet fundamentals (fibre, diversity) alongside supplementation"
   - "Assuming all fermented foods provide therapeutic probiotic doses"
-  - "Stopping too early — gut microbiome changes take 8–12+ weeks"
+  - "Buying a probiotic for eczema, where the evidence shows little or no benefit"
   - "Ignoring strain specificity — the most common and most important mistake"
 key_studies: |
   **Fabbrocini et al. (2016):** Pilot randomised trial in 20 adults with acne. *Lactobacillus rhamnosus* SP1 for 12 weeks improved acne and changed skin markers of insulin signalling. Very small study. (*Beneficial Microbes*)
@@ -62,8 +60,8 @@ key_studies: |
   **Makrgeorgou et al. (2018):** Cochrane systematic review of 39 trials. Currently available probiotics make little or no difference to eczema symptoms. (*Cochrane Database of Systematic Reviews*)
 
   **Bowe & Logan (2011):** Influential theory paper proposing the "gut-brain-skin axis". It is a hypothesis, not evidence that probiotics treat acne. (*Gut Pathogens*)
-timeline: "Gut microbiome composition begins shifting within 1–2 weeks. Measurable changes in inflammatory markers may take 4–8 weeks. Skin-specific improvements, if they occur, are typically noticeable at 8–12 weeks. Benefits may not persist after discontinuation."
-reviewed: 2026-12-03
+timeline: "In acne trials, results were measured at 8–12 weeks. Benefits may not persist after stopping."
+reviewed: 2026-12-08
 evidence:
   - outcome: "Acne"
     grade: limited

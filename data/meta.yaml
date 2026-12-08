@@ -109,7 +109,7 @@ astaxanthin:
   preg: avoid
   family: supplement
   molecule: astaxanthin
-  facts: {dose: "4–12 mg a day", take: "With a meal containing fat", watch: "May tint skin at higher doses", pregnancy: "Avoid"}
+  facts: {dose: "4–6 mg a day (as studied); EU safe limit 8 mg", take: "With a meal containing fat", watch: "Blood pressure medicines", pregnancy: "Avoid"}
 collagen-peptides:
   preg: caution
   family: supplement
@@ -117,16 +117,16 @@ collagen-peptides:
 magnesium:
   preg: caution
   family: supplement
-  facts: {dose: "200–400 mg a day", take: "Evening, with food", watch: "Kidney disease; some antibiotics", pregnancy: "Ask first"}
+  facts: {dose: "No more than 350 mg a day from supplements", take: "With food", watch: "Kidney disease; some antibiotics", pregnancy: "Ask first"}
 nicotinamide:
   preg: caution
   family: supplement
   molecule: niacinamide
-  facts: {dose: "500 mg twice a day (as studied)", take: "With or without food", watch: "Not the same as niacin", pregnancy: "Ask first"}
+  facts: {dose: "500 mg twice a day (as studied), on medical advice", take: "With or without food", watch: "Not the same as niacin", pregnancy: "Ask first"}
 omega-3:
   preg: caution
   family: supplement
-  facts: {dose: "About 1–2 g EPA+DHA a day", take: "With a meal", watch: "Blood thinners", pregnancy: "Food first; no cod liver oil"}
+  facts: {dose: "1–2 g EPA+DHA a day (as studied)", take: "With a meal", watch: "Heart rhythm problems; blood thinners", pregnancy: "Food first; no cod liver oil"}
 probiotics:
   preg: caution
   family: supplement
@@ -134,12 +134,12 @@ probiotics:
 selenium:
   preg: caution
   family: supplement
-  facts: {dose: "50–200 mcg a day, only if intake is low", take: "With food", watch: "Narrow safety margin", pregnancy: "Ask first"}
+  facts: {dose: "Food first; 50–100 mcg only if intake is low", take: "With food", watch: "Narrow safety margin", pregnancy: "Ask first"}
 vitamin-a:
   preg: avoid
   family: supplement
   molecule: retinol
-  facts: {dose: "Food first; no high-dose supplements", take: "With food", watch: "Toxic in excess; isotretinoin", pregnancy: "Avoid supplements"}
+  facts: {dose: "Food first; upper limit 3,000 mcg RAE", take: "With food", watch: "Toxic in excess; isotretinoin", pregnancy: "Avoid supplements"}
 vitamin-c-oral:
   preg: caution
   family: supplement
@@ -149,11 +149,11 @@ vitamin-d:
   preg: caution
   family: supplement
   molecule: vitamin-d3
-  facts: {dose: "1,000–2,000 IU a day", take: "With a meal containing fat", watch: "Over 4,000 IU only with a doctor", pregnancy: "Usually 400 IU recommended"}
+  facts: {dose: "400 IU (10 mcg) a day; up to 2,000 IU", take: "With a meal", watch: "Over 4,000 IU only with a doctor", pregnancy: "10 mcg (400 IU) a day (NHS)"}
 zinc:
   preg: caution
   family: supplement
-  facts: {dose: "30 mg a day for acne (as studied)", take: "With food", watch: "Copper loss; antibiotics", pregnancy: "Don't double up"}
+  facts: {dose: "30 mg a day for acne (as studied)", take: "With food", watch: "Copper loss; antibiotics; 40 mg upper limit", pregnancy: "Don't double up"}
 biotin:
   preg: caution
   family: supplement
