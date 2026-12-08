@@ -16,7 +16,7 @@ skin_benefits:
   - "Essential cofactor for collagen biosynthesis (strong evidence)"
   - "Wound healing support (strong evidence for deficiency correction)"
   - "Systemic antioxidant protection"
-  - "May enhance efficacy of oral collagen peptide supplementation"
+  - "Needed to make collagen, including when taking collagen supplements (no trial shows extra benefit from adding it)"
   - "Supports vitamin E regeneration (relevant to photoprotection)"
 dosing: |
   **RDA:** 90mg for men, 75mg for women. Smokers need an additional 35mg/day due to increased oxidative turnover.
@@ -35,29 +35,29 @@ forms: |
 
   **Ester-C (calcium ascorbate with metabolites):** Some evidence for slightly longer retention, but clinical significance is debatable.
 topical_interaction: |
-  **Oral vitamin C does NOT replace topical vitamin C.** This is a critical distinction. Oral vitamin C reaches the skin through systemic circulation at limited concentrations determined by plasma levels (typically reaching the epidermis at 0.5–1.5 mM even at saturation doses). Topical L-ascorbic acid at 10–20% delivers dramatically higher concentrations directly to the epidermis and upper dermis.
+  **Oral vitamin C does NOT replace topical vitamin C.** Once blood levels are saturated, taking more by mouth does not raise skin levels further. Topical L-ascorbic acid at 10–20% is applied directly to the skin and is how vitamin C is used for photoprotection and brightening.
 
   **The optimal approach is both:** Oral vitamin C ensures adequate systemic status for collagen synthesis and general antioxidant defence. Topical vitamin C provides concentrated local antioxidant protection and photoprotection support. They address different aspects of skin health through different delivery mechanisms.
 
-  **With oral collagen peptides:** Ensuring adequate vitamin C intake is important when supplementing collagen, as vitamin C is required for the enzymatic reactions that stabilise newly synthesised collagen fibres. Taking collagen without adequate vitamin C may reduce its effectiveness.
+  **With oral collagen peptides:** Vitamin C is required for the enzymes that stabilise newly made collagen, so a deficiency would limit collagen production. Most people get enough from food; there is no evidence that adding a vitamin C supplement to collagen improves results.
 
   **With topical retinoids:** No direct interaction. Oral vitamin C supports the general cellular health and collagen synthesis that retinoids stimulate. They work through independent pathways.
 caution_profile: "Vitamin C is generally very safe. High doses (above 1,000mg daily) may cause GI discomfort, diarrhoea, and increase risk of kidney stones in susceptible individuals. People with haemochromatosis (iron overload) should be cautious, as vitamin C enhances iron absorption. Upper tolerable intake is 2,000mg/day for adults."
-who_benefits: "Smokers (increased oxidative demand), people with low fruit and vegetable intake, those supplementing collagen peptides (cofactor support), and anyone wanting to ensure systemic antioxidant adequacy alongside their topical vitamin C routine. Most people eating a varied diet with adequate produce do not need supplementation."
+who_benefits: "Smokers (who need 35mg a day more), people with low fruit and vegetable intake, and people with conditions that limit absorption. Most people eating a varied diet with adequate fruit and vegetables do not need supplementation."
 common_mistakes:
   - "Mega-dosing (1,000mg+) and assuming more is better — plasma saturation limits this"
   - "Thinking oral vitamin C replaces topical vitamin C serum"
   - "Spending premium prices on liposomal forms without clear clinical justification"
   - "Neglecting dietary vitamin C sources, which are typically sufficient for most people"
-  - "Not considering vitamin C status when supplementing oral collagen"
+  - "Taking 1,000mg+ if you have had kidney stones"
 key_studies: |
   **Pullar et al. (2017):** Review of vitamin C's role in skin health. Vitamin C is essential for collagen synthesis and antioxidant protection; benefits of supplementing beyond an adequate intake are less clear. (*Nutrients*)
 
   **Levine et al. (1996):** Pharmacokinetics study in healthy volunteers. A 200mg dose was completely absorbed; absorption fell at 500mg and above, and blood levels were fully saturated at 1,000mg a day. (*Proceedings of the National Academy of Sciences*)
 
   **Telang (2013):** Review of vitamin C in dermatology, noting that it is hard to deliver into the skin and that topical forms are being developed for that reason. (*Indian Dermatology Online Journal*)
-timeline: "Correcting deficiency shows skin improvements within 1–4 weeks. For those with adequate status, additional supplementation effects on skin are minimal and gradual. Collagen synthesis support is ongoing with consistent intake."
-reviewed: 2026-12-03
+timeline: "When a genuine deficiency (scurvy) is treated, symptoms such as bleeding gums and easy bruising start to improve within days to weeks. For those with adequate status, additional supplementation effects on skin are minimal and gradual. Collagen synthesis support is ongoing with consistent intake."
+reviewed: 2026-12-08
 evidence:
   - outcome: "Preventing deficiency-related skin problems (poor healing, easy bruising)"
     grade: strong
