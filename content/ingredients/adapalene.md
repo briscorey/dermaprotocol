@@ -2,19 +2,19 @@
 date: 2026-03-18
 title: "Adapalene"
 seo_title: "Adapalene for Skin: Benefits, Side Effects & How to Use"
-description: "A third-generation retinoid now available OTC. More stable, less irritating, and better tolerated than tretinoin — with strong evidence for acne."
+description: "A third-generation retinoid now available OTC. More stable, less irritating, and better tolerated than tretinoin, with strong evidence for acne."
 category: "Retinoid"
 summary: "Adapalene is a synthetic retinoid that selectively binds to RAR-beta and RAR-gamma receptors. It is more photostable than tretinoin, causes less irritation, and the 0.1% strength is available without a prescription in some countries, including the US. Strong evidence for acne; only limited evidence for photoageing."
 evidence_strength: "strong"
 tags: ["topical", "retinoid", "acne"]
 what_it_does: |
-  Adapalene normalises keratinocyte differentiation and reduces microcomedone formation, making it highly effective for both comedonal (blackheads, whiteheads) and inflammatory acne. Unlike tretinoin, which binds to all three RAR subtypes, adapalene is selective for RAR-beta and RAR-gamma — a selectivity that may explain its superior tolerability.
+  Adapalene normalises keratinocyte differentiation and reduces microcomedone formation, making it highly effective for both comedonal (blackheads, whiteheads) and inflammatory acne. Unlike tretinoin, which binds to all three RAR subtypes, adapalene is selective for RAR-beta and RAR-gamma. That selectivity may explain its superior tolerability.
 
   Key advantages over tretinoin: adapalene is photostable (does not break down in light, so morning use is possible, although evening use is conventional), does not interact with benzoyl peroxide (unlike tretinoin which BP degrades), and has intrinsic anti-inflammatory properties.
 
   For anti-ageing, adapalene has less evidence than tretinoin. Most anti-ageing retinoid research uses tretinoin or retinol. Adapalene's primary strength is acne management.
 best_use_cases:
-  - "Comedonal acne (blackheads, closed comedones) — first-line treatment"
+  - "Comedonal acne (blackheads, closed comedones): first-line treatment"
   - "Inflammatory acne (papules, pustules)"
   - "Acne maintenance after initial clearance"
   - "People who found tretinoin or retinol too irritating"

@@ -30,7 +30,7 @@ forms: |
 
   **Combination products:** Some brands add vitamins or other antioxidants. These have been studied less, and the dose of fern extract may be lower than in trials, so check the label.
 topical_interaction: |
-  **With sunscreen:** This is the key point. Oral PLE reduced UV redness in studies, but the protection is far smaller than a properly applied broad-spectrum [sunscreen](/ingredients/sunscreen/). Think of it as a backup for missed spots and for people who are very sun-sensitive, not a reason to apply less.
+  **With sunscreen:** This matters most. Oral PLE reduced UV redness in studies, but the protection is far smaller than a properly applied broad-spectrum [sunscreen](/ingredients/sunscreen/). Think of it as a backup for missed spots and for people who are very sun-sensitive, not a reason to apply less.
 
   **With pigmentation treatments:** In the melasma trial, PLE was added to hydroquinone cream and SPF 50+ sunscreen. If you have melasma, the basics still come first: daily high-protection sunscreen and topical treatments such as [azelaic acid](/ingredients/azelaic-acid/) or [tranexamic acid](/ingredients/tranexamic-acid/), ideally guided by a dermatologist.
 

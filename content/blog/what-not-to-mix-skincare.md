@@ -1,6 +1,6 @@
 ---
 title: "What Not to Mix in Skincare: A Complete Evidence-Based Guide"
-description: "The real rules about ingredient combinations — which conflicts are genuine, which are outdated myths, and how to structure your routine to avoid problems."
+description: "The real rules about ingredient combinations: which conflicts are genuine, which are outdated myths, and how to structure your routine to avoid problems."
 short_answer: "Only a few combinations genuinely clash, mainly benzoyl peroxide with ordinary tretinoin (and, on chemistry grounds, vitamin C). Most other 'don't mix' rules are about irritation, solved by using strong actives at different times. Niacinamide with vitamin C is a myth."
 date: 2026-03-18
 reviewed: '2026-12-08'
@@ -15,7 +15,7 @@ story:
   - {t: "Myth: niacinamide + vitamin C", x: "The reaction needs temperatures far above skin. Simple rule: one main active per evening at first.", i: check, c: green}
 ---
 
-If you have ever searched for skincare ingredient combinations, you have encountered contradictory advice. One source says niacinamide and vitamin C cannot be combined; another says they are fine together. One says retinol and AHA should never touch; another says alternate nights are acceptable.
+Search for skincare ingredient combinations and you get contradictory advice. One source says niacinamide and vitamin C cannot be combined; another says they are fine together. One says retinol and AHA should never touch; another says alternate nights are acceptable.
 
 The confusion exists because most skincare content does not distinguish between **genuine chemical incompatibilities**, **irritation stacking** (using multiple strong actives together), and **outdated myths** based on irrelevant chemistry. This guide separates the three.
 
@@ -25,7 +25,7 @@ These combinations involve actual chemical interactions where one ingredient deg
 
 **Benzoyl peroxide + retinoids (except adapalene)**
 
-Benzoyl peroxide is an oxidiser. In a lab test, mixed with tretinoin and exposed to light, it broke down more than half of the tretinoin within about 2 hours.<sup class="cite"><a href="#ref-4">4</a></sup> Retinol hasn't been tested the same way, but it is also easily oxidised, so it is sensible to treat it the same. The solution is simple: apply benzoyl peroxide in the morning and your retinoid at night, or use on alternate nights. Adapalene is the exception — it is stable in the presence of benzoyl peroxide, which is why [adapalene + benzoyl peroxide](/ingredients/adapalene/) is a recommended combination for acne.<sup class="cite"><a href="#ref-3">3</a></sup> There is also a prescription cream that keeps tretinoin and benzoyl peroxide in separate microcapsules so they can be applied together; it worked in two phase 3 trials.<sup class="cite"><a href="#ref-5">5</a></sup>
+Benzoyl peroxide is an oxidiser. In a lab test, mixed with tretinoin and exposed to light, it broke down more than half of the tretinoin within about 2 hours.<sup class="cite"><a href="#ref-4">4</a></sup> Retinol hasn't been tested the same way, but it is also easily oxidised, so it is sensible to treat it the same. The solution is simple: apply benzoyl peroxide in the morning and your retinoid at night, or use on alternate nights. Adapalene is the exception: it is stable in the presence of benzoyl peroxide, which is why [adapalene + benzoyl peroxide](/ingredients/adapalene/) is a recommended combination for acne.<sup class="cite"><a href="#ref-3">3</a></sup> There is also a prescription cream that keeps tretinoin and benzoyl peroxide in separate microcapsules so they can be applied together; it worked in two phase 3 trials.<sup class="cite"><a href="#ref-5">5</a></sup>
 
 **Benzoyl peroxide + vitamin C**
 
@@ -37,7 +37,7 @@ Copper ions speed up the oxidation of ascorbic acid in solution. If you are usin
 
 ## Irritation stacking: not incompatible, but risky together
 
-These combinations are not chemically incompatible — they will not degrade each other — but using them simultaneously increases the total irritation load on your skin, raising the risk of barrier damage.
+These pairs will not degrade each other. Using them at the same time does add up the irritation, though, which raises the risk of barrier damage.
 
 **Retinoid + AHA or BHA in the same PM step**
 
@@ -49,13 +49,13 @@ Stacking [vitamin C (pH ~3)](/ingredients/vitamin-c/), [glycolic acid (pH ~3.5)]
 
 **Three or more moderate-to-high irritation actives in one routine**
 
-If your routine includes a retinoid, an AHA, and benzoyl peroxide, you have three significant irritation sources. Even if they are applied at different times, the cumulative effect on the skin barrier can be excessive. Our [Stack Checker](/stack-checker/) flags this pattern and can help you identify simplification opportunities.
+If your routine includes a retinoid, an AHA, and benzoyl peroxide, you have three significant irritation sources. Even if they are applied at different times, the cumulative effect on the skin barrier can be excessive. Our [Stack Checker](/stack-checker/) flags this pattern and can help you see what to drop.
 
 ## Myths that will not die
 
 **"Niacinamide and vitamin C cannot be combined"**
 
-This is the most persistent skincare myth. It comes from old chemistry showing that nicotinamide and ascorbic acid can react to form nicotinic acid (which causes flushing) — but only at extreme temperatures far above what occurs on human skin. Under normal conditions, this reaction is negligible. Modern formulations are designed to be stable, and many products contain both ingredients. If you experience flushing or stinging when layering them, the low pH of the vitamin C is a more likely cause than a reaction between the two. See our [niacinamide vs vitamin C comparison](/comparisons/niacinamide-vs-vitamin-c/) for more detail.
+This is the most persistent skincare myth. It comes from old chemistry showing that nicotinamide and ascorbic acid can react to form nicotinic acid (which causes flushing), but only at extreme temperatures far above what occurs on human skin. Under normal conditions, this reaction is negligible. Modern formulations are designed to be stable, and many products contain both ingredients. If you experience flushing or stinging when layering them, the low pH of the vitamin C is a more likely cause than a reaction between the two. See our [niacinamide vs vitamin C comparison](/comparisons/niacinamide-vs-vitamin-c/) for more detail.
 
 **"Vitamin C must be applied to bare skin first or it won't work"**
 
@@ -77,4 +77,4 @@ A well-structured routine for someone using multiple actives might look like:
 - Night A: Cleanser → Retinoid → Moisturiser
 - Night B: Cleanser → AHA or BHA → Moisturiser
 
-This structure avoids layering conflicts, manages irritation load, and still allows you to use multiple actives effectively. Use our [Routine Builder](/routine-builder/) to generate a structured plan based on your specific goals, or check your current combination with the [Stack Checker](/stack-checker/).
+This keeps conflicting actives apart and irritation down, while still letting you use more than one active. Use our [Routine Builder](/routine-builder/) to generate a structured plan based on your specific goals, or check your current combination with the [Stack Checker](/stack-checker/).

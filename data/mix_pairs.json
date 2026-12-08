@@ -48,7 +48,7 @@
    "n": "Benzoyl peroxide",
    "preg": "ok",
    "pregText": "Usually suitable, ask first",
-   "sum": "Benzoyl peroxide is the most effective OTC ingredient for killing Cutibacterium acnes bacteria. Unlike topical antibiotics, bacteria do not develop resistance to benzoyl peroxide — making it a cornerstone of long-term acne management.",
+   "sum": "Benzoyl peroxide is the most effective OTC ingredient for killing Cutibacterium acnes bacteria. Unlike topical antibiotics, bacteria do not develop resistance to benzoyl peroxide, so it is a mainstay of long-term acne management.",
    "url": "/ingredients/benzoyl-peroxide/"
   },
   "blood-thinners": {
@@ -118,7 +118,7 @@
    "n": "Hyaluronic acid",
    "preg": "ok",
    "pregText": "Safe",
-   "sum": "Hyaluronic acid (HA) is a glycosaminoglycan naturally present in skin that can bind many times its own weight in water. Topical HA draws moisture into the epidermis, improving hydration, plumpness, and fine line appearance — but it needs to be sealed in with an occlusive or moisturiser.",
+   "sum": "Hyaluronic acid (HA) is a glycosaminoglycan naturally present in skin that can bind many times its own weight in water. Topical HA draws moisture into the epidermis, improving hydration, plumpness, and fine line appearance, but it needs to be sealed in with an occlusive or moisturiser.",
    "url": "/ingredients/hyaluronic-acid/"
   },
   "iron": {
@@ -198,7 +198,7 @@
    "n": "Probiotics",
    "preg": "caution",
    "pregText": "Ask first",
-   "sum": "Probiotics (live beneficial microorganisms) have limited evidence for acne, and a Cochrane review found they make little or no difference to eczema. Strain specificity matters enormously — not all probiotics help skin, and the research is still catching up to the marketing.",
+   "sum": "Probiotics (live beneficial microorganisms) have limited evidence for acne, and a Cochrane review found they make little or no difference to eczema. Strain specificity matters enormously: not all probiotics help skin, and the research is still catching up to the marketing.",
    "url": "/supplements/probiotics/"
   },
   "retinol": {
@@ -228,7 +228,7 @@
    "n": "Selenium",
    "preg": "caution",
    "pregText": "Ask first",
-   "sum": "Selenium is a cofactor for glutathione peroxidase — one of the body's most important antioxidant enzymes. Deficiency is linked to impaired skin health, but supplementation beyond adequate status has limited additional skin benefit and carries toxicity risk at high doses.",
+   "sum": "Selenium is a cofactor for glutathione peroxidase, one of the body's most important antioxidant enzymes. Deficiency is linked to impaired skin health, but supplementation beyond adequate status has limited additional skin benefit and carries toxicity risk at high doses.",
    "url": "/supplements/selenium/"
   },
   "sunscreen": {
@@ -258,7 +258,7 @@
    "n": "Tretinoin",
    "preg": "avoid",
    "pregText": "Do not use",
-   "sum": "Tretinoin (all-trans retinoic acid) is the most studied topical anti-ageing ingredient in dermatology. It is the active form of vitamin A — no conversion required — and has strong evidence for reducing wrinkles, improving skin texture, treating acne, and reversing photoageing.",
+   "sum": "Tretinoin (all-trans retinoic acid) is the most studied topical anti-ageing ingredient in dermatology. It is the active form of vitamin A (no conversion required) and has strong evidence for reducing wrinkles, improving skin texture, treating acne, and reversing photoageing.",
    "url": "/ingredients/tretinoin/"
   },
   "vitamin-a": {
@@ -308,7 +308,7 @@
    "n": "Vitamin E",
    "preg": "ok",
    "pregText": "Low risk",
-   "sum": "Topical vitamin E (tocopherol) is a fat-soluble antioxidant that protects cell membrane lipids from oxidative damage. Its most valuable role is as a synergist — it significantly enhances the photoprotective efficacy of vitamin C and helps stabilise formulations.",
+   "sum": "Topical vitamin E (tocopherol) is a fat-soluble antioxidant that protects cell membrane lipids from oxidative damage. Its most valuable role is as a synergist: it significantly enhances the photoprotective efficacy of vitamin C and helps stabilise formulations.",
    "url": "/ingredients/vitamin-e/"
   },
   "zinc": {

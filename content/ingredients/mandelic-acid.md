@@ -11,7 +11,7 @@ tags: ["topical", "exfoliant", "pigmentation", "beginner-friendly"]
 what_it_does: |
   Mandelic acid was first isolated from bitter almonds (it is now usually made synthetically) and has the largest molecular size of the commonly used AHAs. Its slower penetration rate means it distributes more evenly across the skin surface and is less likely to cause the localised irritation hotspots that smaller AHAs (glycolic, lactic) can produce.
 
-  Additionally, mandelic acid has mild antibacterial and anti-inflammatory properties, making it useful for both acne and pigmentation. Its gentler exfoliation profile is thought to make it less likely to trigger post-inflammatory hyperpigmentation (PIH), although this has not been tested directly — a critical consideration for darker skin tones where aggressive exfoliation can worsen pigmentation.
+  Mandelic acid also has mild antibacterial and anti-inflammatory properties, making it useful for both acne and pigmentation. Its gentler exfoliation profile is thought to make it less likely to trigger post-inflammatory hyperpigmentation (PIH), although this has not been tested directly. This matters most for darker skin tones, where aggressive exfoliation can worsen pigmentation.
 best_use_cases:
   - "Sensitive skin that cannot tolerate glycolic acid"
   - "Darker skin tones (Fitzpatrick IV–VI) concerned about PIH from exfoliation"
@@ -19,10 +19,10 @@ best_use_cases:
   - "First-ever chemical exfoliant"
   - "Combination with retinoids (less irritation overlap)"
 who_benefits: "People with sensitive skin, darker skin tones concerned about post-inflammatory hyperpigmentation from exfoliants, beginners to chemical exfoliation, and anyone who has tried glycolic acid and found it too harsh."
-caution_profile: "The gentlest AHA option. Mild stinging possible on first use. Still increases photosensitivity — sunscreen is required. Those with almond allergies should note the botanical origin, though allergic reactions to topical mandelic acid are rare."
+caution_profile: "The gentlest AHA option. Mild stinging possible on first use. Still increases photosensitivity: sunscreen is required. Those with almond allergies should note the botanical origin, though allergic reactions to topical mandelic acid are rare."
 common_mistakes:
-  - "Expecting the same speed of results as glycolic acid — mandelic works more gradually"
-  - "Dismissing it as too gentle to be effective — it produces meaningful results, just more slowly"
+  - "Expecting the same speed of results as glycolic acid: mandelic works more gradually"
+  - "Dismissing it as too gentle to be effective: it produces meaningful results, just more slowly"
   - "Using excessively high concentrations (above 10%) without established tolerance"
   - "Skipping sunscreen because mandelic acid 'is gentle'"
 combines_well:

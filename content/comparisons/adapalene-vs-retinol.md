@@ -23,7 +23,7 @@ references: [reynolds2024, millikan2001, kakpovbia2025, milosheska2022, kafi2007
 <h2 class="detail-section__title">Overview</h2>
 <div class="detail-section__body">
 <p><a href="/ingredients/adapalene/">Adapalene</a> and <a href="/ingredients/retinol/">retinol</a> are both retinoids, but they come from different worlds. Adapalene was developed and tested as an acne medicine and acts directly on retinoid receptors.<sup class="cite"><a href="#ref-2">2</a></sup> Retinol is a cosmetic form of vitamin A that the skin has to convert, in two steps, into the active form before it does anything.<sup class="cite"><a href="#ref-4">4</a></sup></p>
-<p>So the useful question is not "which is stronger?" but "what is it for?". For acne, adapalene. For wrinkles and texture, retinol has the better evidence of the two.</p>
+<p>So ask what each one is for, rather than which is stronger. For acne, adapalene. For wrinkles and texture, retinol has the better evidence of the two.</p>
 </div>
 </div>
 
@@ -53,7 +53,7 @@ references: [reynolds2024, millikan2001, kakpovbia2025, milosheska2022, kafi2007
 </div>
 
 <div class="detail-section" style="margin-top:var(--sp-10)">
-<h2 class="detail-section__title">Recommended Choice by Scenario</h2>
+<h2 class="detail-section__title">Recommended choice by scenario</h2>
 <div class="detail-section__body">
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">

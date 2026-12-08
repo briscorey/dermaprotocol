@@ -51,7 +51,7 @@ references: [dhaliwal2019, fanning2024, lau2024, chaudhuri2014, kafi2007, milosh
 </div>
 
 <div class="detail-section" style="margin-top:var(--sp-10)">
-<h2 class="detail-section__title">Recommended Choice by Scenario</h2>
+<h2 class="detail-section__title">Recommended choice by scenario</h2>
 <div class="detail-section__body">
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">

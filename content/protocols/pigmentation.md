@@ -14,14 +14,14 @@ safety:
 ---
 
 <div class="detail-section">
-<h2 class="detail-section__title">Who This Is For</h2>
+<h2 class="detail-section__title">Who this is for</h2>
 <div class="detail-section__body">
 <p>This protocol targets post-inflammatory hyperpigmentation (PIH), mild sun damage spots, and general uneven skin tone. Deep melasma or hormonal pigmentation often requires professional management.</p>
 </div>
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Core Protocol</h2>
+<h2 class="detail-section__title">Core protocol</h2>
 <div class="detail-section__body">
 
 <div class="routine-pair">
@@ -31,7 +31,7 @@ safety:
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Gentle cleanser</div><div class="routine-step__detail">Fragrance-free, non-stripping</div></div></div>
 <div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Vitamin C serum (10-15%)</div><div class="routine-step__detail">Antioxidant protection and brightening</div></div></div>
 <div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Moisturiser</div><div class="routine-step__detail">Lightweight, hydrating</div></div></div>
-<div class="routine-step"><div class="routine-step__order">4</div><div><div class="routine-step__name">Sunscreen SPF 50+</div><div class="routine-step__detail">Critical for pigmentation — UV undoes brightening work. For melasma or post-inflammatory marks, a tinted sunscreen with iron oxides also blocks visible light, which ordinary sunscreens don't.<sup class="cite"><a href="#ref-7">7</a></sup></div></div></div>
+<div class="routine-step"><div class="routine-step__order">4</div><div><div class="routine-step__name">Sunscreen SPF 50+</div><div class="routine-step__detail">Critical for pigmentation, because UV undoes brightening work. For melasma or post-inflammatory marks, a tinted sunscreen with iron oxides also blocks visible light, which ordinary sunscreens don't.<sup class="cite"><a href="#ref-7">7</a></sup></div></div></div>
 </div>
 </div>
 <div class="routine-block routine-block--pm">
@@ -48,18 +48,18 @@ safety:
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Optional Upgrades</h2>
+<h2 class="detail-section__title">Optional upgrades</h2>
 <div class="detail-section__body">
 <ul>
-<li><strong>Retinol 0.3%</strong> — Add 2-3 nights per week (alternate with azelaic acid) after establishing tolerance. Not in pregnancy or while trying to conceive.</li>
-<li><strong>Niacinamide 4-5%</strong> — Can be layered AM or PM for additional tone-evening support</li>
-<li><strong>Alpha arbutin</strong> — A gentle alternative brightening agent if vitamin C is poorly tolerated</li>
+<li><strong>Retinol 0.3%</strong>: Add 2-3 nights per week (alternate with azelaic acid) after establishing tolerance. Not in pregnancy or while trying to conceive.</li>
+<li><strong>Niacinamide 4-5%</strong>: Can be layered AM or PM for additional tone-evening support</li>
+<li><strong>Alpha arbutin</strong>: A gentle alternative brightening agent if vitamin C is poorly tolerated</li>
 </ul>
 </div>
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Realistic Timeline</h2>
+<h2 class="detail-section__title">Realistic timeline</h2>
 <div class="detail-section__body">
 <p>Pigmentation is slow to change. Expect 8-16+ weeks for visible improvement. Some deeper pigmentation takes 6+ months. Sunscreen consistency is the single biggest factor in preventing new pigmentation and protecting the work your actives are doing.</p>
 </div>

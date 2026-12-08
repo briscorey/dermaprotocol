@@ -31,8 +31,8 @@ references: [kafi2007, weiss1988, milosheska2022, reynolds2024]
 <div class="detail-section">
 <h2 class="detail-section__title">Overview</h2>
 <div class="detail-section__body">
-<p>Retinol and tretinoin are both forms of vitamin A that ultimately convert to the same active molecule (retinoic acid) in the skin. The difference is directness: tretinoin IS retinoic acid — no conversion required. Retinol needs two enzymatic conversions to become active. This makes tretinoin much more potent (reviews estimate roughly tenfold) and more irritating.<sup class="cite"><a href="#ref-3">3</a></sup></p>
-<p>This is not a question of which is "better" — it is a question of which is appropriate for your situation, tolerance, and access.</p>
+<p>Retinol and tretinoin are both forms of vitamin A that end up as the same active molecule (retinoic acid) in the skin. The difference is directness: tretinoin IS retinoic acid, so no conversion is required. Retinol needs two enzymatic conversions to become active. This makes tretinoin much more potent (reviews estimate roughly tenfold) and more irritating.<sup class="cite"><a href="#ref-3">3</a></sup></p>
+<p>So the choice depends less on which is "better" and more on your situation, your tolerance and what you can get.</p>
 </div>
 </div>
 
@@ -47,7 +47,7 @@ This page is the side-by-side evidence comparison. If you are choosing your firs
 </thead>
 <tbody>
 <tr><td>Status</td><td>Available over the counter</td><td>Prescription required</td></tr>
-<tr><td>Active form</td><td>Requires 2 conversion steps to retinoic acid</td><td>IS retinoic acid — no conversion needed</td></tr>
+<tr><td>Active form</td><td>Requires 2 conversion steps to retinoic acid</td><td>IS retinoic acid; no conversion needed</td></tr>
 <tr><td>Potency</td><td>Much weaker than tretinoin (it has to be converted first; reviews estimate roughly tenfold)</td><td>The most potent topical retinoid available</td></tr>
 <tr><td>Evidence</td><td><span class="badge badge--evidence-moderate">Moderate</span><sup class="cite"><a href="#ref-1">1</a>,<a href="#ref-3">3</a></sup></td><td><span class="badge badge--evidence-strong">Strong</span> (the most studied topical for photoageing)<sup class="cite"><a href="#ref-2">2</a>,<a href="#ref-3">3</a></sup></td></tr>
 <tr><td>Speed of results</td><td>Gradual; give it at least 12 weeks</td><td>Gradual too; photoageing trials ran for 4 to 12 months</td></tr>
@@ -55,12 +55,12 @@ This page is the side-by-side evidence comparison. If you are choosing your firs
 <tr><td>Anti-ageing evidence</td><td>Moderate for fine lines and texture</td><td>Strong for wrinkles, deep texture, photoageing reversal</td></tr>
 <tr><td>Acne evidence</td><td><span class="badge badge--evidence-limited">Limited</span> Not part of acne guidelines</td><td><span class="badge badge--evidence-strong">Strong</span> Strongly recommended in acne guidelines<sup class="cite"><a href="#ref-4">4</a></sup></td></tr>
 <tr><td>Cost</td><td>Low-high depending on brand</td><td>Varies by country; can be very affordable as generic</td></tr>
-<tr><td>Beginner friendly</td><td>Yes — the standard starting point</td><td>No — start with retinol first in most cases</td></tr>
+<tr><td>Beginner friendly</td><td>Yes, the standard starting point</td><td>No; start with retinol first in most cases</td></tr>
 </tbody>
 </table>
 
 <div class="detail-section" style="margin-top:var(--sp-10)">
-<h2 class="detail-section__title">Recommended Choice by Scenario</h2>
+<h2 class="detail-section__title">Recommended choice by scenario</h2>
 <div class="detail-section__body">
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">

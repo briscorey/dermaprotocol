@@ -16,7 +16,7 @@ story:
   - {t: "Not in pregnancy", x: "Don't use either if you're pregnant or trying to conceive. Ask your doctor about safer options such as azelaic acid.", i: heart, c: pink}
 ---
 
-The retinol vs tretinoin question is one of the most common in skincare. Both are vitamin A derivatives. Both promote cell turnover and collagen production. But they differ significantly in potency, irritation profile, accessibility, and evidence base. Here is a practical framework for deciding which is right for you.
+Retinol or tretinoin? It comes up all the time. Both are vitamin A derivatives. Both promote cell turnover and collagen production. But they differ a lot in potency, irritation, how easy they are to get, and evidence. Here is how to decide which suits you.
 
 <div class="alert alert--info">
 <div class="alert__title">Looking for the evidence side by side?</div>
@@ -25,9 +25,9 @@ This is the beginner's guide to choosing your first retinoid. For the side-by-si
 
 ## The core difference: conversion steps
 
-[Tretinoin](/ingredients/tretinoin/) (all-trans retinoic acid) is the active form of vitamin A. It binds directly to retinoic acid receptors in the skin. No conversion is needed — it works immediately at the cellular level.
+[Tretinoin](/ingredients/tretinoin/) (all-trans retinoic acid) is the active form of vitamin A. It binds directly to retinoic acid receptors in the skin. No conversion is needed; it works directly at the cellular level.
 
-[Retinol](/ingredients/retinol/) must undergo two enzymatic conversion steps in the skin: retinol → retinaldehyde → retinoic acid. Each conversion step involves some loss of potency. This makes retinol inherently weaker than tretinoin, but also less irritating — the slower delivery is a feature, not a bug.
+[Retinol](/ingredients/retinol/) must undergo two enzymatic conversion steps in the skin: retinol → retinaldehyde → retinoic acid. Each conversion step involves some loss of potency. This makes retinol inherently weaker than tretinoin, but also less irritating. The slower delivery is part of the appeal.
 
 This is why our [Retinol vs Tretinoin comparison](/comparisons/retinol-vs-tretinoin/) rates tretinoin's evidence for photoageing as "Strong" (decades of trials, starting with a 1988 controlled study)<sup class="cite"><a href="#ref-1">1</a></sup> and retinol's as "Moderate": its trials are fewer and smaller, though they do show real improvement.<sup class="cite"><a href="#ref-2">2</a>,<a href="#ref-3">3</a></sup>
 
@@ -35,9 +35,9 @@ This is why our [Retinol vs Tretinoin comparison](/comparisons/retinol-vs-tretin
 
 For most people starting retinoids, retinol is the right entry point. Here is when it makes sense:
 
-**Mild concerns.** If your goals are subtle — improving skin texture, preventing early signs of ageing, maintaining healthy cell turnover — retinol at 0.3–0.5% used consistently provides meaningful benefits over time.
+**Mild concerns.** If your goals are modest (smoother texture, preventing early signs of ageing, healthy cell turnover), retinol at 0.3–0.5% used consistently provides meaningful benefits over time.
 
-**Sensitive skin.** If you have reactive skin, rosacea tendencies, or a history of irritation with actives, retinol's gentler delivery is an advantage. You can also consider [retinaldehyde](/comparisons/retinal-vs-retinol/) as a middle ground — one conversion step closer to retinoic acid than retinol, potentially faster-acting with similar tolerability.
+**Sensitive skin.** If you have reactive skin, rosacea tendencies, or a history of irritation with actives, retinol's gentler delivery is an advantage. You can also consider [retinaldehyde](/comparisons/retinal-vs-retinol/) as a middle ground: one conversion step closer to retinoic acid than retinol, potentially faster-acting with similar tolerability.
 
 **No prescriber access.** Retinol is widely available without a prescription (in the EU, face products are now capped at 0.3%).<sup class="cite"><a href="#ref-5">5</a></sup> Tretinoin requires a prescription in most countries. If accessing a dermatologist is difficult or expensive, retinol is a practical alternative.
 
@@ -63,7 +63,7 @@ Regardless of which retinoid you choose, these principles apply:
 
 **Apply to dry skin.** Damp skin increases penetration and irritation. Make sure your skin is fully dry after cleansing, or use the sandwich method: moisturiser → retinoid → moisturiser.
 
-**Sunscreen is non-negotiable.** Both retinol and tretinoin increase photosensitivity. Daily SPF 30+ is essential — without it, you risk hyperpigmentation and are undermining the anti-ageing benefits. See our [sunscreen profile](/ingredients/sunscreen/) for guidance.
+**Always wear sunscreen.** Both retinol and tretinoin increase photosensitivity. Daily SPF 30+ is essential. Without it, you risk hyperpigmentation and undermine the anti-ageing benefits. See our [sunscreen profile](/ingredients/sunscreen/) for guidance.
 
 **Support your barrier.** [Ceramides](/ingredients/ceramides/), [hyaluronic acid](/ingredients/hyaluronic-acid/), and [niacinamide](/ingredients/niacinamide/) help manage the dryness and peeling that retinoids can cause. Build a supportive base routine before introducing retinoids.
 
@@ -73,7 +73,7 @@ Regardless of which retinoid you choose, these principles apply:
 
 ## The bottom line
 
-Retinol is where most people should start. It is effective, accessible, and forgiving. Tretinoin is where you go when you need more — more potency, more evidence, and more results, with the trade-off of more irritation and a prescription requirement.
+Retinol is where most people should start. It works, it is easy to buy and it is forgiving. Tretinoin is the step up when you need more potency and stronger evidence, at the cost of more irritation and a prescription.
 
 Neither is wasted time. Retinol builds tolerance that prepares your skin for tretinoin if you eventually want to escalate. And for many people, well-formulated retinol at 0.3–0.5% used consistently is enough to achieve their goals without ever needing a prescription.
 

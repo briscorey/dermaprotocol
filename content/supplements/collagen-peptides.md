@@ -26,25 +26,25 @@ dosing: |
 forms: |
   **Preferred:** Hydrolysed collagen peptides (powder or capsule). Marine (fish-derived) and bovine are the most studied sources. Marine collagen is predominantly Type I; bovine includes Types I and III.
 
-  **Avoid:** Native (undenatured) collagen for skin purposes — it is studied primarily for joint health via a different mechanism (immune modulation). Gelatin is poorly standardised for skin outcomes.
+  **Avoid:** Native (undenatured) collagen for skin purposes. It is studied primarily for joint health via a different mechanism (immune modulation). Gelatin is poorly standardised for skin outcomes.
 
   **Type I collagen** is the most relevant for skin, as it constitutes approximately 80% of dermal collagen.
 topical_interaction: |
-  **Does oral collagen replace topical collagen?** No. Intact collagen molecules are too large to pass through the outer skin into the dermis. It functions only as a surface moisturiser. Oral collagen peptides work through a completely different mechanism — systemic absorption and fibroblast stimulation.
+  **Does oral collagen replace topical collagen?** No. Intact collagen molecules are too large to pass through the outer skin into the dermis. It functions only as a surface moisturiser. Oral collagen peptides work through a completely different mechanism: systemic absorption and fibroblast stimulation.
 
   **Combining with topical retinoids:** No negative interactions are known. Topical retinoids have much stronger evidence for improving collagen in photoaged skin; the combination has not been studied.
 
   **Combining with topical vitamin C:** Also complementary. Vitamin C is a cofactor in collagen synthesis. Using a topical vitamin C serum (for localised antioxidant protection) alongside oral collagen peptides addresses collagen support from two different angles.
 
   **With oral vitamin C:** Vitamin C is needed by the enzymes that stabilise new collagen, and deficiency impairs collagen production regardless of peptide intake. Most people get enough from food; adding a supplement has not been shown to improve collagen results.
-caution_profile: "Generally well tolerated. Some people experience mild GI symptoms (bloating, aftertaste). Marine collagen is not suitable for those with fish allergies. Bovine collagen is not suitable for those avoiding animal products. Quality and purity vary significantly between brands — third-party testing (NSF, USP) is a meaningful differentiator."
+caution_profile: "Generally well tolerated. Some people experience mild GI symptoms (bloating, aftertaste). Marine collagen is not suitable for those with fish allergies. Bovine collagen is not suitable for those avoiding animal products. Quality and purity vary significantly between brands, and third-party testing (NSF, USP) helps tell them apart."
 who_benefits: "Adults who want to try it for dryness or early loss of elasticity, with modest expectations, after sunscreen and a topical retinoid are in place. Independent trials have not confirmed a benefit, and it is unlikely to help deep wrinkles or severe photoageing."
 common_mistakes:
   - "Expecting visible results in under 4 weeks"
   - "Using low-quality collagen without third-party testing"
   - "Confusing native collagen (for joints) with hydrolysed peptides (for skin)"
   - "Relying on collagen alone without addressing topical routine and sun protection"
-  - "Using collagen drinks with high sugar content — the added sugar may offset skin benefits"
+  - "Using collagen drinks with high sugar content: the added sugar may offset skin benefits"
 key_studies: |
   **de Miranda et al. (2021):** Systematic review and meta-analysis of 19 randomised trials (about 1,100 people). Hydrolysed collagen improved skin hydration and elasticity, with some benefit for wrinkles. Most trials lasted 8–12 weeks. (*International Journal of Dermatology*)
 

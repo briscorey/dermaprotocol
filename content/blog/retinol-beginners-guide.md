@@ -21,21 +21,21 @@ story:
 
 [Retinol](/ingredients/retinol/) is one of the best-studied over-the-counter anti-ageing ingredients. It speeds up cell turnover, supports collagen production, improves texture and can fade pigmentation. Its evidence is moderate: fewer and smaller trials than prescription tretinoin, but consistent results, such as a 24-week randomised trial of 0.4% retinol in older adults.<sup class="cite"><a href="#ref-1">1</a>,<a href="#ref-2">2</a></sup>
 
-The problem is not whether retinol works — it is that most people introduce it badly. They start with too high a concentration, use it too frequently, combine it with other irritating actives, and then give up during the adjustment period (retinisation) before benefits appear. This guide prevents all of those mistakes.
+The usual problem is how people introduce it. They start with too high a concentration, use it too frequently, combine it with other irritating actives, and then give up during the adjustment period (retinisation) before benefits appear. This guide is meant to stop each of those mistakes.
 
 ## Before you start: is retinol right for you?
 
 **Good candidates:** Adults concerned with fine lines, rough texture, mild acne, or uneven skin tone. Generally healthy skin that is not currently inflamed or barrier-compromised.
 
-**Wait if:** Your skin barrier is currently damaged (stinging, persistent dryness, redness with basic products). Fix the barrier first with our [Barrier Repair Protocol](/protocols/barrier-repair/) — then consider retinol.
+**Wait if:** Your skin barrier is currently damaged (stinging, persistent dryness, redness with basic products). Fix the barrier first with our [Barrier Repair Protocol](/protocols/barrier-repair/), then consider retinol.
 
-**Not appropriate if:** You are pregnant or trying to conceive (retinoids are avoided),<sup class="cite"><a href="#ref-4">4</a></sup> or breastfeeding without checking with your doctor first, you have very sensitive skin that reacts to most products (consider the [Sensitive Skin Protocol](/protocols/sensitive-skin/) first), or you have rosacea (retinoids often worsen it — see our [Rosacea Protocol](/protocols/rosacea/)).
+**Not appropriate if:** You are pregnant or trying to conceive (retinoids are avoided),<sup class="cite"><a href="#ref-4">4</a></sup> or breastfeeding without checking with your doctor first, you have very sensitive skin that reacts to most products (consider the [Sensitive Skin Protocol](/protocols/sensitive-skin/) first), or you have rosacea (retinoids often worsen it; see our [Rosacea Protocol](/protocols/rosacea/)).
 
 ## The step-by-step introduction protocol
 
 ### Week 1–2: Preparation
 
-Ensure your baseline routine is solid and comfortable. You should be using a gentle cleanser, a good moisturiser (ideally with [ceramides](/ingredients/ceramides/)), and daily sunscreen for at least 2 weeks before adding retinol. If any of these products cause irritation, resolve that first.
+Get your basic routine settled and comfortable first. You should be using a gentle cleanser, a good moisturiser (ideally with [ceramides](/ingredients/ceramides/)), and daily sunscreen for at least 2 weeks before adding retinol. If any of these products cause irritation, resolve that first.
 
 ### Week 3–4: First contact
 
@@ -55,7 +55,7 @@ Watch for signs you are progressing too fast: persistent tightness, stinging whe
 
 ### Week 9–12: Establishing a rhythm
 
-Gradually move toward every other night usage if tolerated. Some people plateau at three nights per week and that is perfectly fine — frequency beyond tolerance provides irritation without proportional benefit.
+Gradually move toward every other night usage if tolerated. Some people plateau at three nights per week, and that is fine. Using it more often than your skin tolerates adds irritation without much extra benefit.
 
 At this point, you can consider transitioning from the sandwich method to direct application (retinol on clean, dry skin, moisturiser on top) if your skin is comfortable.
 
@@ -65,13 +65,13 @@ After 3–4 months of consistent use, you can consider moving to a higher concen
 
 ## What to expect during retinisation
 
-Retinisation is the adjustment period where your skin acclimates to retinol. It is not damage — it is adaptation. Counting from your first retinol night (week 3 of the plan above), common experiences are:
+Retinisation is the adjustment period where your skin acclimates to retinol. It is adaptation, not damage. Counting from your first retinol night (week 3 of the plan above), common experiences are:
 
 **Weeks 1–2:** Mild dryness, slight flaking, possible increase in sensitivity. This is normal.
 
-**Weeks 2–4:** Retinisation peaks. Some people experience a "purge" — a temporary increase in breakouts as cell turnover accelerates and previously-forming spots come to the surface faster. Purging is temporary (2–4 weeks) and distinct from a genuine adverse reaction.
+**Weeks 2–4:** Retinisation peaks. Some people get a "purge": a temporary increase in breakouts as cell turnover accelerates and previously-forming spots come to the surface faster. Purging is temporary (2–4 weeks) and distinct from a genuine adverse reaction.
 
-**After week 4:** Retinisation subsides for most people. Skin texture begins improving. The first visible benefits emerge — smoother texture, more even tone.
+**After week 4:** Retinisation subsides for most people. Skin texture begins improving. The first visible benefits appear: smoother texture, more even tone.
 
 **Months 3–6+:** Anti-ageing benefits (fine line reduction, improved firmness) build progressively. These are cumulative and continue improving with consistent use.
 
@@ -81,7 +81,7 @@ Retinisation is the adjustment period where your skin acclimates to retinol. It 
 
 **Safe to combine:** [Niacinamide](/ingredients/niacinamide/) (gentle; it may help the barrier, though no trial has shown it reduces retinol irritation), [hyaluronic acid](/ingredients/hyaluronic-acid/) (hydration support), [ceramide moisturisers](/ingredients/ceramides/) (barrier reinforcement). These should be part of your retinol routine, not avoided.
 
-**Essential:** [Sunscreen](/ingredients/sunscreen/) every morning. Retinol increases photosensitivity. Skipping SPF while using retinol is the single most counterproductive thing you can do — UV exposure accelerates exactly the ageing processes retinol is trying to reverse.
+**Essential:** [Sunscreen](/ingredients/sunscreen/) every morning. Retinol increases photosensitivity. Skipping SPF while using retinol is the most self-defeating thing you can do, because UV speeds up exactly the ageing that retinol is trying to reverse.
 
 ## The supplement angle
 
@@ -93,6 +93,6 @@ Two supplements are particularly relevant for retinol users:
 
 ## The bottom line
 
-Retinol works. The evidence is unambiguous. But it requires patience and a methodical introduction. Start low, go slow, buffer with moisturiser, protect with sunscreen, and wait 12 weeks before judging results. The people who succeed with retinol are not the ones using the highest concentration — they are the ones who introduced it gradually and used it consistently.
+Retinol works. The evidence is unambiguous. It does need patience and a steady introduction: start low, go slow, use moisturiser and sunscreen, and wait 12 weeks before judging. The people who do well with it tend to be the ones who started gently and kept going, not the ones on the highest strength.
 
 For the complete anti-ageing routine including retinol, vitamin C, and supplement support, see our [Anti-Ageing Protocol](/protocols/anti-ageing/).

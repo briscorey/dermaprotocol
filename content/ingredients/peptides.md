@@ -10,11 +10,11 @@ tags: ["topical", "anti-ageing", "barrier support"]
 what_it_does: |
   Peptides work primarily as signalling molecules. When applied topically, specific peptide sequences can communicate with skin cells to modulate their behaviour. The three main categories used in skincare are:
 
-  **Signal peptides** (e.g. palmitoyl pentapeptide-4 / Matrixyl) — Stimulate fibroblasts to produce collagen and elastin. The most studied category for anti-ageing.
+  **Signal peptides** (e.g. palmitoyl pentapeptide-4 / Matrixyl): stimulate fibroblasts to produce collagen and elastin. The most studied category for anti-ageing.
 
-  **Carrier peptides** (e.g. copper tripeptide-1 / GHK-Cu) — Deliver trace elements (typically copper) to cells, supporting wound healing and collagen remodelling. Copper peptides are among the more studied peptides, though trials are still small.
+  **Carrier peptides** (e.g. copper tripeptide-1 / GHK-Cu): deliver trace elements (typically copper) to cells, supporting wound healing and collagen remodelling. Copper peptides are among the more studied peptides, though trials are still small.
 
-  **Neurotransmitter-inhibiting peptides** (e.g. acetyl hexapeptide-3 / Argireline) — Marketed as "Botox alternatives" that reduce expression lines by inhibiting neurotransmitter release at the neuromuscular junction. Effects are mild at best — they cannot replicate the mechanism of injectable neurotoxins.
+  **Neurotransmitter-inhibiting peptides** (e.g. acetyl hexapeptide-3 / Argireline): marketed as "Botox alternatives" that reduce expression lines by inhibiting neurotransmitter release at the neuromuscular junction. Effects are mild at best. They cannot replicate the mechanism of injectable neurotoxins.
 
   A critical nuance: many peptides have difficulty penetrating the stratum corneum due to their size and charge. Formulation (particularly liposomal delivery and fatty acid conjugation like palmitoylation) significantly affects whether peptides reach their target cells.
 best_use_cases:
@@ -22,14 +22,14 @@ best_use_cases:
   - "Barrier repair support"
   - "Post-procedure skin recovery"
   - "Complementing retinoid use (different collagen-stimulating mechanism)"
-who_benefits: "People seeking anti-ageing support who cannot tolerate retinoids, those looking for a gentler collagen-stimulating approach, and anyone in a post-procedure recovery phase. Peptides work best as part of a comprehensive routine rather than as standalone anti-ageing treatment."
-caution_profile: "Generally very well tolerated. Irritation is rare. Copper peptides may cause mild irritation in some individuals. The main risk is financial — peptide serums are often expensive, and expectations should be calibrated to the limited evidence base."
+who_benefits: "People seeking anti-ageing support who cannot tolerate retinoids, those looking for a gentler collagen-stimulating approach, and anyone in a post-procedure recovery phase. Peptides work best as one part of a routine, not as a standalone anti-ageing treatment."
+caution_profile: "Generally very well tolerated. Irritation is rare. Copper peptides may cause mild irritation in some individuals. The main risk is to your wallet: peptide serums are often expensive, and the limited evidence should keep expectations modest."
 common_mistakes:
-  - "Expecting peptides to match retinoid efficacy — they are gentler but less potent"
+  - "Expecting peptides to match retinoid efficacy: they are gentler but less potent"
   - "Using copper peptides with vitamin C in the same step (copper can oxidise ascorbic acid)"
   - "Paying premium prices for peptides with minimal evidence (especially 'Botox-like' claims)"
-  - "Using peptides with strong exfoliants in the same step — acids can break peptide bonds"
-  - "Not reading beyond marketing — ask 'which specific peptide, at what concentration, with what evidence?'"
+  - "Using peptides with strong exfoliants in the same step: acids can break peptide bonds"
+  - "Not reading beyond marketing: ask 'which specific peptide, at what concentration, with what evidence?'"
 combines_well:
   - "Hyaluronic acid (hydration + peptide signalling)"
   - "Niacinamide (barrier support + peptide signalling)"

@@ -19,7 +19,7 @@ who_benefits: "Most adults looking for antioxidant protection and brightening. P
 caution_profile: "L-ascorbic acid serums can sting or cause irritation, especially on sensitive or compromised skin. The low pH required for efficacy is not tolerated by everyone. Consider derivatives (ascorbyl glucoside, ethylated ascorbic acid) for sensitive skin."
 common_mistakes:
   - "Storing vitamin C serum in warm, bright places (it oxidises quickly)"
-  - "Using an oxidised (dark brown) serum — replace it"
+  - "Using an oxidised (dark brown) serum: replace it"
   - "Expecting vitamin C alone to fix deep pigmentation"
   - "Applying too many low-pH actives in the same routine step"
 combines_well:

@@ -2,7 +2,7 @@
 {{ $s := .Params.safety }}
 {{ $section := .Section }}
 <div class="detail-section reveal" id="safety">
-  <h2 class="detail-section__title">Safety: Read Before You Start</h2>
+  <h2 class="detail-section__title">Safety: read before you start</h2>
   <div class="safety-box">
     <ul>
       <li><strong>Pregnancy and breastfeeding:</strong> {{ with $s.pregnancy }}{{ . | markdownify }}{{ else }}Check with your doctor, midwife or pharmacist before starting any new active ingredient or supplement.{{ end }}</li>
