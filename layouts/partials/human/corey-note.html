@@ -1,0 +1,10 @@
+{{/* Corey's own note on a page. Renders only when the page has front matter:
+     corey_note: {text: "…", date: 2026-12-10}
+     Text must be Corey's own words. Never generated. */}}
+{{- with .Params.corey_note -}}{{- with .text -}}
+<aside class="cnote" aria-label="A note from Corey">
+  <p class="cnote__k">{{ partial "doodle.html" (dict "n" "book" "size" 18) }} Corey's note</p>
+  <div class="cnote__t">{{ . | markdownify }}</div>
+  <p class="cnote__sig">Corey{{ with $.Params.corey_note.date }} · {{ (time .).Format "Jan 2006" }}{{ end }}</p>
+</aside>
+{{- end -}}{{- end -}}

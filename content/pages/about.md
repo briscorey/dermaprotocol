@@ -18,7 +18,7 @@ Every page is structured around practical action: what works, what is safe, what
 
 DermaProtocol is written and maintained by **Corey Zocchi**, a science and mathematics educator. Corey researches each page from the published literature (clinical guidelines, systematic reviews and randomised trials) using the process set out in [our methodology](/methodology/).
 
-Corey is not a dermatologist, doctor or pharmacist, and the content is **not medically reviewed**. That is exactly why every page grades its evidence per outcome and lists its sources, so you can check them yourself or take them to a professional.
+Corey is not a dermatologist, doctor or pharmacist, and the content is **not medically reviewed**. That is exactly why every page grades its evidence per outcome and lists its sources, so you can check them yourself or take them to a professional. For exactly where AI tools help and how every claim is checked, see [how this site is made](/how-this-site-is-made/).
 
 <div id="medical-reviewer"></div>
 
