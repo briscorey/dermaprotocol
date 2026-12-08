@@ -1,6 +1,6 @@
 ---
 date: 2026-12-05
-reviewed: 2026-12-05
+reviewed: 2026-12-08
 title: "Azelaic Acid vs Niacinamide"
 seo_title: "Azelaic Acid vs Niacinamide: Acne, Redness or Dark Spots?"
 description: "Two gentle multi-taskers that both claim to help acne, redness and dark marks. The evidence points to different strengths. Here is which to choose, and when to use both."
@@ -8,7 +8,7 @@ seo_description: "Azelaic acid has stronger evidence for acne and rosacea bumps;
 short_answer: "For acne or rosacea bumps, choose azelaic acid: it has stronger evidence and is recommended in guidelines. For dark marks, both have moderate evidence. For general tone, texture and an easy, cheap add-on, niacinamide is the gentler choice. They work well together."
 faq:
   - q: "Is azelaic acid or niacinamide better for acne?"
-    a: "Azelaic acid. It is recommended in acne guidelines, and a Cochrane review found it works about as well as tretinoin, though less well than benzoyl peroxide. Niacinamide's acne evidence is low-certainty, and it is not a guideline-recommended treatment."
+    a: "Azelaic acid. It is conditionally recommended in US acne guidelines, and a Cochrane review found it works about as well as tretinoin, though less well than benzoyl peroxide. Niacinamide's acne evidence is low-certainty, and it is not a guideline-recommended treatment."
   - q: "Is azelaic acid or niacinamide better for dark spots?"
     a: "Both have moderate evidence, and no trial has compared them directly. Azelaic acid has been studied more for melasma and marks left by acne; niacinamide has trials for general uneven pigmentation. Sunscreen matters more than either."
   - q: "Is azelaic acid or niacinamide better for redness and rosacea?"
@@ -47,8 +47,8 @@ references: [reynolds2024, liu2020cochrane, liu2006, thiboutot2020, mckesey2020,
 <div class="detail-section" style="margin-top:var(--sp-10)">
 <h2 class="detail-section__title">What the evidence shows</h2>
 <div class="detail-section__body">
-<p><strong>Acne.</strong> A Cochrane review found azelaic acid probably works about as well as tretinoin and somewhat less well than benzoyl peroxide (moderate-certainty evidence). The four niacinamide trials in the same review compared it with topical antibiotics but did not measure how much people's acne improved overall, and the evidence was rated low certainty.<sup class="cite"><a href="#ref-2">2</a></sup> US guidelines recommend azelaic acid but not niacinamide for acne.<sup class="cite"><a href="#ref-1">1</a></sup></p>
-<p><strong>Rosacea.</strong> Randomised trials consistently show azelaic acid reduces rosacea bumps and pustules, and it is a standard first-line option.<sup class="cite"><a href="#ref-3">3</a>,<a href="#ref-4">4</a></sup></p>
+<p><strong>Acne.</strong> A Cochrane review found azelaic acid probably works about as well as tretinoin and somewhat less well than benzoyl peroxide (moderate-certainty evidence). The four niacinamide trials in the same review compared it with topical antibiotics but did not measure how much people's acne improved overall, and the evidence was rated low certainty.<sup class="cite"><a href="#ref-2">2</a></sup> US guidelines conditionally recommend azelaic acid, but not niacinamide, for acne.<sup class="cite"><a href="#ref-1">1</a></sup></p>
+<p><strong>Rosacea.</strong> Randomised trials of prescription 15% gel and 20% cream consistently show azelaic acid reduces rosacea bumps and pustules, and it is a standard first-line option.<sup class="cite"><a href="#ref-3">3</a>,<a href="#ref-4">4</a></sup></p>
 <p><strong>Dark spots.</strong> Azelaic acid has been tested for melasma in several trials, including against hydroquinone.<sup class="cite"><a href="#ref-5">5</a></sup> Niacinamide reduced facial pigmentation compared with a plain moisturiser in controlled trials, and has a gradual effect over weeks.<sup class="cite"><a href="#ref-6">6</a></sup></p>
 </div>
 </div>
@@ -59,7 +59,7 @@ references: [reynolds2024, liu2020cochrane, liu2006, thiboutot2020, mckesey2020,
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
 <div class="alert__title">If you have acne or rosacea bumps</div>
-Choose azelaic acid 10%, once or twice a day. See the <a href="/protocols/acne/">Acne Protocol</a> or <a href="/protocols/rosacea/">Rosacea Protocol</a>.
+Choose azelaic acid. Over-the-counter 10% products are a reasonable start, but most trials, especially for rosacea, used prescription 15–20% strengths, so ask a doctor or pharmacist if 10% isn't enough after 12 weeks. See the <a href="/protocols/acne/">Acne Protocol</a> or <a href="/protocols/rosacea/">Rosacea Protocol</a>.
 </div>
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">

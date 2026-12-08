@@ -1,9 +1,9 @@
 ---
 date: 2026-12-06
-reviewed: 2026-12-06
+reviewed: 2026-12-08
 title: "Tretinoin vs Isotretinoin"
 seo_title: "Tretinoin vs Isotretinoin: Cream vs Capsule, Explained"
-description: "The names look alike, but one is a cream you put on your skin and the other is a strong oral medicine for severe acne with strict safety rules. What each is for."
+description: "The names look alike, but one is a cream you put on your skin and the other is an oral medicine for severe acne with strict safety rules. What each is for."
 short_answer: "They are not interchangeable. Tretinoin is a prescription cream or gel for acne and sun-damaged skin. Isotretinoin is a capsule taken by mouth for severe or scarring acne that other treatments have not cleared. It can seriously harm an unborn baby, so it comes with pregnancy-prevention rules and regular check-ups. Whether either is right for you is decided with a doctor, usually a dermatologist for isotretinoin."
 faq:
   - q: "Is isotretinoin just a stronger version of tretinoin?"
@@ -59,7 +59,7 @@ references: [reynolds2024, weiss1988, milosheska2022, nhsisotretinoin, medlinepl
 Isotretinoin is a serious medicine. Whether it is right for you, at what dose and for how long, are decisions for you and your prescriber. The points below explain why it is handled so carefully; they are not instructions.
 </div>
 <ul>
-<li><strong>Pregnancy.</strong> Isotretinoin can cause pregnancy loss and serious birth defects.<sup class="cite"><a href="#ref-5">5</a></sup> In the US, all isotretinoin products go through the iPLEDGE programme, which the FDA requires to reduce the risk of harm to an unborn baby, with pregnancy testing for those who can become pregnant.<sup class="cite"><a href="#ref-6">6</a></sup> In the UK, anyone who could become pregnant must use contraception from at least 1 month before starting until at least 1 month after stopping.<sup class="cite"><a href="#ref-4">4</a></sup></li>
+<li><strong>Pregnancy.</strong> Isotretinoin can cause pregnancy loss and serious birth defects.<sup class="cite"><a href="#ref-5">5</a></sup> In the US, all isotretinoin products go through the iPLEDGE programme, which the FDA requires to reduce the risk of harm to an unborn baby, with pregnancy testing for those who can become pregnant. Changes in force since November 2026 let prescribers allow home pregnancy tests during and after treatment; the first test before starting is still done in a medical setting.<sup class="cite"><a href="#ref-6">6</a></sup> In the UK, anyone who could become pregnant must use contraception from at least 1 month before starting until at least 1 month after stopping.<sup class="cite"><a href="#ref-4">4</a></sup></li>
 <li><strong>Mood and mental health.</strong> Serious mental health problems, including thoughts of suicide or self-harm, are listed as possible serious side effects. Tell your prescriber about any history of depression or mood problems, and get help straight away if your mood changes.<sup class="cite"><a href="#ref-4">4</a>,<a href="#ref-5">5</a></sup></li>
 <li><strong>Check-ups.</strong> Regular appointments and blood tests are part of treatment.<sup class="cite"><a href="#ref-4">4</a></sup></li>
 <li><strong>Never share it, and don't give blood</strong> while taking it or for 1 month afterwards.<sup class="cite"><a href="#ref-5">5</a></sup></li>

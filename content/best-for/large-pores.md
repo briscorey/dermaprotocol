@@ -1,6 +1,6 @@
 ---
 date: '2026-12-05'
-reviewed: '2026-12-05'
+reviewed: '2026-12-08'
 weight: 8
 title: Best Ingredients for Large Pores
 seo_title: "Best Ingredients for Large Pores, Ranked by Evidence"
@@ -56,5 +56,5 @@ references:
 <p>A review of the research found three main causes of visibly enlarged pores: high oil (sebum) production, loss of elasticity in the skin around the pore, and larger hair follicles. Acne, hormones and skincare habits also play a part.<sup class="cite"><a href="#ref-1">1</a></sup> In a study of 60 volunteers, pore size was linked most strongly to oil output, then to being male and to age; in women, pore size also changed across the menstrual cycle.<sup class="cite"><a href="#ref-2">2</a></sup></p>
 <p>So the useful question is <em>which</em> cause applies to you. Oily, congested skin responds to salicylic acid and retinoids. Pores that have become more visible with age respond to retinoids and sun protection.</p></div></div>
 <div class="detail-section"><h2 class="detail-section__title">Beyond skincare</h2><div class="detail-section__body">
-<p>Treatments used by dermatologists for enlarged pores include topical retinoids, chemical peels, hormonal treatments that reduce oil, and lasers and energy devices.<sup class="cite"><a href="#ref-3">3</a></sup> Prescription isotretinoin reduces oil production substantially, even at very low doses.<sup class="cite"><a href="#ref-4">4</a></sup> It needs a doctor, monitoring, and must never be used in pregnancy.</p>
+<p>Treatments used by dermatologists for enlarged pores include topical retinoids, chemical peels, hormonal treatments that reduce oil, and lasers and energy devices.<sup class="cite"><a href="#ref-3">3</a></sup> Prescription isotretinoin reduces oil production substantially; in a small uncontrolled study, even very low doses cut oil output and shrank oil glands.<sup class="cite"><a href="#ref-4">4</a></sup> It needs a doctor, monitoring, and must never be used in pregnancy.</p>
 <p>Be wary of expensive "pore-minimising" claims: very few controlled trials measure pore size at all. "Pore-blurring" primers hide pores for the day; they don't change them.</p></div></div>

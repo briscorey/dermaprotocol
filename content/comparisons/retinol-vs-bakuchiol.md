@@ -1,6 +1,6 @@
 ---
 date: 2026-12-06
-reviewed: 2026-12-06
+reviewed: 2026-12-08
 title: "Retinol vs Bakuchiol"
 seo_title: "Bakuchiol vs Retinol: Is the Plant Alternative as Good?"
 description: "Bakuchiol is sold as a gentle, plant-based retinol alternative. It may irritate less, but its evidence rests on one small trial and a handful of weaker studies."
@@ -22,7 +22,7 @@ references: [dhaliwal2019, fanning2024, lau2024, chaudhuri2014, kafi2007, milosh
 <div class="detail-section">
 <h2 class="detail-section__title">Overview</h2>
 <div class="detail-section__body">
-<p><a href="/ingredients/retinol/">Retinol</a> is a form of vitamin A that the skin converts into retinoic acid. It is the most studied over-the-counter anti-ageing ingredient.<sup class="cite"><a href="#ref-6">6</a></sup> Bakuchiol is a plant compound that is not a retinoid at all, but lab work suggests it changes skin gene activity in a similar way to retinol.<sup class="cite"><a href="#ref-4">4</a></sup> It is marketed as a gentler, "natural" alternative.</p>
+<p><a href="/ingredients/retinol/">Retinol</a> is a form of vitamin A that the skin converts into retinoic acid. It is one of the most studied over-the-counter anti-ageing ingredients, although reviewers note that its trials are fewer and smaller than those of prescription tretinoin.<sup class="cite"><a href="#ref-6">6</a></sup> Bakuchiol is a plant compound that is not a retinoid at all, but lab work suggests it changes skin gene activity in a similar way to retinol.<sup class="cite"><a href="#ref-4">4</a></sup> It is marketed as a gentler, "natural" alternative.</p>
 <p>The honest summary: bakuchiol might be a useful option for people who cannot tolerate retinol, but its evidence is far thinner than the marketing suggests.</p>
 </div>
 </div>
@@ -46,7 +46,7 @@ references: [dhaliwal2019, fanning2024, lau2024, chaudhuri2014, kafi2007, milosh
 <div class="detail-section__body">
 <p><strong>The head-to-head trial.</strong> The best evidence is one randomised, double-blind trial in 44 people. They used either bakuchiol 0.5% cream twice a day or retinol 0.5% cream once a day for 12 weeks. Both groups had less wrinkle surface area and pigmentation, with no statistically significant difference between them, and the retinol group reported more scaling and stinging.<sup class="cite"><a href="#ref-1">1</a></sup> It is encouraging, but it is small and short, and a study that finds "no difference" with 44 people cannot show that two treatments are equally good.</p>
 <p><strong>Everything else is weaker.</strong> A 2024 systematic review found 15 clinical trials of bakuchiol. Twelve were open-label with no control group, ten tested products that combined bakuchiol with other actives, and four did not state the bakuchiol concentration. The authors concluded that the trials lack rigour and are at high risk of bias.<sup class="cite"><a href="#ref-2">2</a></sup> The lab work that first proposed bakuchiol as a "retinol-like" compound came from a company study, with a small uncontrolled case study attached.<sup class="cite"><a href="#ref-4">4</a></sup></p>
-<p><strong>Retinol's evidence is broader.</strong> Randomised trials show retinol improves fine wrinkles in naturally aged skin,<sup class="cite"><a href="#ref-5">5</a></sup> and reviews of the clinical evidence support it as the main non-prescription retinoid for ageing skin.<sup class="cite"><a href="#ref-6">6</a></sup> A 2024 systematic review of anti-ageing cosmeceuticals gave retinol its top recommendation grade and bakuchiol a grade C.<sup class="cite"><a href="#ref-3">3</a></sup></p>
+<p><strong>Retinol's evidence is broader.</strong> Randomised trials show retinol improves fine wrinkles in naturally aged skin,<sup class="cite"><a href="#ref-5">5</a></sup> though one 2022 review judged that properly designed trials of cosmetic retinoids, retinol included, are still lacking.<sup class="cite"><a href="#ref-6">6</a></sup> A 2024 systematic review of anti-ageing cosmeceuticals gave retinol its top recommendation grade and bakuchiol a grade C.<sup class="cite"><a href="#ref-3">3</a></sup></p>
 </div>
 </div>
 
@@ -61,7 +61,7 @@ Start with retinol at a low strength, a few nights a week, and build up. See the
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
 <div class="alert__title">If retinol irritates you even when introduced slowly</div>
-Bakuchiol is a reasonable thing to try, with modest expectations. Another option is <a href="/ingredients/retinal/">retinal</a>, which some people tolerate better than retinol; see <a href="/comparisons/retinal-vs-retinol/">Retinal vs Retinol</a>.
+Bakuchiol is a reasonable thing to try, with modest expectations. Another option is <a href="/ingredients/retinal/">retinal</a>, though it has not been shown to be gentler than retinol; see <a href="/comparisons/retinal-vs-retinol/">Retinal vs Retinol</a>.
 </div>
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
