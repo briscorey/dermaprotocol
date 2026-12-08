@@ -72,4 +72,6 @@ faq:
     a: "Lactic acid. It is a larger molecule, so it penetrates more slowly and is generally better tolerated; mandelic acid is another gentler option."
   - q: "Is glycolic acid safe in pregnancy?"
     a: "Low-strength glycolic acid products are generally considered low risk in pregnancy. Avoid strong peels and check with your doctor or midwife."
+quick:
+  what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
 ---

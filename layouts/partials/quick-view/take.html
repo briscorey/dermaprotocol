@@ -1,0 +1,13 @@
+{{- /* Shorten front-matter text by keeping whole sentences only: the first sentence (always), then more while
+  the total stays under max characters. Never cuts inside a sentence, never rewords.
+  Usage: partial "quick-view/take.html" (dict "t" .Params.timeline "max" 140 "skip" 0 "n" 3) -> string */ -}}
+{{- $ss := partial "quick-view/split.html" .t -}}
+{{- $ss = after (.skip | default 0) $ss -}}
+{{- $max := .max | default 160 -}}{{- $n := .n | default 9 -}}
+{{- $acc := "" -}}{{- $count := 0 -}}{{- $done := false -}}
+{{- range $ss -}}{{- if not $done -}}
+  {{- if not $acc -}}{{- $acc = . -}}{{- $count = 1 -}}
+  {{- else if and (lt $count $n) (le (add (strings.RuneCount $acc) (strings.RuneCount .) 1) $max) -}}{{- $acc = printf "%s %s" $acc . -}}{{- $count = add $count 1 -}}
+  {{- else -}}{{- $done = true -}}{{- end -}}
+{{- end -}}{{- end -}}
+{{- return $acc -}}

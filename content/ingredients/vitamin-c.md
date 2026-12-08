@@ -46,4 +46,6 @@ evidence:
 references: [humbert2003, correia2023, pullar2017]
 safety:
   pregnancy: "Topical vitamin C is considered low risk in pregnancy and breastfeeding."
+quick:
+  what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
 ---

@@ -1,0 +1,15 @@
+{{- /* Split a front-matter string (markdown allowed) into plain-text sentences. Wording is never changed.
+  Usage: partial "quick-view/split.html" "Some text. More text." -> slice of strings */ -}}
+{{- $t := . | default "" | string -}}
+{{- $t = $t | markdownify | plainify | htmlUnescape -}}
+{{- $t = replaceRE `\s+` " " $t | strings.TrimSpace -}}
+{{- /* protect abbreviations so they don't end a sentence */ -}}
+{{- $t = replaceRE `\b(e\.g|i\.e|vs|et al|Dr|approx|etc|cf|No)\.( [a-z0-9(])` "${1}⁂${2}" $t -}}
+{{- $t = replaceRE `\b(e\.g|i\.e|vs|et al|approx|cf)\. ` "${1}⁂ " $t -}}
+{{- $t = replaceRE `([.!?][)”’"']?) +([A-Z0-9(“‘"'*])` "${1}⁜${2}" $t -}}
+{{- $out := slice -}}
+{{- range split $t "⁜" -}}
+  {{- $s := replace . "⁂" "." | strings.TrimSpace -}}
+  {{- with $s }}{{ $out = $out | append . }}{{ end -}}
+{{- end -}}
+{{- return $out -}}

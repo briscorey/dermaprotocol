@@ -1,0 +1,75 @@
+{{- /* "60-second view": a bright 4-step card near the top of ingredient, supplement, protocol, comparison and best-for pages.
+  Every word comes from the page's own front matter (see partials/quick-view/model.html); a step with no data is hidden.
+  Without JavaScript the steps are simply stacked; static/js/quick-view.js turns them into tabs with Next and swipe.
+  Styles: assets/css/quick-view.css. Usage: partial "quick-view.html" . */ -}}
+{{- $m := partial "quick-view/model.html" . -}}
+{{- $steps := $m.steps -}}
+{{- if ge (len $steps) 2 -}}
+{{- $tabTone := dict "what" "blue" "meters" "green" "tiles" "yellow" "chips" "pink" -}}
+<section class="qv fam--{{ $m.fam }}" id="quick-view" aria-labelledby="qv-title" data-qv>
+  <div class="qv__head">
+    <span class="qv__badge">{{ partial "doodle.html" (dict "n" "clock" "size" 20) }} 60-second view</span>
+    <h2 class="qv__title" id="qv-title">{{ .Title }}, the quick version</h2>
+  </div>
+  <div class="qv__tabs" data-qv-tabs hidden>
+    {{- range $i, $s := $steps }}
+    <button type="button" class="qv__tab qv__tab--{{ index $tabTone $s.kind }}" id="qv-tab-{{ $i }}" data-qv-tab="{{ $i }}"><span class="qv__tabn">{{ add $i 1 }}</span><span class="qv__tabl">{{ $s.label }}</span></button>
+    {{- end }}
+  </div>
+  <div class="qv__track" data-qv-track>
+    {{- range $i, $s := $steps }}
+    <div class="qv__panel qv__panel--{{ $s.kind }} qv__panel--{{ index $tabTone $s.kind }}" id="qv-panel-{{ $i }}" data-qv-panel="{{ $i }}">
+      <h3 class="qv__ph"><span class="qv__phn">{{ add $i 1 }}</span>{{ $s.label }}</h3>
+      {{- if eq $s.kind "what" }}
+      <div class="qv__what">
+        {{ partial "quick-view/scene.html" $m.scene }}
+        <div>
+          <p class="qv__big">{{ $s.text }}</p>
+          {{- with $s.badge }}<span class="qv__goal">{{ partial "doodle.html" (dict "n" "check" "size" 18) }} Goal: {{ . }}</span>{{ end }}
+        </div>
+      </div>
+      {{- else if eq $s.kind "meters" }}
+      <ul class="qv__meters">
+        {{- range $s.groups }}
+        {{- $side := .side -}}
+        {{- with .name }}<li class="qv__grp qv__grp--{{ $side }}">{{ . }}</li>{{ end }}
+        {{- range .items }}
+        <li class="qv__m qv__m--{{ .grade }}{{ with $side }} qv__m--side-{{ . }}{{ end }}" style="--w:{{ .w }}%">
+          <span class="qv__ml">{{ .label }}{{ with .sub }}<small>{{ . }}</small>{{ end }}</span>
+          <span class="qv__bar" role="img" aria-label="{{ .g }} evidence"><i></i></span>
+          <b class="qv__mg">{{ .g }}</b>
+        </li>
+        {{- end }}
+        {{- end }}
+      </ul>
+      <p class="qv__note">{{ if $s.from }}Grades copied from each ingredient's own page. {{ end }}Grades are for each outcome, not the product as a whole.{{ with $s.extra }}{{ if gt . 0 }} Plus {{ . }} more below.{{ end }}{{ end }}</p>
+      {{- else if eq $s.kind "tiles" }}
+      <ul class="qv__tiles">
+        {{- range $j, $t := $s.tiles }}
+        <li class="qv__tile qv__tile--{{ $j }}{{ with $t.fam }} fam--{{ . }}{{ end }}">
+          <span class="qv__ti">{{ if $t.fam }}{{ partial "icon.html" $t.fam }}{{ else }}{{ partial "doodle.html" (dict "n" $t.icon "size" 30) }}{{ end }}</span>
+          {{ with $t.k }}<b class="qv__tk">{{ . }}</b>{{ end }}
+          <span class="qv__tv">{{ $t.v }}</span>
+        </li>
+        {{- end }}
+      </ul>
+      {{- else if eq $s.kind "chips" }}
+      <ul class="qv__chips">
+        {{- range $s.chips }}
+        <li class="qv__chip qv__chip--{{ .tone }}">
+          <span class="qv__ci">{{ partial "doodle.html" (dict "n" .icon "size" 24) }}</span>
+          <span><b>{{ .k }}</b> {{ .v }}</span>
+        </li>
+        {{- end }}
+      </ul>
+      {{- end }}
+    </div>
+    {{- end }}
+  </div>
+  <div class="qv__foot">
+    <a class="qv__more" href="{{ $m.more }}">Want the science? <b>{{ $m.moreText }}</b> <span aria-hidden="true">↓</span></a>
+    <button type="button" class="qv__next" data-qv-next hidden>Next <span aria-hidden="true">→</span></button>
+  </div>
+</section>
+<script src="/js/quick-view.js" defer></script>
+{{- end -}}

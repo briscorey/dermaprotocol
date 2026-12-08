@@ -51,4 +51,6 @@ faq:
     a: Yes. It has strong evidence for the bumps and pustules of rosacea and is a recommended treatment, usually at 15% by prescription.
   - q: Can I use azelaic acid in pregnancy?
     a: It is often considered one of the more suitable options because little is absorbed, but check with your doctor or midwife first.
+quick:
+  what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
 ---

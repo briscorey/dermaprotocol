@@ -50,4 +50,6 @@ evidence:
 references: [bissett2005, hakozaki2002, liu2020cochrane, reynolds2024, draelos2006niacinamide]
 safety:
   pregnancy: "Topical niacinamide is considered low risk in pregnancy and breastfeeding."
+quick:
+  what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
 ---

@@ -60,4 +60,6 @@ safety:
   conditions: "People with eczema, rosacea or very dry skin. Keep it away from the eyes, the corners of the nose and lips, and broken or sunburned skin."
   stop_if: "you develop swelling, hives or blistering, or burning and redness that spread beyond where you usually break out. That is irritation or allergy, not purging."
   see_a_doctor: "you have painful deep lumps (nodules or cysts), acne that is leaving scars or dark marks, or no clear improvement after 12 weeks of consistent use."
+quick:
+  what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
 ---

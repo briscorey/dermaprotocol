@@ -44,4 +44,6 @@ evidence:
 references: [kim2012squalane]
 safety:
   pregnancy: "Considered safe in pregnancy and breastfeeding."
+quick:
+  what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
 ---
