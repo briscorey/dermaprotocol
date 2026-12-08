@@ -600,7 +600,7 @@ wang2023txa:
   journal: Indian J Dermatol Venereol Leprol
   pmid: '36332095'
   title: 'The optimal dose of oral tranexamic acid in melasma: A network meta-analysis'
-  type: Review
+  type: Meta-Analysis
   year: 2023
 weiss1988:
   authors: Weiss JS, et al.
@@ -930,7 +930,7 @@ weisshaar2019:
   journal: Acta Derm Venereol
   pmid: '30931482'
   title: European S2k Guideline on Chronic Pruritus
-  type: Guideline
+  type: Practice Guideline
   year: 2019
 battie2014:
   authors: Battie C, et al.
