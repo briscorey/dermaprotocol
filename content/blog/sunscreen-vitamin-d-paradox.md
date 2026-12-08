@@ -9,6 +9,12 @@ reviewed: 2026-12-08
 tags: ["sunscreen", "vitamin D", "supplements", "oral-topical"]
 read_time: 6
 references: [neale2019, hughes2013, green2011, ross2011, wang2021vitd]
+story:
+  - {t: "The worry", x: "Skin makes vitamin D from UVB, and sunscreen blocks UVB. Under lab UV lamps, sunscreen sharply cuts vitamin D production.", i: sun, c: yellow}
+  - {t: "Real life is different", x: "A 2019 review found little evidence sunscreen lowers vitamin D in real use. People apply it thinner than in lab tests, and some UV gets through.", i: magnifier, c: blue}
+  - {t: "One caveat", x: "The trials used SPF 15–16. Today's high-SPF products haven't been tested the same way yet.", i: warning, c: orange}
+  - {t: "Keep the sunscreen", x: "In an Australian trial, daily users showed no detectable increase in skin ageing over four and a half years, and had fewer melanomas later.", i: shield, c: green}
+  - {t: "Need vitamin D?", x: "Little sun, darker skin, far from the equator or a low test? Take a standard-dose supplement rather than skipping sunscreen.", i: pill, c: pink}
 ---
 
 ## The worry

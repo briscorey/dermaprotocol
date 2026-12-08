@@ -7,6 +7,12 @@ reviewed: 2026-12-08
 references: [reynolds2024, shields2023, yee2020, dreno2001, penttila1975, jung2014, khayef2012, chen2015, wang2021vitd, lim2016, neale2019, ross2011, boby2024, li2017, rothman1995, fda2019biotin, myung2025]
 tags: ["acne", "supplements", "evidence review"]
 read_time: 10
+story:
+  - {t: "No supplement is in acne guidelines", x: "Even the best-studied ones are add-ons to topical treatment, not replacements. Every one here is graded Limited.", i: pill, c: blue}
+  - {t: "Zinc: most studied", x: "It reduced inflamed spots, but 30mg worked less well than an antibiotic: 31% success vs 63%. Keep it 2–3 hours apart from tetracyclines.", i: scales, c: teal}
+  - {t: "Omega-3, probiotics, vitamin D", x: "Small, early studies. Vitamin D mainly if your levels are low. Omega-3: check first if you take blood thinners.", i: flask, c: yellow}
+  - {t: "Skip these", x: "Biotin has no good acne evidence and can throw off blood tests. High-dose vitamin A is toxic: never with isotretinoin or in pregnancy.", i: cross, c: red}
+  - {t: "Start with topicals", x: "Benzoyl peroxide and adapalene are strongly recommended. See a doctor if acne is painful, deep, scarring or not better after 12 weeks.", i: microbe, c: green}
 ---
 
 If you search for "supplements for acne", you'll find lists of 15–20 supplements, each claimed to be transformative. The reality is more modest. Acne treatment guidelines don't recommend any supplement,<sup class="cite"><a href="#ref-1">1</a></sup> and a 2023 review of 42 randomised trials found possible benefits for a few, but mostly in small studies.<sup class="cite"><a href="#ref-2">2</a></sup> Even the best-studied supplements are add-ons to topical treatment, not replacements for it.

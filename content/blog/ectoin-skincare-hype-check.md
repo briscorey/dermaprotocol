@@ -20,6 +20,12 @@ faq:
   - q: "Is ectoin better than hyaluronic acid or ceramides?"
     a: "There are no good head-to-head trials. A Cochrane review found no reliable evidence that any one moisturiser is better than another for eczema."
 related: ["/protocols/eczema/", "/protocols/barrier-repair/", "/ingredients/ceramides/", "/blog/beta-glucan-skincare-hype-check/"]
+story:
+  - {t: "Ectoin: hype check", x: "2026's barrier-care ingredient: a small molecule some bacteria make to survive salt, heat and dryness. It holds water.", i: droplet, c: blue}
+  - {t: "One decent trial", x: "In a randomised trial of 104 women, a 2% ectoin cream improved skin moisture compared with the same cream without it. Nobody had side effects.", i: magnifier, c: green}
+  - {t: "Eczema: well liked", x: "30 children with eczema rated an ectoin emollient well, though some felt tingling. With no randomised comparison, it can't show ectoin beats other emollients.", i: heart, c: yellow}
+  - {t: "Grade: limited", x: "Safe, gentle and modestly hydrating. No evidence it beats a good ceramide or glycerol moisturiser.", i: scales, c: orange}
+  - {t: "The bigger lesson", x: "Moisturising regularly matters far more than which moisturiser you use. Keep the one that already works for you.", i: bricks, c: pink}
 ---
 
 ## What ectoin is

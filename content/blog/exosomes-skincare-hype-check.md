@@ -22,6 +22,12 @@ faq:
   - q: "Are exosomes safe?"
     a: "Plant-derived exosomes in cosmetics are probably low risk. For human-derived products, especially those used on broken skin after microneedling, the concerns are quality, purity and the lack of long-term safety data."
 related: ["/blog/pdrn-skincare-hype-check/", "/best-for/fine-lines/", "/ingredients/peptides/", "/evidence-scorecard/"]
+story:
+  - {t: "Exosomes: hype check", x: "Tiny bubbles cells release to send messages. Skincare 'exosomes' can come from human stem cells, animals, plants or yeast, and labels rarely say which.", i: molecule, c: purple}
+  - {t: "Early results", x: "Studies suggest they may help skin rejuvenation and hair growth, but mostly lab work, small studies and clinic treatments, often right after microneedling or lasers.", i: flask, c: blue}
+  - {t: "The problems", x: "No exosome products are FDA-approved. Products vary widely by source, and long-term safety data and controlled trials are missing.", i: warning, c: red}
+  - {t: "Grade: emerging", x: "Exciting biology, but for at-home creams and serums: promising, not proven. Wait for proper trials.", i: scales, c: orange}
+  - {t: "Offered them in a clinic?", x: "Ask about the source, how it's tested and regulated, and the evidence for that product. For anti-ageing that works today, see the best ingredients for fine lines.", i: question, c: teal}
 ---
 
 ## What exosomes are
