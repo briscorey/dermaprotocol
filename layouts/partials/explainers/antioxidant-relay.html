@@ -1,7 +1,7 @@
 {{/* Antioxidant relay: UV makes radicals, vitamin E catches them in the membrane, vitamin C regenerates E. */}}
 {{ $f := .focus | default "" }}
 {{ $sel := 3 }}
-{{ if eq $f "vitamin-e" }}{{ $sel = 2 }}{{ else if in $f "sunscreen" }}{{ $sel = 5 }}{{ else if eq $f "astaxanthin" }}{{ $sel = 1 }}{{ end }}
+{{ if eq $f "vitamin-e" }}{{ $sel = 2 }}{{ else if in $f "sunscreen" }}{{ $sel = 5 }}{{ else if eq $f "astaxanthin" }}{{ $sel = 1 }}{{ else if in $f "benzoyl-peroxide" }}{{ $sel = 6 }}{{ end }}
 {{ $steps := slice
   (dict "n" 1 "label" "UV makes radicals" "text" "UV light makes reactive oxygen species, often called free radicals, in skin. They can start chain reactions that damage DNA, cell membranes and proteins such as collagen.")
   (dict "n" 2 "label" "Vitamin E catches one" "text" "Vitamin E is fat-soluble, so it sits in the fatty cell membrane and protects it from oxidation. Catching a radical uses it up: it becomes oxidised and can't catch another until it is restored.")

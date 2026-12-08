@@ -7,12 +7,15 @@
 - {name: ph-scale, group: "How skin works", title: "Why acidity matters"}
 - {name: photoageing, group: "How skin works", title: "How the sun ages skin"}
 - {name: itch-scratch, group: "How skin works", title: "The eczema itch–scratch cycle"}
+- {name: pore-anatomy, group: "How skin works", title: "Inside a pore: oil, blackheads and whiteheads"}
 - {name: retinoid-pathway, group: "How the ingredients work", title: "From retinol to retinoic acid"}
 - {name: exfoliation, group: "How the ingredients work", title: "AHA on the surface, BHA in the pore"}
 - {name: acne-pathway, group: "How the ingredients work", title: "Four steps to a spot, and what blocks each"}
 - {name: melanin-pathway, group: "How the ingredients work", title: "How a dark spot forms, and where brighteners act"}
 - {name: antioxidant-relay, group: "How the ingredients work", title: "Vitamin C and E pass the baton"}
 - {name: supplement-journey, group: "Supplements", title: "From capsule to skin"}
+- {name: claim-check, group: "Supplements", title: "What the label says vs what the trials found"}
+- {name: routine-order, group: "Using them", title: "What goes on first, morning and night"}
 - {name: results-timeline, group: "Using them", title: "What to expect, week by week"}
 - {name: mix-clock, group: "Using them", title: "Morning or night?"}
 - {name: evidence-pyramid, group: "How I grade evidence", title: "Not all studies count the same"}
