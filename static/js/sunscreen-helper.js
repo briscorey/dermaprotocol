@@ -16,7 +16,7 @@
   calc();
 
   var out = document.getElementById('uvOut'), note = document.getElementById('uvNote');
-  function band(u) { return u < 3 ? ['Low', 'var(--hl-strong)', 'Sunscreen optional for short times outdoors, but daily use on the face still helps prevent ageing.'] : u < 6 ? ['Moderate', 'var(--hl-moderate)', 'Wear SPF 30+ if you are outside for a while, and a hat around midday.'] : u < 8 ? ['High', 'var(--hl-limited)', 'SPF 30+ and reapply. Seek shade around midday; hat and sunglasses.'] : u < 11 ? ['Very high', 'var(--hl-against)', 'SPF 50, cover up, and avoid the midday sun where you can.'] : ['Extreme', 'var(--redpen)', 'Avoid the sun around midday. Full protection: shade, clothing, hat, SPF 50.']; }
+  function band(u) { return u < 3 ? ['Low', 'var(--hl-strong)', 'Sunscreen optional for short times outdoors, but daily use on the face still helps prevent ageing.'] : u < 6 ? ['Moderate', 'var(--hl-moderate)', 'Seek shade around midday, cover up, and wear a hat and SPF 30+ if you are outside for a while.'] : u < 8 ? ['High', 'var(--hl-limited)', 'SPF 30+ and reapply. Seek shade around midday; hat and sunglasses.'] : u < 11 ? ['Very high', 'var(--hl-against)', 'Avoid being outside around midday where you can; shade, clothing, hat, sunglasses and SPF 30+ (50 if you burn easily).'] : ['Extreme', 'var(--redpen)', 'Avoid being outside around midday. Full protection: shade, clothing, hat, sunglasses, SPF 50.']; }
   function show(lat, lon, place) {
     out.innerHTML = '<p class="lc-status">Checking the forecast…</p>';
     fetch('https://api.open-meteo.com/v1/forecast?latitude=' + lat.toFixed(2) + '&longitude=' + lon.toFixed(2) + '&hourly=uv_index&daily=uv_index_max&timezone=auto&forecast_days=1')

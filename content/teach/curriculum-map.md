@@ -16,19 +16,19 @@ map:
   uv-light-and-sunscreen:
     subject: "Physics"
     ngss: ["MS-PS4-2"]
-    ks3: "Physics: light"
+    ks3: "Physics: waves (light waves)"
     skills: [practical, fair, data, evaluate, maths]
   ph-of-skincare-products:
     subject: "Chemistry"
     ngss: []
     ngss_note: "Fits any middle-school unit on acids, bases and indicators"
-    ks3: "Chemistry: acids and alkalis, the pH scale and indicators"
+    ks3: "Chemistry: chemical reactions (acids and alkalis, the pH scale and indicators)"
     skills: [practical, fair, evaluate, maths]
   melanin-tanning-and-the-uv-index:
     subject: "Biology"
     ngss: ["Practice 4"]
     ngss_note: "Analysing and interpreting data"
-    ks3: "Biology: inheritance and variation"
+    ks3: "Biology: genetics and evolution (variation)"
     skills: [data]
   evidence-or-marketing:
     subject: "Working scientifically"
