@@ -1,0 +1,16 @@
+{{/* Real reader questions answered on this page. data/reader_questions.yaml, items:
+     - page: /ingredients/retinol/
+       q: "Question as the reader asked it (with their permission)"
+       who: "First name or initials, or 'A reader'"
+       a: "Corey's answer"
+       date: 2026-12-10
+     Renders nothing when there are no questions for this page. */}}
+{{- $p := .RelPermalink -}}
+{{- $qs := where (site.Data.reader_questions | default slice) "page" $p -}}
+{{- with $qs -}}
+<section class="rq" aria-labelledby="rq-h">
+  <h2 class="rq__h" id="rq-h">{{ partial "doodle.html" (dict "n" "question" "size" 22) }} Readers asked</h2>
+  {{ range . }}<div class="rq__item"><p class="rq__q">“{{ .q }}”<span class="rq__who"> {{ .who | default "A reader" }}{{ with .date }}, {{ (time .).Format "Jan 2006" }}{{ end }}</span></p><div class="rq__a">{{ .a | markdownify }}</div></div>{{ end }}
+  <p class="rq__ask"><a href="/ask/?from={{ $p }}">Ask your own question</a></p>
+</section>
+{{- end -}}

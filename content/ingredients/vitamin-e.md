@@ -4,7 +4,7 @@ title: "Vitamin E (Tocopherol)"
 seo_title: "Vitamin E for Skin: Antioxidant Benefits & Evidence"
 description: "A fat-soluble antioxidant that protects cell membranes and works synergistically with vitamin C. Primarily a supporting player rather than a standalone active."
 category: "Antioxidant"
-summary: "Topical vitamin E (tocopherol) is a fat-soluble antioxidant that protects cell membrane lipids from oxidative damage. Its most valuable role is as a synergist — it significantly enhances the photoprotective efficacy of vitamin C and helps stabilise formulations."
+summary: "Topical vitamin E (tocopherol) is a fat-soluble antioxidant that protects cell membrane lipids from oxidative damage. Its most valuable role is as a synergist: it significantly enhances the photoprotective efficacy of vitamin C and helps stabilise formulations."
 evidence_strength: "limited"
 tags: ["topical", "antioxidant", "barrier support"]
 what_it_does: |
@@ -16,13 +16,13 @@ best_use_cases:
   - "Barrier protection and moisturisation"
   - "Post-inflammatory skin recovery"
   - "Scar maturation support (mixed evidence)"
-who_benefits: "Virtually everyone — vitamin E is a beneficial supporting ingredient in most routines. Particularly valuable for those using a vitamin C + E + ferulic acid serum for maximum antioxidant photoprotection."
+who_benefits: "Virtually everyone. Vitamin E is a useful supporting ingredient in most routines. Particularly valuable for those using a vitamin C + E + ferulic acid serum for maximum antioxidant photoprotection."
 caution_profile: "Generally well tolerated. Pure tocopherol at high concentrations can cause contact dermatitis in a small minority of people. Tocopheryl acetate (a common derivative) has occasionally been associated with irritation in some formulations. If vitamin E products consistently irritate your skin or cause breakouts, choose products without it."
 common_mistakes:
   - "Using vitamin E oil directly on fresh wounds or surgical scars (evidence does not support this, and may worsen outcomes)"
   - "Applying pure vitamin E oil as a standalone facial treatment (too heavy for most skin types, not well-absorbed at high concentrations)"
   - "Not recognising that vitamin E's primary skincare value is as a partner to vitamin C, not a standalone active"
-  - "Confusing different forms — tocopherol (most studied), tocopheryl acetate (less active but more stable), tocotrienols (less studied)"
+  - "Confusing different forms: tocopherol (most studied), tocopheryl acetate (less active but more stable), tocotrienols (less studied)"
 combines_well:
   - "Vitamin C (the two antioxidants support each other; this pairing is the best studied)"
   - "Ferulic acid (stabilises and enhances both vitamin C and E)"
@@ -30,7 +30,7 @@ combines_well:
 combines_poorly:
   - "Rarely conflicts with other ingredients"
   - "Pure vitamin E oil may cause breakouts in comedogenic-prone individuals"
-timeline: "Antioxidant protection is immediate when applied. Vitamin E does not produce visible 'results' like a retinoid or brightening agent — its value is in protecting skin from damage over time. Think of it as insurance rather than treatment."
+timeline: "Antioxidant protection is immediate when applied. Vitamin E does not produce visible 'results' like a retinoid or brightening agent. Its value is in protecting skin from damage over time. Think of it as insurance rather than treatment."
 disclaimer: "Vitamin E is a supporting antioxidant ingredient. It does not treat specific skin conditions. For optimal photoprotection, combine with vitamin C and sunscreen."
 reviewed: 2026-12-08
 evidence:
@@ -58,4 +58,7 @@ faq:
     a: "It is not a good standalone treatment: pure vitamin E oil is heavy, poorly absorbed at high concentrations and may cause breakouts if you are prone to them. It is more useful as one ingredient in a vitamin C serum or moisturiser."
   - q: "Is vitamin E safe in pregnancy?"
     a: "Topical vitamin E is considered low risk in pregnancy."
+classroom:
+  analogy: "Vitamin E is a guard posted inside the fatty walls of cells, catching free radicals before they set off a chain reaction through the fats. Each catch uses the guard up, but vitamin C, which works in the watery parts of the cell, can recharge it like a battery so it can go back on duty."
+  science: "Vitamin E (tocopherol) is a fat-soluble antioxidant that stops lipid peroxidation in cell membranes, and vitamin C regenerates it by donating an electron."
 ---

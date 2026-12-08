@@ -72,4 +72,7 @@ references: [kawada2014, kawada2015, oe2017, hsu2021, amin2025]
 safety:
   pregnancy: "There are no safety data for oral hyaluronic acid supplements in pregnancy or breastfeeding. Skip it unless your doctor or midwife says otherwise; topical hyaluronic acid is a safe alternative for dry skin."
   medications: "No interactions are well documented. Tell your pharmacist what you take, especially if you use several supplements or blends."
+classroom:
+  analogy: "In the skin, hyaluronic acid is like the gel in a water-bead toy: it holds water in the deeper layer, the dermis. The idea behind the supplement is that some of a swallowed dose reaches the skin and nudges skin cells to make more of their own gel. How much of that really happens in people has not been fully worked out."
+  science: "Hyaluronic acid (hyaluronan) is a sugar-based molecule, a glycosaminoglycan, that binds water in the dermis."
 ---

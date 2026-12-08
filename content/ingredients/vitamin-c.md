@@ -19,7 +19,7 @@ who_benefits: "Most adults looking for antioxidant protection and brightening. P
 caution_profile: "L-ascorbic acid serums can sting or cause irritation, especially on sensitive or compromised skin. The low pH required for efficacy is not tolerated by everyone. Consider derivatives (ascorbyl glucoside, ethylated ascorbic acid) for sensitive skin."
 common_mistakes:
   - "Storing vitamin C serum in warm, bright places (it oxidises quickly)"
-  - "Using an oxidised (dark brown) serum — replace it"
+  - "Using an oxidised (dark brown) serum: replace it"
   - "Expecting vitamin C alone to fix deep pigmentation"
   - "Applying too many low-pH actives in the same routine step"
 combines_well:
@@ -48,4 +48,7 @@ safety:
   pregnancy: "Topical vitamin C is considered low risk in pregnancy and breastfeeding."
 quick:
   what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
+classroom:
+  analogy: "Free radicals from UV and pollution are like sparks flying off a bonfire, looking for something to scorch. Vitamin C acts like a bucket of water: it gives each spark an electron so it calms down before it can damage skin cells."
+  science: "L-ascorbic acid is a water-soluble antioxidant that neutralises free radicals by donating electrons."
 ---

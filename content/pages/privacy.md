@@ -10,11 +10,11 @@ reviewed: 2026-12-03
 
 DermaProtocol is designed to collect as little information about you as possible. This policy explains what happens when you visit the site.
 
-## Who We Are
+## Who we are
 
 DermaProtocol ([dermaprotocol.org](https://dermaprotocol.org)) is run by Corey Zocchi. For any privacy question, email [corrections@dermaprotocol.org](mailto:corrections@dermaprotocol.org).
 
-## What We Collect
+## What we collect
 
 **We do not collect personal information through this website.** There are no accounts, no comment forms, no newsletter sign-up form, no advertising and no analytics or tracking scripts.
 
@@ -24,7 +24,7 @@ DermaProtocol ([dermaprotocol.org](https://dermaprotocol.org)) is run by Corey Z
 
 **Email.** If you email us, we receive your email address and whatever you choose to include. We use it only to reply, and we don't add you to any mailing list.
 
-## What Stays on Your Device
+## What stays on your device
 
 The interactive tools (Stack Checker, Routine Builder, Protocol Generator and the others) run entirely in your browser. **What you type into them is not sent to us or anyone else.**
 
@@ -34,11 +34,11 @@ The site stores one small preference in your browser's local storage: whether yo
 
 DermaProtocol does not set cookies for tracking or advertising. Your hosting provider may set a strictly necessary security cookie in some circumstances (for example, to block automated attacks).
 
-## Links to Other Sites
+## Links to other sites
 
 Pages link to research papers (via doi.org and PubMed) and other external sites. Those sites have their own privacy policies.
 
-## Your Rights
+## Your rights
 
 Depending on where you live (for example under the UK GDPR, the EU GDPR or the Australian Privacy Act), you may have the right to ask what information we hold about you, and to have it corrected or deleted. Because we hold almost nothing, in practice this means emails you have sent us. Email [corrections@dermaprotocol.org](mailto:corrections@dermaprotocol.org) and we will help.
 

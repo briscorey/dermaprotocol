@@ -4,13 +4,13 @@ title: "Probiotics"
 seo_title: "Probiotics for Skin: Gut-Skin Axis, Acne & Evidence"
 description: "The gut-skin axis is real, but the evidence for specific probiotic strains improving specific skin conditions is still developing."
 category: "Gut-Skin Axis"
-summary: "Probiotics (live beneficial microorganisms) have limited evidence for acne, and a Cochrane review found they make little or no difference to eczema. Strain specificity matters enormously — not all probiotics help skin, and the research is still catching up to the marketing."
+summary: "Probiotics (live beneficial microorganisms) have limited evidence for acne, and a Cochrane review found they make little or no difference to eczema. Strain specificity matters enormously: not all probiotics help skin, and the research is still catching up to the marketing."
 evidence_strength: "limited"
 tags: ["gut-skin axis", "acne", "anti-inflammatory"]
 what_it_does: |
   The gut-skin axis refers to the bidirectional communication between gut microbiota and skin health, mediated primarily through immune modulation, systemic inflammation, and metabolite production. Differences in gut bacteria have been found in people with some skin conditions, but whether they cause skin problems, or whether changing them helps, is not established.
 
-  Specific probiotic strains may improve skin outcomes by restoring microbial diversity, reducing pro-inflammatory cytokine production (IL-6, TNF-α, IL-1β), strengthening intestinal barrier integrity, and modulating T-helper cell balance (Th1/Th2/Th17). However, the critical limitation is **strain specificity** — benefits demonstrated for *Lactobacillus rhamnosus GG* do not automatically apply to *Lactobacillus acidophilus* or any generic "probiotic blend."
+  Specific probiotic strains may improve skin outcomes by restoring microbial diversity, reducing pro-inflammatory cytokine production (IL-6, TNF-α, IL-1β), strengthening intestinal barrier integrity, and modulating T-helper cell balance (Th1/Th2/Th17). However, the big limitation is **strain specificity**: benefits demonstrated for *Lactobacillus rhamnosus GG* do not automatically apply to *Lactobacillus acidophilus* or any generic "probiotic blend."
 skin_benefits:
   - "Reduced acne severity in some studies (specific strains only)"
   - "Eczema: a Cochrane review found little or no benefit from current probiotics"
@@ -38,7 +38,7 @@ topical_interaction: |
 
   **Probiotics and topical anti-inflammatory actives (niacinamide, azelaic acid, centella):** A logical combination for inflammatory conditions like acne or rosacea. Oral probiotics may reduce systemic inflammation while topical actives manage local inflammation. Some clinicians use this dual approach.
 
-  **Probiotics and topical retinoids:** No direct interaction. If retinoids are causing persistent irritation beyond normal retinisation, gut health optimisation is unlikely to resolve it — but overall reduced inflammation may improve skin resilience.
+  **Probiotics and topical retinoids:** No direct interaction. If retinoids are causing persistent irritation beyond normal retinisation, improving gut health is unlikely to resolve it, though overall reduced inflammation may improve skin resilience.
 
   **Topical probiotics:** An emerging product category (topical creams containing live or lysed bacteria). Early evidence suggests potential for barrier support and reduced sensitivity, but the field is immature. These are distinct from oral probiotics and should not be conflated.
 
@@ -47,11 +47,11 @@ caution_profile: "Generally safe for healthy adults. Immunocompromised or seriou
 who_benefits: "Possibly some people with acne, using a strain that has been tested in trials, as an add-on to standard treatment. For eczema, a Cochrane review found little or no benefit. Most people would gain more from a varied, fibre-rich diet."
 common_mistakes:
   - "Choosing a 'probiotic blend' without checking for clinically studied strains"
-  - "Expecting probiotics to work like a topical treatment — effects are systemic and gradual"
+  - "Expecting probiotics to work like a topical treatment: effects are systemic and gradual"
   - "Not addressing diet fundamentals (fibre, diversity) alongside supplementation"
   - "Assuming all fermented foods provide therapeutic probiotic doses"
   - "Buying a probiotic for eczema, where the evidence shows little or no benefit"
-  - "Ignoring strain specificity — the most common and most important mistake"
+  - "Ignoring strain specificity: the most common and most important mistake"
 key_studies: |
   **Fabbrocini et al. (2016):** Pilot randomised trial in 20 adults with acne. *Lactobacillus rhamnosus* SP1 for 12 weeks improved acne and changed skin markers of insulin signalling. Very small study. (*Beneficial Microbes*)
 
@@ -75,4 +75,7 @@ references: [boby2024, shields2023, fabbrocini2016, makrgeorgou2018, bowe2011]
 safety:
   pregnancy: "Ask your doctor, midwife or pharmacist before taking any supplement in pregnancy or while breastfeeding."
   conditions: "Do not take probiotics if you are seriously ill, immunocompromised (for example on chemotherapy or after a transplant), or have a central line, unless your doctor advises it."
+classroom:
+  analogy: "Gut bacteria are like a huge crowd in a stadium: the mix of people affects the mood of the whole place, and the body's immune system picks up on it. Probiotics try to change the crowd by adding particular fans, but each strain behaves differently, so a result for one strain says nothing about another. Whether changing the crowd actually changes the skin is not yet established."
+  science: "Probiotics are live microorganisms whose effects through the gut-skin axis are strain-specific."
 ---

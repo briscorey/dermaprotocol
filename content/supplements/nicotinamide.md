@@ -9,7 +9,7 @@ summary: "Oral nicotinamide (vitamin B3, 500mg twice daily) reduced new non-mela
 evidence_strength: "moderate"
 tags: ["UV protection", "DNA repair", "skin cancer prevention"]
 what_it_does: |
-  Oral nicotinamide (the amide form of vitamin B3, also called niacinamide when referring to both oral and topical use) boosts cellular NAD+ levels. NAD+ is a critical coenzyme for ATP production and is required for PARP-mediated DNA repair following UV damage. UV radiation depletes cellular NAD+, impairing the cell's ability to repair DNA damage — this is a key mechanism in skin cancer development.
+  Oral nicotinamide (the amide form of vitamin B3, also called niacinamide when referring to both oral and topical use) boosts cellular NAD+ levels. NAD+ is a critical coenzyme for ATP production and is required for PARP-mediated DNA repair following UV damage. UV radiation depletes cellular NAD+, impairing the cell's ability to repair DNA damage. This is a key mechanism in skin cancer development.
 
   In laboratory and small human studies, nicotinamide helped skin cells repair UV-induced DNA damage and reduced the immune suppression caused by UV exposure. These mechanisms are distinct from topical niacinamide's primary effects (barrier support, oil control, pigmentation).
 skin_benefits:
@@ -31,7 +31,7 @@ dosing: |
 
   **Important:** Benefits appear to last only while you take it. In the ONTRAC trial there was no benefit in the 6 months after stopping.
 forms: |
-  **Required:** Nicotinamide (niacinamide) — NOT nicotinic acid (niacin). This distinction is critical. Nicotinic acid causes vasodilatory flushing, does not have the same evidence for skin cancer prevention, and is used for cholesterol management, not skin health.
+  **Required:** Nicotinamide (niacinamide), NOT nicotinic acid (niacin). The difference matters. Nicotinic acid causes vasodilatory flushing, does not have the same evidence for skin cancer prevention, and is used for cholesterol management, not skin health.
 
   **NR (Nicotinamide Riboside) and NMN:** These are alternative NAD+ precursors marketed at premium prices. While they raise NAD+ levels, there is currently no evidence they are superior to plain nicotinamide for skin cancer prevention or DNA repair outcomes. Nicotinamide is far cheaper and has the direct clinical evidence.
 
@@ -49,10 +49,10 @@ topical_interaction: |
 caution_profile: "Nicotinamide was well tolerated at 1,000mg a day for 12 months in the trials. Minor stomach upset is occasionally reported. Nausea, vomiting and signs of liver toxicity have been reported at 3,000mg a day, and in people on kidney dialysis, doses of 500–1,500mg a day have caused diarrhoea and low platelet counts. 1,000mg a day is above everyday nutritional upper limits, so take it on medical advice. Do not confuse with nicotinic acid (niacin), which causes flushing. Long-term safety beyond the trial periods is less well studied."
 who_benefits: "People with normal immune systems who have already had non-melanoma skin cancers (the group studied in ONTRAC), on the advice of their dermatologist. It has not been tested in people without a history of skin cancer, and in organ transplant recipients a trial found no benefit."
 common_mistakes:
-  - "Confusing nicotinamide with nicotinic acid (niacin) — these are different supplements with different effects"
+  - "Confusing nicotinamide with nicotinic acid (niacin): these are different supplements with different effects"
   - "Paying a premium for NR or NMN when plain nicotinamide has the direct clinical evidence"
   - "Using oral B3 as a substitute for sunscreen rather than a complement"
-  - "Stopping supplementation and expecting continued protection — benefits are not permanent"
+  - "Stopping supplementation and expecting continued protection: benefits are not permanent"
   - "Thinking topical and oral niacinamide do the same thing"
 key_studies: |
   **Chen et al. (ONTRAC trial, 2015):** Phase 3 randomised trial in 386 people who had had at least two non-melanoma skin cancers. 500mg nicotinamide twice daily for 12 months lowered the rate of new non-melanoma skin cancers by 23% and actinic keratoses by 11–20% compared with placebo. There was no benefit in the 6 months after stopping. Government funded. (*New England Journal of Medicine*)
@@ -108,4 +108,7 @@ faq:
     a: "At the studied 1,000 mg a day it was well tolerated in trials; occasional stomach upset is the main side effect. This dose is well above everyday nutritional upper limits, so take it on medical advice. Ask your doctor or pharmacist first if you are pregnant or breastfeeding, have had an organ transplant, or take medicines that affect the liver or blood sugar."
   - q: "Can I take nicotinamide and use niacinamide serum?"
     a: "Yes. Oral nicotinamide and topical niacinamide work on different things, so using both is complementary rather than redundant."
+classroom:
+  analogy: "Skin cells fix UV damage to their DNA with repair machines that run on a fuel called NAD+. Sun exposure drains that fuel, a bit like a long day draining a phone battery. Nicotinamide is a raw material the cell uses to top NAD+ back up, so the repair machines have fuel to run."
+  science: "Nicotinamide is a form of vitamin B3 that raises cellular NAD+, a coenzyme needed for energy production and PARP-mediated DNA repair."
 ---

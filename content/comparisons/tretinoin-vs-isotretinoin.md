@@ -69,7 +69,7 @@ Isotretinoin is a serious medicine. Whether it is right for you, at what dose an
 </div>
 
 <div class="detail-section" style="margin-top:var(--sp-10)">
-<h2 class="detail-section__title">Recommended Choice by Scenario</h2>
+<h2 class="detail-section__title">Recommended choice by scenario</h2>
 <div class="detail-section__body">
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">

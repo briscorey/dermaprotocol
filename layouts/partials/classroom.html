@@ -1,0 +1,18 @@
+{{- /* "Classroom version": one everyday analogy for how the ingredient or supplement works, plus the real science word.
+  Reads front matter `classroom: {analogy: "...", science: "..."}`; renders nothing when it is absent.
+  Styles: assets/css/classroom.css. Usage: partial "classroom.html" . (ingredient and supplement pages, after the 60-second view). */ -}}
+{{- with .Params.classroom -}}
+{{- if .analogy -}}
+<aside class="cl reveal" aria-labelledby="cl-title">
+  <div class="cl__head">
+    <span class="cl__ico">{{ partial "doodle.html" (dict "n" "book" "size" 26) }}</span>
+    <h2 class="cl__label" id="cl-title">Classroom version</h2>
+    <span class="cl__sub">how it works, in everyday terms</span>
+  </div>
+  <p class="cl__analogy">{{ .analogy }}</p>
+  {{- with .science }}
+  <p class="cl__science"><span class="cl__k">{{ partial "doodle.html" (dict "n" "flask" "size" 18) }} The science word</span> {{ . }}</p>
+  {{- end }}
+</aside>
+{{- end -}}
+{{- end -}}

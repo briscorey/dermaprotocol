@@ -8,7 +8,7 @@
 </div>
 <div class="section--sm"><div class="container--narrow">
   <ol class="cor-list">
-  {{ range site.Data.corrections }}{{ $p := site.GetPage .page }}
+  {{ range site.Data.corrections }}{{ $u := .page }}{{ $p := site.GetPage .page }}{{ if not $p }}{{ range first 1 (where site.Pages "RelPermalink" $u) }}{{ $p = . }}{{ end }}{{ end }}
     <li class="cor"><time datetime="{{ .date }}">{{ (time .date).Format "2 Jan 2006" }}</time><div><a href="{{ .page }}">{{ with $p }}{{ .Title }}{{ else }}{{ .page }}{{ end }}</a><p>{{ .what }}</p></div></li>
   {{ end }}
   </ol>

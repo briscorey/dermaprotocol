@@ -50,4 +50,7 @@ faq:
     a: No. Retinol is an over-the-counter retinoid that the skin converts into retinoic acid (tretinoin). Tretinoin is the active form, stronger, more irritating and prescription-only.
   - q: How often should I use retinol at first?
     a: "Start with a low strength (about 0.25\u20130.3%) two or three nights a week, then increase slowly over 8\u201312 weeks if your skin copes. Use sunscreen every morning."
+classroom:
+  analogy: "Retinol is like a message in code that skin cells have to decode before they can use it. Enzymes in the skin convert it into retinoic acid, which tells the cells to renew themselves faster, a bit like speeding up a conveyor belt so fresh cells reach the surface sooner."
+  science: "Retinol is converted by enzymes in the skin, via retinal, into retinoic acid, which binds to receptors in the cell nucleus and changes which genes are switched on."
 ---

@@ -37,7 +37,7 @@ topical_interaction: |
 
   **Oral zinc and topical retinoids:** No known interaction. There is no trial evidence that oral zinc reduces retinoid irritation, so don't take it for that reason.
 
-  **Oral zinc and topical niacinamide:** Both reduce inflammation through different pathways (zinc systemically, niacinamide locally). This is a sensible combination for acne protocols — no known negative interactions.
+  **Oral zinc and topical niacinamide:** Both reduce inflammation through different pathways (zinc systemically, niacinamide locally). This is a sensible combination for acne protocols; no known negative interactions.
 
   **Oral zinc and topical benzoyl peroxide:** Both have antibacterial properties against *C. acnes*. Using both may provide additive bacterial reduction. No interaction concerns.
 
@@ -49,7 +49,7 @@ common_mistakes:
   - "Taking zinc on an empty stomach (causes nausea)"
   - "Taking zinc at the same time as iron or calcium supplements"
   - "Long-term high-dose supplementation without monitoring copper"
-  - "Expecting zinc to work as fast as topical treatments — systemic effects take weeks"
+  - "Expecting zinc to work as fast as topical treatments: systemic effects take weeks"
 key_studies: |
   **Yee et al. (2020):** Systematic review and meta-analysis. People with acne had lower blood zinc levels than controls, and zinc treatment reduced inflamed spots. (*Dermatologic Therapy*)
 
@@ -91,4 +91,7 @@ faq:
     a: "Zinc gluconate and citrate are well absorbed and widely available, and gluconate was used in the largest acne trial. Picolinate and bisglycinate are often marketed as better absorbed, but there is no good evidence they work better for skin. Zinc sulfate causes more stomach upset; take any form with food and check the label for elemental zinc."
   - q: "Can I take zinc with doxycycline?"
     a: "Keep them apart: take the antibiotic first and minerals at least 2 hours later, as medicine leaflets advise, and check with your pharmacist."
+classroom:
+  analogy: "Zinc is like a key tool in the toolkits of more than 300 enzymes, used for jobs such as building new cells and healing wounds. In skin it also helps calm inflammation and acts directly against acne bacteria."
+  science: "Zinc is a cofactor for enzymes involved in cell division, wound healing and immune function, and it has direct antibacterial activity against Cutibacterium acnes."
 ---

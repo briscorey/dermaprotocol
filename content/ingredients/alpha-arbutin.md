@@ -18,9 +18,9 @@ best_use_cases:
   - "Sun spots and age spots"
   - "Sensitive skin that cannot tolerate hydroquinone or L-ascorbic acid"
 who_benefits: "People with pigmentation concerns who find vitamin C serums too irritating, those looking for a milder alternative to hydroquinone, and anyone with sensitive or reactive skin seeking gentle brightening."
-caution_profile: "Generally very well tolerated. Irritation is rare. Some individuals may experience mild sensitivity. As with all brightening agents, consistent sunscreen use is essential — UV exposure triggers melanin production and can counteract any brightening effect."
+caution_profile: "Generally very well tolerated. Irritation is rare. Some individuals may experience mild sensitivity. As with all brightening agents, consistent sunscreen use is essential: UV exposure triggers melanin production and can counteract any brightening effect."
 common_mistakes:
-  - "Expecting fast results — pigmentation is slow to change (8–16+ weeks)"
+  - "Expecting fast results: pigmentation is slow to change (8–16+ weeks)"
   - "Using without daily sunscreen (UV negates brightening effects)"
   - "Confusing alpha arbutin with beta arbutin (plain 'arbutin'), a different form with its own, higher EU limit"
   - "Discontinuing too early because initial results are subtle"
@@ -64,4 +64,7 @@ faq:
     a: "There is little safety data in pregnancy or breastfeeding, so ask your doctor or pharmacist before using it."
 quick:
   what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
+classroom:
+  analogy: "Melanin is made on a tiny production line, and an enzyme called tyrosinase is the worker at the start of it. Alpha arbutin is hydroquinone wearing a sugar backpack: it can still get in the worker's way, but it is much gentler than hydroquinone on its own. If the backpack comes off, for example as a product ages, free hydroquinone is released, which is why the rules limit how much a product may contain."
+  science: "Alpha arbutin is hydroquinone bound to glucose, and it inhibits tyrosinase, the key enzyme in melanin production."
 ---

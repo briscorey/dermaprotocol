@@ -57,4 +57,7 @@ faq:
     a: "No. Retinal (retinaldehyde) is converted in the skin into retinoic acid, which is what prescription tretinoin is. Retinal is available without a prescription; tretinoin is not in most countries."
   - q: "Can I use retinal while pregnant?"
     a: "No. All topical retinoids, including retinal, retinol and tretinoin, are avoided in pregnancy as a precaution."
+classroom:
+  analogy: "Think of a relay race to make retinoic acid, the form that skin cells actually respond to. Retinol has to pass the baton twice, but retinal starts one leg further on, so it needs only one handover. Tretinoin is retinoic acid itself, already over the finish line."
+  science: "Retinal (retinaldehyde) is converted in the skin to retinoic acid in a single step."
 ---

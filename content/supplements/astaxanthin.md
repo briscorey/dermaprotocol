@@ -20,7 +20,7 @@ skin_benefits:
 dosing: |
   **Studied range:** 4–12mg daily. Most positive skin studies use 4–6mg daily.
 
-  **Timing:** Take with a fat-containing meal — astaxanthin is lipophilic and absorption depends on dietary fat.
+  **Timing:** Take with a fat-containing meal: astaxanthin is lipophilic and absorption depends on dietary fat.
 
   **Duration:** Studies showing skin benefits are typically 6–16 weeks.
 
@@ -42,7 +42,7 @@ topical_interaction: |
 caution_profile: "Generally well tolerated in short trials. EFSA considers up to 8mg a day from supplements safe for adults. Theoretically may add to the effect of blood pressure medicines (it may slightly lower blood pressure). Avoid during pregnancy and lactation due to insufficient safety data. People with carotenoid sensitivities or allergies to seafood/algae should use caution."
 who_benefits: "People seeking additional systemic antioxidant protection alongside sunscreen and topical antioxidants, particularly those with significant UV exposure. Also of interest for anti-ageing protocols, though expectations should be modest given the limited evidence base."
 common_mistakes:
-  - "Expecting dramatic results — the evidence shows modest improvements at best"
+  - "Expecting dramatic results: the evidence shows modest improvements at best"
   - "Taking more than 8mg a day, the level EFSA considers safe from supplements"
   - "Taking without dietary fat (reduces absorption significantly)"
   - "Treating astaxanthin as a sunscreen substitute"
@@ -88,4 +88,7 @@ faq:
     a: "It is generally well tolerated. It may slightly lower blood pressure, so check with a pharmacist if you take blood pressure medicines, and take care if you are allergic to seafood or algae."
   - q: "Is astaxanthin safe in pregnancy?"
     a: "There isn't enough safety data, so it is best avoided in pregnancy and breastfeeding."
+classroom:
+  analogy: "A cell membrane is like a sandwich: a fatty filling, with outer faces that touch water. Many antioxidants guard only the filling or only the faces, but astaxanthin is long enough to stretch right across, like a cocktail stick through the whole sandwich. Bear in mind that strong results in test tubes don't tell us how well it works inside the body."
+  science: "Astaxanthin is a carotenoid that spans the cell membrane, so it can protect against lipid peroxidation inside the membrane and free radicals at its watery surfaces."
 ---

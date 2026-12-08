@@ -19,7 +19,7 @@ references: [tang2018, reynolds2024, liu2020cochrane, arif2015, fdabha]
 <div class="detail-section">
 <h2 class="detail-section__title">Overview</h2>
 <div class="detail-section__body">
-<p>Glycolic acid (an AHA) and salicylic acid (a BHA) are both chemical exfoliants, but they work differently. Glycolic acid is water-soluble and exfoliates the skin surface. Salicylic acid is oil-soluble and penetrates into pores. This fundamental difference determines which is better for your concern.</p>
+<p>Glycolic acid (an AHA) and salicylic acid (a BHA) are both chemical exfoliants, but they work differently. Glycolic acid is water-soluble and exfoliates the skin surface. Salicylic acid is oil-soluble and penetrates into pores. That difference decides which one suits your concern.</p>
 </div>
 </div>
 
@@ -40,7 +40,7 @@ references: [tang2018, reynolds2024, liu2020cochrane, arif2015, fdabha]
 </table>
 
 <div class="detail-section" style="margin-top:var(--sp-10)">
-<h2 class="detail-section__title">Recommended Choice by Scenario</h2>
+<h2 class="detail-section__title">Recommended choice by scenario</h2>
 <div class="detail-section__body">
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
@@ -55,7 +55,7 @@ Glycolic acid is the stronger surface exfoliant and has moderate evidence for ro
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
 <div class="alert__title">If you have acne and ageing concerns</div>
-Consider using both — salicylic acid for pore clearance and glycolic acid for surface renewal. Use them on alternate nights rather than layering in the same routine to minimise irritation.
+Consider using both: salicylic acid to clear pores and glycolic acid for surface renewal. Use them on alternate nights rather than layering in the same routine to minimise irritation.
 </div>
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">

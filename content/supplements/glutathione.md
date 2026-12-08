@@ -83,4 +83,7 @@ faq:
     a: Small oral trials found slight drops in melanin readings, mostly on sun-exposed skin, and the effect fades when you stop. Systematic reviews call the evidence inconclusive.
   - q: Are glutathione injections safe?
     a: There is no good evidence they work for skin lightening and no data on long-term safety. Reviews advise against them, and the Philippines FDA has warned against using them for lightening.
+classroom:
+  analogy: "Glutathione is one of the cell's own clean-up crew, and in the lab it also gets in the way of tyrosinase, nudging pigment production from dark brown-black melanin towards lighter red-yellow melanin, like a paint mixer switching to a paler tin. The catch is that swallowed glutathione only stays raised in the blood while you keep taking it, and trials of whether it visibly lightens skin are small and inconsistent."
+  science: "Glutathione is a three-amino-acid antioxidant that, in laboratory studies, inhibits tyrosinase and shifts melanin production from eumelanin towards pheomelanin."
 ---

@@ -8,7 +8,7 @@ summary: "Lactic acid is an AHA with a larger molecular size than glycolic acid,
 evidence_strength: "moderate"
 tags: ["topical", "exfoliant", "hydration", "beginner-friendly"]
 what_it_does: |
-  Lactic acid (molecular weight 90 Da) dissolves the bonds between dead corneocytes in the stratum corneum, promoting cell turnover. Because it is larger than glycolic acid (76 Da), it penetrates more slowly and is generally better tolerated. Lactic acid is also a component of the skin's natural moisturising factor (NMF), which means it contributes to hydration while exfoliating — a dual action that glycolic acid does not provide.
+  Lactic acid (molecular weight 90 Da) dissolves the bonds between dead corneocytes in the stratum corneum, promoting cell turnover. Because it is larger than glycolic acid (76 Da), it penetrates more slowly and is generally better tolerated. Lactic acid is also a component of the skin's natural moisturising factor (NMF), which means it contributes to hydration while exfoliating, a dual action that glycolic acid does not provide.
 
   At concentrations of 5–12%, lactic acid improves skin texture, brightness, and mild pigmentation. At higher concentrations in professional peels, it can address more significant concerns.
 best_use_cases:
@@ -17,10 +17,10 @@ best_use_cases:
   - "Dry skin that needs exfoliation without further drying"
   - "First-time chemical exfoliation (gentler entry point than glycolic acid)"
 who_benefits: "People with dry or sensitive skin who want the benefits of AHA exfoliation without the intensity of glycolic acid. Excellent as a first AHA for beginners. Also useful for those in dry climates where additional hydration is valuable."
-caution_profile: "Increases photosensitivity — daily SPF 30+ is essential. Start at 5% concentration 2–3 times per week. Less irritating than glycolic acid but can still cause stinging on compromised or very sensitive skin. Not recommended during active retinoid adjustment."
+caution_profile: "Increases photosensitivity: daily SPF 30+ is essential. Start at 5% concentration 2–3 times per week. Less irritating than glycolic acid but can still cause stinging on compromised or very sensitive skin. Not recommended during active retinoid adjustment."
 common_mistakes:
-  - "Assuming 'gentler' means 'ineffective' — lactic acid produces meaningful results at appropriate concentrations"
-  - "Using daily from the start — begin 2–3 times per week"
+  - "Assuming 'gentler' means 'ineffective': lactic acid produces meaningful results at appropriate concentrations"
+  - "Using daily from the start: begin 2–3 times per week"
   - "Combining with retinoids in the same PM step without established tolerance"
   - "Skipping sunscreen"
 combines_well:
@@ -62,4 +62,7 @@ faq:
     a: "Don't use it in the same step as retinoids, other exfoliating acids or benzoyl peroxide; use retinoids on alternate nights. Hyaluronic acid, niacinamide and ceramide moisturisers pair well with it."
   - q: "Is lactic acid safe in pregnancy?"
     a: "Low-strength lactic acid products are generally considered low risk in pregnancy. Check with your doctor or midwife before peels."
+classroom:
+  analogy: "Lactic acid does two jobs at once, like a cloth that both wipes and polishes. It loosens the bonds between dead skin cells so they shed, and because it is a bigger molecule than glycolic acid it works its way in more slowly. It also helps the skin hold water, because lactic acid is one of the skin's own natural moisturising ingredients."
+  science: "Lactic acid is an alpha hydroxy acid that loosens the bonds between corneocytes and is also part of the skin's natural moisturising factor (NMF)."
 ---

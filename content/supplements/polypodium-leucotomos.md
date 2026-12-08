@@ -30,7 +30,7 @@ forms: |
 
   **Combination products:** Some brands add vitamins or other antioxidants. These have been studied less, and the dose of fern extract may be lower than in trials, so check the label.
 topical_interaction: |
-  **With sunscreen:** This is the key point. Oral PLE reduced UV redness in studies, but the protection is far smaller than a properly applied broad-spectrum [sunscreen](/ingredients/sunscreen/). Think of it as a backup for missed spots and for people who are very sun-sensitive, not a reason to apply less.
+  **With sunscreen:** This matters most. Oral PLE reduced UV redness in studies, but the protection is far smaller than a properly applied broad-spectrum [sunscreen](/ingredients/sunscreen/). Think of it as a backup for missed spots and for people who are very sun-sensitive, not a reason to apply less.
 
   **With pigmentation treatments:** In the melasma trial, PLE was added to hydroquinone cream and SPF 50+ sunscreen. If you have melasma, the basics still come first: daily high-protection sunscreen and topical treatments such as [azelaic acid](/ingredients/azelaic-acid/) or [tranexamic acid](/ingredients/tranexamic-acid/), ideally guided by a dermatologist.
 
@@ -83,4 +83,7 @@ faq:
     a: Not really. Small studies show it reduces redness and damage after UV exposure, but the protection is much smaller than sunscreen. Use it, if at all, as an extra layer on top of sunscreen, shade and clothing.
   - q: How much Polypodium leucotomos should I take?
     a: The main randomised safety trial used 240 mg twice a day for 60 days, and studies in people with sun allergy used 480 mg a day. There is no official recommended dose.
+classroom:
+  analogy: "Sunscreen works like a shield held in front of the skin, stopping UV light before it gets in. This fern extract works behind the shield instead, more like a clean-up crew whose plant antioxidants help limit the inflammation and DNA damage that UV causes. The crew is much weaker than the shield, so it is an extra on top of sunscreen, not a replacement."
+  science: "Polypodium leucotomos extract is an oral antioxidant that appears to reduce UV-induced inflammation and DNA damage rather than blocking UV light."
 ---

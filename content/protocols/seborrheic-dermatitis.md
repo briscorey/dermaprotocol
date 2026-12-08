@@ -25,7 +25,7 @@ related: ["/protocols/rosacea/", "/protocols/perioral-dermatitis/", "/protocols/
 ---
 
 <div class="detail-section">
-<h2 class="detail-section__title">Who This Is For</h2>
+<h2 class="detail-section__title">Who this is for</h2>
 <div class="detail-section__body">
 <p>Seborrheic dermatitis causes red, greasy-looking patches with yellowish or white flakes in oily areas: the sides of the nose, eyebrows, between the brows, the hairline, behind the ears and the scalp (where it is the cause of stubborn dandruff). It affects about 1 in 20 adults worldwide.</p>
 <p>It is linked to an overreaction to <em>Malassezia</em>, a yeast that lives on everyone's skin, which is why antifungal treatments work. It is not caused by poor hygiene and it isn't contagious.</p>
@@ -33,7 +33,7 @@ related: ["/protocols/rosacea/", "/protocols/perioral-dermatitis/", "/protocols/
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">What the Evidence Says</h2>
+<h2 class="detail-section__title">What the evidence says</h2>
 <div class="detail-section__body">
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
@@ -50,7 +50,7 @@ A Cochrane review of 51 trials (9,052 people) found <strong>ketoconazole 2%</str
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Core Protocol</h2>
+<h2 class="detail-section__title">Core protocol</h2>
 <div class="detail-section__body">
 
 <div class="routine-pair">
@@ -81,7 +81,7 @@ A Cochrane review of 51 trials (9,052 people) found <strong>ketoconazole 2%</str
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">What to Avoid</h2>
+<h2 class="detail-section__title">What to avoid</h2>
 <div class="detail-section__body">
 <ul>
 <li><strong>Picking or scrubbing off flakes</strong>: this irritates the skin and can lead to more redness.</li>

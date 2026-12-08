@@ -1,6 +1,6 @@
 ---
 title: "The Evidence-Based Guide to Supplements for Skin Health"
-description: "Which oral supplements actually help your skin, which are overhyped, and how they interact with your topical routine — based on what the research shows."
+description: "Which oral supplements actually help your skin, which are overhyped, and how they interact with your topical routine, based on what the research shows."
 short_answer: "Only a few supplements have useful skin evidence: nicotinamide for skin cancer prevention in high-risk people, and collagen peptides for hydration and elasticity, though independent trials of collagen are less positive. Most others are limited or unproven. None replace sunscreen or topical treatments."
 date: 2026-03-15
 tags: ["supplements", "evidence review", "oral-topical integration"]
@@ -15,19 +15,19 @@ story:
   - {t: "Overhyped", x: "No evidence biotin helps skin unless you're deficient, and it can interfere with blood tests. 'Beauty multivitamins' tend to underdose. Fix your topical routine first.", i: cross, c: red}
 ---
 
-Supplements are a huge industry. A growing portion of that targets skin health — collagen powders, "beauty vitamins," glow supplements, and skin-specific multivitamins. Most of these products make claims that far exceed their evidence base.
+Supplements are a huge industry. A growing share of it targets skin: collagen powders, "beauty vitamins," glow supplements, and skin-specific multivitamins. Most of these products make claims that far exceed their evidence base.
 
-This guide evaluates the supplements with the strongest skin-specific evidence, explains where the research is genuinely promising versus merely preliminary, and covers something no other resource does: how oral supplements interact with your topical skincare routine.
+This guide looks at the supplements with the strongest skin-specific evidence, separates promising research from preliminary findings, and covers how oral supplements interact with your topical routine.
 
 ## The evidence hierarchy
 
-Before diving into specific supplements, it helps to understand what "evidence" means in this context. Our [methodology page](/methodology/) explains our grading system in detail, but the key distinction is between:
+First, a word on what "evidence" means here. Our [methodology page](/methodology/) explains the grading system in detail, but in short there are three levels:
 
-**Strong evidence** — Multiple randomised controlled trials (RCTs) in humans with consistent results. You can make decisions with reasonable confidence.
+**Strong evidence**: Multiple randomised controlled trials (RCTs) in humans with consistent results. You can make decisions with reasonable confidence.
 
-**Moderate evidence** — Some RCTs with positive but limited data (small samples, short durations, industry funding). Promising but with caveats.
+**Moderate evidence**: Some RCTs with positive but limited data (small samples, short durations, industry funding). Promising but with caveats.
 
-**Limited/emerging** — Primarily animal studies, in vitro data, or very early human research. Interesting science but not yet actionable with confidence.
+**Limited/emerging**: Primarily animal studies, in vitro data, or very early human research. Interesting science but not yet actionable with confidence.
 
 Most "skin supplements" fall into the limited/emerging category. A handful have genuinely useful evidence.
 
@@ -55,23 +55,23 @@ Collagen in creams is a different thing: intact collagen molecules are too large
 
 [Oral nicotinamide at 500mg twice daily](/supplements/nicotinamide/) has one of the best single trials of any skin supplement: the ONTRAC phase 3 trial of 386 people who had already had at least two non-melanoma skin cancers found a 23% reduction in new ones over 12 months, and fewer actinic keratoses.<sup class="cite"><a href="#ref-4">4</a></sup> The benefit stopped when people stopped taking it, and it hasn't been tested in people without a history of skin cancer, so it's something to discuss with your doctor if you're high risk, not a general supplement. A large 2025 study of US veterans also linked it to fewer skin cancers,<sup class="cite"><a href="#ref-11">11</a></sup> but it was observational, and a 2026 critique concluded the evidence is still not settled.<sup class="cite"><a href="#ref-12">12</a></sup>
 
-The mechanism — boosting NAD+ to enhance DNA repair after UV damage — is well-characterised. Importantly, oral nicotinamide and topical niacinamide serve different purposes: oral supports systemic DNA repair and photoprotection, while topical niacinamide supports the barrier and controls oil locally. There's no evidence on whether using both adds anything.
+The mechanism (boosting NAD+ to enhance DNA repair after UV damage) is well-characterised. Note that oral nicotinamide and topical niacinamide serve different purposes: oral supports systemic DNA repair and photoprotection, while topical niacinamide supports the barrier and controls oil locally. There's no evidence on whether using both adds anything.
 
 ### Zinc — specifically for acne
 
 [Oral zinc at 30mg elemental zinc daily](/supplements/zinc/) has limited evidence for reducing inflammatory acne. People with acne tend to have lower blood zinc levels, and zinc reduced inflamed spots in a meta-analysis,<sup class="cite"><a href="#ref-9">9</a></sup> but it worked less well than an antibiotic in a head-to-head trial.<sup class="cite"><a href="#ref-14">14</a></sup> It is not a replacement for topical treatments. Take tetracycline antibiotics 2–3 hours before zinc.
 
-If you are also using topical zinc oxide sunscreen, know that oral zinc and topical zinc serve completely different functions — systemic immune support versus physical UV protection. They are complementary, not redundant.
+If you are also using topical zinc oxide sunscreen, oral zinc and topical zinc do completely different jobs: systemic immune support versus UV protection. One doesn't replace the other.
 
 ## Supplements that are overhyped
 
 ### Biotin
 
-Despite being marketed heavily for "hair, skin, and nails," there is no evidence that biotin supplementation improves skin or hair health in people who are not biotin-deficient — and biotin deficiency is exceedingly rare in people eating a normal diet. Worse, high-dose biotin can interfere with laboratory blood tests, producing false results for thyroid function and cardiac markers.
+Despite being marketed heavily for "hair, skin, and nails," there is no evidence that biotin supplementation improves skin or hair health in people who are not biotin-deficient, and biotin deficiency is very rare in people eating a normal diet. Worse, high-dose biotin can interfere with laboratory blood tests, producing false results for thyroid function and cardiac markers.
 
 ### "Beauty multivitamins"
 
-Most combination supplements marketed for skin health contain subtherapeutic doses of multiple ingredients — not enough of any single compound to match the doses used in positive clinical studies. They are also significantly more expensive per active ingredient than buying individual supplements at effective doses. If you want specific benefits, supplement specifically.
+Most combination supplements marketed for skin health contain subtherapeutic doses of multiple ingredients: not enough of any single compound to match the doses used in positive clinical studies. They are also significantly more expensive per active ingredient than buying individual supplements at effective doses. If you want specific benefits, supplement specifically.
 
 ### Glutathione
 
@@ -79,9 +79,9 @@ Glutathione is an antioxidant the body makes itself. It was long assumed that sw
 
 ## How supplements interact with your topical routine
 
-This is the question that most resources ignore, and it is the core of DermaProtocol's approach. Your skin is affected by both what you put on it and what you put in your body. The best skin health strategy considers both vectors.
+Most guides cover creams or capsules, rarely both. Your skin is affected by what you put on it and by what you swallow, so it makes sense to look at the two together.
 
-Key oral-topical interactions to understand:
+The main oral-topical interactions:
 
 **Oral vitamin C does not replace topical vitamin C.** Blood levels of vitamin C level off at moderate oral doses, so taking more doesn't push much more into the skin.<sup class="cite"><a href="#ref-6">6</a></sup> Topical vitamin C is the form with trial evidence for skin. If your diet is good, you probably don't need an [oral supplement](/supplements/vitamin-c-oral/); for skin, focus on [topical](/ingredients/vitamin-c/).
 
@@ -91,10 +91,10 @@ Key oral-topical interactions to understand:
 
 **Omega-3s complement topical barrier repair.** If you are using [ceramide-based moisturisers](/ingredients/ceramides/) for barrier support, [oral omega-3s](/supplements/omega-3/) are sometimes suggested to support barrier lipids from the inside, but this combination hasn't been tested, so think of omega-3 as optional.
 
-Use our [Stack Checker](/stack-checker/) to check your combined topical and supplement stack for synergies, conflicts, and optimisation opportunities.
+Use our [Stack Checker](/stack-checker/) to check your combined topical and supplement stack for helpful pairings and conflicts.
 
 ## The bottom line
 
 Most skin supplements are not worth your money. The best-supported are nicotinamide, for people at high risk of skin cancer, and collagen peptides, whose positive trials are mostly industry-funded. Vitamin D is worth taking if your levels are low. Omega-3 and zinc for acne have limited evidence. High-dose biotin can interfere with blood tests, including thyroid and heart tests.<sup class="cite"><a href="#ref-5">5</a>,<a href="#ref-13">13</a></sup>
 
-The biggest mistake is treating supplements as a replacement for the fundamentals — sunscreen, a gentle cleanser, moisturiser, and a well-chosen active ingredient. Supplements are the supporting cast, not the lead. Get your topical routine right first; then optimise with targeted oral support where the evidence justifies it.
+The biggest mistake is treating supplements as a replacement for the basics: sunscreen, a gentle cleanser, moisturiser and a well-chosen active ingredient. Get the topical routine right first, then add a supplement only where the evidence justifies it.

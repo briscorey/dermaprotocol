@@ -6,13 +6,13 @@ seo_description: "How to contact DermaProtocol, report an error or suggest a cor
 url: /contact/
 ---
 
-## Get in Touch
+## Get in touch
 
 DermaProtocol is a one-person project written by Corey Zocchi. The best way to reach us is by email:
 
 **[corrections@dermaprotocol.org](mailto:corrections@dermaprotocol.org)**
 
-## Reporting an Error
+## Reporting an error
 
 Accuracy matters more than anything else on this site. If you think a page misreads a study, uses an outdated guideline, or gives an evidence grade you disagree with, please include:
 
@@ -22,12 +22,12 @@ Accuracy matters more than anything else on this site. If you think a page misre
 
 Significant corrections are noted on the page that changed, and the "last reviewed" date is updated.
 
-## What We Can't Help With
+## What we can't help with
 
 We can't give personal medical advice, diagnose skin conditions or recommend treatment for you individually. For that, please speak to a GP, pharmacist or dermatologist.
 
 If you have a medical emergency, such as swelling of the face, lips or throat or difficulty breathing, contact your local emergency number straight away.
 
-## Brands and Advertisers
+## Brands and advertisers
 
 DermaProtocol does not accept payment, free products or sponsorship in exchange for coverage. See [our methodology](/methodology/#editorial-independence).

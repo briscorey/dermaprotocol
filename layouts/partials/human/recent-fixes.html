@@ -1,0 +1,19 @@
+{{/* Home: the most recent entries from the public corrections log. */}}
+{{- $all := site.Data.corrections -}}
+{{- $cut := now.AddDate 0 0 -30 -}}
+{{- $recent := slice -}}{{- range $all -}}{{- if ge (time .date).Unix $cut.Unix -}}{{- $recent = $recent | append . -}}{{- end -}}{{- end -}}
+{{- with $all -}}
+<section class="fixes" aria-labelledby="fixes-h">
+  <div class="fixes__head">
+    <h2 class="fixes__h" id="fixes-h">What we got wrong lately</h2>
+    <p class="fixes__count"><b>{{ len $recent }}</b> fixes in the last 30 days</p>
+  </div>
+  <p class="fixes__lede">When a study is misread or a grade is too generous, it gets fixed in public, with the date and the reason.</p>
+  <ol class="fixes__list">
+  {{ range first 3 $all }}{{ $u := .page }}{{ $pg := site.GetPage .page }}{{ if not $pg }}{{ range first 1 (where site.Pages "RelPermalink" $u) }}{{ $pg = . }}{{ end }}{{ end }}
+    <li class="fixes__i"><time datetime="{{ .date }}">{{ (time .date).Format "2 Jan" }}</time><a href="{{ .page }}">{{ with $pg }}{{ .Title }}{{ else }}{{ .page }}{{ end }}</a><p>{{ .what }}</p></li>
+  {{ end }}
+  </ol>
+  <p class="fixes__all"><a href="/corrections/">See all {{ len $all }} corrections</a> · <a href="/how-this-site-is-made/">How this site is made</a></p>
+</section>
+{{- end -}}

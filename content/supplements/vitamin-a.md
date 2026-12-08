@@ -18,7 +18,7 @@ skin_benefits:
   - "Supports immune function relevant to skin infection resistance"
   - "Required for sebaceous gland regulation"
   - "Beta-carotene (provitamin A) may provide mild UV protection at high dietary intake"
-  - "Isotretinoin (prescription systemic retinoid) is the most effective acne treatment — but this is a drug, not a supplement"
+  - "Isotretinoin (prescription systemic retinoid) is the most effective acne treatment, but it is a drug, not a supplement"
 dosing: |
   **RDA:** 900mcg RAE (3,000 IU) for men, 700mcg RAE (2,333 IU) for women. Most people eating a varied diet meet this through food.
 
@@ -89,4 +89,7 @@ faq:
     a: "No. Topical retinoids deliver far more vitamin A activity to the skin than oral supplements can, so if you already eat enough, oral vitamin A adds toxicity risk without cosmetic benefit."
   - q: "Can I take vitamin A in pregnancy?"
     a: "Don't take vitamin A supplements, cod liver oil or regular liver if you are pregnant or trying to conceive unless your doctor advises it; high intakes cause birth defects."
+classroom:
+  analogy: "Vitamin A works like a set of instructions that tell skin cells how to mature and when to shed, by switching genes on and off in their nucleus. Tretinoin creams use the same switches, but a cream delivers the message right where it is needed, while a tablet spreads it through the whole body. Unlike vitamin C, too much vitamin A from tablets can cause real harm, so more is not better."
+  science: "Vitamin A binds nuclear retinoid receptors (RAR and RXR) that control keratinocyte differentiation."
 ---

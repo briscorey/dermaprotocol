@@ -19,7 +19,7 @@ who_benefits: "Most skin types benefit from niacinamide. It is particularly usef
 caution_profile: "Generally very well tolerated. Some individuals experience mild flushing at higher concentrations (10%+). Start with 4-5% if you are new to actives."
 common_mistakes:
   - "Using excessively high concentrations (10%+) without need"
-  - "Expecting dramatic results for deep pigmentation — niacinamide works best for mild concerns"
+  - "Expecting dramatic results for deep pigmentation: niacinamide works best for mild concerns"
   - "Layering too many actives at once instead of keeping the routine simple"
 combines_well:
   - "Hyaluronic acid"
@@ -52,4 +52,7 @@ safety:
   pregnancy: "Topical niacinamide is considered low risk in pregnancy and breastfeeding."
 quick:
   what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
+classroom:
+  analogy: "Think of the skin barrier as a brick wall that needs regular repairs. Niacinamide doesn't bring any mortar itself; it is more like a supplier that helps the skin cells make more of their own ceramides, one of the key ingredients of the mortar."
+  science: "Niacinamide is a form of vitamin B3 that boosts the skin's own production of ceramides."
 ---

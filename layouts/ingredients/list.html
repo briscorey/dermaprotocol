@@ -1,7 +1,7 @@
 {{ define "main" }}
 <div class="hero-v3" style="background:linear-gradient(120deg,var(--f-retinoid-w),var(--f-barrier-w) 45%,var(--f-antioxidant-w) 75%,var(--f-brightener-w));border-bottom-color:var(--accent)">
   <div class="container">
-    <span class="label">Ingredient Library</span>
+    <span class="label">Ingredient library</span>
     <h1 class="display display--lg">Ingredients</h1>
     <p class="body body--lg" style="margin-top:var(--sp-3)">Concise, evidence-aware explainers for the ingredients and interventions that matter most.</p>
     <div class="fam-legend">{{ range slice "retinoid" "exfoliant" "antioxidant" "barrier" "brightener" "antimicrobial" "sun" }}<a href="#fam-{{ . }}" class="fam--{{ . }}"><span class="fam-tab__ico">{{ partial "icon.html" . }}</span>{{ index (dict "retinoid" "Retinoids" "exfoliant" "Exfoliating acids" "antioxidant" "Antioxidants" "barrier" "Barrier and hydration" "brightener" "Brighteners" "antimicrobial" "Acne fighters" "sun" "Sun protection") . }}</a>{{ end }}</div>

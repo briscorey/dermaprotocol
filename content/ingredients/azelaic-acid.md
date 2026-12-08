@@ -18,7 +18,7 @@ best_use_cases:
 who_benefits: "People dealing with acne and pigmentation simultaneously. Those who find retinoids or benzoyl peroxide too irritating. Often considered one of the more pregnancy-compatible acne options because little is absorbed (check with your doctor first)."
 caution_profile: "Generally well tolerated. Some users experience mild tingling or stinging on initial application. This usually subsides. Rarely causes significant dryness or irritation."
 common_mistakes:
-  - "Expecting instant results — azelaic acid works gradually"
+  - "Expecting instant results: azelaic acid works gradually"
   - "Using too low a concentration for the concern (10% OTC vs 15-20% prescription)"
   - "Giving up too early before seeing pigmentation changes"
 combines_well:
@@ -53,4 +53,7 @@ faq:
     a: It is often considered one of the more suitable options because little is absorbed, but check with your doctor or midwife first.
 quick:
   what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
+classroom:
+  analogy: "Azelaic acid is more like a multi-tool than a single screwdriver. One blade slows the growth of acne bacteria, another calms inflammation, and a third gets in the way of tyrosinase, the enzyme that makes melanin."
+  science: "Azelaic acid is a dicarboxylic acid that is antibacterial, anti-inflammatory and a tyrosinase inhibitor."
 ---
