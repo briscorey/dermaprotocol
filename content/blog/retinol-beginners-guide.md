@@ -93,6 +93,6 @@ Two supplements are particularly relevant for retinol users:
 
 ## The bottom line
 
-Retinol works. The evidence is unambiguous. It does need patience and a steady introduction: start low, go slow, use moisturiser and sunscreen, and wait 12 weeks before judging. The people who do well with it tend to be the ones who started gently and kept going, not the ones on the highest strength.
+Retinol works for fine lines and texture, with moderate evidence: good trials, though fewer and smaller than for prescription tretinoin. It does need patience and a steady introduction: start low, go slow, use moisturiser and sunscreen, and wait 12 weeks before judging. The people who do well with it tend to be the ones who started gently and kept going, not the ones on the highest strength.
 
 For the complete anti-ageing routine including retinol, vitamin C, and supplement support, see our [Anti-Ageing Protocol](/protocols/anti-ageing/).

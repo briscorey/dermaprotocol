@@ -74,6 +74,6 @@ safety:
   medications: "Collagen is a protein. If you have kidney disease or have been told to limit protein, check with your doctor first."
   conditions: "Fish or shellfish allergy (marine collagen), beef allergy or dietary restrictions (bovine collagen)."
 classroom:
-  analogy: "Swallowing collagen is like ordering a Lego model that arrives taken apart: digestion breaks it into small pieces before they enter the blood. The idea is that some of those pieces act like a note telling the skin's collagen-making cells to build more of their own. The catch is that it can't go straight to your face like a patch, and the independent, better-quality trials have not shown a clear benefit."
+  analogy: "Swallowing collagen is like ordering a model kit that arrives in pieces: digestion breaks it into small pieces before they enter the blood. The idea is that some of those pieces act like a note telling the skin's collagen-making cells to build more of their own. The catch is that it can't go straight to your face like a patch, and the independent, better-quality trials have not shown a clear benefit."
   science: "Hydrolysed collagen is digested into small peptides (mainly hydroxyproline-containing di- and tripeptides) that may signal fibroblasts in the dermis."
 ---
