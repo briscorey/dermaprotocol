@@ -21,7 +21,7 @@ best_use_cases:
   - "Skin texture and pore appearance improvement"
   - "Actinic keratoses (adjunctive use)"
 who_benefits: "Adults with moderate-to-severe photoageing, persistent acne not responding to OTC retinoids, or those seeking the most evidence-backed anti-ageing topical available. Requires prescription in most countries. Not to be confused with isotretinoin, an oral medicine for severe acne: see [Tretinoin vs Isotretinoin](/comparisons/tretinoin-vs-isotretinoin/)."
-caution_profile: "Tretinoin causes significant irritation during the retinisation period (typically 4–12 weeks): dryness, peeling, redness, stinging, and increased sun sensitivity. Start at the lowest concentration (0.025%) every other night. Always use sunscreen. Do not use in pregnancy: oral retinoids cause birth defects, and topical tretinoin is avoided as a precaution. Not recommended while breastfeeding. Can cause purging (temporary acne worsening) in the first 4–8 weeks."
+caution_profile: "Tretinoin causes significant irritation during the retinisation period (typically 4–12 weeks): dryness, peeling, redness, stinging, and increased sun sensitivity. Start at the lowest concentration (0.025%) every other night. Always use sunscreen. Do not use in pregnancy: oral retinoids cause birth defects, and topical tretinoin is avoided as a precaution. Topical use is considered low risk while breastfeeding, but check with your doctor. Can cause purging (temporary acne worsening) in the first 4–8 weeks."
 common_mistakes:
   - "Starting at too high a concentration (0.05% or 0.1%) without building tolerance"
   - "Applying to damp skin (increases penetration and irritation)"
@@ -42,7 +42,7 @@ combines_poorly:
   - "Other prescription retinoids (never combine)"
 timeline: "Acne: initial purging weeks 2–6, significant improvement by 8–12 weeks, optimal results at 3–6 months. Anti-ageing: texture improvements at 8–12 weeks, wrinkle reduction at 6–12 months, continued improvement up to 2 years of use. Tretinoin is a long-term commitment — benefits are cumulative and reversible if stopped."
 disclaimer: "Tretinoin is a prescription medication. This information is educational. Consult a dermatologist for a prescription, appropriate concentration, and personalised guidance. Do not use in pregnancy."
-reviewed: 2026-12-03
+reviewed: 2026-12-08
 evidence:
   - outcome: "Photoageing (fine wrinkles, roughness, mottled pigment)"
     grade: strong
@@ -50,9 +50,9 @@ evidence:
   - outcome: "Acne"
     grade: strong
     refs: [reynolds2024]
-references: [weiss1988, milosheska2022, reynolds2024, rau2024]
+references: [weiss1988, milosheska2022, reynolds2024, rau2024, lactmedtretinoin]
 safety:
-  pregnancy: "Do not use in pregnancy. If you could become pregnant, talk to your prescriber about contraception, and stop and tell your doctor straight away if you become pregnant. Not recommended while breastfeeding."
+  pregnancy: "Do not use in pregnancy. If you could become pregnant, talk to your prescriber about contraception, and stop and tell your doctor straight away if you become pregnant. Because little is absorbed, topical tretinoin is considered low risk while breastfeeding; don't apply it to the nipple area, keep the baby's skin off treated areas, and check with your doctor."
   conditions: "Rosacea, eczema or very sensitive skin. Avoid waxing treated areas."
   see_a_doctor: "irritation is severe or not settling after the first few weeks. Tretinoin needs a prescription and follow-up."
 faq:

@@ -13,7 +13,7 @@ what_it_does: |
 
   Its most important advantage over topical antibiotics (clindamycin, erythromycin) is that bacteria cannot develop resistance to its oxidising mechanism. For this reason, dermatological guidelines recommend combining benzoyl peroxide with any topical antibiotic to prevent resistance — and many dermatologists prefer benzoyl peroxide monotherapy for mild-to-moderate acne.
 
-  Lower concentrations (2.5%) are as effective as higher concentrations (5–10%) for bacterial reduction, with significantly less irritation. This is one of the few cases where less is genuinely more.
+  In an older set of controlled studies, 2.5% cleared inflamed spots as well as 5% and 10%, with less irritation than 10%. This is one of the few cases where less is genuinely more.
 best_use_cases:
   - "Inflammatory acne (papules, pustules)"
   - "Combined with topical antibiotics to prevent resistance"
@@ -21,7 +21,7 @@ best_use_cases:
   - "Body acne (back, chest — wash formulations)"
   - "Maintenance therapy after acne clearance"
 who_benefits: "Anyone with inflammatory acne, especially if avoiding or supplementing antibiotics. Particularly useful as a long-term maintenance treatment after initial clearance with prescription therapy."
-caution_profile: "Common side effects: dryness, peeling, redness, and stinging — usually worst in weeks 1–2 and improving with continued use. Bleaches fabrics (towels, pillowcases, clothing). Allergic contact dermatitis is possible but uncommon (patch test if concerned). Increases sun sensitivity mildly. Use 2.5% concentration to minimise irritation with equivalent antibacterial efficacy."
+caution_profile: "Common side effects: dryness, peeling, redness, and stinging — usually worst in weeks 1–2 and improving with continued use. Bleaches fabrics (towels, pillowcases, clothing). Allergic contact dermatitis is possible but uncommon (patch test if concerned). Increases sun sensitivity mildly. Use 2.5% concentration to minimise irritation with equivalent antibacterial efficacy. In 2025 the US FDA tested 95 benzoyl peroxide products: over 90% had undetectable or extremely low benzene, six were recalled, and the FDA judged the cancer risk very low. Store products in a cool place and throw away out-of-date ones."
 common_mistakes:
   - "Using 10% concentration when 2.5% is equally effective with far less irritation"
   - "Applying to dry or compromised skin without buffering"
@@ -39,11 +39,11 @@ combines_poorly:
   - "AHA/BHA exfoliants in the same step (irritation stacking)"
 timeline: "Bacterial reduction begins within days. Visible improvement in inflammatory lesions typically at 2–4 weeks. Optimal results at 6–8 weeks. Continued use is recommended for maintenance."
 disclaimer: "This is educational content. For moderate-to-severe acne or if OTC treatment is insufficient after 8–12 weeks, consult a dermatologist."
-reviewed: 2026-12-03
+reviewed: 2026-12-08
 evidence:
   - outcome: "Acne (inflamed spots)"
     grade: strong
-    refs: [reynolds2024, mavranezouli2022]
+    refs: [reynolds2024, mavranezouli2022, mills1986]
   - outcome: "Acne, combined with a topical retinoid"
     grade: strong
     refs: [reynolds2024, dreno2022]
@@ -51,7 +51,7 @@ evidence:
     grade: strong
     note: "Guidelines advise always pairing topical or oral antibiotics for acne with benzoyl peroxide."
     refs: [reynolds2024]
-references: [reynolds2024, mavranezouli2022, dreno2022, ly2023]
+references: [reynolds2024, mavranezouli2022, dreno2022, mills1986, fdabenzene2025, ly2023]
 safety:
   pregnancy: "Often considered acceptable in pregnancy and breastfeeding because very little is absorbed, but check with your doctor or midwife first."
   conditions: "Very dry, eczema-prone or sensitive skin. It bleaches hair, towels, pillowcases and clothes."

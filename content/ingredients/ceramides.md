@@ -38,19 +38,21 @@ combines_poorly:
   - "Nothing — ceramides have no negative interactions with any skincare ingredient"
 timeline: "Barrier function improvement can be measured within 24–48 hours. Subjective improvement in comfort and hydration typically noticed within 3–7 days of consistent use. Barrier repair from damage takes 2–6 weeks depending on severity."
 disclaimer: "Ceramides are cosmetic ingredients, not medications. For severe eczema, dermatitis, or barrier disorders, consult a dermatologist for comprehensive management."
-reviewed: 2026-12-03
+reviewed: 2026-12-08
 evidence:
   - outcome: "Relieving dryness and reducing water loss (in a moisturiser)"
     grade: strong
-    refs: [rajkumar2023, draelos2018]
+    note: "Strong for moisturisers in general (a Cochrane review of 77 trials in eczema); ceramides are one common ingredient, not proven to be the key one."
+    refs: [vanzuuren2017, rajkumar2023, draelos2018]
   - outcome: "Reducing irritation from acne treatments"
     grade: moderate
+    note: "Mainly one 12-week randomised trial of a ceramide cleanser and lotion alongside adapalene/benzoyl peroxide, run with the skincare maker; the comparison was a basic face wash."
     refs: [draelos2023]
   - outcome: "Ceramide moisturisers working better than other good moisturisers"
     grade: limited
-    note: "Most trials compare against no moisturiser or a basic one, not against other well-formulated moisturisers."
-    refs: [rajkumar2023]
-references: [rajkumar2023, draelos2018, draelos2023, vansmeden2016]
+    note: "Most trials compare against no moisturiser or a basic one. A Cochrane review found no reliable evidence that one moisturiser is better than another."
+    refs: [vanzuuren2017, rajkumar2023]
+references: [vanzuuren2017, rajkumar2023, draelos2018, draelos2023, vansmeden2016]
 safety:
   pregnancy: "Ceramide moisturisers are considered safe in pregnancy and breastfeeding."
   see_a_doctor: "dry, itchy, cracked or weeping skin isn't improving with a moisturiser. It may be eczema or another condition that needs treatment."

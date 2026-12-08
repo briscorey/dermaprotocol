@@ -9,7 +9,7 @@ summary: "Glycolic acid is the smallest alpha hydroxy acid, allowing it to penet
 evidence_strength: "moderate"
 tags: ["topical", "exfoliant", "anti-ageing", "pigmentation"]
 what_it_does: |
-  Glycolic acid works by disrupting the ionic bonds (desmosomes) that hold dead corneocytes together on the skin surface, accelerating their shedding. This process (chemical exfoliation) reveals newer skin underneath, improves texture, and promotes more even melanin distribution. At higher concentrations and lower pH, glycolic acid also stimulates fibroblast collagen production and increases hyaluronic acid content in the dermis.
+  Glycolic acid works by loosening the connections (desmosomes) that hold dead corneocytes together on the skin surface, accelerating their shedding. This process (chemical exfoliation) reveals newer skin underneath, improves texture, and promotes more even melanin distribution. In laboratory and animal studies, higher concentrations at lower pH also stimulate collagen and hyaluronic acid production in the dermis.
 
   As the smallest AHA (molecular weight 76 Da), glycolic acid penetrates deeper than lactic acid (90 Da) or mandelic acid (152 Da). This makes it more effective but also more irritating — the trade-off is real and worth understanding.
 best_use_cases:
@@ -38,11 +38,12 @@ combines_poorly:
   - "Vitamin C at very low pH in the same step (pH conflict and irritation stacking)"
 timeline: "Improved skin texture and brightness often noticeable within 2–4 weeks. Pigmentation improvements take 6–12 weeks. Anti-ageing collagen stimulation effects build over 3–6+ months with consistent use."
 disclaimer: "Glycolic acid can cause significant irritation if misused. Start with low concentrations and build tolerance. Professional chemical peels at higher concentrations (20–70%) should only be performed by trained practitioners."
-reviewed: 2026-12-03
+reviewed: 2026-12-08
 evidence:
   - outcome: "Skin texture, roughness and fine lines"
     grade: moderate
-    refs: [tang2018]
+    note: "A 22-week randomised trial of 8% cream in 74 women found modest improvement; other evidence is mostly small or from peels."
+    refs: [stiller1996, tang2018]
   - outcome: "Acne"
     grade: limited
     note: "Fruit acids (AHAs) for acne have only low-certainty evidence."
@@ -50,7 +51,7 @@ evidence:
   - outcome: "Dark spots and melasma"
     grade: limited
     refs: [mckesey2020]
-references: [tang2018, liu2020cochrane, mckesey2020, ly2023]
+references: [stiller1996, tang2018, liu2020cochrane, mckesey2020, ly2023]
 safety:
   pregnancy: "Low-strength glycolic acid products are generally considered low risk in pregnancy. Avoid strong peels and check with your doctor or midwife."
   conditions: "Darker skin tones (higher risk of dark marks after irritation), rosacea, eczema, and anyone already using a retinoid."

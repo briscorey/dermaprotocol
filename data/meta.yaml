@@ -68,7 +68,7 @@ retinol:
   preg: avoid
   family: retinoid
   molecule: retinol
-  facts: {strength: "0.25–1%", when: "Evening", irritation: "Medium to high", pregnancy: "Avoid"}
+  facts: {strength: "0.25–1% (EU max 0.3%)", when: "Evening", irritation: "Medium to high", pregnancy: "Avoid"}
 salicylic-acid:
   preg: caution
   family: exfoliant
