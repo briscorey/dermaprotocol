@@ -5,7 +5,7 @@ title: "Rosacea Protocol"
 seo_title: "Rosacea Protocol: Gentle Routine, Triggers & Supplements"
 description: "A careful, minimal approach to managing rosacea-prone skin — protecting the barrier, reducing triggers, and using the few evidence-backed actives that are tolerated."
 seo_description: "A minimal rosacea routine: gentle cleanser, azelaic acid 10–15%, barrier moisturiser and mineral SPF 30+, plus tracking your triggers, based on the evidence."
-short_answer: "Keep it minimal: gentle cleanser, azelaic acid 10\u201315%, a barrier moisturiser and mineral SPF 30+, and track your triggers. Azelaic acid has the strongest evidence of the options you can start yourself."
+short_answer: "Keep it minimal: gentle cleanser, azelaic acid 10\u201315%, a barrier moisturiser and mineral SPF 30+, and track your triggers. Prescription azelaic acid 15% has strong evidence; the 10% products sold without prescription are less studied."
 goal: "Calm & Control"
 references: [vanzuuren2015rosacea, liu2006, thiboutot2020, schaller2020, chen2015]
 safety:
@@ -51,7 +51,7 @@ Rosacea skin is simultaneously inflamed and fragile. Most acne and anti-ageing a
 <div class="routine-block__header">&#9728;&#65039; AM Routine</div>
 <div class="routine-block__body">
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Gentle cream or micellar cleanser</div><div class="routine-step__detail">No foaming, no fragrance, no SLS. Lukewarm water only — never hot.</div></div></div>
-<div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Azelaic acid 10–15%</div><div class="routine-step__detail">The best-studied rosacea active you can start yourself: 10% is sold without prescription in many countries; the 15% gel is usually prescription. Reduces bumps and some redness. It can sting or itch at first. Apply when skin is fully dry.</div></div></div>
+<div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Azelaic acid 10–15%</div><div class="routine-step__detail">The strong trial evidence is for the 15% gel (usually prescription). The 10% products sold without prescription in many countries are a reasonable start but are less studied. Reduces bumps and some redness. It can sting or itch at first. Apply when skin is fully dry.</div></div></div>
 <div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Barrier moisturiser</div><div class="routine-step__detail">Ceramide-rich, fragrance-free. Look for ceramides, cholesterol, and fatty acids.</div></div></div>
 <div class="routine-step"><div class="routine-step__order">4</div><div><div class="routine-step__name">Mineral sunscreen SPF 30+</div><div class="routine-step__detail">Zinc oxide-based is often tolerated best on reactive skin. Any sunscreen you can wear daily without stinging is fine.</div></div></div>
 </div>
@@ -76,7 +76,7 @@ Rosacea skin is simultaneously inflamed and fragile. Most acne and anti-ageing a
 <li><strong>Centella asiatica / madecassoside</strong> — Limited evidence for calming the skin, but generally well tolerated. Can be layered under moisturiser.</li>
 <li><strong>Prescription metronidazole 0.75–1%</strong> — A first-line prescription treatment for inflamed bumps. Needs a prescription from a GP or dermatologist.</li>
 <li><strong>Prescription ivermectin 1% (Soolantra)</strong> — Effective for papulopustular rosacea, particularly when Demodex mites are a factor. Requires prescription.</li>
-<li><strong>Prescription brimonidine (Mirvaso) / oxymetazoline (Rhofade)</strong> — For persistent background redness. Prescription only. Can cause rebound redness — discuss risks with your dermatologist.</li>
+<li><strong>Prescription brimonidine (Mirvaso) / oxymetazoline (Rhofade)</strong> — For persistent background redness. Prescription only. Some people notice redness returning or flaring as the effect wears off, although trials found this uncommon — discuss with your dermatologist.</li>
 </ul>
 </div>
 </div>
