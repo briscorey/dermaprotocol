@@ -8,7 +8,7 @@ date: 2026-03-10
 reviewed: '2026-12-08'
 tags: ["retinoids", "anti-ageing", "beginners", "guide"]
 read_time: 9
-references: [kafi2007, milosheska2022, neale2019, rau2024, martin1998, myung2025collagen, eu2024996]
+references: [kafi2007, milosheska2022, neale2019, rau2024, martin1998, myung2025, eu2024996]
 ---
 
 ## Why retinol works (and why people struggle with it)

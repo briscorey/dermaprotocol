@@ -26,7 +26,7 @@ evidence_note: No trial has tested whether taking them together adds anything. T
 references:
 - pullar2017
 - demiranda2021
-- myung2025collagen
+- myung2025
 faq:
 - q: Do I need a collagen product with vitamin C added?
   a: Not if your diet has fruit and vegetables.

@@ -6,7 +6,7 @@ date: 2026-03-15
 tags: ["supplements", "evidence review", "oral-topical integration"]
 read_time: 10
 reviewed: 2026-12-08
-references: [neale2019, ross2011, demiranda2021, chen2015, li2017, pullar2017, jung2014, shields2023, yee2020, myung2025collagen, breglio2025, tan2026nicotinamide, fda2019biotin, dreno2001]
+references: [neale2019, ross2011, demiranda2021, chen2015, li2017, pullar2017, jung2014, shields2023, yee2020, myung2025, breglio2025, tan2026nicotinamide, fda2019biotin, dreno2001]
 ---
 
 Supplements are a huge industry. A growing portion of that targets skin health — collagen powders, "beauty vitamins," glow supplements, and skin-specific multivitamins. Most of these products make claims that far exceed their evidence base.

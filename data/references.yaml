@@ -1550,9 +1550,8 @@ eu2024996:
   type: Regulation
   url: https://eur-lex.europa.eu/eli/reg/2024/996/oj
   year: 2024
-vanzuuren2015rosacea:
 # --- added by audit-comparisons ---
-vanzuuren2015protocols:
+vanzuuren2015rosacea:
   authors: van Zuuren EJ, et al.
   doi: 10.1002/14651858.CD003262.pub5
   journal: Cochrane Database Syst Rev
@@ -1585,8 +1584,6 @@ fluhr1999:
   type: Randomized Controlled Trial
   year: 1999
 myung2025:
-# --- added by audit-protocols-mix-blog ---
-myung2025collagen:
   authors: Myung SK, Park Y
   doi: 10.1016/j.amjmed.2025.04.034
   journal: Am J Med
@@ -1615,8 +1612,7 @@ emcdifferin:
   type: Regulatory information
   url: https://www.medicines.org.uk/emc/product/921/smpc
   year: 2026
-  type: Systematic Review and Meta-Analysis
-  year: 2025
+# --- added by audit-protocols-mix-blog ---
 delrosso2023ebpo:
   authors: Del Rosso J, et al.
   doi: 10.1016/j.jaad.2023.05.093
@@ -1649,10 +1645,3 @@ flament2013:
   title: Effect of the sun on visible clinical signs of aging in Caucasian skin
   type: Observational study
   year: 2013
-eu2024996:
-  authors: European Commission
-  journal: Official Journal of the European Union
-  title: 'Commission Regulation (EU) 2024/996 amending the Cosmetics Regulation (EC) No 1223/2009 as regards vitamin A, alpha-arbutin and arbutin and certain substances with potential endocrine disrupting properties'
-  type: Regulation
-  url: https://eur-lex.europa.eu/eli/reg/2024/996/oj
-  year: 2024

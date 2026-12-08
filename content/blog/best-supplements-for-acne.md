@@ -4,7 +4,7 @@ description: "Zinc, omega-3, nicotinamide, vitamin D, probiotics — which suppl
 short_answer: "No supplement is recommended in acne guidelines. Zinc has the most evidence but works less well than standard treatments; omega-3, probiotics and vitamin D (if you are low) have small, early studies. Treat acne with proven topicals first."
 date: 2026-03-18
 reviewed: 2026-12-08
-references: [reynolds2024, shields2023, yee2020, dreno2001, penttila1975, jung2014, khayef2012, chen2015, wang2021vitd, lim2016, neale2019, ross2011, boby2024, li2017, rothman1995, fda2019biotin, myung2025collagen]
+references: [reynolds2024, shields2023, yee2020, dreno2001, penttila1975, jung2014, khayef2012, chen2015, wang2021vitd, lim2016, neale2019, ross2011, boby2024, li2017, rothman1995, fda2019biotin, myung2025]
 tags: ["acne", "supplements", "evidence review"]
 read_time: 10
 ---

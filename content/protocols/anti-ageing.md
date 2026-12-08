@@ -6,7 +6,7 @@ seo_title: "Anti-Ageing Protocol: Retinoids, Collagen and the Evidence"
 description: "A complete evidence-based protocol integrating topical skincare, supplements, and nutrition for skin ageing prevention and improvement."
 short_answer: "Daily SPF 30+ does the most. Add a retinoid at night (retinol, or tretinoin by prescription) and vitamin C in the morning. Expect texture to improve from about 8\u201312 weeks; wrinkle changes take months."
 goal: "Anti-Ageing"
-references: [weiss1988, kafi2007, milosheska2022, hughes2013, correia2023, demiranda2021, neale2019, chen2015, rau2024, myung2025collagen, breglio2025, tan2026nicotinamide, flament2013]
+references: [weiss1988, kafi2007, milosheska2022, hughes2013, correia2023, demiranda2021, neale2019, chen2015, rau2024, myung2025, breglio2025, tan2026nicotinamide, flament2013]
 safety:
   pregnancy: "Do not use retinoids (retinol, retinal, tretinoin) in pregnancy or while trying to conceive. Ask your doctor or midwife before taking supplements."
   medications: "Supplements can interact with medicines: omega-3 with blood thinners, vitamin D with some heart and water tablets, magnesium and zinc with some antibiotics and thyroid medicine. Check with a pharmacist."

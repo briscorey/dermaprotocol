@@ -7,7 +7,7 @@ date: 2026-03-16
 reviewed: '2026-12-08'
 tags: ["routine", "guide", "men"]
 read_time: 9
-references: [hughes2013, kafi2007, neale2019, flament2013, myung2025collagen, penttila1975]
+references: [hughes2013, kafi2007, neale2019, flament2013, myung2025, penttila1975]
 ---
 
 Men's skincare has grown fast. But most men entering skincare face the same problem: an industry optimised for selling 12-step routines, not for explaining what actually works.
