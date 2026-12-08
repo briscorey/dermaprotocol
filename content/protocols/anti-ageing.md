@@ -14,15 +14,15 @@ safety:
 ---
 
 <div class="detail-section">
-<h2 class="detail-section__title">Who This Is For</h2>
+<h2 class="detail-section__title">Who this is for</h2>
 <div class="detail-section__body">
-<p>This protocol is for adults (typically 25+) who want to slow visible skin ageing, improve existing fine lines and texture, and maintain skin health long-term. It integrates topical skincare, oral supplements, and nutritional guidance — because skin ageing is driven by both external factors (UV, pollution) and internal factors (collagen decline, inflammation, oxidative stress).</p>
+<p>This protocol is for adults (typically 25+) who want to slow visible skin ageing, improve existing fine lines and texture, and maintain skin health long-term. It combines topical skincare, oral supplements and nutrition advice, because skin ageing is driven by both external factors (UV, pollution) and internal factors (collagen decline, inflammation, oxidative stress).</p>
 <p>Topicals do most of the work. Supplements and diet are covered too, but their evidence for skin is weaker.</p>
 </div>
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Understanding Skin Ageing</h2>
+<h2 class="detail-section__title">Understanding skin ageing</h2>
 <div class="detail-section__body">
 
 <div class="alert alert--info" style="margin-bottom:var(--sp-4)">
@@ -36,7 +36,7 @@ safety:
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Core Topical Protocol</h2>
+<h2 class="detail-section__title">Core topical protocol</h2>
 <div class="detail-section__body">
 
 <div class="routine-pair">
@@ -46,7 +46,7 @@ safety:
 <div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Gentle cleanser</div><div class="routine-step__detail">Hydrating, fragrance-free</div></div></div>
 <div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Vitamin C serum (10–15% L-ascorbic acid)</div><div class="routine-step__detail">Antioxidant protection and collagen support. Apply to clean, dry skin. <a href="/ingredients/vitamin-c/">Full profile →</a></div></div></div>
 <div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Moisturiser with hyaluronic acid</div><div class="routine-step__detail">Hydration and barrier support. <a href="/ingredients/hyaluronic-acid/">Full profile →</a></div></div></div>
-<div class="routine-step"><div class="routine-step__order">4</div><div><div class="routine-step__name">Sunscreen SPF 30–50+</div><div class="routine-step__detail">The single most important anti-ageing step. Apply generously. <a href="/ingredients/sunscreen/">Full profile →</a></div></div></div>
+<div class="routine-step"><div class="routine-step__order">4</div><div><div class="routine-step__name">Sunscreen SPF 30–50+</div><div class="routine-step__detail">The most important anti-ageing step. Apply generously. <a href="/ingredients/sunscreen/">Full profile →</a></div></div></div>
 </div>
 </div>
 <div class="routine-block routine-block--pm">
@@ -63,7 +63,7 @@ safety:
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Supplement Protocol</h2>
+<h2 class="detail-section__title">Supplement protocol</h2>
 <div class="detail-section__body">
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-6)">
@@ -85,49 +85,49 @@ Sunscreen and a retinoid do most of the work, and have by far the strongest evid
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Nutritional Foundations</h2>
+<h2 class="detail-section__title">Nutritional foundations</h2>
 <div class="detail-section__body">
 <p>No supplement stack replaces a poor diet. The following nutritional factors have the strongest evidence for skin health:</p>
 <ul>
-<li><strong>Protein adequacy</strong> — Collagen is a protein. Eat enough protein from a normal varied diet (adults need roughly 0.75–0.8g per kg of body weight a day). There's no evidence that eating more than you need improves skin.</li>
-<li><strong>Antioxidant-rich foods</strong> — Colourful fruits and vegetables (berries, citrus, leafy greens, tomatoes) provide systemic antioxidant support. Small trials suggest tomato-based foods rich in lycopene may give mild sun protection, never a substitute for sunscreen.</li>
-<li><strong>Omega-3 rich foods</strong> — Oily fish (salmon, mackerel, sardines) about twice a week is good general dietary advice; direct evidence for skin ageing is limited.</li>
-<li><strong>Minimise high-glycaemic foods</strong> — Sugar can bind to collagen (glycation), which stiffens it. This is mostly lab and observational evidence; no trial has shown that cutting sugar reduces wrinkles.</li>
-<li><strong>Adequate hydration</strong> — Drink enough to stay normally hydrated. There's no good evidence that drinking extra water improves skin if you're already well hydrated.</li>
-<li><strong>Moderate alcohol consumption</strong> — Heavy drinking is linked with more signs of facial ageing in observational studies, and alcohol widens blood vessels, which can worsen redness.</li>
+<li><strong>Protein adequacy</strong>: Collagen is a protein. Eat enough protein from a normal varied diet (adults need roughly 0.75–0.8g per kg of body weight a day). There's no evidence that eating more than you need improves skin.</li>
+<li><strong>Antioxidant-rich foods</strong>: Colourful fruits and vegetables (berries, citrus, leafy greens, tomatoes) provide systemic antioxidant support. Small trials suggest tomato-based foods rich in lycopene may give mild sun protection, never a substitute for sunscreen.</li>
+<li><strong>Omega-3 rich foods</strong>: Oily fish (salmon, mackerel, sardines) about twice a week is good general dietary advice; direct evidence for skin ageing is limited.</li>
+<li><strong>Minimise high-glycaemic foods</strong>: Sugar can bind to collagen (glycation), which stiffens it. This is mostly lab and observational evidence; no trial has shown that cutting sugar reduces wrinkles.</li>
+<li><strong>Adequate hydration</strong>: Drink enough to stay normally hydrated. There's no good evidence that drinking extra water improves skin if you're already well hydrated.</li>
+<li><strong>Moderate alcohol consumption</strong>: Heavy drinking is linked with more signs of facial ageing in observational studies, and alcohol widens blood vessels, which can worsen redness.</li>
 </ul>
 </div>
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Optional Upgrades</h2>
+<h2 class="detail-section__title">Optional upgrades</h2>
 <div class="detail-section__body">
 <ul>
-<li><strong>Niacinamide 4–5% (AM)</strong> — Additional antioxidant, oil control, and texture support. Layer under vitamin C or use on non-vitamin-C mornings. <a href="/ingredients/niacinamide/">Full profile →</a></li>
-<li><strong>Nicotinamide 500mg twice daily (oral)</strong> — Reduced new non-melanoma skin cancers in people who had already had at least two, in one large trial.<sup class="cite"><a href="#ref-8">8</a></sup> A 2025 study of US veterans also linked it to fewer skin cancers,<sup class="cite"><a href="#ref-11">11</a></sup> but that was observational, and experts say the evidence is still not settled.<sup class="cite"><a href="#ref-12">12</a></sup> Worth discussing with your doctor if you've had skin cancer; not tested in the general population. <a href="/supplements/nicotinamide/">Full profile →</a></li>
-<li><strong>Peptide serum (PM)</strong> — On non-retinoid nights. Evidence is mixed for most peptides, but copper peptides and matrixyl have some supporting data.</li>
-<li><strong>Astaxanthin 4–6mg (oral)</strong> — Systemic antioxidant with limited but promising skin data. <a href="/supplements/astaxanthin/">Full profile →</a></li>
+<li><strong>Niacinamide 4–5% (AM)</strong>: Additional antioxidant, oil control, and texture support. Layer under vitamin C or use on non-vitamin-C mornings. <a href="/ingredients/niacinamide/">Full profile →</a></li>
+<li><strong>Nicotinamide 500mg twice daily (oral)</strong>: Reduced new non-melanoma skin cancers in people who had already had at least two, in one large trial.<sup class="cite"><a href="#ref-8">8</a></sup> A 2025 study of US veterans also linked it to fewer skin cancers,<sup class="cite"><a href="#ref-11">11</a></sup> but that was observational, and experts say the evidence is still not settled.<sup class="cite"><a href="#ref-12">12</a></sup> Worth discussing with your doctor if you've had skin cancer; not tested in the general population. <a href="/supplements/nicotinamide/">Full profile →</a></li>
+<li><strong>Peptide serum (PM)</strong>: On non-retinoid nights. Evidence is mixed for most peptides, but copper peptides and matrixyl have some supporting data.</li>
+<li><strong>Astaxanthin 4–6mg (oral)</strong>: Systemic antioxidant with limited but promising skin data. <a href="/supplements/astaxanthin/">Full profile →</a></li>
 </ul>
 </div>
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Realistic Timeline</h2>
+<h2 class="detail-section__title">Realistic timeline</h2>
 <div class="detail-section__body">
 <p><strong>Weeks 1–4:</strong> Retinoid adjustment period. Dryness, peeling, and mild irritation are normal.</p>
 <p><strong>Weeks 4–8:</strong> Skin texture begins improving. Hydration from HA and ceramides stabilises. If you take collagen peptides, trials report effects from around this point.</p>
 <p><strong>Weeks 8–12:</strong> Noticeable improvement in texture, tone, and skin quality. Fine lines from dehydration improve. Retinoid tolerance established.</p>
 <p><strong>Months 3–6:</strong> Meaningful improvements in fine lines and skin elasticity. Collagen remodelling from the retinoid becomes visible.</p>
-<p><strong>Months 6–12+:</strong> Continued cumulative improvement. Anti-ageing skincare is a long-term commitment — the best results come from years of consistent practice, not weeks of intensive treatment.</p>
+<p><strong>Months 6–12+:</strong> Continued cumulative improvement. Anti-ageing skincare is a long-term commitment. The best results come from years of consistent practice, not weeks of intensive treatment.</p>
 </div>
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Common Mistakes</h2>
+<h2 class="detail-section__title">Common mistakes</h2>
 <div class="detail-section__body">
 <ul>
-<li>Expecting visible wrinkle reduction in 2 weeks — meaningful changes take months</li>
-<li>Focusing on expensive serums while skipping sunscreen — nothing undoes UV damage while it is still happening</li>
+<li>Expecting visible wrinkle reduction in 2 weeks: meaningful changes take months</li>
+<li>Focusing on expensive serums while skipping sunscreen. Nothing undoes UV damage while it is still happening</li>
 <li>Over-complicating the routine with 10+ products</li>
 <li>Spending on supplements before getting sunscreen and a retinoid right</li>
 <li>Starting retinoids and multiple actives simultaneously</li>
@@ -138,5 +138,5 @@ Sunscreen and a retinoid do most of the work, and have by far the strongest evid
 
 <div class="alert alert--caution" style="margin-top:var(--sp-8)">
 <div class="alert__title">Important perspective</div>
-Skin ageing is a natural biological process, not a disease. The goal of an evidence-based protocol is to slow preventable damage and maintain skin health — not to eliminate ageing entirely. Set realistic expectations and focus on consistency over intensity.
+Skin ageing is a natural biological process, not a disease. An evidence-based protocol aims to slow preventable damage and keep skin healthy, not to stop ageing altogether. Set realistic expectations and focus on consistency over intensity.
 </div>

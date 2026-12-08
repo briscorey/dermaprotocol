@@ -19,7 +19,7 @@ who_benefits: "Most skin types benefit from niacinamide. It is particularly usef
 caution_profile: "Generally very well tolerated. Some individuals experience mild flushing at higher concentrations (10%+). Start with 4-5% if you are new to actives."
 common_mistakes:
   - "Using excessively high concentrations (10%+) without need"
-  - "Expecting dramatic results for deep pigmentation — niacinamide works best for mild concerns"
+  - "Expecting dramatic results for deep pigmentation: niacinamide works best for mild concerns"
   - "Layering too many actives at once instead of keeping the routine simple"
 combines_well:
   - "Hyaluronic acid"

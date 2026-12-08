@@ -26,7 +26,7 @@ related: ["/protocols/barrier-repair/", "/protocols/sensitive-skin/", "/ingredie
 ---
 
 <div class="detail-section">
-<h2 class="detail-section__title">Who This Is For</h2>
+<h2 class="detail-section__title">Who this is for</h2>
 <div class="detail-section__body">
 <p>This routine is for people with <strong>atopic dermatitis</strong>, the most common type of eczema: dry, itchy, inflamed patches that come and go, often in the creases of elbows and knees, on the hands, face or neck. It is common in children and affects a smaller but significant share of adults.</p>
 <p>It is the everyday skincare part of eczema care. Most people with moderate or severe eczema also need a prescription treatment for flares. The routine below makes those treatments work better and helps you need them less often.</p>
@@ -34,7 +34,7 @@ related: ["/protocols/barrier-repair/", "/protocols/sensitive-skin/", "/ingredie
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">What the Evidence Says</h2>
+<h2 class="detail-section__title">What the evidence says</h2>
 <div class="detail-section__body">
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
@@ -52,7 +52,7 @@ Moisturising is not a nice extra for eczema: it is treatment. In a Cochrane revi
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Core Protocol</h2>
+<h2 class="detail-section__title">Core protocol</h2>
 <div class="detail-section__body">
 
 <div class="routine-pair">
@@ -79,7 +79,7 @@ Moisturising is not a nice extra for eczema: it is treatment. In a Cochrane revi
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">What to Avoid</h2>
+<h2 class="detail-section__title">What to avoid</h2>
 <div class="detail-section__body">
 <ul>
 <li><strong>Fragrance and essential oils</strong>, including "natural" ones: a common cause of contact allergy on top of eczema.</li>
@@ -92,7 +92,7 @@ Moisturising is not a nice extra for eczema: it is treatment. In a Cochrane revi
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Ingredients People Ask About</h2>
+<h2 class="detail-section__title">Ingredients people ask about</h2>
 <div class="detail-section__body">
 <ul>
 <li><strong><a href="/ingredients/ceramides/">Ceramides</a>:</strong> good at reducing dryness and water loss; whether they beat other good moisturisers is less clear.</li>

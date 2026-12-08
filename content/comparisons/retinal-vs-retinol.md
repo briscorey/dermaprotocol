@@ -47,7 +47,7 @@ references: [milosheska2022, kafi2007, kim2021retinal, fluhr1999]
 </table>
 
 <div class="detail-section" style="margin-top:var(--sp-10)">
-<h2 class="detail-section__title">Recommended Choice by Scenario</h2>
+<h2 class="detail-section__title">Recommended choice by scenario</h2>
 <div class="detail-section__body">
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
@@ -62,7 +62,7 @@ First try a lower strength, fewer nights, or applying it over a moisturiser. Ret
 
 <div class="alert alert--info">
 <div class="alert__title">Keep expectations realistic</div>
-Both are over-the-counter retinoids. Do not use either in pregnancy. If you need stronger results, prescription tretinoin is the next step &mdash; but it requires professional guidance and has a more significant adjustment period.
+Both are over-the-counter retinoids. Do not use either in pregnancy. If you need stronger results, prescription tretinoin is the next step, but it needs professional guidance and has a more significant adjustment period.
 </div>
 
 </div>

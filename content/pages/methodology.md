@@ -6,15 +6,15 @@ url: /methodology/
 layout: methodology
 ---
 
-## How We Evaluate Evidence
+## How we evaluate evidence
 
-DermaProtocol exists to help people make better decisions about skincare, supplements, and nutrition for skin health. Every evidence grade on this site is backed by published research, listed as numbered references (with DOI or PubMed links) at the bottom of the page, and we are transparent about how strong — or weak — that evidence is.
+DermaProtocol exists to help people make better decisions about skincare, supplements, and nutrition for skin health. Every evidence grade on this site is backed by published research, listed as numbered references (with DOI or PubMed links) at the bottom of the page, and we say plainly how strong or weak that evidence is.
 
 We do not amplify marketing claims or recommend products based on popularity. We do cover popular ingredients even when the evidence is thin, because people are already using them, and in those cases we label the gap clearly rather than leaving the ingredient out. We read the studies, assess their quality, and present what the evidence actually supports.
 
-## Our Evidence Grading System
+## Our evidence grading system
 
-Every ingredient and recommendation on DermaProtocol carries an evidence grade. These grades reflect the quality and consistency of available human research for specific outcomes — not our personal opinions. To see how the grades add up across every ingredient and supplement we cover, read our study, [The Skincare Evidence Scorecard 2026](/evidence-scorecard/).
+Every ingredient and recommendation on DermaProtocol carries an evidence grade. These grades reflect the quality and consistency of available human research for specific outcomes, not our personal opinions. To see how the grades add up across every ingredient and supplement we cover, read our study, [The Skincare Evidence Scorecard 2026](/evidence-scorecard/).
 
 <div class="detail-section" style="margin-top:var(--sp-6)">
 <div class="detail-section__body">
@@ -23,7 +23,7 @@ Every ingredient and recommendation on DermaProtocol carries an evidence grade. 
 <div class="alert__title">
   <div class="evidence-bar evidence-bar--strong">
     <div class="evidence-bar__blocks"><span class="evidence-bar__block evidence-bar__block--filled"></span><span class="evidence-bar__block evidence-bar__block--filled"></span><span class="evidence-bar__block evidence-bar__block--filled"></span><span class="evidence-bar__block evidence-bar__block--filled"></span><span class="evidence-bar__block evidence-bar__block--filled"></span><span class="evidence-bar__block evidence-bar__block--filled"></span><span class="evidence-bar__block evidence-bar__block--filled"></span><span class="evidence-bar__block evidence-bar__block--filled"></span><span class="evidence-bar__block"></span><span class="evidence-bar__block"></span></div>
-    <span class="evidence-bar__label">Strong Evidence</span>
+    <span class="evidence-bar__label">Strong evidence</span>
   </div>
 </div>
 At least two adequately sized randomised controlled trials (RCTs) in humans, or a systematic review or meta-analysis of RCTs, showing consistent effects that are large enough to notice in real life (not just statistically significant). Clinical guidelines from bodies such as the American Academy of Dermatology usually agree. Examples: tretinoin for photoageing; topical retinoids and benzoyl peroxide for acne; daily sunscreen for preventing photoageing.
@@ -33,7 +33,7 @@ At least two adequately sized randomised controlled trials (RCTs) in humans, or 
 <div class="alert__title">
   <div class="evidence-bar evidence-bar--moderate">
     <div class="evidence-bar__blocks"><span class="evidence-bar__block evidence-bar__block--filled"></span><span class="evidence-bar__block evidence-bar__block--filled"></span><span class="evidence-bar__block evidence-bar__block--filled"></span><span class="evidence-bar__block evidence-bar__block--filled"></span><span class="evidence-bar__block evidence-bar__block--filled"></span><span class="evidence-bar__block evidence-bar__block--filled"></span><span class="evidence-bar__block"></span><span class="evidence-bar__block"></span><span class="evidence-bar__block"></span><span class="evidence-bar__block"></span></div>
-    <span class="evidence-bar__label">Moderate Evidence</span>
+    <span class="evidence-bar__label">Moderate evidence</span>
   </div>
 </div>
 Some RCTs with generally positive results, but with clear limitations: small samples (often under 100 people), short durations (under 6 months), heavy reliance on manufacturer-funded trials, or results that don't always agree. Useful evidence, but with caveats. Example: oral collagen peptides for skin hydration and elasticity.
@@ -43,7 +43,7 @@ Some RCTs with generally positive results, but with clear limitations: small sam
 <div class="alert__title">
   <div class="evidence-bar evidence-bar--limited">
     <div class="evidence-bar__blocks"><span class="evidence-bar__block evidence-bar__block--filled"></span><span class="evidence-bar__block evidence-bar__block--filled"></span><span class="evidence-bar__block evidence-bar__block--filled"></span><span class="evidence-bar__block"></span><span class="evidence-bar__block"></span><span class="evidence-bar__block"></span><span class="evidence-bar__block"></span><span class="evidence-bar__block"></span><span class="evidence-bar__block"></span><span class="evidence-bar__block"></span></div>
-    <span class="evidence-bar__label">Limited Evidence</span>
+    <span class="evidence-bar__label">Limited evidence</span>
   </div>
 </div>
 Few human studies, mainly observational data, or only small pilot trials with mixed results. Promising but not yet reliable enough for confident recommendations. We note what exists and what is missing. Examples: oral zinc for acne; probiotics for acne; topical peptides for wrinkles.
@@ -62,9 +62,9 @@ Mainly cell-culture or animal studies, with a plausible mechanism but little or 
 </div>
 </div>
 
-## How We Select and Review Ingredients
+## How we select and review ingredients
 
-Our process for evaluating ingredients follows a consistent methodology:
+Every ingredient goes through the same steps:
 
 **1. Identification.** We prioritise ingredients based on consumer relevance, search demand, and clinical significance. We cover what people are actually using and asking about.
 
@@ -80,7 +80,7 @@ Our process for evaluating ingredients follows a consistent methodology:
 
 **7. Ongoing review.** Every page is re-checked at least once every 12 months, and sooner when a major guideline or trial is published. Each page shows the date of its last review, and the review date only changes when someone has actually re-checked the content.
 
-## What We Do Not Do
+## What we do not do
 
 <div class="detail-section">
 <div class="detail-section__body">
@@ -98,37 +98,37 @@ We do not make claims that exceed what the research supports. If the evidence is
 </div>
 </div>
 
-## Sources We Use
+## Sources we use
 
 Our primary sources include:
 
-- **PubMed / MEDLINE** — The standard biomedical literature database maintained by the U.S. National Library of Medicine
-- **Cochrane Library** — Systematic reviews considered the highest standard of evidence-based healthcare evidence
-- **Google Scholar** — Used only as a search tool to find studies the databases above may miss (for example cosmetic-science journals). We always cite the published paper itself, never a Scholar listing
-- **Regulatory databases** — FDA, EMA, and TGA databases for safety and approved claims data
+- **PubMed / MEDLINE**: The standard biomedical literature database maintained by the U.S. National Library of Medicine
+- **Cochrane Library**: Systematic reviews considered the highest standard of evidence-based healthcare evidence
+- **Google Scholar**: Used only as a search tool to find studies the databases above may miss (for example cosmetic-science journals). We always cite the published paper itself, never a Scholar listing
+- **Regulatory databases**: FDA, EMA, and TGA databases for safety and approved claims data
 
 Every page lists its key sources as numbered references. Where a whole outcome rests on one or two small or manufacturer-funded studies, we say so next to the grade.
 
-## Editorial Independence
+## Editorial independence
 
 DermaProtocol has no financial relationship with any skincare brand, supplement company, or manufacturer. Our recommendations are based entirely on published evidence.
 
-If we introduce affiliate links or partnerships in the future, they will be clearly disclosed on every relevant page, visually separated from editorial content, and will never influence our evidence assessments or recommendations. Revenue considerations and editorial decisions will remain structurally separated.
+If we introduce affiliate links or partnerships in the future, they will be clearly disclosed on every relevant page, visually separated from editorial content, and will never influence our evidence assessments or recommendations. Commercial and editorial decisions will be kept separate.
 
 ## Limitations
 
-We are transparent about what this site cannot do:
+Here is what this site cannot do:
 
 - DermaProtocol is written by Corey Zocchi, a science educator, not a dermatologist or doctor. Content is researched from the published literature but is **not medically reviewed**, and it does not replace professional medical advice
 - Evidence grades reflect published research, which has its own biases (publication bias, funding bias, geographic bias)
 - Skincare and supplement research is often funded by ingredient manufacturers. When a grade depends mainly on manufacturer-funded trials, we say so in the note beside that grade
 - Individual responses to ingredients vary significantly based on genetics, skin type, environment, and overall health
-- Our coverage is selective — we cannot review every ingredient or product on the market
+- Our coverage is selective; we cannot review every ingredient or product on the market
 
-## Contact and Corrections
+## Contact and corrections
 
 If you believe any content on DermaProtocol contains an error, misrepresents a study, or needs updating based on new evidence, we want to know. Accuracy is our primary obligation. Email <a href="mailto:corrections@dermaprotocol.org">corrections@dermaprotocol.org</a> or see the <a href="/contact/">contact page</a>. Significant corrections are noted on the page that changed.
 
-## Open Data
+## Open data
 
 Every grade on this site is available as data: [evidence-grades.csv](/evidence-grades.csv) and [evidence-grades.json](/evidence-grades.json) list each ingredient and supplement outcome with its grade and page, and the [Evidence Scorecard](/evidence-scorecard/) adds the sources behind each one. Our original study, [The Skincare Evidence Scorecard 2026](/evidence-scorecard/), summarises all of these grades (how many are strong, how topical ingredients compare with supplements, and which popular items are overhyped) with charts and a suggested citation; the data is free to reuse under CC BY 4.0. [llms.txt](/llms.txt) is a plain-text map of every ingredient, supplement, comparison, protocol and lesson page for AI assistants and other tools.

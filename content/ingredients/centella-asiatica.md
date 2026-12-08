@@ -10,7 +10,7 @@ tags: ["topical", "barrier support", "calming", "wound healing"]
 what_it_does: |
   Centella asiatica contains four key active triterpenoid compounds: madecassoside, asiaticoside, asiatic acid, and madecassic acid. In laboratory and animal studies these compounds stimulate collagen I and III synthesis, promote fibroblast proliferation, reduce inflammatory cytokine production (IL-1β, TNF-α), and speed up wound closure; how much of this carries over to cosmetic "cica" creams on human skin is less clear.
 
-  In skincare, centella and its derivatives are used primarily for their calming and barrier-supporting properties. The ingredient has a long history in traditional Asian medicine (where it is known as "tiger grass" — reportedly used by tigers to heal wounds) and has gained substantial popularity in Korean skincare (K-beauty) as "cica."
+  In skincare, centella and its derivatives are used primarily for their calming and barrier-supporting properties. The ingredient has a long history in traditional Asian medicine (where it is known as "tiger grass"; tigers reportedly used it on wounds) and has gained substantial popularity in Korean skincare (K-beauty) as "cica."
 best_use_cases:
   - "Barrier repair after over-exfoliation or retinoid irritation"
   - "Calming sensitised, reactive skin"
@@ -18,11 +18,11 @@ best_use_cases:
   - "Inflammatory skin conditions (mild eczema, dermatitis)"
   - "General anti-inflammatory support"
 who_benefits: "People with sensitised or irritated skin, those recovering from over-exfoliation, retinoid users experiencing irritation, and anyone undergoing cosmetic procedures who needs to support skin recovery. Very well tolerated by most people."
-caution_profile: "Very well tolerated. Allergic contact dermatitis to centella has been reported but is rare. Some products marketed as 'cica' contain additional ingredients that may cause irritation — check the full ingredient list, not just the marketing. Centella itself is one of the gentlest actives available."
+caution_profile: "Very well tolerated. Allergic contact dermatitis to centella has been reported but is rare. Some products marketed as 'cica' contain additional ingredients that may cause irritation; check the full ingredient list, not just the marketing. Centella itself is one of the gentlest actives available."
 common_mistakes:
-  - "Expecting strong active effects (brightening, wrinkle reduction) — centella is a calming and repair ingredient, not an active treatment"
+  - "Expecting strong active effects (brightening, wrinkle reduction): centella is a calming and repair ingredient, not an active treatment"
   - "Not distinguishing between whole centella extract and specific isolated compounds (madecassoside, TECA)"
-  - "Assuming all 'cica' products are equivalent — formulations vary enormously"
+  - "Assuming all 'cica' products are equivalent: formulations vary enormously"
   - "Using centella as a replacement for, rather than complement to, barrier lipids (ceramides)"
 combines_well:
   - "Ceramides (complementary barrier repair)"

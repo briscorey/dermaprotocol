@@ -24,7 +24,7 @@ related: ["/protocols/perioral-dermatitis/", "/protocols/eczema/", "/ingredients
 ---
 
 <div class="detail-section">
-<h2 class="detail-section__title">Who This Is For</h2>
+<h2 class="detail-section__title">Who this is for</h2>
 <div class="detail-section__body">
 <p>This protocol is for people experiencing signs of a damaged skin barrier: persistent dryness, tightness, stinging with products that did not previously sting, redness, and increased sensitivity. Common causes include over-exfoliation, too many actives, harsh products, and environmental stress.</p>
 <p>It is the skincare-caused problem dermatologists report most often. In a 2026 survey of 168 Dutch dermatologists and trainees, 69.6% regularly saw irritant eczema caused by skincare, more than any other complaint, and retinoids were the ingredient most strongly linked to it. Doctors call it <strong>irritant contact dermatitis</strong>, and the treatment is the same as below: remove the irritant and protect the barrier while it heals.</p>
@@ -40,11 +40,11 @@ related: ["/protocols/perioral-dermatitis/", "/protocols/eczema/", "/ingredients
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Core Protocol</h2>
+<h2 class="detail-section__title">Core protocol</h2>
 <div class="detail-section__body">
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-6)">
-<div class="alert__title">The key principle</div>
+<div class="alert__title">The principle</div>
 Stop all actives. Simplify radically. Let your skin recover before reintroducing anything.
 </div>
 
@@ -71,7 +71,7 @@ Stop all actives. Simplify radically. Let your skin recover before reintroducing
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">When to Reintroduce Actives</h2>
+<h2 class="detail-section__title">When to reintroduce actives</h2>
 <div class="detail-section__body">
 <p>Wait until your skin no longer stings with basic products, feels comfortably hydrated, and redness has visibly calmed. This typically takes 2-6 weeks depending on the severity of the damage.</p>
 <p>When reintroducing, add <strong>one product at a time</strong>, starting with the gentlest (niacinamide is a good first reintroduction). Wait 1-2 weeks between each new addition.</p>
@@ -79,7 +79,7 @@ Stop all actives. Simplify radically. Let your skin recover before reintroducing
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Common Mistakes</h2>
+<h2 class="detail-section__title">Common mistakes</h2>
 <div class="detail-section__body">
 <ul>
 <li>Reintroducing actives too soon because skin "feels better"</li>

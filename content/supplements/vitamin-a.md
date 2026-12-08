@@ -18,7 +18,7 @@ skin_benefits:
   - "Supports immune function relevant to skin infection resistance"
   - "Required for sebaceous gland regulation"
   - "Beta-carotene (provitamin A) may provide mild UV protection at high dietary intake"
-  - "Isotretinoin (prescription systemic retinoid) is the most effective acne treatment — but this is a drug, not a supplement"
+  - "Isotretinoin (prescription systemic retinoid) is the most effective acne treatment, but it is a drug, not a supplement"
 dosing: |
   **RDA:** 900mcg RAE (3,000 IU) for men, 700mcg RAE (2,333 IU) for women. Most people eating a varied diet meet this through food.
 

@@ -8,7 +8,7 @@
     {{ partial "snapshot.html" . }}
     {{ with .Params.what_it_does }}
     <div class="detail-section reveal">
-      <h2 class="detail-section__title">What It Does</h2>
+      <h2 class="detail-section__title">What it does</h2>
       <div class="detail-section__body">{{ . | markdownify }}</div>
     </div>
     {{ end }}
@@ -20,28 +20,28 @@
 
     {{ with .Params.skin_benefits }}
     <div class="detail-section reveal">
-      <h2 class="detail-section__title">Skin-Specific Benefits</h2>
+      <h2 class="detail-section__title">Skin-specific benefits</h2>
       <div class="detail-section__body"><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></div>
     </div>
     {{ end }}
 
     {{ with .Params.dosing }}
     <div class="detail-section reveal" id="how-to-use">
-      <h2 class="detail-section__title">Dosing &amp; Timing</h2>
+      <h2 class="detail-section__title">Dosing &amp; timing</h2>
       <div class="detail-section__body">{{ . | markdownify }}</div>
     </div>
     {{ end }}
 
     {{ with .Params.forms }}
     <div class="detail-section reveal">
-      <h2 class="detail-section__title">Recommended Forms</h2>
+      <h2 class="detail-section__title">Recommended forms</h2>
       <div class="detail-section__body">{{ . | markdownify }}</div>
     </div>
     {{ end }}
 
     {{ with .Params.topical_interaction }}
     <div class="detail-section reveal">
-      <h2 class="detail-section__title">Oral + Topical Integration</h2>
+      <h2 class="detail-section__title">Oral + topical integration</h2>
       <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
         <div class="alert__title">This is what makes DermaProtocol different</div>
         Most sites cover supplements OR skincare. We cover how they work together.
@@ -52,35 +52,35 @@
 
     {{ with .Params.caution_profile }}
     <div class="detail-section reveal">
-      <h2 class="detail-section__title">Cautions &amp; Side Effects</h2>
+      <h2 class="detail-section__title">Cautions &amp; side effects</h2>
       <div class="alert alert--caution" style="margin-bottom:var(--sp-4)">{{ . | markdownify }}</div>
     </div>
     {{ end }}
 
     {{ with .Params.who_benefits }}
     <div class="detail-section reveal">
-      <h2 class="detail-section__title">Who May Benefit Most</h2>
+      <h2 class="detail-section__title">Who may benefit most</h2>
       <div class="detail-section__body">{{ . | markdownify }}</div>
     </div>
     {{ end }}
 
     {{ with .Params.common_mistakes }}
     <div class="detail-section reveal">
-      <h2 class="detail-section__title">Common Mistakes</h2>
+      <h2 class="detail-section__title">Common mistakes</h2>
       <div class="detail-section__body"><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></div>
     </div>
     {{ end }}
 
     {{ with .Params.key_studies }}
     <div class="detail-section reveal">
-      <h2 class="detail-section__title">Key Research</h2>
+      <h2 class="detail-section__title">Key research</h2>
       <div class="detail-section__body">{{ . | markdownify }}</div>
     </div>
     {{ end }}
 
     {{ with .Params.timeline }}
     <div class="detail-section reveal">
-      <h2 class="detail-section__title">Realistic Timeline</h2>
+      <h2 class="detail-section__title">Realistic timeline</h2>
       <div class="detail-section__body">{{ . | markdownify }}</div>
     </div>
     {{ end }}
@@ -107,11 +107,11 @@
     {{ partial "references.html" . }}
 
     <div class="detail-section reveal" style="margin-top:var(--sp-12)">
-      <h2 class="detail-section__title">Explore More</h2>
+      <h2 class="detail-section__title">Explore more</h2>
       <div class="detail-section__body">
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-4)">
           <div>
-            <h3 style="font-size:var(--fs-sm);color:var(--text-muted);margin-bottom:var(--sp-3)">Other Supplements</h3>
+            <h3 style="font-size:var(--fs-sm);color:var(--text-muted);margin-bottom:var(--sp-3)">Other supplements</h3>
             {{ $currentPage := . }}
             {{ range first 4 (where (where .Site.RegularPages "Section" "supplements") ".Title" "!=" .Title) }}
             <a href="{{ .RelPermalink }}" style="display:block;margin-bottom:var(--sp-2);font-size:var(--fs-sm);color:var(--accent)">{{ .Title }}</a>
@@ -119,7 +119,7 @@
             <a href="/supplements/" style="display:block;margin-top:var(--sp-2);font-size:var(--fs-xs);color:var(--text-muted)">All Supplements &rarr;</a>
           </div>
           <div>
-            <h3 style="font-size:var(--fs-sm);color:var(--text-muted);margin-bottom:var(--sp-3)">Topical Ingredients &amp; Tools</h3>
+            <h3 style="font-size:var(--fs-sm);color:var(--text-muted);margin-bottom:var(--sp-3)">Topical ingredients &amp; tools</h3>
             {{ range first 3 (where .Site.RegularPages "Section" "ingredients") }}
             <a href="{{ .RelPermalink }}" style="display:block;margin-bottom:var(--sp-2);font-size:var(--fs-sm);color:var(--accent)">{{ .Title }}</a>
             {{ end }}

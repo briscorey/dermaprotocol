@@ -39,7 +39,7 @@ references: [humbert2003, correia2023, pullar2017, levine1996, pinnell2001]
 </table>
 
 <div class="detail-section" style="margin-top:var(--sp-10)">
-<h2 class="detail-section__title">Recommended Approach</h2>
+<h2 class="detail-section__title">Recommended approach</h2>
 <div class="detail-section__body">
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">

@@ -15,14 +15,14 @@ safety:
 ---
 
 <div class="detail-section">
-<h2 class="detail-section__title">Who This Is For</h2>
+<h2 class="detail-section__title">Who this is for</h2>
 <div class="detail-section__body">
 <p>This protocol is designed for people with mild to moderate acne (blackheads, whiteheads, and inflammatory spots) who want a structured starting point. Severe or cystic acne usually requires professional dermatological care.</p>
 </div>
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Core Protocol</h2>
+<h2 class="detail-section__title">Core protocol</h2>
 <div class="detail-section__body">
 <p>The two best-supported non-prescription acne treatments are <a href="/ingredients/benzoyl-peroxide/">benzoyl peroxide</a> and a topical retinoid such as <a href="/ingredients/adapalene/">adapalene</a>. Acne guidelines strongly recommend both, and using them together works better than either alone.<sup class="cite"><a href="#ref-1">1</a>,<a href="#ref-2">2</a></sup> Start one at a time.</p>
 
@@ -56,7 +56,7 @@ safety:
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Optional Additions</h2>
+<h2 class="detail-section__title">Optional additions</h2>
 <div class="detail-section__body">
 <ul>
 <li><strong>Salicylic acid (BHA) 0.5–2%:</strong> a cleanser for blackhead-prone areas, 2–3 times a week. Use it on different nights from adapalene at first.</li>
@@ -69,7 +69,7 @@ safety:
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Supplements and Diet</h2>
+<h2 class="detail-section__title">Supplements and diet</h2>
 <div class="detail-section__body">
 <p>No supplement comes close to topical treatment for acne. The evidence summarised on our profiles:</p>
 <ul>
@@ -81,7 +81,7 @@ safety:
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Common Mistakes</h2>
+<h2 class="detail-section__title">Common mistakes</h2>
 <div class="detail-section__body">
 <ul>
 <li>Over-cleansing or using harsh, stripping cleansers</li>
@@ -95,7 +95,7 @@ safety:
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Realistic Timeline</h2>
+<h2 class="detail-section__title">Realistic timeline</h2>
 <div class="detail-section__body">
 <p><strong>Weeks 1–4:</strong> dryness and peeling are common. With adapalene, some spots may come to the surface in weeks 2–6 ("purging") in the areas where you usually break out.</p>
 <p><strong>Weeks 4–8:</strong> fewer new breakouts for many people, and inflamed spots start to calm.</p>

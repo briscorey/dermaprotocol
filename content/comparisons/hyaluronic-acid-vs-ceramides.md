@@ -26,7 +26,7 @@ references: [pavicic2011, draelos2018, rajkumar2023]
 <div class="detail-section">
 <h2 class="detail-section__title">Overview</h2>
 <div class="detail-section__body">
-<p>Hyaluronic acid and ceramides are both "hydration" ingredients, but they serve fundamentally different functions. Hyaluronic acid is a humectant — it draws water into the skin. Ceramides are barrier lipids — they prevent water from leaving. Understanding this difference is key to building an effective moisturising routine.</p>
+<p>Hyaluronic acid and ceramides are both "hydration" ingredients, but they do different jobs. Hyaluronic acid is a humectant: it draws water into the skin. Ceramides are barrier lipids that stop water leaving. A good moisturising routine uses that difference.</p>
 </div>
 </div>
 
@@ -35,7 +35,7 @@ references: [pavicic2011, draelos2018, rajkumar2023]
 <tr><th></th><th>Hyaluronic Acid</th><th>Ceramides</th></tr>
 </thead>
 <tbody>
-<tr><td>Function</td><td>Humectant — attracts and holds water</td><td>Barrier lipid — prevents transepidermal water loss</td></tr>
+<tr><td>Function</td><td>Humectant: attracts and holds water</td><td>Barrier lipid: prevents transepidermal water loss</td></tr>
 <tr><td>Evidence</td><td><span class="badge badge--evidence-moderate">Moderate</span> for hydration<sup class="cite"><a href="#ref-1">1</a>,<a href="#ref-2">2</a></sup></td><td><span class="badge badge--evidence-strong">Strong</span> for dryness, as part of a moisturiser<sup class="cite"><a href="#ref-2">2</a>,<a href="#ref-3">3</a></sup></td></tr>
 <tr><td>How it works</td><td>Holds a large amount of water and draws it into the outer skin layer<sup class="cite"><a href="#ref-3">3</a></sup></td><td>Replenishes the lipids between cells in the outer skin layer</td></tr>
 <tr><td>Where it works</td><td>Outer skin layers (draws water up from deeper skin and, in humid air, from the air)</td><td>Stratum corneum (the outermost barrier layer)</td></tr>
@@ -46,7 +46,7 @@ references: [pavicic2011, draelos2018, rajkumar2023]
 </table>
 
 <div class="detail-section" style="margin-top:var(--sp-10)">
-<h2 class="detail-section__title">Recommended Choice by Scenario</h2>
+<h2 class="detail-section__title">Recommended choice by scenario</h2>
 <div class="detail-section__body">
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">

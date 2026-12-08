@@ -17,7 +17,7 @@ references: [demiranda2021, proksch2014, myung2025]
 <div class="detail-section">
 <h2 class="detail-section__title">Overview</h2>
 <div class="detail-section__body">
-<p>This is one of the most misunderstood areas in skincare. "Collagen" appears in both supplement and skincare product marketing, and consumers reasonably assume they do similar things. They do not. Oral collagen peptides and topical collagen products have completely different mechanisms, evidence bases, and outcomes.</p>
+<p>This is one of the most misunderstood areas in skincare. "Collagen" appears in both supplement and skincare product marketing, and people reasonably assume they do similar things. They don't. Oral collagen peptides and topical collagen products have completely different mechanisms, evidence bases, and outcomes.</p>
 </div>
 </div>
 
@@ -27,7 +27,7 @@ references: [demiranda2021, proksch2014, myung2025]
 </thead>
 <tbody>
 <tr><td>Mechanism</td><td>Digested into small peptides that are absorbed into the bloodstream; lab studies suggest some may signal skin cells to make more collagen</td><td>Sits on skin surface as a moisturising film. Collagen molecules are too large to penetrate the epidermis</td></tr>
-<tr><td>Reaches the dermis?</td><td>Peptide fragments reach the blood; whether they act in human skin is not proven</td><td>No — native collagen cannot penetrate the stratum corneum</td></tr>
+<tr><td>Reaches the dermis?</td><td>Peptide fragments reach the blood; whether they act in human skin is not proven</td><td>No. Native collagen cannot penetrate the stratum corneum</td></tr>
 <tr><td>Stimulates new collagen?</td><td>Suggested by lab and small studies; not established</td><td>No evidence for this</td></tr>
 <tr><td>Evidence for skin</td><td><span class="badge badge--evidence-limited">Limited</span>: pooled trials show gains in hydration and elasticity<sup class="cite"><a href="#ref-1">1</a></sup>, but not seen in independent, high-quality trials<sup class="cite"><a href="#ref-3">3</a></sup></td><td><span class="badge badge--evidence-limited">Limited</span> (moisturising effect only)</td></tr>
 <tr><td>Possible benefit</td><td>Skin hydration and elasticity; wrinkle evidence is weaker</td><td>Surface moisturisation and film-forming</td></tr>
@@ -37,12 +37,12 @@ references: [demiranda2021, proksch2014, myung2025]
 </table>
 
 <div class="detail-section" style="margin-top:var(--sp-10)">
-<h2 class="detail-section__title">The Science Explained Simply</h2>
+<h2 class="detail-section__title">The science explained simply</h2>
 <div class="detail-section__body">
 
 <div class="alert alert--caution" style="margin-bottom:var(--sp-4)">
 <div class="alert__title">Why topical collagen cannot reach your dermis</div>
-Native collagen is a massive molecule — approximately 300,000 Daltons in molecular weight. The stratum corneum (outer skin barrier) effectively blocks molecules above approximately 500 Daltons. Collagen is roughly 600 times too large to penetrate. When you apply a "collagen cream," the collagen molecules sit on the skin surface and function as a moisturising film. This is not worthless — surface hydration has value — but it is not collagen replacement.
+Native collagen is a huge molecule, approximately 300,000 Daltons in molecular weight. The stratum corneum (outer skin barrier) effectively blocks molecules above approximately 500 Daltons. Collagen is roughly 600 times too large to penetrate. When you apply a "collagen cream," the collagen molecules sit on the skin surface and function as a moisturising film. Surface hydration has some value, but it is not collagen replacement.
 </div>
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
@@ -54,7 +54,7 @@ Hydrolysed collagen has been broken into much smaller peptides, which are digest
 </div>
 
 <div class="detail-section" style="margin-top:var(--sp-10)">
-<h2 class="detail-section__title">Recommended Approach</h2>
+<h2 class="detail-section__title">Recommended approach</h2>
 <div class="detail-section__body">
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">

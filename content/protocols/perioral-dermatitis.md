@@ -27,7 +27,7 @@ related: ["/protocols/barrier-repair/", "/protocols/rosacea/", "/protocols/sebor
 ---
 
 <div class="detail-section">
-<h2 class="detail-section__title">Who This Is For</h2>
+<h2 class="detail-section__title">Who this is for</h2>
 <div class="detail-section__body">
 <p>Perioral dermatitis is a common rash of small red bumps around the mouth, and sometimes around the nose and eyes. In its classic form it mostly affects women aged 15 to 45, though children and men get it too. A clear rim of skin right next to the lip line is a typical clue.</p>
 <p>Dermatologists say they see it often in people using a lot of skincare. In a 2026 survey of 168 Dutch dermatologists and trainees, 88% said they regularly see skin problems caused by skincare, and perioral dermatitis was the second most common (reported by 53%). Exfoliating acids were linked to it in particular.</p>
@@ -35,7 +35,7 @@ related: ["/protocols/barrier-repair/", "/protocols/rosacea/", "/protocols/sebor
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Core Principles</h2>
+<h2 class="detail-section__title">Core principles</h2>
 <div class="detail-section__body">
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
@@ -53,7 +53,7 @@ A review of all published treatments found that most cases settle on their own o
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Core Protocol: Zero Therapy</h2>
+<h2 class="detail-section__title">Core protocol: zero therapy</h2>
 <div class="detail-section__body">
 
 <div class="routine-pair">
@@ -79,7 +79,7 @@ A review of all published treatments found that most cases settle on their own o
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Prescription Treatments</h2>
+<h2 class="detail-section__title">Prescription treatments</h2>
 <div class="detail-section__body">
 <p>If zero therapy isn't enough, these are what doctors use. A review of the evidence ranked them like this:</p>
 <ul>
@@ -92,7 +92,7 @@ A review of all published treatments found that most cases settle on their own o
 </div>
 
 <div class="detail-section">
-<h2 class="detail-section__title">Bringing Products Back</h2>
+<h2 class="detail-section__title">Bringing products back</h2>
 <div class="detail-section__body">
 <p>Once the rash has been gone for a few weeks, add products back <strong>one at a time, two weeks apart</strong>, starting with your moisturiser and sunscreen. Leave acids and retinoids until last, and keep them away from the mouth and nose creases. If the bumps return, the last product you added is the likely culprit.</p>
 <p>Not sure whether two products clash? Check them in <a href="/mix/">Can I mix…?</a> or the <a href="/stack-checker/">Stack Checker</a>.</p>

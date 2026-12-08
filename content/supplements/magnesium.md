@@ -2,14 +2,14 @@
 date: 2026-03-18
 title: "Magnesium"
 seo_title: "Magnesium for Skin and Sleep: Benefits, Forms & Dosing"
-description: "An essential mineral involved in hundreds of enzymatic processes including skin barrier function, inflammation, and sleep quality — all of which affect skin health."
+description: "An essential mineral involved in hundreds of enzymatic processes including skin barrier function, inflammation, and sleep quality, all of which affect skin health."
 seo_description: "Magnesium is involved in barrier function, inflammation and sleep, but there is essentially no direct evidence that supplements improve skin. Evidence and dose."
 category: "Essential Mineral"
 summary: "Magnesium is involved in hundreds of enzyme reactions, including DNA repair and inflammation. Low dietary intake is common, but whether this affects skin is unknown. There is essentially no direct evidence that magnesium supplements improve skin, and the evidence for sleep is limited too."
 evidence_strength: "emerging"
 tags: ["barrier support", "anti-inflammatory", "sleep"]
 what_it_does: |
-  Magnesium is a cofactor for more than 300 enzyme systems in the body, including DNA replication and repair, protein synthesis, and inflammatory pathway regulation. For skin health specifically, magnesium's role is primarily systemic and indirect — it supports processes that affect skin rather than acting directly on skin tissue.
+  Magnesium is a cofactor for more than 300 enzyme systems in the body, including DNA replication and repair, protein synthesis, and inflammatory pathway regulation. For skin health specifically, magnesium's role is primarily systemic and indirect: it supports processes that affect skin rather than acting directly on skin tissue.
 
   Key mechanisms relevant to skin: magnesium modulates inflammatory cytokine production (relevant to acne, eczema, psoriasis), supports barrier-related enzyme function, and is involved in sleep regulation (poor sleep has been linked with slower barrier recovery and more signs of skin ageing). These links are indirect, and none has been shown to translate into better skin from supplements.
 

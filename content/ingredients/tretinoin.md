@@ -5,18 +5,18 @@ seo_title: "Tretinoin: What It Is, Is It a Retinol, Strengths, Side Effects"
 description: "The gold-standard prescription retinoid. The most extensively studied topical for wrinkles, photoageing, and acne."
 seo_description: "Tretinoin, the gold-standard prescription retinoid: the most extensively studied topical for wrinkles, photoageing and acne. Strengths, side effects and use."
 category: "Prescription Retinoid"
-summary: "Tretinoin (all-trans retinoic acid) is the most studied topical anti-ageing ingredient in dermatology. It is the active form of vitamin A — no conversion required — and has strong evidence for reducing wrinkles, improving skin texture, treating acne, and reversing photoageing."
+summary: "Tretinoin (all-trans retinoic acid) is the most studied topical anti-ageing ingredient in dermatology. It is the active form of vitamin A (no conversion required) and has strong evidence for reducing wrinkles, improving skin texture, treating acne, and reversing photoageing."
 evidence_strength: "strong"
 tags: ["topical", "anti-ageing", "retinoid", "prescription", "acne"]
 what_it_does: |
-  Tretinoin binds directly to retinoic acid receptors (RARs) in the nucleus of keratinocytes and fibroblasts, modulating gene expression. Unlike retinol, which requires two enzymatic conversion steps to become active, tretinoin is the final active form — this makes it faster-acting and more potent, but also more irritating.
+  Tretinoin binds directly to retinoic acid receptors (RARs) in the nucleus of keratinocytes and fibroblasts, modulating gene expression. Unlike retinol, which requires two enzymatic conversion steps to become active, tretinoin is the final active form. This makes it faster-acting and more potent, but also more irritating.
 
   Key mechanisms: accelerates epidermal turnover (normalising the skin's shedding cycle), stimulates collagen I and III synthesis in the dermis, reduces collagen-degrading MMP expression, increases glycosaminoglycan (GAG) content for improved hydration, disperses melanin for pigmentation improvement, and normalises follicular keratinisation (the primary mechanism in acne).
 
   Tretinoin has been continuously studied since the 1960s. It is the most extensively validated topical ingredient in dermatology for both acne and photoageing.
 best_use_cases:
   - "Photoageing (fine lines, wrinkles, rough texture, mottled pigmentation)"
-  - "Acne (comedonal and inflammatory — first-line prescription topical)"
+  - "Acne (comedonal and inflammatory; first-line prescription topical)"
   - "Post-inflammatory hyperpigmentation"
   - "Skin texture and pore appearance improvement"
   - "Actinic keratoses (adjunctive use)"
@@ -25,10 +25,10 @@ caution_profile: "Tretinoin causes significant irritation during the retinisatio
 common_mistakes:
   - "Starting at too high a concentration (0.05% or 0.1%) without building tolerance"
   - "Applying to damp skin (increases penetration and irritation)"
-  - "Using too much product — a pea-sized amount covers the entire face"
+  - "Using too much product: a pea-sized amount covers the entire face"
   - "Combining with other irritating actives (AHA, BHA, benzoyl peroxide) during the adjustment period"
   - "Abandoning treatment during the purge period (weeks 2–6)"
-  - "Skipping sunscreen — tretinoin increases UV sensitivity significantly"
+  - "Skipping sunscreen: tretinoin increases UV sensitivity significantly"
   - "Not buffering with moisturiser when starting (apply moisturiser first, then tretinoin over it)"
 combines_well:
   - "Niacinamide (reduces irritation and supports barrier)"
@@ -40,7 +40,7 @@ combines_poorly:
   - "Benzoyl peroxide at the same time (may degrade tretinoin — use AM/PM split)"
   - "Vitamin C at low pH in the same step (potential irritation stacking — use vitamin C in AM)"
   - "Other prescription retinoids (never combine)"
-timeline: "Acne: initial purging weeks 2–6, significant improvement by 8–12 weeks, optimal results at 3–6 months. Anti-ageing: texture improvements at 8–12 weeks, wrinkle reduction at 6–12 months, continued improvement up to 2 years of use. Tretinoin is a long-term commitment — benefits are cumulative and reversible if stopped."
+timeline: "Acne: initial purging weeks 2–6, significant improvement by 8–12 weeks, optimal results at 3–6 months. Anti-ageing: texture improvements at 8–12 weeks, wrinkle reduction at 6–12 months, continued improvement up to 2 years of use. Tretinoin is a long-term commitment: benefits are cumulative and reversible if stopped."
 disclaimer: "Tretinoin is a prescription medication. This information is educational. Consult a dermatologist for a prescription, appropriate concentration, and personalised guidance. Do not use in pregnancy."
 reviewed: 2026-12-08
 evidence:

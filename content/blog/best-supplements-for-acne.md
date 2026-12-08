@@ -1,6 +1,6 @@
 ---
 title: "The Best Supplements for Acne: What the Evidence Actually Says"
-description: "Zinc, omega-3, nicotinamide, vitamin D, probiotics — which supplements actually help acne? We review the RCTs and separate signal from hype."
+description: "Zinc, omega-3, nicotinamide, vitamin D, probiotics: which supplements actually help acne? We review the RCTs and separate signal from hype."
 short_answer: "No supplement is recommended in acne guidelines. Zinc has the most evidence but works less well than standard treatments; omega-3, probiotics and vitamin D (if you are low) have small, early studies. Treat acne with proven topicals first."
 date: 2026-03-18
 reviewed: 2026-12-08
@@ -15,7 +15,7 @@ story:
   - {t: "Start with topicals", x: "Benzoyl peroxide and adapalene are strongly recommended. See a doctor if acne is painful, deep, scarring or not better after 12 weeks.", i: microbe, c: green}
 ---
 
-If you search for "supplements for acne", you'll find lists of 15–20 supplements, each claimed to be transformative. The reality is more modest. Acne treatment guidelines don't recommend any supplement,<sup class="cite"><a href="#ref-1">1</a></sup> and a 2023 review of 42 randomised trials found possible benefits for a few, but mostly in small studies.<sup class="cite"><a href="#ref-2">2</a></sup> Even the best-studied supplements are add-ons to topical treatment, not replacements for it.
+If you search for "supplements for acne", you'll find lists of 15–20 supplements, each claimed to be transformative. The truth is more modest. Acne treatment guidelines don't recommend any supplement,<sup class="cite"><a href="#ref-1">1</a></sup> and a 2023 review of 42 randomised trials found possible benefits for a few, but mostly in small studies.<sup class="cite"><a href="#ref-2">2</a></sup> Even the best-studied supplements are add-ons to topical treatment, not replacements for it.
 
 Here's what the evidence shows, starting with the best-studied. Every supplement below is graded **Limited** on our [evidence scale](/methodology/#our-evidence-grading-system).
 

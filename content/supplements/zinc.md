@@ -37,7 +37,7 @@ topical_interaction: |
 
   **Oral zinc and topical retinoids:** No known interaction. There is no trial evidence that oral zinc reduces retinoid irritation, so don't take it for that reason.
 
-  **Oral zinc and topical niacinamide:** Both reduce inflammation through different pathways (zinc systemically, niacinamide locally). This is a sensible combination for acne protocols — no known negative interactions.
+  **Oral zinc and topical niacinamide:** Both reduce inflammation through different pathways (zinc systemically, niacinamide locally). This is a sensible combination for acne protocols; no known negative interactions.
 
   **Oral zinc and topical benzoyl peroxide:** Both have antibacterial properties against *C. acnes*. Using both may provide additive bacterial reduction. No interaction concerns.
 
@@ -49,7 +49,7 @@ common_mistakes:
   - "Taking zinc on an empty stomach (causes nausea)"
   - "Taking zinc at the same time as iron or calcium supplements"
   - "Long-term high-dose supplementation without monitoring copper"
-  - "Expecting zinc to work as fast as topical treatments — systemic effects take weeks"
+  - "Expecting zinc to work as fast as topical treatments: systemic effects take weeks"
 key_studies: |
   **Yee et al. (2020):** Systematic review and meta-analysis. People with acne had lower blood zinc levels than controls, and zinc treatment reduced inflamed spots. (*Dermatologic Therapy*)
 
