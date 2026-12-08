@@ -57,4 +57,7 @@ safety:
   conditions: "Very dry, eczema-prone or sensitive skin. It bleaches hair, towels, pillowcases and clothes."
   stop_if: "you develop swelling, intense itching, hives or blistering, which can signal an allergy."
   see_a_doctor: "you have painful deep lumps, scarring, or no improvement after 8–12 weeks."
+classroom:
+  analogy: "An antibiotic is like a key that fits one particular lock in a bacterium, and bacteria can survive by changing the lock. Benzoyl peroxide is more like bleach on a chopping board: on contact it releases reactive oxygen that damages the bacteria all over, so there is no single lock for them to change."
+  science: "Benzoyl peroxide is an oxidising agent that releases free radicals which kill Cutibacterium acnes, and bacteria do not develop resistance to this."
 ---

@@ -83,4 +83,7 @@ faq:
     a: Not really. Small studies show it reduces redness and damage after UV exposure, but the protection is much smaller than sunscreen. Use it, if at all, as an extra layer on top of sunscreen, shade and clothing.
   - q: How much Polypodium leucotomos should I take?
     a: The main randomised safety trial used 240 mg twice a day for 60 days, and studies in people with sun allergy used 480 mg a day. There is no official recommended dose.
+classroom:
+  analogy: "Sunscreen works like a shield held in front of the skin, stopping UV light before it gets in. This fern extract works behind the shield instead, more like a clean-up crew whose plant antioxidants help limit the inflammation and DNA damage that UV causes. The crew is much weaker than the shield, so it is an extra on top of sunscreen, not a replacement."
+  science: "Polypodium leucotomos extract is an oral antioxidant that appears to reduce UV-induced inflammation and DNA damage rather than blocking UV light."
 ---

@@ -62,4 +62,7 @@ safety:
   see_a_doctor: "you have painful deep lumps (nodules or cysts), acne that is leaving scars or dark marks, or no clear improvement after 12 weeks of consistent use."
 quick:
   what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
+classroom:
+  analogy: "Think of the retinoid receptors in a skin cell as a lock with three slightly different keyholes. Tretinoin fits all three, but adapalene is a key cut to fit only two of them, so it switches on a narrower set of instructions. One of those instructions tells the cells lining a pore to mature and shed normally instead of clumping into a plug."
+  science: "Adapalene is a synthetic retinoid that binds selectively to the RAR-beta and RAR-gamma receptors and normalises how keratinocytes in the follicle mature."
 ---

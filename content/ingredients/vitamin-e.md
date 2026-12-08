@@ -58,4 +58,7 @@ faq:
     a: "It is not a good standalone treatment: pure vitamin E oil is heavy, poorly absorbed at high concentrations and may cause breakouts if you are prone to them. It is more useful as one ingredient in a vitamin C serum or moisturiser."
   - q: "Is vitamin E safe in pregnancy?"
     a: "Topical vitamin E is considered low risk in pregnancy."
+classroom:
+  analogy: "Vitamin E is a guard posted inside the fatty walls of cells, catching free radicals before they set off a chain reaction through the fats. Each catch uses the guard up, but vitamin C, which works in the watery parts of the cell, can recharge it like a battery so it can go back on duty."
+  science: "Vitamin E (tocopherol) is a fat-soluble antioxidant that stops lipid peroxidation in cell membranes, and vitamin C regenerates it by donating an electron."
 ---

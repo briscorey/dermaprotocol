@@ -46,4 +46,7 @@ safety:
   pregnancy: "Considered safe in pregnancy and breastfeeding."
 quick:
   what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
+classroom:
+  analogy: "Squalane works like a coat of polish that fills the tiny gaps between floorboards, so the surface is smoother and less water escapes. The skin's own oil already contains a near-identical molecule (squalene), so squalane blends in rather than sitting on top as a foreign layer. The 'a' version has been made stable, so it doesn't go off in air the way the 'e' version does."
+  science: "Squalane is the hydrogenated (saturated) form of squalene, an emollient that fills spaces between skin cells and reduces transepidermal water loss."
 ---

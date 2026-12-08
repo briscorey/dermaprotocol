@@ -70,4 +70,7 @@ safety:
   pregnancy: "Ask your doctor, midwife or pharmacist before taking any supplement in pregnancy or while breastfeeding. Selenium is in most pregnancy multivitamins; avoid doubling up."
   medications: "Check with your doctor if you take blood thinners or have a thyroid condition."
   conditions: "Anyone with a history of skin cancer: one major trial found selenium supplements increased squamous cell carcinoma risk."
+classroom:
+  analogy: "Selenium is a tiny but vital part built into some of the body's antioxidant enzymes, like the spark plug in an engine. Without it the engine misfires, but cramming in extra spark plugs doesn't help, and too much selenium is poisonous. That is why both too little and too much are harmful."
+  science: "Selenium is built into selenoproteins such as glutathione peroxidase, enzymes that neutralise reactive oxygen species."
 ---

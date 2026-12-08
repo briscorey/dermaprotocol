@@ -64,4 +64,7 @@ safety:
   pregnancy: "Sunscreen is safe and recommended in pregnancy, when pigmentation (melasma) is more likely. Mineral filters suit sensitive skin."
   conditions: "Babies under 6 months should be kept out of direct sun rather than relying on sunscreen."
   see_a_doctor: "a mole or spot is new, changing in size, shape or colour, bleeding, itching or not healing."
+classroom:
+  analogy: "UV light hits the skin like a shower of tiny invisible darts. Sunscreen filters act like a catcher's mitt: they soak up most of the darts' energy and release it as a little heat before it reaches skin cells. Mineral filters work mostly this way too, absorbing UV rather than bouncing it off like a mirror."
+  science: "UV filters absorb (and, to a small degree, reflect) ultraviolet radiation before it can damage the DNA in skin cells."
 ---

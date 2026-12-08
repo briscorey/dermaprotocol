@@ -75,4 +75,7 @@ references: [boby2024, shields2023, fabbrocini2016, makrgeorgou2018, bowe2011]
 safety:
   pregnancy: "Ask your doctor, midwife or pharmacist before taking any supplement in pregnancy or while breastfeeding."
   conditions: "Do not take probiotics if you are seriously ill, immunocompromised (for example on chemotherapy or after a transplant), or have a central line, unless your doctor advises it."
+classroom:
+  analogy: "Gut bacteria are like a huge crowd in a stadium: the mix of people affects the mood of the whole place, and the body's immune system picks up on it. Probiotics try to change the crowd by adding particular fans, but each strain behaves differently, so a result for one strain says nothing about another. Whether changing the crowd actually changes the skin is not yet established."
+  science: "Probiotics are live microorganisms whose effects through the gut-skin axis are strain-specific."
 ---

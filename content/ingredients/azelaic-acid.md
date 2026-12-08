@@ -53,4 +53,7 @@ faq:
     a: It is often considered one of the more suitable options because little is absorbed, but check with your doctor or midwife first.
 quick:
   what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
+classroom:
+  analogy: "Azelaic acid is more like a multi-tool than a single screwdriver. One blade slows the growth of acne bacteria, another calms inflammation, and a third gets in the way of tyrosinase, the enzyme that makes melanin."
+  science: "Azelaic acid is a dicarboxylic acid that is antibacterial, anti-inflammatory and a tyrosinase inhibitor."
 ---

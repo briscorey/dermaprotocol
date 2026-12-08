@@ -88,4 +88,7 @@ faq:
     a: "It is generally well tolerated. It may slightly lower blood pressure, so check with a pharmacist if you take blood pressure medicines, and take care if you are allergic to seafood or algae."
   - q: "Is astaxanthin safe in pregnancy?"
     a: "There isn't enough safety data, so it is best avoided in pregnancy and breastfeeding."
+classroom:
+  analogy: "A cell membrane is like a sandwich: a fatty filling, with outer faces that touch water. Many antioxidants guard only the filling or only the faces, but astaxanthin is long enough to stretch right across, like a cocktail stick through the whole sandwich. Bear in mind that strong results in test tubes don't tell us how well it works inside the body."
+  science: "Astaxanthin is a carotenoid that spans the cell membrane, so it can protect against lipid peroxidation inside the membrane and free radicals at its watery surfaces."
 ---

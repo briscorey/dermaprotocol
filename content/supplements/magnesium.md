@@ -77,4 +77,7 @@ safety:
   pregnancy: "Ask your doctor, midwife or pharmacist before taking any supplement in pregnancy or while breastfeeding."
   medications: "Magnesium can reduce absorption of some antibiotics (tetracyclines such as doxycycline, and quinolones: take the antibiotic at least 2 hours before or 4–6 hours after), osteoporosis medicines (bisphosphonates: at least 2 hours apart) and levothyroxine (usually at least 4 hours apart). Long-term proton pump inhibitors and some diuretics can lower magnesium. Check timings with your pharmacist."
   conditions: "Do not supplement with kidney disease unless your doctor advises it."
+classroom:
+  analogy: "Magnesium is like a helper that hundreds of the body's enzymes need beside them to do their jobs, including the ones that repair DNA and control inflammation. That means any link to skin is indirect, through the whole body, rather than magnesium acting on the skin itself. No randomised trials have yet tested whether extra magnesium changes the skin."
+  science: "Magnesium is a cofactor that more than 300 enzyme systems need in order to work."
 ---

@@ -52,4 +52,7 @@ safety:
   pregnancy: "Topical niacinamide is considered low risk in pregnancy and breastfeeding."
 quick:
   what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
+classroom:
+  analogy: "Think of the skin barrier as a brick wall that needs regular repairs. Niacinamide doesn't bring any mortar itself; it is more like a supplier that helps the skin cells make more of their own ceramides, one of the key ingredients of the mortar."
+  science: "Niacinamide is a form of vitamin B3 that boosts the skin's own production of ceramides."
 ---

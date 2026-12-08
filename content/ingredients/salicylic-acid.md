@@ -72,4 +72,7 @@ faq:
     a: "Yes. It is a chemical exfoliant that loosens dead skin cells on the surface and, because it is oil-soluble, inside the pore lining too. Don't use it in the same step as AHAs or a retinoid, and wear sunscreen, because exfoliation increases sun sensitivity."
   - q: "Can salicylic acid treat boils?"
     a: "No. A boil is a skin infection, not a clogged pore, so salicylic acid is not the right treatment. Don't squeeze it; see a pharmacist or doctor, especially if it is large, very painful, keeps coming back or you feel unwell."
+classroom:
+  analogy: "Pores are lined with oil, and most exfoliating acids mix with water, so they tend to stay on the surface like water beading on a greasy pan. Salicylic acid dissolves in oil, so it can slip into the oily pore and loosen the plug of dead cells and sebum that forms a blackhead."
+  science: "Salicylic acid is a lipophilic (oil-soluble) beta hydroxy acid that dissolves the keratin plugs of comedones inside the follicle."
 ---

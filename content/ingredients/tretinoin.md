@@ -66,4 +66,7 @@ faq:
     a: "The lowest, 0.025%, every other night, with a pea-sized amount for the whole face and sunscreen every morning. Expect dryness and peeling for the first 4–12 weeks."
   - q: "Can I use tretinoin and retinol together?"
     a: "No need. Using two retinoids adds irritation without clear extra benefit. Pick one."
+classroom:
+  analogy: "If retinoids were keys, retinol would be a blank that needs cutting twice and retinal once before it fits. Tretinoin arrives already cut: it goes straight into the lock inside the cell's nucleus and changes which instructions the cell follows. That is why it acts faster and more strongly than retinol, and also why it tends to irritate more."
+  science: "Tretinoin is all-trans retinoic acid, which binds directly to retinoic acid receptors (RARs) and changes gene expression in skin cells."
 ---

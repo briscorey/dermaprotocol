@@ -50,4 +50,7 @@ evidence:
 references: [imhof2021]
 safety:
   pregnancy: "Topical peptides are generally considered low risk, but there is little specific data. Ask if unsure."
+classroom:
+  analogy: "Peptides are short chains of amino acids that work like text messages between cells. Some are meant to tell the skin's collagen-making cells to get to work, and others carry copper to cells like a delivery van. The catch is that many peptides struggle to get through the skin's outer layer, so the message doesn't always reach the cells it is meant for."
+  science: "Peptides are short amino acid chains that act as cell-signalling molecules, but their size and charge limit how well they penetrate the stratum corneum."
 ---

@@ -76,4 +76,7 @@ safety:
   pregnancy: "The NHS recommends 10mcg (400 IU) a day in pregnancy and advises not taking more than 100mcg (4,000 IU) a day. Avoid high doses unless your doctor advises them."
   medications: "Check with your doctor if you take thiazide diuretics, digoxin, steroids, or calcipotriol cream."
   conditions: "Kidney stones, kidney disease, sarcoidosis or other granulomatous conditions, or high calcium."
+classroom:
+  analogy: "Vitamin D works like a manager that switches more than 200 genes on or off. In skin it helps cells mature into a proper barrier and tells them to make their own germ-fighting molecule. The skin can even make vitamin D itself, when UVB light turns a cholesterol-like molecule in the skin into the starting form."
+  science: "Vitamin D is a secosteroid hormone that regulates genes for keratinocyte differentiation and the antimicrobial peptide cathelicidin."
 ---

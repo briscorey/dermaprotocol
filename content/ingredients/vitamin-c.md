@@ -48,4 +48,7 @@ safety:
   pregnancy: "Topical vitamin C is considered low risk in pregnancy and breastfeeding."
 quick:
   what_from: what_it_does  # 60-second view: lead with the first sentence of what_it_does instead of summary
+classroom:
+  analogy: "Free radicals from UV and pollution are like sparks flying off a bonfire, looking for something to scorch. Vitamin C acts like a bucket of water: it gives each spark an electron so it calms down before it can damage skin cells."
+  science: "L-ascorbic acid is a water-soluble antioxidant that neutralises free radicals by donating electrons."
 ---

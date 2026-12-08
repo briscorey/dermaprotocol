@@ -47,4 +47,7 @@ references: [bylka2013]
 safety:
   pregnancy: "Topical use is generally considered low risk, but there is little specific safety data. Ask if unsure."
   conditions: "People with allergies to plants in the carrot/celery family (Apiaceae) should patch test first."
+classroom:
+  analogy: "Picture skin after damage as a building site, with repair workers called fibroblasts. In lab dishes and animal studies, centella's compounds act like messages telling those workers to make more collagen and telling the alarm system to quieten down. How well the messages get through from a cream on human skin is still unclear."
+  science: "Centella's triterpenoids (madecassoside, asiaticoside, asiatic acid and madecassic acid) increase collagen synthesis and lower inflammatory cytokines in laboratory studies."
 ---

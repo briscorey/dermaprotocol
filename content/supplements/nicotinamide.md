@@ -108,4 +108,7 @@ faq:
     a: "At the studied 1,000 mg a day it was well tolerated in trials; occasional stomach upset is the main side effect. This dose is well above everyday nutritional upper limits, so take it on medical advice. Ask your doctor or pharmacist first if you are pregnant or breastfeeding, have had an organ transplant, or take medicines that affect the liver or blood sugar."
   - q: "Can I take nicotinamide and use niacinamide serum?"
     a: "Yes. Oral nicotinamide and topical niacinamide work on different things, so using both is complementary rather than redundant."
+classroom:
+  analogy: "Skin cells fix UV damage to their DNA with repair machines that run on a fuel called NAD+. Sun exposure drains that fuel, a bit like a long day draining a phone battery. Nicotinamide is a raw material the cell uses to top NAD+ back up, so the repair machines have fuel to run."
+  science: "Nicotinamide is a form of vitamin B3 that raises cellular NAD+, a coenzyme needed for energy production and PARP-mediated DNA repair."
 ---

@@ -79,4 +79,7 @@ faq:
     a: Yes. High-dose biotin can make some blood tests read falsely high or low, including thyroid tests and troponin, a test for heart attacks. Tell your doctor and the lab if you take it, including inside a multivitamin or hair, skin and nails product.
   - q: How much biotin do I need?
     a: Adults need about 30 micrograms a day (35 when breastfeeding), which most people get from food. Many hair supplements contain 5,000 to 10,000 micrograms or more.
+classroom:
+  analogy: "Biotin is like a small spare part that a few of the body's machines need to process fats, sugars and amino acids. If the part is missing, the machines struggle and hair and skin show it, but a normal diet already supplies plenty. There is no good evidence that adding extra parts helps a machine that already has enough."
+  science: "Biotin (vitamin B7) is a coenzyme that helps carboxylase enzymes process fats, amino acids and sugars."
 ---
