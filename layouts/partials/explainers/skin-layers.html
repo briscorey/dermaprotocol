@@ -1,5 +1,5 @@
 {{/* Skin layers: how far each ingredient gets in. focus pre-selects the page's ingredient. */}}
-{{ $map := dict "retinol" "ret" "tretinoin" "ret" "retinol-vs-tretinoin" "ret" "retinal-vs-retinol" "ret" "adapalene" "ret" "hyaluronic-acid" "ha" "hyaluronic-acid-vs-ceramides" "ha" "ceramides" "cer" "barrier-repair" "cer" "niacinamide" "nia" "niacinamide-vs-vitamin-c" "nia" "peptides" "pep" "sunscreen" "sun" "collagen-peptides" "oral" "oral-collagen-vs-topical-collagen" "col" }}
+{{ $map := dict "retinol" "ret" "tretinoin" "ret" "retinol-vs-tretinoin" "ret" "retinal-vs-retinol" "ret" "adapalene" "ret" "hyaluronic-acid" "ha" "hyaluronic-acid-vs-ceramides" "ha" "ceramides" "cer" "barrier-repair" "cer" "niacinamide" "nia" "niacinamide-vs-vitamin-c" "nia" "peptides" "pep" "sunscreen" "sun" "collagen-peptides" "oral" "oral-collagen-vs-topical-collagen" "col" "retinol-and-peptides" "pep" "retinol-and-niacinamide" "ret" }}
 {{ $f := .focus | default "" }}
 {{ $k := index $map $f | default "ret" }}
 {{ $items := slice

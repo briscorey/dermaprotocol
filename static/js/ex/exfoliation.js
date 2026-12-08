@@ -9,7 +9,7 @@ var L=[['once a week','Light use: old cells shed a little faster and the barrier
 ['2–3 times a week','How to start any new acid: 2–3 times a week at a low strength, building up only if your skin copes.'],
 ['every day','Some skin copes with daily use once it is used to it. Strength, pH and how long it stays on all add to the effect. Back off if you notice stinging, redness, tightness or unusual dryness.'],
 ['daily, plus a second acid or retinoid','Over-exfoliation: layering a second acid or a retinoid strips too many layers, the barrier is damaged and products start to sting, skin feels tight and looks red or shiny. So: stop the acids for a week, use a plain moisturiser, then restart less often.']];
-var F={'glycolic-acid':'gly','lactic-acid':'lac','mandelic-acid':'man','salicylic-acid':'sal','retinol-and-glycolic-acid':'gly','retinol-and-salicylic-acid':'sal'};
+var F={'glycolic-acid':'gly','lactic-acid':'lac','mandelic-acid':'man','salicylic-acid':'sal','retinol-and-glycolic-acid':'gly','retinol-and-salicylic-acid':'sal','niacinamide-and-salicylic-acid':'sal','azelaic-acid-and-salicylic-acid':'sal','blackheads':'sal','oily-skin':'sal'};
 var LAYER=['glycolic-acid-and-salicylic-acid','retinol-and-glycolic-acid','retinol-and-salicylic-acid'];
 document.querySelectorAll('.ex--exfoliation').forEach(function(fig){
 var st=fig.querySelector('.ex-stage'),out=fig.querySelector('[data-ex-out]'),btns=fig.querySelectorAll('[data-exa]'),rng=fig.querySelector('[data-exl]'),nm=fig.querySelector('[data-exl-name]');
