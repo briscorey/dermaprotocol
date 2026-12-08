@@ -1,5 +1,6 @@
 ---
 date: 2026-03-18
+reviewed: 2026-12-08
 title: "Retinol vs Tretinoin"
 seo_title: "Tretinoin vs Retinol: Differences, Strength and Which to Use"
 description: "OTC versus prescription retinoid. When to start with retinol and when to step up to tretinoin."
@@ -13,15 +14,15 @@ faq:
   - q: "Is tretinoin the same as retinoic acid?"
     a: "Yes. Tretinoin is the medicine name for (all-trans) retinoic acid, so applying it delivers the active form of vitamin A directly, with no conversion needed."
   - q: "How much stronger is tretinoin than retinol?"
-    a: "Much stronger: reviews estimate retinol is roughly ten times weaker, because it has to be converted to retinoic acid first. Treat that as a rough estimate rather than an exact conversion; tretinoin also works faster and irritates more."
+    a: "Much stronger: reviews estimate retinol is roughly ten times weaker, because it has to be converted to retinoic acid first. Treat that as a rough estimate rather than an exact conversion; tretinoin also irritates more."
   - q: "What strength of retinol is equivalent to tretinoin 0.025%?"
     a: "There is no reliable equivalent. No trial has established a retinol strength that matches tretinoin 0.025%, and the roughly tenfold difference in potency that reviews describe is an estimate, not a dosing rule."
   - q: "Is retinol or tretinoin better for wrinkles?"
     a: "Tretinoin. It has strong evidence for wrinkles because it is the active form of vitamin A and does not need converting in the skin. Retinol has moderate evidence and, used consistently over several months, gives meaningful results for many people without a prescription."
   - q: "Is prescription tretinoin worth it over retinol for anti-ageing?"
-    a: "It can be: tretinoin has strong evidence for wrinkles and photoageing (retinol's is moderate) and works faster. The trade-offs are more irritation and needing a prescription, so many people start with retinol and step up if results after about 12 weeks aren't enough."
+    a: "It can be: tretinoin has strong evidence for wrinkles and photoageing (retinol's is moderate). The trade-offs are more irritation and needing a prescription, so many people start with retinol and step up if results after about 12 weeks aren't enough."
   - q: "Can I switch from retinol to tretinoin?"
-    a: "Yes, many people start with retinol to build tolerance and then transition to tretinoin for stronger results. Start with the lowest tretinoin concentration (0.025%) and expect a second retinisation phase as the skin adjusts to the more potent form."
+    a: "Yes, with a prescription. Many people start with retinol and then move to tretinoin for stronger results. Your prescriber will usually start you on a low strength (such as 0.025%); expect some dryness and peeling again for the first few weeks as your skin adjusts."
   - q: "Do retinol and tretinoin cause the same side effects?"
     a: "Both cause dryness, peeling, and sensitivity during the retinisation phase, but tretinoin typically causes more intense initial irritation because it does not need to be converted before acting on skin cells. Both require daily sunscreen use."
 references: [kafi2007, weiss1988, milosheska2022, reynolds2024]
@@ -30,7 +31,7 @@ references: [kafi2007, weiss1988, milosheska2022, reynolds2024]
 <div class="detail-section">
 <h2 class="detail-section__title">Overview</h2>
 <div class="detail-section__body">
-<p>Retinol and tretinoin are both forms of vitamin A that ultimately convert to the same active molecule (retinoic acid) in the skin. The difference is directness: tretinoin IS retinoic acid — no conversion required. Retinol needs two enzymatic conversions to become active. This makes tretinoin dramatically more potent, faster-acting, and more irritating.</p>
+<p>Retinol and tretinoin are both forms of vitamin A that ultimately convert to the same active molecule (retinoic acid) in the skin. The difference is directness: tretinoin IS retinoic acid — no conversion required. Retinol needs two enzymatic conversions to become active. This makes tretinoin much more potent (reviews estimate roughly tenfold) and more irritating.<sup class="cite"><a href="#ref-3">3</a></sup></p>
 <p>This is not a question of which is "better" — it is a question of which is appropriate for your situation, tolerance, and access.</p>
 </div>
 </div>
@@ -48,11 +49,11 @@ This page is the side-by-side evidence comparison. If you are choosing your firs
 <tr><td>Status</td><td>Available over the counter</td><td>Prescription required</td></tr>
 <tr><td>Active form</td><td>Requires 2 conversion steps to retinoic acid</td><td>IS retinoic acid — no conversion needed</td></tr>
 <tr><td>Potency</td><td>Much weaker than tretinoin (it has to be converted first; reviews estimate roughly tenfold)</td><td>The most potent topical retinoid available</td></tr>
-<tr><td>Evidence</td><td><span class="badge badge--evidence-moderate">Moderate</span></td><td><span class="badge badge--evidence-strong">Strong</span> (the most studied topical for photoageing)</td></tr>
-<tr><td>Speed of results</td><td>Gradual; 8–12+ weeks for visible changes</td><td>Faster; may see texture changes at 4–8 weeks</td></tr>
-<tr><td>Irritation</td><td>Moderate (manageable for most people)</td><td>High during retinisation (dryness, peeling, redness for 4–12 weeks)</td></tr>
+<tr><td>Evidence</td><td><span class="badge badge--evidence-moderate">Moderate</span><sup class="cite"><a href="#ref-1">1</a>,<a href="#ref-3">3</a></sup></td><td><span class="badge badge--evidence-strong">Strong</span> (the most studied topical for photoageing)<sup class="cite"><a href="#ref-2">2</a>,<a href="#ref-3">3</a></sup></td></tr>
+<tr><td>Speed of results</td><td>Gradual; give it at least 12 weeks</td><td>Gradual too; photoageing trials ran for 4 to 12 months</td></tr>
+<tr><td>Irritation</td><td>Moderate (manageable for most people)</td><td>High at first: dryness, peeling and redness, usually settling over several weeks</td></tr>
 <tr><td>Anti-ageing evidence</td><td>Moderate for fine lines and texture</td><td>Strong for wrinkles, deep texture, photoageing reversal</td></tr>
-<tr><td>Acne evidence</td><td>Moderate (mild comedonal acne)</td><td>Strong (first-line treatment for acne)</td></tr>
+<tr><td>Acne evidence</td><td><span class="badge badge--evidence-limited">Limited</span> Not part of acne guidelines</td><td><span class="badge badge--evidence-strong">Strong</span> Strongly recommended in acne guidelines<sup class="cite"><a href="#ref-4">4</a></sup></td></tr>
 <tr><td>Cost</td><td>Low-high depending on brand</td><td>Varies by country; can be very affordable as generic</td></tr>
 <tr><td>Beginner friendly</td><td>Yes — the standard starting point</td><td>No — start with retinol first in most cases</td></tr>
 </tbody>
@@ -64,27 +65,27 @@ This page is the side-by-side evidence comparison. If you are choosing your firs
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
 <div class="alert__title">If you have never used a retinoid before</div>
-Start with retinol at 0.25–0.3%, 2–3 nights per week. Build tolerance over 8–12 weeks. This establishes whether your skin tolerates retinoids without the intensity of prescription tretinoin. Most people do very well here.
+Start with retinol at 0.25–0.3%, 2–3 nights per week. Increase how often you use it as your skin allows, and give it at least 12 weeks. This shows whether your skin tolerates retinoids without the intensity of prescription tretinoin.
 </div>
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
 <div class="alert__title">If retinol has been working well and you want stronger results</div>
-This is the ideal time to discuss tretinoin with a dermatologist. Having retinol tolerance means your skin has adapted to the retinoid pathway, and the transition to tretinoin 0.025% will be much smoother than starting cold.
+This is a good time to discuss tretinoin with a doctor. If you already tolerate retinol, a low-strength tretinoin may be easier to start, though you should still expect some dryness and peeling at first.
 </div>
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
 <div class="alert__title">If your primary concern is acne (beyond mild)</div>
-Tretinoin is the first-line prescription topical retinoid for acne. If OTC retinol is not adequately controlling your acne after 12 weeks, tretinoin is the evidence-based next step. Discuss with your dermatologist. Adapalene is a gentler retinoid with equally strong acne evidence; see <a href="/comparisons/adapalene-vs-tretinoin/">Adapalene vs Tretinoin</a>.
+Retinol is not an acne treatment in guidelines; topical retinoids such as tretinoin and adapalene are.<sup class="cite"><a href="#ref-4">4</a></sup> Discuss tretinoin with a doctor, or consider adapalene, a gentler retinoid with equally strong acne evidence that is sold without a prescription in some countries; see <a href="/comparisons/adapalene-vs-tretinoin/">Adapalene vs Tretinoin</a>.
 </div>
 
 <div class="alert alert--tip" style="margin-bottom:var(--sp-4)">
 <div class="alert__title">If you have sensitive or reactive skin</div>
-Retinol with a buffer (apply moisturiser first, then retinol over it) at low frequency is the safest starting approach. Retinal (retinaldehyde) is an alternative that some sensitive-skinned people tolerate better than retinol.
+Retinol with a buffer (apply moisturiser first, then retinol over it) at low frequency is the safest starting approach. Retinal (retinaldehyde) is an alternative, though it has not been shown to be gentler than retinol.
 </div>
 
 <div class="alert alert--info">
-<div class="alert__title">The supplement angle</div>
-Regardless of which retinoid you choose, supporting your skin from the inside helps. <strong>Oral vitamin D</strong> supports the keratinocyte differentiation that retinoids stimulate. <strong>Omega-3s</strong> support barrier function during retinisation. <strong>Collagen peptides</strong> may complement the collagen-stimulating effects of retinoids. See our <a href="/supplements/">supplements section</a> for evidence-graded guidance.
+<div class="alert__title">Safety</div>
+Use one retinoid at a time, at night, with a moisturiser and daily sunscreen. Neither is used in pregnancy; tretinoin needs a prescription and should not be started if you are pregnant or trying to conceive. No supplement has been shown to improve retinoid results; see our <a href="/supplements/">supplements section</a> for evidence-graded guidance.
 </div>
 
 </div>

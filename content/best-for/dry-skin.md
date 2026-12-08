@@ -1,6 +1,6 @@
 ---
 date: '2026-12-05'
-reviewed: '2026-12-05'
+reviewed: '2026-12-08'
 weight: 6
 title: Best Ingredients for Dry Skin
 seo_title: "Best Ingredients for Dry Skin, Ranked by Evidence"
@@ -21,7 +21,7 @@ picks:
   how: Serum on damp skin, then a moisturiser over it to seal the water in.
 - i: supplements/collagen-peptides
   o: Skin hydration
-  how: 2.5–10 g a day in trials. Optional, and much weaker evidence than simply moisturising.
+  how: 2.5–10 g a day in trials. Optional, and much weaker evidence than simply moisturising; benefits were seen mainly in industry-funded trials.
 - i: ingredients/squalane
   o: Moisturising and softening skin
   how: A few drops alone or in a moisturiser. Light, non-greasy, very low risk.
@@ -44,6 +44,7 @@ references:
 - rajkumar2023
 - piquerocasals2021
 - vanzuuren2017
+- myung2025
 ---
 
 <div class="detail-section"><h2 class="detail-section__title">How moisturisers work</h2><div class="detail-section__body">

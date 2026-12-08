@@ -6,7 +6,7 @@ description: "A careful, minimal approach to managing rosacea-prone skin — pro
 seo_description: "A minimal rosacea routine: gentle cleanser, azelaic acid 10–15%, barrier moisturiser and mineral SPF 30+, plus tracking your triggers, based on the evidence."
 short_answer: "Keep it minimal: gentle cleanser, azelaic acid 10\u201315%, a barrier moisturiser and mineral SPF 30+, and track your triggers. Azelaic acid has the strongest evidence of the options you can start yourself."
 goal: "Calm & Control"
-references: [vanzuuren2011, liu2006, thiboutot2020, schaller2020, chen2015]
+references: [vanzuuren2015protocols, liu2006, thiboutot2020, schaller2020, chen2015]
 safety:
   pregnancy: "Azelaic acid is generally considered one of the more suitable rosacea treatments in pregnancy, but check with your doctor or midwife first."
   medications: "Supplements can interact with medicines: omega-3 with blood thinners, vitamin D with some heart and water tablets, magnesium and zinc with some antibiotics and thyroid medicine. Check with a pharmacist."

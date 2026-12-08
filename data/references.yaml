@@ -1449,3 +1449,65 @@ odszinc:
   type: Fact sheet
   url: https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/
   year: 2026
+# --- added by audit-comparisons ---
+vanzuuren2015protocols:
+  authors: van Zuuren EJ, et al.
+  doi: 10.1002/14651858.CD003262.pub5
+  journal: Cochrane Database Syst Rev
+  pmid: '25919144'
+  title: Interventions for rosacea
+  type: Systematic Review
+  year: 2015
+bagatin2018:
+  authors: Bagatin E, et al.
+  doi: 10.1684/ejd.2018.3320
+  journal: Eur J Dermatol
+  pmid: '30105991'
+  title: Comparable efficacy of adapalene 0.3% gel and tretinoin 0.05% cream as treatment for cutaneous photoaging
+  type: Randomized Controlled Trial
+  year: 2018
+kim2021retinal:
+  authors: Kim J, et al.
+  doi: 10.1111/jocd.13993
+  journal: J Cosmet Dermatol
+  pmid: '33569865'
+  title: 'The efficacy and safety of multilamellar vesicle containing retinaldehyde: A double-blinded, randomized, split-face controlled study'
+  type: Randomized Controlled Trial
+  year: 2021
+fluhr1999:
+  authors: Fluhr JW, et al.
+  doi: 10.1159/000051381
+  journal: Dermatology
+  pmid: '10473963'
+  title: Tolerance profile of retinol, retinaldehyde and retinoic acid under maximized and long-term clinical conditions
+  type: Randomized Controlled Trial
+  year: 1999
+myung2025:
+  authors: Myung SK, Park Y
+  doi: 10.1016/j.amjmed.2025.04.034
+  journal: Am J Med
+  pmid: '40324552'
+  title: 'Effects of Collagen Supplements on Skin Aging: A Systematic Review and Meta-Analysis of Randomized Controlled Trials'
+  type: Meta-Analysis
+  year: 2025
+fdabha:
+  authors: US Food and Drug Administration
+  journal: FDA (accessed 8 December 2026)
+  title: Beta Hydroxy Acids
+  type: Regulatory information
+  url: https://www.fda.gov/cosmetics/cosmetic-ingredients/beta-hydroxy-acids
+  year: 2026
+fdadifferinotc:
+  authors: US Food and Drug Administration
+  journal: FDA news release (accessed 8 December 2026)
+  title: FDA approves Differin Gel 0.1% for over-the-counter use to treat acne
+  type: Regulatory information
+  url: https://www.fda.gov/newsevents/newsroom/pressannouncements/ucm510362.htm
+  year: 2016
+emcdifferin:
+  authors: Galderma (UK) Ltd
+  journal: electronic medicines compendium (accessed 8 December 2026)
+  title: Differin Gel 0.1% - Summary of Product Characteristics
+  type: Regulatory information
+  url: https://www.medicines.org.uk/emc/product/921/smpc
+  year: 2026

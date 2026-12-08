@@ -1,6 +1,6 @@
 ---
 date: '2026-12-04'
-reviewed: '2026-12-04'
+reviewed: '2026-12-08'
 weight: 2
 title: Best Ingredients for Dark Spots
 seo_title: "Best Ingredients for Dark Spots, Ranked by Evidence"
@@ -35,14 +35,14 @@ picks:
   how: Helps other brighteners work by speeding up skin turnover. 2 to 3 nights a week.
 - i: ingredients/mandelic-acid
   o: Dark spots and uneven tone
-  how: A gentler acid, often better tolerated on darker skin.
+  how: A gentler acid than glycolic; evidence for dark spots is limited.
 faq:
 - q: What is the most effective ingredient for dark spots?
   a: Daily sunscreen is the most important, because UV light keeps re-darkening spots. Of the brighteners, azelaic acid and niacinamide have moderate evidence over the counter; prescription tretinoin and tranexamic acid tablets are stronger.
 - q: How long does it take for dark spots to fade?
   a: Usually 8 to 16 weeks of consistent use, and longer for melasma or deep pigment. Stopping sunscreen can undo progress in days.
 - q: Is niacinamide or vitamin C better for dark spots?
-  a: Niacinamide has slightly stronger evidence for dark spots and is gentler. Vitamin C adds antioxidant protection under sunscreen. Many people use vitamin C in the morning and niacinamide at night.
+  a: Niacinamide has slightly stronger evidence for dark spots and is gentler. Vitamin C has moderate evidence for fine lines, but only limited evidence for dark spots. Many people use vitamin C in the morning and niacinamide at night.
 - q: What is best for melasma?
   a: Strict daily sun protection with a tinted sunscreen, then azelaic acid or topical tranexamic acid. Oral tranexamic acid prescribed by a doctor has the strongest evidence among the options on this site.
 related:

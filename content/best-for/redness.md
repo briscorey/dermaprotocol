@@ -1,17 +1,17 @@
 ---
 date: '2026-12-04'
-reviewed: '2026-12-04'
+reviewed: '2026-12-08'
 weight: 3
 title: Best Ingredients for Redness
 seo_title: "Best Ingredients for Redness and Rosacea, Ranked by Evidence"
 description: Which skincare ingredients calm red, flushed or irritated skin? Azelaic acid, niacinamide, ceramides and centella ranked by evidence, plus what to avoid.
-short_answer: 'For rosacea bumps and redness, azelaic acid has the strongest evidence you can start yourself. For redness from irritation, the fix is subtraction: a ceramide moisturiser, mineral sunscreen and a break from acids and retinoids. Persistent background redness usually needs a prescription.'
+short_answer: 'For rosacea bumps, azelaic acid has strong evidence, mostly for prescription 15–20% strengths; 10% products are sold without a prescription but are less tested. For redness from irritation, the fix is subtraction: a ceramide moisturiser, mineral sunscreen and a break from acids and retinoids. Persistent background redness usually needs a prescription.'
 concern: redness
 emoji_color: var(--hl-against)
 picks:
 - i: ingredients/azelaic-acid
   o: Rosacea (bumps and pustules)
-  how: 10% over the counter, 15% by prescription. Once or twice a day; may tingle at first.
+  how: Trials used 15% gel or 20% cream (prescription); 10% is sold over the counter but less tested. Once or twice a day; may tingle at first.
 - i: ingredients/sunscreen
   o: Preventing photoageing
   how: Sun is a common rosacea trigger. Mineral (zinc oxide) formulas are often tolerated best.
@@ -26,7 +26,7 @@ picks:
   how: In a moisturiser or serum. Pleasant, low risk, modest evidence.
 faq:
 - q: What is the best ingredient to reduce redness?
-  a: For rosacea, azelaic acid has strong evidence for the bumps and pustules. For redness from irritation, the best step is stopping the irritant and using a plain ceramide moisturiser and sunscreen.
+  a: For rosacea, azelaic acid has strong evidence for the bumps and pustules, mainly from trials of prescription 15–20% products. For redness from irritation, the best step is stopping the irritant and using a plain ceramide moisturiser and sunscreen.
 - q: Does niacinamide help with redness?
   a: It may reduce blotchiness and supports the barrier, with moderate evidence for overall signs of ageing. Keep to 4–5%, because higher strengths can cause flushing in some people.
 - q: Can you get rid of rosacea redness permanently?
@@ -36,6 +36,8 @@ related:
 - /protocols/barrier-repair/
 - /ingredients/azelaic-acid/
 - /protocols/sensitive-skin/
+references:
+- liu2006
 ---
 
 <div class="detail-section"><h2 class="detail-section__title">First, what kind of redness?</h2><div class="detail-section__body"><ul>
