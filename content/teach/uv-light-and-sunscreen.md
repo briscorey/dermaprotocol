@@ -25,7 +25,7 @@ objectives:
   - "Explain why real-life protection is often lower than the SPF on the bottle."
 curriculum:
   - topic: "Light: absorption, reflection and transmission"
-    note: "How materials absorb, reflect or transmit waves. In NGSS this is MS-PS4-2; in England, KS3 physics (light)."
+    note: "How materials absorb, reflect or transmit waves. In NGSS this is MS-PS4-2; in England, KS3 physics (waves: light waves, which covers absorption, scattering and reflection). Ultraviolet itself is not named until the 14–16 electromagnetic spectrum."
   - topic: "The electromagnetic spectrum"
     note: "A good bridge to 14–16 courses, which include the hazards of ultraviolet radiation to skin and eyes."
   - topic: "Working scientifically"

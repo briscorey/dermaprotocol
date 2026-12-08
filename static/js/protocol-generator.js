@@ -78,16 +78,16 @@ function gen(){
   if(ls.indexOf('smoker')>=0||a.diet==='high_processed')su.push({name:"Vitamin C",dose:"200–500mg daily",timing:"Any time",why:ls.indexOf('smoker')>=0?"Smokers need 35mg/day more. Essential for collagen.":"Low produce = likely suboptimal vitamin C. More fruit and veg is the better fix.",ev:"Strong",pri:"Medium"});
   if(a.diet==='plant'){
     if(!su.find(function(x){return x.name.indexOf('Zinc')>=0}))su.push({name:"Zinc (picolinate)",dose:"15–25mg daily",timing:"With food",why:"Plant-based diets have lower zinc bioavailability due to phytates.",ev:"Limited",pri:"Low"});
-    if(!su.find(function(x){return x.name.indexOf('Omega')>=0}))su.push({name:"Algae-derived Omega-3",dose:"500mg–1g EPA+DHA",timing:"With a meal",why:"Flaxseed ALA converts to EPA/DHA at under 5%. Algae provides preformed.",ev:"Moderate",pri:"High"});
+    if(!su.find(function(x){return x.name.indexOf('Omega')>=0}))su.push({name:"Algae-derived Omega-3",dose:"500mg–1g EPA+DHA",timing:"With a meal",why:"The body turns only a small share of plant ALA (as in flaxseed) into EPA, and very little into DHA. Algae oil provides them ready-made.",ev:"Moderate",pri:"High"});
   }
 
   // Nutrition
   var nu=[];
-  if(cs.indexOf('acne')>=0){nu.push({r:"Reduce high-glycaemic foods",d:"White bread, sugary drinks, processed snacks. High GI diets worsen acne.",ev:"Moderate"});nu.push({r:"Increase omega-3 rich foods",d:"Fatty fish 2–3x/week. Reduces inflammatory mediators.",ev:"Moderate"});}
-  if(cs.indexOf('ageing')>=0){nu.push({r:"Prioritise antioxidant-rich foods",d:"Berries, leafy greens, green tea, dark chocolate. Polyphenols inhibit MMPs.",ev:"Moderate"});nu.push({r:"Ensure adequate protein",d:"1.2–1.6g/kg body weight for collagen synthesis amino acids.",ev:"Strong"});}
-  if(cs.indexOf('pigmentation')>=0)nu.push({r:"Increase vitamin C-rich foods",d:"Bell peppers, kiwi, citrus. Vitamin C inhibits tyrosinase.",ev:"Strong"});
-  if(a.skin_type==='dry'||c==='barrier')nu.push({r:"Increase healthy fats",d:"Avocado, olive oil, nuts, fatty fish. Supports barrier lipids from inside.",ev:"Moderate"});
-  nu.push({r:"Stay hydrated",d:"2–3L water daily. Dehydration increases transepidermal water loss.",ev:"Moderate"});
+  if(cs.indexOf('acne')>=0){nu.push({r:"Reduce high-glycaemic foods",d:"White bread, sugary drinks, processed snacks. Small trials found low-GI diets reduced spots.",ev:"Limited"});nu.push({r:"Increase omega-3 rich foods",d:"Fatty fish 2–3x/week. Evidence for acne is limited.",ev:"Limited"});}
+  if(cs.indexOf('ageing')>=0){nu.push({r:"Prioritise antioxidant-rich foods",d:"Berries, leafy greens, green tea, dark chocolate. Benefits for skin come mostly from lab and small studies.",ev:"Limited"});nu.push({r:"Ensure adequate protein",d:"Collagen and keratin are built from protein. Most adults need about 0.8g/kg body weight a day; more than that hasn't been shown to help skin.",ev:"Limited"});}
+  if(cs.indexOf('pigmentation')>=0)nu.push({r:"Increase vitamin C-rich foods",d:"Bell peppers, kiwi, citrus. Vitamin C on the skin slows pigment production; eating more hasn't been shown to fade dark spots.",ev:"Limited"});
+  if(a.skin_type==='dry'||c==='barrier')nu.push({r:"Increase healthy fats",d:"Avocado, olive oil, nuts, fatty fish. Very low-fat diets can dry skin; extra fat beyond a normal diet has little evidence.",ev:"Limited"});
+  nu.push({r:"Stay hydrated",d:"Drink to thirst. In studies, extra water had only small, mixed effects on skin hydration.",ev:"Limited"});
   if(ls.indexOf('alcohol')>=0)nu.push({r:"Moderate alcohol",d:"Dehydrates, promotes inflammation, dilates blood vessels, depletes vitamin A.",ev:"Moderate"});
 
   var notes=[];

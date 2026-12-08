@@ -6,7 +6,7 @@ url: /sunscreen-helper/
 tool: true
 layout: sunscreen-helper
 date: 2026-12-04
-reviewed: 2026-12-04
+reviewed: 2026-12-08
 references: [petersen2014, hughes2013]
 faq:
   - q: "How much sunscreen should I put on my face?"
@@ -16,5 +16,5 @@ faq:
   - q: "How often should I reapply sunscreen?"
     a: "Apply before going out, then reapply soon after: one review suggested reapplying once within the first hour to make up for thin application. After that, reapply about every two hours outdoors, and after swimming, sweating or towelling."
   - q: "What UV index do I need sunscreen at?"
-    a: "Sun protection is generally recommended when the UV index is 3 or above. At 8 or more, also seek shade around midday and cover up."
+    a: "The WHO recommends sun protection when the UV index is 3 or above: seek shade around midday, cover up, wear a hat and use sunscreen. At 8 or more, avoid being outside around midday where you can."
 ---

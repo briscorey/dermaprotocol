@@ -64,7 +64,7 @@ STAGES = [  # key, colour family, readout (bold first clause, then So:)
     ("gone", "exfoliant", "<b>This cell is long gone.</b> The cells now at the surface were born after it, and new ones are still starting at the bottom, every day. <i>So:</i> keep going: skin is always rebuilding, which is why consistency beats strength."),
 ]
 MODE_NOTES = {
-    "young": "In young adults the whole trip takes roughly 4 weeks: about 2 in the living layers and 2 to 3 in the dead outer layer.",
+    "young": "In young adults the whole trip takes roughly 4 weeks (estimates vary, up to about 8): about 2 in the living layers and 2 to 3 in the dead outer layer.",
     "older": "After about 50 it slows down: in one study the outer-layer part alone took more than 10 days longer than in young adults. So older skin can look duller and results take longer.",
     "ret": "A retinoid makes basal cells divide faster and loosens the bonds between dead cells, so the trip speeds up (timing here is illustrative, not measured). The flaking some people get in the first weeks is this change showing.",
     "aha": "An AHA (like glycolic acid) loosens the rivets between dead cells near the surface, so they shed sooner (timing here is illustrative). It does not change how fast new cells are made at the bottom.",
@@ -77,7 +77,7 @@ A('{{ $map := dict "retinol" "ret" "retinal" "ret" "tretinoin" "ret" "adapalene"
 A('{{ $k := index $map (.focus | default "") | default "young" }}')
 A('<div class="ex__head">')
 A('  <p class="ex__title">A skin cell\'s 4-week journey</p>')
-A('  <p class="ex__lede">Every cell on your face started at the bottom of the epidermis about a month ago. Drag the slider or press play to follow one of them up.</p>')
+A('  <p class="ex__lede">Every cell on your face started at the bottom of the epidermis roughly a month or more ago. Drag the slider or press play to follow one of them up.</p>')
 A('</div>')
 A('<svg viewBox="0 0 600 500" role="img" aria-labelledby="cell-journey-t cell-journey-d" class="cj-svg" data-cj-svg data-mode="{{ $k }}" data-stage="die" data-cj=\'' + json.dumps({"modes": {k: v["b"] for k, v in MODES.items()}, "y": Y, "notes": {k: v["n"] for k, v in MODES.items()}}, separators=(',', ':')) + '\'>')
 A('  <title id="cell-journey-t">One skin cell rising from the basal layer to the surface over about four weeks</title>')
@@ -288,7 +288,7 @@ for key, fam, t in STAGES:
 for k, t in MODE_NOTES.items():
     A(f'  {{{{ if eq $k "{k}" }}}}<span class="cj-mnote" data-cj-n="{k}">{t}</span>{{{{ else }}}}<span class="cj-mnote" data-cj-n="{k}" hidden>{t}</span>{{{{ end }}}}')
 A('</p>')
-A('<figcaption>Not to scale. The 4-week figure is an average from classic measurements: about 2 weeks through the living layers and 2 to 3 weeks through the dead outer layer, longer after 50. Some later estimates are nearer 8 weeks, so treat it as a ballpark. The retinoid and AHA timings are illustrative: both speed shedding, but nobody has measured one tidy number. Because each full trip takes about a month, give a new routine at least 4 to 12 weeks before judging it.')
+A('<figcaption>Not to scale. The 4-week figure is an average from classic measurements: about 2 weeks through the living layers and 2 to 3 weeks through the dead outer layer, longer after 50. A later modelling estimate puts the whole trip nearer 8 weeks, so treat 4 weeks as a ballpark, not a fixed number. The retinoid and AHA timings are illustrative: both speed shedding, but nobody has measured one tidy number. Because each full trip takes about a month, give a new routine at least 4 to 12 weeks before judging it.')
 # New reference keys (proposed in the handoff): rerun with --with-new-refs once they are in data/references.yaml
 import sys
 NEW_REFS = "--with-new-refs" in sys.argv
