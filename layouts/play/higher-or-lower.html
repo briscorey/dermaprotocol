@@ -1,0 +1,120 @@
+{{ define "main" }}
+{{- /* Higher or Lower: Evidence. Match-ups where both claims are "limited" (about a quarter of all pairs) are skipped,
+  so "Same" isn't the easy default. Daily rule shared with dailyPairs() in static/js/play-hilo.js. Claims are every `evidence:` entry on the ingredient and supplement pages
+  (partials/play/hilo-data.html). Scores live only in localStorage "dp-play-v1"; nothing is sent. */ -}}
+{{- $C := partialCached "play/hilo-data.html" . "hilo" -}}
+{{- $N := len $C -}}
+{{- $day := partial "play/day.html" . -}}
+{{- $rank := dict "strong" 5 "moderate" 4 "limited" 3 "emerging" 2 "against" 1 -}}
+{{- $label := dict "strong" "Strong" "moderate" "Moderate" "limited" "Limited" "emerging" "Emerging" "against" "Evidence against" -}}
+{{- $counts := dict }}{{ range $C }}{{ $g := .g }}{{ $counts = merge $counts (dict $g (add 1 (index $counts $g | default 0))) }}{{ end -}}
+{{- $start := mod (mul $day 7) $N }}{{ $gap := add 1 (mod $day (sub (div $N 2) 1)) -}}
+<div class="hero-v3 bf-hero tool-hero pl-hero">
+  <div class="container--narrow">
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "research" }}</span>Play · daily puzzle</span>
+    <h1 class="display display--lg">Higher or Lower: <span class="bf-hl" style="--c:var(--pl-yellow)">Evidence</span></h1>
+    <p class="body body--lg" style="margin-top:var(--sp-3)">Two claims. Which one has stronger evidence behind it? Keep going until your first miss.</p>
+  </div>
+</div>
+<div class="section--sm">
+  <div class="container--narrow">
+    <div class="pl-game" id="plHilo" data-game="hilo">
+      <p class="sr-only" aria-live="polite" id="plLive"></p>
+      <section class="pl-screen" data-screen="start" hidden>
+        <h2 class="pl-h">Pick a mode</h2>
+        <div class="pl-modes">
+          <button type="button" class="pl-mode" data-mode="daily" style="--c:var(--pl-yellow)"><span class="pl-mode__t">Today's run</span><span class="pl-mode__d">The same claims for everyone today</span><span class="pl-mode__s" data-daily-status></span></button>
+          <button type="button" class="pl-mode" data-mode="practice" style="--c:var(--pl-purple)"><span class="pl-mode__t">Endless practice</span><span class="pl-mode__d">Random claims until your first miss</span></button>
+        </div>
+        <p class="pl-keys">Keyboard: <kbd>1</kbd> or <kbd>←</kbd> left claim, <kbd>2</kbd> or <kbd>↓</kbd> same, <kbd>3</kbd> or <kbd>→</kbd> right claim, <kbd>Enter</kbd> next.</p>
+      </section>
+      <section class="pl-screen" data-screen="play" hidden>
+        <div class="pl-top"><span class="pl-count" data-count></span></div>
+        <p class="pl-ask" tabindex="-1">Which claim has <b>stronger evidence</b>?</p>
+        <div class="pl-vs" role="group" aria-label="Your answer">
+          <button type="button" class="pl-claim" data-ans="L" style="--c:var(--pl-blue)"><span class="pl-claim__item" data-item="L"></span><span class="pl-claim__arrow" aria-hidden="true">→</span><span class="pl-claim__out" data-out="L"></span><span class="pl-claim__g" data-g="L"></span><kbd aria-hidden="true">1</kbd></button>
+          <button type="button" class="pl-same" data-ans="S"><span aria-hidden="true">=</span> Same<kbd aria-hidden="true">2</kbd></button>
+          <button type="button" class="pl-claim" data-ans="R" style="--c:var(--pl-pink)"><span class="pl-claim__item" data-item="R"></span><span class="pl-claim__arrow" aria-hidden="true">→</span><span class="pl-claim__out" data-out="R"></span><span class="pl-claim__g" data-g="R"></span><kbd aria-hidden="true">3</kbd></button>
+        </div>
+        <div class="pl-fb" data-fb hidden></div>
+      </section>
+      <section class="pl-screen" data-screen="end" hidden tabindex="-1" aria-labelledby="plEndH">
+        <h2 class="pl-h" id="plEndH" data-end-h></h2>
+        <p class="pl-grid" data-grid aria-hidden="true"></p>
+        <p class="pl-end__msg" data-end-msg></p>
+        <div class="pl-cta">
+          <button type="button" class="sq-btn sq-btn--main" data-share>Share my result</button>
+          <button type="button" class="sq-btn" data-again>Start a practice run</button>
+          <button type="button" class="sq-btn sq-btn--ghost" data-home>Back to modes</button>
+        </div>
+        <p class="pl-share-msg" data-share-msg aria-live="polite"></p>
+        <h3 class="pl-h3">Your answers</h3>
+        <ol class="pl-review" data-review></ol>
+      </section>
+      <div class="pl-scores" data-scores hidden>
+        <p data-scores-text></p>
+        <button type="button" class="pl-clear" data-clear>Clear my scores</button>
+      </div>
+      <noscript>
+        <div class="pl-nojs">
+          <h2 class="pl-h">Today's first 10, with answers</h2>
+          <p>The game needs JavaScript, so here are the first 10 match-ups for {{ (time.AsTime "2026-12-01T00:00:00Z").AddDate 0 0 $day | time.Format "2 January 2006" }} as a list.</p>
+          <ol class="pl-nojs__list">
+            {{- $shown := 0 }}
+            {{- range $k := seq 0 (sub $N 1) }}
+            {{- $a := index $C (mod (add $start $k) $N) }}{{ $b := index $C (mod (add (add $start $k) $gap) $N) }}
+            {{- if and (lt $shown 10) (not (and (eq $a.g "limited") (eq $b.g "limited"))) }}{{ $shown = add $shown 1 }}
+            {{- $ra := index $rank $a.g }}{{ $rb := index $rank $b.g }}
+            <li><a href="{{ $a.u }}#evidence-by-outcome">{{ $a.i }} → {{ $a.o }}</a> (<span class="pl-gr pl-gr--{{ $a.g }}">{{ index $label $a.g }}</span>) vs <a href="{{ $b.u }}#evidence-by-outcome">{{ $b.i }} → {{ $b.o }}</a> (<span class="pl-gr pl-gr--{{ $b.g }}">{{ index $label $b.g }}</span>): <b>{{ if gt $ra $rb }}the first is stronger{{ else if lt $ra $rb }}the second is stronger{{ else }}the same{{ end }}</b>.</li>
+            {{- end }}
+            {{- end }}
+          </ol>
+        </div>
+      </noscript>
+    </div>
+
+    {{ partial "quick-answer.html" . }}
+
+    <div class="detail-section" id="how-to-play">
+      <h2 class="detail-section__title">How to play</h2>
+      <div class="detail-section__body">
+        <p>Each turn shows two claims: an ingredient or supplement and one outcome it is said to help. Pick the claim with the stronger evidence grade, or <b>Same</b> if both have the same grade. One miss ends the run. There is no timer.</p>
+        <p>From strongest to weakest:</p>
+        <ol class="pl-ladder">
+          {{- range slice "strong" "moderate" "limited" "emerging" "against" }}
+          <li><span class="pl-gr pl-gr--{{ . }}">{{ index $label . }}</span> <span class="pl-ladder__n">{{ index $counts . | default 0 }} claims</span></li>
+          {{- end }}
+        </ol>
+        <p><b>Today's run</b> is the same for everyone and changes once a day. <b>Endless practice</b> deals random match-ups from all {{ $N }} graded claims.</p>
+      </div>
+    </div>
+
+    <div class="detail-section" id="what-youll-learn">
+      <h2 class="detail-section__title">What you'll learn</h2>
+      <div class="detail-section__body">
+        <ul>
+          <li>Evidence is graded per outcome, not per ingredient: the same product can be strong for one thing and limited for another.</li>
+          <li>Which famous claims rest on big trials and which on a few small studies.</li>
+          <li>That "evidence against" is a real finding: good studies looked and found no benefit.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="detail-section" id="where-answers-come-from">
+      <h2 class="detail-section__title">Where the answers come from</h2>
+      <div class="detail-section__body">
+        <p>Every claim and grade is taken from the "Evidence by outcome" table on our <a href="/ingredients/">ingredient</a> and <a href="/supplements/">supplement</a> pages, the same grades as in the <a href="/evidence-scorecard/">Evidence Scorecard</a>. After each answer you get links to both pages. Read <a href="/methodology/#our-evidence-grading-system">what the grades mean and how we set them</a>.</p>
+      </div>
+    </div>
+
+    {{ partial "faq.html" . }}
+
+    <div class="disclaimer" style="margin-top:var(--sp-10)">
+      <div class="disclaimer__title">Disclaimer</div>
+      <p class="disclaimer__text">A learning game, not personal medical advice. A stronger grade means better research, not that a product is right for you. Scores stay in your browser.</p>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="plHiloData">{{ $C | jsonify | safeJS }}</script>
+{{ end }}
+{{ define "scripts" }}<script src="/js/play-hilo.js" defer></script>{{ end }}

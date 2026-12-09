@@ -1,0 +1,6 @@
+{{- /* One-line "Test yourself" link to a Play game. Usage: partial "play/test-yourself.html" "mix" | "hilo" */ -}}
+{{- if eq . "mix" -}}
+<p class="pl-try"><a href="/play/mix-or-not/"><span aria-hidden="true">🎲</span> Test yourself: play Mix or Not? &rarr;</a></p>
+{{- else -}}
+<p class="pl-try"><a href="/play/higher-or-lower/"><span aria-hidden="true">🎲</span> Test yourself: which claim has stronger evidence? Play Higher or Lower &rarr;</a></p>
+{{- end -}}
