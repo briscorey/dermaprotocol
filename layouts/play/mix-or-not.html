@@ -1,0 +1,114 @@
+{{ define "main" }}
+{{- /* Mix or Not?: sort 10 pairs into green / amber / red. Data comes only from data/mix_pairs.json
+  (see partials/play/mix-data.html). Scores live only in localStorage "dp-play-v1"; nothing is sent. */ -}}
+{{- $D := partialCached "play/mix-data.html" . "mix" -}}
+{{- $day := partial "play/day.html" . -}}
+{{- $today := partial "play/mix-round.html" (dict "data" $D "day" $day) -}}
+{{- $n := add (add (len $D.g) (len $D.a)) (len $D.r) -}}
+{{- $L := dict "green" (dict "t" "Green: fine together" "i" "✓") "amber" (dict "t" "Amber: OK if you split them" "i" "!") "red" (dict "t" "Red: avoid, or ask a professional" "i" "✕") -}}
+<div class="hero-v3 bf-hero tool-hero pl-hero">
+  <div class="container--narrow">
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "mix" }}</span>Play · daily puzzle</span>
+    <h1 class="display display--lg">Mix or <span class="bf-hl" style="--c:var(--pl-green)">Not?</span></h1>
+    <p class="body body--lg" style="margin-top:var(--sp-3)">Ten pairs. Sort each one into <b class="pl-word pl-word--green">✓ green</b>, <b class="pl-word pl-word--amber">! amber</b> or <b class="pl-word pl-word--red">✕ red</b>. Every answer comes with the reason and a link to the evidence.</p>
+  </div>
+</div>
+<div class="section--sm">
+  <div class="container--narrow">
+    <div class="pl-game" id="plMix" data-game="mix">
+      <p class="sr-only" aria-live="polite" id="plLive"></p>
+      <section class="pl-screen" data-screen="start" hidden>
+        <h2 class="pl-h">Pick a mode</h2>
+        <div class="pl-modes">
+          <button type="button" class="pl-mode" data-mode="daily" style="--c:var(--pl-yellow)"><span class="pl-mode__t">Today's 10</span><span class="pl-mode__d">The same 10 pairs for everyone today</span><span class="pl-mode__s" data-daily-status></span></button>
+          <button type="button" class="pl-mode" data-mode="practice" style="--c:var(--pl-blue)"><span class="pl-mode__t">Practice</span><span class="pl-mode__d">A random 10, as often as you like</span></button>
+        </div>
+        <p class="pl-keys">Keyboard: <kbd>1</kbd> or <kbd>←</kbd> green, <kbd>2</kbd> or <kbd>↑</kbd>/<kbd>↓</kbd> amber, <kbd>3</kbd> or <kbd>→</kbd> red, <kbd>Enter</kbd> next.</p>
+      </section>
+      <section class="pl-screen" data-screen="play" hidden>
+        <div class="pl-top"><span class="pl-count" data-count></span><ol class="pl-pips" data-pips aria-hidden="true"></ol></div>
+        <div class="pl-card" data-card tabindex="-1" aria-describedby="plSwipeHint">
+          <p class="pl-card__k">Can you use these together?</p>
+          <p class="pl-card__pair" data-pair></p>
+        </div>
+        <p class="pl-hint" id="plSwipeHint">Tap a light, press 1, 2 or 3, or swipe the card: left green, up amber, right red.</p>
+        <div class="pl-answers" role="group" aria-label="Your answer">
+          <button type="button" class="pl-ans pl-ans--green" data-ans="green"><span class="pl-ans__i" aria-hidden="true">✓</span><span class="pl-ans__t">Green</span><span class="pl-ans__d">Fine together</span><kbd aria-hidden="true">1</kbd></button>
+          <button type="button" class="pl-ans pl-ans--amber" data-ans="amber"><span class="pl-ans__i" aria-hidden="true">!</span><span class="pl-ans__t">Amber</span><span class="pl-ans__d">OK if split</span><kbd aria-hidden="true">2</kbd></button>
+          <button type="button" class="pl-ans pl-ans--red" data-ans="red"><span class="pl-ans__i" aria-hidden="true">✕</span><span class="pl-ans__t">Red</span><span class="pl-ans__d">Avoid / ask a pro</span><kbd aria-hidden="true">3</kbd></button>
+        </div>
+        <div class="pl-fb" data-fb hidden></div>
+      </section>
+      <section class="pl-screen" data-screen="end" hidden tabindex="-1" aria-labelledby="plEndH">
+        <h2 class="pl-h" id="plEndH" data-end-h></h2>
+        <p class="pl-grid" data-grid aria-hidden="true"></p>
+        <p class="pl-end__msg" data-end-msg></p>
+        <div class="pl-cta">
+          <button type="button" class="sq-btn sq-btn--main" data-share>Share my result</button>
+          <button type="button" class="sq-btn" data-again>Play a practice round</button>
+          <button type="button" class="sq-btn sq-btn--ghost" data-home>Back to modes</button>
+        </div>
+        <p class="pl-share-msg" data-share-msg aria-live="polite"></p>
+        <h3 class="pl-h3">Your answers</h3>
+        <ol class="pl-review" data-review></ol>
+      </section>
+      <div class="pl-scores" data-scores hidden>
+        <p data-scores-text></p>
+        <button type="button" class="pl-clear" data-clear>Clear my scores</button>
+      </div>
+      <noscript>
+        <div class="pl-nojs">
+          <h2 class="pl-h">Today's 10, with answers</h2>
+          <p>The game needs JavaScript, so here is the round for {{ (time.AsTime "2026-12-01T00:00:00Z").AddDate 0 0 $day | time.Format "2 January 2006" }} as a list.</p>
+          <ol class="pl-nojs__list">
+            {{- range $today }}{{ $l := index $L .v }}
+            <li><b>{{ .a }} + {{ .b }}</b>: <span class="pl-word pl-word--{{ .v }}">{{ $l.i }} {{ $l.t }}</span>. {{ .w }} <a href="{{ .u }}">Read more</a></li>
+            {{- end }}
+          </ol>
+        </div>
+      </noscript>
+    </div>
+
+    {{ partial "quick-answer.html" . }}
+
+    <div class="detail-section" id="how-to-play">
+      <h2 class="detail-section__title">How to play</h2>
+      <div class="detail-section__body">
+        <ul class="pl-rules">
+          <li><span class="pl-word pl-word--green">✓ Green</span> fine to use in the same routine.</li>
+          <li><span class="pl-word pl-word--amber">! Amber</span> you can use both, but at different times: morning and night, or alternate nights.</li>
+          <li><span class="pl-word pl-word--red">✕ Red</span> don't combine unless a doctor, pharmacist or dermatologist says it's OK.</li>
+        </ul>
+        <p>Each round has 10 pairs. After each answer you see the right light, the reason in one line and a link to the full answer. There is no timer. <b>Today's 10</b> is the same for everyone and changes once a day; <b>Practice</b> deals a random 10 from all {{ $n }} pairs.</p>
+      </div>
+    </div>
+
+    <div class="detail-section" id="what-youll-learn">
+      <h2 class="detail-section__title">What you'll learn</h2>
+      <div class="detail-section__body">
+        <ul>
+          <li>Which actives clash, and why (most often: irritation stacking, or one breaking the other down).</li>
+          <li>That most pairs are fine: of the {{ $n }} pairs here, {{ len $D.g }} are green, {{ len $D.a }} amber and {{ len $D.r }} red.</li>
+          <li>When "don't mix" really means "use at different times", and when a medicine means you should ask a professional first.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="detail-section" id="where-answers-come-from">
+      <h2 class="detail-section__title">Where the answers come from</h2>
+      <div class="detail-section__body">
+        <p>Every answer comes from the same data as our <a href="/can-i-mix/">Can I mix these?</a> traffic light: our <a href="/mix/">Can I mix…? pair pages</a>, the <a href="/interaction-matrix/">Interaction Matrix</a>, the <a href="/stack-checker/">Stack Checker</a> rules and the "combines well" and "combines poorly" notes on each <a href="/ingredients/">ingredient page</a>. Pairs where our sources don't agree are left out of the game. Read <a href="/methodology/">how we check the evidence</a>.</p>
+      </div>
+    </div>
+
+    {{ partial "faq.html" . }}
+
+    <div class="disclaimer" style="margin-top:var(--sp-10)">
+      <div class="disclaimer__title">Disclaimer</div>
+      <p class="disclaimer__text">A learning game, not personal medical advice. If you take prescription medicines, are pregnant or breastfeeding, or have a skin condition, check with a doctor or pharmacist. Scores stay in your browser.</p>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="plMixData">{{ dict "g" $D.g "a" $D.a "r" $D.r | jsonify | safeJS }}</script>
+{{ end }}
+{{ define "scripts" }}<script src="/js/play-mix.js" defer></script>{{ end }}

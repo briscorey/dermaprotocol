@@ -33,7 +33,7 @@ azelaic:{name:"Azelaic Acid (10-15%)",cat:"Multi-functional",phases:[
 {w:0,e:4,l:"Anti-bacterial action",d:"Reducing C. acnes and calming inflammation. Mild tingling normal.",c:"#A68A30",i:"🔄"},
 {w:4,e:12,l:"Acne + pigmentation",d:"Inflammatory lesions reduce. Post-acne marks start fading.",c:"#3D7A52",i:"✨"},
 {w:12,e:24,l:"Sustained improvement",d:"Significant reduction in lesions and hyperpigmentation.",c:"#3D7A52",i:"🎯"}
-],ev:"Strong for rosacea; moderate for acne and dark marks",tip:"Prescription strengths (15% gel, 20% cream) are the best studied. Used for rosacea, and usually considered suitable in pregnancy."},
+],ev:"Strong for rosacea (15–20%); moderate for acne and dark marks",tip:"Prescription strengths (15% gel, 20% cream) are the best studied. Used for rosacea, and usually considered suitable in pregnancy."},
 
 aha:{name:"AHAs (Glycolic/Lactic)",cat:"Exfoliant",phases:[
 {w:0,e:2,l:"Surface exfoliation",d:"Dead cells shed faster. Smoother feel almost immediately.",c:"#A68A30",i:"⚡"},
@@ -47,7 +47,7 @@ collagen_supp:{name:"Collagen Peptides (5-10g oral)",cat:"Supplement",phases:[
 {w:4,e:8,l:"Hydration improvement",d:"Some studies show measurable hydration increase at 4-8 weeks.",c:"#A68A30",i:"💧"},
 {w:8,e:16,l:"Elasticity improvement",d:"Trials show modest gains in elasticity at 8-12 weeks.",c:"#3D7A52",i:"✨"},
 {w:16,e:24,l:"Wrinkle reduction",d:"Some studies show measurable wrinkle depth reduction at 12-24 weeks.",c:"#3D7A52",i:"🎯"}
-],ev:"Moderate (hydration and elasticity)",tip:"Consistency over months matters. Your body needs vitamin C to make collagen, but a normal diet with fruit and vegetables usually covers it."},
+],ev:"Limited (hydration and elasticity)",tip:"Consistency over months matters. Your body needs vitamin C to make collagen, but a normal diet with fruit and vegetables usually covers it."},
 
 omega3_supp:{name:"Omega-3 (1-2g EPA+DHA oral)",cat:"Supplement",phases:[
 {w:0,e:4,l:"Membrane incorporation",d:"EPA and DHA build up in cell membranes over weeks. No visible change yet.",c:"#7A7D76",i:"🔄"},
@@ -59,13 +59,13 @@ omega3_supp:{name:"Omega-3 (1-2g EPA+DHA oral)",cat:"Supplement",phases:[
 zinc_supp:{name:"Zinc (30mg oral)",cat:"Supplement",phases:[
 {w:0,e:4,l:"Zinc levels rising",d:"Zinc levels rise if they were low. No visible change yet.",c:"#A68A30",i:"🔄"},
 {w:4,e:12,l:"Acne improvement",d:"In trials, inflamed spots fell modestly by 8-12 weeks, less than with antibiotics.",c:"#3D7A52",i:"🎯"}
-],ev:"Limited (inflamed acne)",tip:"Take with food if it upsets your stomach. Don't exceed 40mg a day long-term unless a doctor advises it."},
+],ev:"Limited (inflamed acne)",tip:"Take with food if it upsets your stomach. Long term, stay within the upper limit (25mg a day in Europe, 40mg in the US) unless a doctor advises more."},
 
 spf:{name:"Daily Sunscreen (SPF 30+)",cat:"Photoprotection",phases:[
 {w:0,e:1,l:"Immediate UV protection",d:"Protects from the moment it's on, if you use enough.",c:"#3D7A52",i:"🛡️"},
 {w:4,e:12,l:"Pigmentation fading",d:"With less UV, existing dark spots may slowly fade as pigmented cells shed.",c:"#A68A30",i:"✨"},
 {w:12,e:52,l:"Less ageing over years",d:"In a 4.5-year trial, daily users showed no detectable increase in skin ageing.",c:"#3D7A52",i:"💎"}
-],ev:"Strong (prevents photoageing and skin cancer)",tip:"Reapply about every 2 hours outdoors. It has the strongest evidence of any anti-ageing step."}
+],ev:"Moderate (photoageing and some skin cancers; one large trial each)",tip:"Reapply about every 2 hours outdoors. It is the best-tested way to prevent sun-related ageing."}
 };
 
 var ITEMS=Object.keys(TL).map(function(id){return {id:id,name:TL[id].name,cat:TL[id].cat}});

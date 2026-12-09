@@ -54,11 +54,11 @@ key_studies: |
 
   **Amin et al. (2025):** Meta-analysis of 7 randomised trials. Oral hyaluronic acid significantly improved skin hydration, elasticity and wrinkle depth, but not firmness, wrinkle volume or water loss. The authors called for larger, more robust trials because of small samples and differences between studies. (*Journal of Drugs in Dermatology*)
 timeline: "In trials, improvements in skin moisture appeared within 6 weeks, and wrinkle differences from about 8 weeks. Give it at least 8–12 weeks before judging, and stop if you see no difference."
-reviewed: 2026-12-08
+reviewed: 2026-12-09
 evidence:
   - outcome: "Skin hydration"
     grade: moderate
-    note: "Consistent results in several randomised trials, but they are small, short, mostly in Asian adults, and several were run by manufacturers."
+    note: "A 2025 meta-analysis of 7 small randomised trials found better skin moisture. The trials are short, mostly in Asian adults, and several were run by manufacturers; no analysis has yet checked whether the benefit holds in independently funded trials."
     refs: [kawada2015, hsu2021, amin2025]
   - outcome: "Wrinkles"
     grade: limited

@@ -18,6 +18,7 @@
     {{ partial "page-explainers.html" . }}
 
     {{ partial "evidence-table.html" . }}
+    {{ if .Params.evidence }}{{ partial "play/test-yourself.html" "hilo" }}{{ end }}
 
     {{ with .Params.best_use_cases }}
     <div class="detail-section reveal" id="how-to-use">

@@ -1,6 +1,6 @@
 ---
 date: 2026-12-05
-reviewed: 2026-12-05
+reviewed: 2026-12-09
 title: "Mineral vs Chemical Sunscreen"
 seo_title: "Mineral vs Chemical Sunscreen: Which Is Better and Safer?"
 description: "Zinc oxide and titanium dioxide versus organic filters like avobenzone. How they really work, what the absorption studies mean, and which suits your skin."
@@ -22,7 +22,7 @@ references: [green2011, hughes2013, abdelazim2025a, cole2016, matta2020, abdelaz
 <div class="detail-section">
 <h2 class="detail-section__title">Overview</h2>
 <div class="detail-section__body">
-<p>Daily <a href="/ingredients/sunscreen/">sunscreen</a> use has strong evidence: in long-term randomised trials it reduced skin ageing and skin cancer.<sup class="cite"><a href="#ref-1">1</a>,<a href="#ref-2">2</a></sup> Those trials tested sunscreen in general, not mineral against chemical.</p>
+<p>Daily <a href="/ingredients/sunscreen/">sunscreen</a> use is backed by a large, long-term randomised trial in Australia, in which it reduced skin ageing and some skin cancers.<sup class="cite"><a href="#ref-1">1</a>,<a href="#ref-2">2</a></sup> Those trials tested sunscreen in general, not mineral against chemical.</p>
 <p><strong>Mineral</strong> (or "physical", "inorganic") sunscreens use zinc oxide and/or titanium dioxide. <strong>Chemical</strong> (or "organic") sunscreens use carbon-based filters such as avobenzone, octocrylene or newer filters. Many products combine both.<sup class="cite"><a href="#ref-3">3</a></sup> The popular idea that mineral filters sit on top and "reflect" UV while chemical filters "absorb" it is mostly wrong: zinc oxide and titanium dioxide reflect only about 4 to 5% of UV light and protect mainly by absorbing it.<sup class="cite"><a href="#ref-4">4</a></sup></p>
 </div>
 </div>
@@ -33,7 +33,7 @@ references: [green2011, hughes2013, abdelazim2025a, cole2016, matta2020, abdelaz
 </thead>
 <tbody>
 <tr><td>Best for</td><td>Sensitive or allergy-prone skin; melasma (if tinted)</td><td>Everyday wear under make-up; darker skin tones that dislike a white cast</td></tr>
-<tr><td>Evidence it protects</td><td><span class="badge badge--evidence-strong">Strong</span> for sunscreen in general<sup class="cite"><a href="#ref-1">1</a>,<a href="#ref-2">2</a></sup></td><td><span class="badge badge--evidence-strong">Strong</span> for sunscreen in general<sup class="cite"><a href="#ref-1">1</a>,<a href="#ref-2">2</a></sup></td></tr>
+<tr><td>Evidence it protects</td><td><span class="badge badge--evidence-moderate">Moderate</span> for sunscreen in general (photoageing and some skin cancers, from one large trial)<sup class="cite"><a href="#ref-1">1</a>,<a href="#ref-2">2</a></sup></td><td><span class="badge badge--evidence-moderate">Moderate</span> for sunscreen in general (photoageing and some skin cancers, from one large trial)<sup class="cite"><a href="#ref-1">1</a>,<a href="#ref-2">2</a></sup></td></tr>
 <tr><td>Head-to-head outcome trials</td><td colspan="2">None: no trial compares skin cancer or ageing outcomes between the two types</td></tr>
 <tr><td>How it works</td><td>Mostly absorbs UV; reflects only a little<sup class="cite"><a href="#ref-4">4</a></sup></td><td>Absorbs UV</td></tr>
 <tr><td>Allergy risk</td><td>No allergic reactions reported in a 2023 review<sup class="cite"><a href="#ref-7">7</a></sup></td><td>Uncommon; oxybenzone is the most frequent culprit<sup class="cite"><a href="#ref-7">7</a></sup></td></tr>

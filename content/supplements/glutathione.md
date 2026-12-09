@@ -58,7 +58,7 @@ key_studies: |
 
   **Davids et al. (2016):** Review finding no studies of IV glutathione for skin lightening or of its long-term safety, and urging regulators to act. (*South African Medical Journal*)
 timeline: "In the oral trials, small changes in melanin readings appeared within 4–12 weeks. Effects are expected to fade after stopping, as blood levels return to baseline within about a month."
-reviewed: 2026-12-05
+reviewed: 2026-12-09
 evidence:
   - outcome: "Skin lightening (oral)"
     grade: limited
@@ -72,7 +72,7 @@ evidence:
     grade: against
     note: "No good evidence of benefit, no long-term safety data, and official warnings against use."
     refs: [sarkar2025, davids2016, sonthalia2016]
-references: [arjinpathana2012, weschawalit2017, richie2015, dilokthornsakul2019, sarkar2025, sonthalia2016, davids2016]
+references: [arjinpathana2012, weschawalit2017, richie2015, dilokthornsakul2019, sarkar2025, sonthalia2016, davids2016, inquirer2019glutathione]
 safety:
   pregnancy: "There are not enough safety data. Avoid glutathione supplements, and especially injections, in pregnancy and breastfeeding."
   medications: "Interactions have not been well studied. Tell your doctor or pharmacist if you take it, especially if you take regular prescription medicines."

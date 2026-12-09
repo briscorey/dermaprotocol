@@ -1,0 +1,12 @@
+{{- /* Today's 10 for Mix or Not?: dict "data" (partial mix-data) "day" N -> slice of rows.
+  Same rule as dayRound() in static/js/play-mix.js: 1-3 red, 2-3 amber, the rest green, each taken
+  in order from its md5-sorted list starting at a day-based offset. */ -}}
+{{- $D := .data -}}{{- $d := .day -}}
+{{- $nr := add 1 (mod $d 3) -}}{{- $na := add 2 (mod $d 2) -}}
+{{- $spec := slice (dict "k" "r" "n" $nr "step" 2) (dict "k" "a" "n" $na "step" 3) (dict "k" "g" "n" (sub 10 (add $nr $na)) "step" 5) -}}
+{{- $out := slice -}}
+{{- range $spec -}}
+  {{- $L := index $D .k -}}{{- $len := len $L -}}{{- $start := mul $d .step -}}
+  {{- range $j := seq 0 (sub .n 1) }}{{ $out = $out | append (index $L (mod (add $start $j) $len)) }}{{ end -}}
+{{- end -}}
+{{- return $out -}}

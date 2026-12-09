@@ -127,3 +127,10 @@ No retractions or expressions of concern. Every PMID resolves to the paper the e
 | `yee2020` | PMID 32860489 | Meta-Analysis | OK |
 | `zhou2021` | PMID 34578794 | Meta-Analysis | OK |
 | `zundell2025` | PMID 40196953 | Systematic Review | OK |
+
+## Decisions made 2026-12-09
+
+1. **`sidbury2023`:** type `Guideline` → `Practice Guideline`. It is the AAD "Guidelines of care" series (GRADE recommendations), labelled the same way as `reynolds2024`, so the snapshot ranks it as a clinical guideline.
+2. **`michaelsson1977`:** type `Double-blind trial` → `Randomized Controlled Trial`, matching PubMed (PMID 145237, verified).
+3. **`reynolds2024` erratum (PMID 41999378):** PubMed has no abstract for the correction, so its content is still unknown. Left for the owner to check the full text.
+4. **`weiss1988` errata:** not checked (need full text); left for the owner.

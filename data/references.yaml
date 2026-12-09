@@ -661,7 +661,7 @@ sidbury2023:
   journal: J Am Acad Dermatol
   pmid: '36641009'
   title: Guidelines of care for the management of atopic dermatitis in adults with topical therapies
-  type: Guideline
+  type: Practice Guideline
   year: 2023
 vanzuuren2017:
   authors: van Zuuren EJ, et al.
@@ -962,7 +962,7 @@ griffiths1993:
   journal: N Engl J Med
   pmid: '8336752'
   title: Restoration of collagen formation in photodamaged human skin by tretinoin (retinoic acid)
-  type: Randomized Controlled Trial
+  type: Comparative Study
   year: 1993
 uitto2008:
   authors: Uitto J
@@ -1433,7 +1433,7 @@ michaelsson1977:
   journal: Br J Dermatol
   pmid: '145237'
   title: A double-blind study of the effect of zinc and oxytetracycline in acne vulgaris
-  type: Double-blind trial
+  type: Randomized Controlled Trial
   year: 1977
 cunliffe1979:
   authors: Cunliffe WJ, Burke B, Dodman B, Gould DJ
@@ -1727,3 +1727,35 @@ efsa2020astaxanthin:
   title: Safety of astaxanthin for its use as a novel food in food supplements
   type: Scientific opinion
   year: 2020
+# --- added by grade-decisions 2026-12-09 ---
+cunliffe2002:
+  authors: Cunliffe WJ, Holland KT, Bojar R, Levy SF
+  doi: 10.1016/s0149-2918(02)80023-6
+  journal: Clin Ther
+  pmid: '12182256'
+  title: A randomized, double-blind comparison of a clindamycin phosphate/benzoyl peroxide gel formulation and a matching clindamycin gel with respect to microbiologic activity and clinical efficacy in the topical treatment of acne vulgaris
+  type: Randomized Controlled Trial
+  year: 2002
+boyd1995:
+  authors: Boyd AS, Naylor M, Cameron GS, Pearse AD, Gaskell SA, Neldner KH
+  doi: 10.1016/0190-9622(95)90284-8
+  journal: J Am Acad Dermatol
+  pmid: '7490363'
+  title: The effects of chronic sunscreen use on the histologic changes of dermatoheliosis
+  type: Randomized Controlled Trial
+  year: 1995
+bellemere2009:
+  authors: Bellemère G, Stamatas GN, Bruère V, Bertin C, Issachar N, Oddos T
+  doi: 10.1159/000231525
+  journal: Skin Pharmacol Physiol
+  pmid: '19648781'
+  title: 'Antiaging action of retinol: from molecular to clinical'
+  type: Randomized Controlled Trial
+  year: 2009
+inquirer2019glutathione:
+  authors: Philippine Daily Inquirer
+  journal: Inquirer.net (8 July 2019), reporting the Philippines FDA advisory of 5 July 2019
+  title: FDA warns public vs injectable glutathione for skin lightening
+  type: News report
+  url: https://newsinfo.inquirer.net/1139305/fda-warns-public-vs-injectable-glutathione-for-skin-lightening/
+  year: 2019

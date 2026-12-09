@@ -3,10 +3,10 @@ date: 2026-03-18
 title: "Salicylic Acid (BHA)"
 seo_title: "Salicylic Acid (BHA) for Blackheads and Pores: What It Does"
 description: "The oil-soluble exfoliant that penetrates pores. A go-to over-the-counter option for blackheads and oily skin."
-seo_description: "Salicylic acid (BHA) is an oil-soluble exfoliant that gets into pores: moderate evidence for blackheads and whiteheads, limited for inflamed acne."
+seo_description: "Salicylic acid (BHA) is an oil-soluble exfoliant that gets into pores: limited evidence for blackheads and whiteheads and for inflamed acne."
 category: "Beta Hydroxy Acid"
-summary: "Salicylic acid is the beta hydroxy acid (BHA) used in skincare and a common over-the-counter treatment for blackheads, conditionally recommended in acne guidelines. It is lipophilic (oil-soluble), so it can penetrate into pores to dissolve sebum plugs and dead cell buildup. It has moderate evidence for comedonal acne (blackheads, whiteheads) and limited evidence for inflammatory acne."
-evidence_strength: "moderate"
+summary: "Salicylic acid is the beta hydroxy acid (BHA) used in skincare and a common over-the-counter treatment for blackheads, conditionally recommended in acne guidelines. It is lipophilic (oil-soluble), so it can penetrate into pores to dissolve sebum plugs and dead cell buildup. Its evidence is limited: it is widely used and guideline-recommended for blackheads and whiteheads, but the trials behind it are small and low certainty, and its evidence for inflamed acne is weaker still."
+evidence_strength: "limited"
 tags: ["topical", "acne", "exfoliant"]
 what_it_does: |
   Salicylic acid is a beta hydroxy acid (BHA) with a unique property: it is lipophilic (oil-soluble), allowing it to penetrate into the oil-rich environment of hair follicles and pores. Inside the pore, it dissolves the keratin plugs and sebaceous material that form comedones (blackheads and whiteheads).
@@ -37,11 +37,11 @@ combines_poorly:
   - "Multiple low-pH actives simultaneously"
 timeline: "Blackhead reduction may be visible within 2–4 weeks. Ongoing use is needed to keep results; comedones return when salicylic acid is stopped. Inflammatory acne improvement at 4–8 weeks."
 disclaimer: "This is educational content. For persistent or severe acne, consult a dermatologist. OTC salicylic acid is generally safe but may not be sufficient for all acne types."
-reviewed: 2026-12-08
+reviewed: 2026-12-09
 evidence:
   - outcome: "Blackheads and whiteheads"
-    grade: moderate
-    note: "Recommended in acne guidelines, but with lower-certainty evidence than retinoids or benzoyl peroxide."
+    grade: limited
+    note: "Conditionally recommended in acne guidelines, but a Cochrane review rated the trial evidence low or very low certainty: a few small trials, mostly against other treatments rather than placebo."
     refs: [reynolds2024, liu2020cochrane]
   - outcome: "Inflamed acne"
     grade: limited
@@ -57,15 +57,15 @@ faq:
   - q: "Is salicylic acid a BHA?"
     a: "Yes. Salicylic acid is the beta hydroxy acid (BHA) used in skincare, so \"BHA\" on a label almost always means salicylic acid. Unlike AHAs such as glycolic acid, it is oil-soluble, so it can get into the oily lining of pores."
   - q: "Does salicylic acid remove blackheads?"
-    a: "Yes. It is a common over-the-counter treatment for blackheads, with moderate evidence: it dissolves the plug of oil and dead cells inside the pore. Reduction is often visible in 2–4 weeks, but blackheads return if you stop, so it needs ongoing use."
+    a: "Yes. It is a common over-the-counter treatment for blackheads, though the evidence is limited (small, low-certainty trials): it dissolves the plug of oil and dead cells inside the pore. Reduction is often visible in 2–4 weeks, but blackheads return if you stop, so it needs ongoing use."
   - q: "What concentration of salicylic acid works best for blackheads?"
     a: "0.5–2%, the standard over-the-counter range; 2% is the usual maximum and there is no need to go higher at home. Once a day is usually enough, and a few times a week is a sensible start if your skin is dry or sensitive."
   - q: "Does salicylic acid help with whiteheads?"
-    a: "Yes. Whiteheads (closed comedones) are the same kind of pore blockage as blackheads, and salicylic acid has moderate evidence for both. Like blackheads, they improve over weeks of regular use and come back if you stop."
+    a: "Yes. Whiteheads (closed comedones) are the same kind of pore blockage as blackheads, and salicylic acid is used for both, with limited evidence. Like blackheads, they improve over weeks of regular use and come back if you stop."
   - q: "Is salicylic acid good for pores?"
     a: "Yes, for the look of them. By clearing the oil and debris inside pores it can make them look smaller, which is why it suits oily, congested skin, but it cannot change the actual size of a pore."
   - q: "What does salicylic acid do for acne?"
-    a: "It unclogs pores, so it works best on blackheads and whiteheads (moderate evidence); its evidence for red, inflamed spots is limited. Benzoyl peroxide and adapalene are stronger for inflamed acne, and deep cystic acne needs a doctor."
+    a: "It unclogs pores, so it is aimed at blackheads and whiteheads; its evidence is limited for those and for red, inflamed spots. Benzoyl peroxide and adapalene are stronger for inflamed acne, and deep cystic acne needs a doctor."
   - q: "What is salicylic acid good for?"
     a: "Mainly blackheads, whiteheads, oily and congested skin, and visible pores. It is also used for body acne on the back and chest and for rough, bumpy skin (keratosis pilaris), but it is a weaker choice for inflamed spots and very dry or sensitive skin."
   - q: "Is salicylic acid an exfoliant?"

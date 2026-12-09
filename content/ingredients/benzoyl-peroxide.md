@@ -11,12 +11,12 @@ tags: ["topical", "acne", "antibacterial"]
 what_it_does: |
   Benzoyl peroxide is an oxidising agent that generates free radicals on contact with skin, which destroy *Cutibacterium acnes* bacteria (the primary bacterial contributor to inflammatory acne). It also has mild comedolytic (pore-unclogging) and anti-inflammatory properties.
 
-  Its most important advantage over topical antibiotics (clindamycin, erythromycin) is that bacteria cannot develop resistance to its oxidising mechanism. For this reason, dermatological guidelines recommend combining benzoyl peroxide with any topical antibiotic to prevent resistance, and many dermatologists prefer benzoyl peroxide monotherapy for mild-to-moderate acne.
+  Its most important advantage over topical antibiotics (clindamycin, erythromycin) is that bacteria cannot develop resistance to its oxidising mechanism. For this reason, dermatological guidelines recommend combining benzoyl peroxide with any topical antibiotic to reduce resistance, and many dermatologists prefer benzoyl peroxide monotherapy for mild-to-moderate acne.
 
   In an older set of controlled studies, 2.5% cleared inflamed spots as well as 5% and 10%, with less irritation than 10%. This is one of the few cases where less is genuinely more.
 best_use_cases:
   - "Inflammatory acne (papules, pustules)"
-  - "Combined with topical antibiotics to prevent resistance"
+  - "Combined with topical antibiotics to reduce resistance"
   - "Short-contact therapy for sensitive skin (apply 5–10 min, then rinse)"
   - "Body acne (back, chest; wash formulations)"
   - "Maintenance therapy after acne clearance"
@@ -30,7 +30,7 @@ common_mistakes:
   - "Applying too much: a thin layer is sufficient"
   - "Neglecting short-contact therapy option for sensitive skin"
 combines_well:
-  - "Topical clindamycin (prevents antibiotic resistance — the standard combination)"
+  - "Topical clindamycin (reduces antibiotic resistance; the standard combination)"
   - "Niacinamide (for oil control and barrier support)"
   - "Adapalene (prescription combination — FDA-approved fixed-dose product exists)"
 combines_poorly:
@@ -39,7 +39,7 @@ combines_poorly:
   - "AHA/BHA exfoliants in the same step (irritation stacking)"
 timeline: "Bacterial reduction begins within days. Visible improvement in inflammatory lesions typically at 2–4 weeks. Optimal results at 6–8 weeks. Continued use is recommended for maintenance."
 disclaimer: "This is educational content. For moderate-to-severe acne or if OTC treatment is insufficient after 8–12 weeks, consult a dermatologist."
-reviewed: 2026-12-08
+reviewed: 2026-12-09
 evidence:
   - outcome: "Acne (inflamed spots)"
     grade: strong
@@ -48,10 +48,10 @@ evidence:
     grade: strong
     refs: [reynolds2024, dreno2022]
   - outcome: "Reducing antibiotic resistance when used with antibiotics"
-    grade: strong
-    note: "Guidelines advise always pairing topical or oral antibiotics for acne with benzoyl peroxide."
-    refs: [reynolds2024]
-references: [reynolds2024, mavranezouli2022, dreno2022, mills1986, fdabenzene2025, ly2023]
+    grade: moderate
+    note: "Guidelines advise always pairing topical or oral antibiotics for acne with benzoyl peroxide. The trial evidence is small and measures resistant bacteria on the skin rather than treatment failure: in a 16-week trial of 79 people, clindamycin-resistant bacteria fell with a clindamycin and benzoyl peroxide gel but rose with clindamycin alone."
+    refs: [reynolds2024, cunliffe2002]
+references: [reynolds2024, mavranezouli2022, dreno2022, mills1986, fdabenzene2025, ly2023, cunliffe2002]
 safety:
   pregnancy: "Often considered acceptable in pregnancy and breastfeeding because very little is absorbed, but check with your doctor or midwife first."
   conditions: "Very dry, eczema-prone or sensitive skin. It bleaches hair, towels, pillowcases and clothes."

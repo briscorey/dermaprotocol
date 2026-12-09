@@ -19,7 +19,7 @@ how_to:
 - '[PM] Retinol.'
 - '[AM] Moisturiser, then SPF 30+ as the last step.'
 - Reapply if you are outside for long periods.
-why: Daily sunscreen has strong evidence for preventing sun damage and signs of ageing.<sup class="cite"><a href="#ref-1">1</a></sup> Retinoids can make skin more sun-sensitive, and protecting it stops sun damage undoing what retinol does.<sup class="cite"><a href="#ref-2">2</a></sup>
+why: In a long randomised trial, daily sunscreen slowed visible skin ageing (moderate evidence, as it is one main trial).<sup class="cite"><a href="#ref-1">1</a></sup> Retinoids can make skin more sun-sensitive, and protecting it stops sun damage undoing what retinol does.<sup class="cite"><a href="#ref-2">2</a></sup>
 watch_out:
 - Don't use retinol, retinal, adapalene or tretinoin if you are pregnant or trying to conceive.
 evidence_note: No trial has tested this exact pair. The advice is based on how each ingredient works and on irritation seen with each one alone.

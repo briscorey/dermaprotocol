@@ -1,6 +1,6 @@
 ---
 date: '2026-12-04'
-reviewed: '2026-12-08'
+reviewed: '2026-12-09'
 weight: 4
 title: Best Ingredients for Oily Skin
 seo_title: 'Best Ingredients for Oily Skin: What Really Reduces Shine'
@@ -23,7 +23,7 @@ faq:
 - q: What ingredient reduces oil on the face?
   a: Over the counter, niacinamide may reduce shine a little, but the evidence is limited. Prescription isotretinoin reduces oil the most; in women, anti-androgen hormonal treatments prescribed by a doctor are another option.
 - q: Is salicylic acid good for oily skin?
-  a: Yes, for the pores. It is oil-soluble, so it helps keep oily, congested pores clear, with moderate evidence for blackheads and whiteheads. It doesn't stop oil being made.
+  a: Yes, for the pores. It is oil-soluble, so it helps keep oily, congested pores clear, though the evidence for blackheads and whiteheads is limited. It doesn't stop oil being made.
 - q: Should oily skin skip moisturiser?
   a: No. A light, fragrance-free moisturiser helps the barrier, especially if you use acids or retinoids, and doesn't make skin oilier.
 related:

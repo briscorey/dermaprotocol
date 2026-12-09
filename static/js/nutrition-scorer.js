@@ -6,7 +6,8 @@ var NUTS={
   vitD:{name:"Vitamin D",unit:"IU",daily:600,skin:"Promotes keratinocyte differentiation and barrier formation.",foods:"Fatty fish, egg yolks, mushrooms, fortified foods"},
   vitE:{name:"Vitamin E",unit:"mg",daily:15,skin:"Fat-soluble antioxidant protecting cell membranes from lipid peroxidation.",foods:"Almonds, sunflower seeds, avocado, hazelnuts, olive oil"},
   zinc:{name:"Zinc",unit:"mg",daily:11,skin:"Supports wound healing, immune function, anti-inflammatory effects.",foods:"Oysters, beef, pumpkin seeds, lentils, chickpeas"},
-  omega3:{name:"Omega-3 (EPA+DHA)",unit:"mg",daily:1000,skin:"May reduce inflammation and help dry skin (limited evidence). Plant foods give ALA, only a little of which the body turns into EPA and DHA.",foods:"Salmon, mackerel, sardines, walnuts, chia seeds"},
+  omega3:{name:"Omega-3 EPA+DHA (oily fish)",unit:"mg",daily:250,skin:"The long-chain omega-3s found in fish. They may reduce inflammation and help dry skin (limited evidence). Target: 250 mg a day, the EU adequate intake. Plant foods do not count here.",foods:"Salmon, mackerel, sardines, trout; algae oil if you eat no fish"},
+  ala:{name:"Omega-3 ALA (plants)",unit:"mg",daily:1100,skin:"The plant omega-3. The body turns only a small share of ALA into EPA and very little into DHA, so it is scored separately and does not replace oily fish. Target: about 1.1 g a day (EU adequate intake of 0.5% of energy, on a 2,000 kcal diet).",foods:"Walnuts, chia seeds, ground flaxseed, rapeseed oil"},
   selenium:{name:"Selenium",unit:"mcg",daily:55,skin:"Needed for antioxidant enzymes (selenoproteins). Too much is harmful: keep Brazil nuts to a few a day.",foods:"Brazil nuts (1-2 daily), tuna, eggs, sunflower seeds"},
   copper:{name:"Copper",unit:"mg",daily:0.9,skin:"Required for melanin synthesis, collagen crosslinking, antioxidant defence.",foods:"Dark chocolate, cashews, liver, mushrooms, sesame seeds"},
   silicon:{name:"Silicon",unit:"mg",daily:25,skin:"Found in connective tissue; no official intake target, and evidence for skin is limited.",foods:"Oats, barley, rice, green beans, bananas"},
@@ -18,7 +19,7 @@ var FOODS=[
   {id:"strawberries",name:"Strawberries",cat:"Fruits",portion:"1 cup (150g)",n:{vitC:89,polyphenols:18,vitE:0.4}},
   {id:"oranges",name:"Orange",cat:"Fruits",portion:"1 medium",n:{vitC:70,polyphenols:8,vitA:14}},
   {id:"kiwi",name:"Kiwi",cat:"Fruits",portion:"1 medium",n:{vitC:64,vitE:1,vitA:3}},
-  {id:"avocado",name:"Avocado",cat:"Fruits",portion:"½ avocado",n:{vitE:2.1,omega3:80,vitC:5,copper:0.1,protein:2}},
+  {id:"avocado",name:"Avocado",cat:"Fruits",portion:"½ avocado",n:{vitE:2.1,ala:80,vitC:5,copper:0.1,protein:2}},
   {id:"mango",name:"Mango",cat:"Fruits",portion:"1 cup sliced",n:{vitA:89,vitC:60,vitE:1.5,polyphenols:10}},
   {id:"redgrapes",name:"Red grapes",cat:"Fruits",portion:"1 cup",n:{polyphenols:22,vitC:4,copper:0.1}},
   {id:"banana",name:"Banana",cat:"Fruits",portion:"1 medium",n:{silicon:5,vitC:10,protein:1.3}},
@@ -46,11 +47,11 @@ var FOODS=[
   {id:"lentils",name:"Lentils",cat:"Protein",portion:"1 cup cooked",n:{protein:18,zinc:2.5,copper:0.5,selenium:6,silicon:3}},
   {id:"brazilnuts",name:"Brazil nuts",cat:"Nuts & Seeds",portion:"2 nuts",n:{selenium:137,vitE:1.6,zinc:0.8,copper:0.3,protein:2.7}},
   {id:"almonds",name:"Almonds",cat:"Nuts & Seeds",portion:"28g (23 almonds)",n:{vitE:7.3,zinc:0.9,copper:0.3,protein:6,polyphenols:5}},
-  {id:"walnuts",name:"Walnuts",cat:"Nuts & Seeds",portion:"28g (14 halves)",n:{omega3:2500,copper:0.4,polyphenols:8,protein:4}},
+  {id:"walnuts",name:"Walnuts",cat:"Nuts & Seeds",portion:"28g (14 halves)",n:{ala:2500,copper:0.4,polyphenols:8,protein:4}},
   {id:"pumpkinseeds",name:"Pumpkin seeds",cat:"Nuts & Seeds",portion:"28g",n:{zinc:2.2,vitE:0.6,copper:0.4,protein:7,selenium:3}},
   {id:"sunflowerseeds",name:"Sunflower seeds",cat:"Nuts & Seeds",portion:"28g",n:{vitE:7.4,selenium:19,copper:0.5,zinc:1.4,protein:5}},
-  {id:"chiaseeds",name:"Chia seeds",cat:"Nuts & Seeds",portion:"2 tbsp",n:{omega3:4000,zinc:1,protein:4,selenium:8}},
-  {id:"flaxseed",name:"Flaxseed (ground)",cat:"Nuts & Seeds",portion:"2 tbsp",n:{omega3:3200,copper:0.2,selenium:4,protein:3}},
+  {id:"chiaseeds",name:"Chia seeds",cat:"Nuts & Seeds",portion:"2 tbsp",n:{ala:4000,zinc:1,protein:4,selenium:8}},
+  {id:"flaxseed",name:"Flaxseed (ground)",cat:"Nuts & Seeds",portion:"2 tbsp",n:{ala:3200,copper:0.2,selenium:4,protein:3}},
   {id:"cashews",name:"Cashews",cat:"Nuts & Seeds",portion:"28g",n:{copper:0.6,zinc:1.6,selenium:3,protein:5}},
   {id:"oats",name:"Oats (rolled)",cat:"Grains",portion:"½ cup dry",n:{silicon:8,zinc:1.5,selenium:7,protein:5,copper:0.1}},
   {id:"brownrice",name:"Brown rice",cat:"Grains",portion:"1 cup cooked",n:{silicon:5,selenium:12,zinc:0.8,protein:5}},
@@ -58,7 +59,7 @@ var FOODS=[
   {id:"greentea",name:"Green tea",cat:"Beverages",portion:"2 cups",n:{polyphenols:35}},
   {id:"matcha",name:"Matcha",cat:"Beverages",portion:"1 tsp in water",n:{polyphenols:40,vitC:2}},
   {id:"darkchoc",name:"Dark chocolate (70%+)",cat:"Other",portion:"30g",n:{copper:0.5,polyphenols:20,zinc:1}},
-  {id:"oliveoil",name:"Extra virgin olive oil",cat:"Other",portion:"2 tbsp",n:{vitE:2,polyphenols:12,omega3:100}},
+  {id:"oliveoil",name:"Extra virgin olive oil",cat:"Other",portion:"2 tbsp",n:{vitE:2,polyphenols:12,ala:100}},
   {id:"turmeric",name:"Turmeric",cat:"Other",portion:"1 tsp",n:{polyphenols:15}},
   {id:"bonebroth",name:"Bone broth",cat:"Other",portion:"1 cup",n:{protein:10,silicon:4,copper:0.1}},
   {id:"collagenpowder",name:"Collagen peptides",cat:"Other",portion:"10g scoop",n:{protein:9}}
@@ -140,12 +141,12 @@ function score(){
   if(gaps.length>0){
     h+='<div style="padding:20px;background:var(--bg-card);border:1.5px solid var(--border-light);border-radius:16px;margin-bottom:16px"><h3 style="font-size:13px;font-weight:600;margin-bottom:8px">Supplement Considerations</h3><p style="font-size:12px;color:var(--text-secondary);margin-bottom:10px">When diet alone doesn\'t cover these gaps:</p>';
     if(gaps.indexOf('vitD')>=0)h+='<p style="font-size:12px;color:var(--text-secondary);margin-bottom:6px">• <strong>Vitamin D3</strong> (1,000–2,000 IU) — if you get little sun, have darker skin or it is winter</p>';
-    if(gaps.indexOf('omega3')>=0)h+='<p style="font-size:12px;color:var(--text-secondary);margin-bottom:6px">• <strong>Omega-3</strong> (1–2g EPA+DHA) — take with a fat-containing meal</p>';
-    if(gaps.indexOf('zinc')>=0)h+='<p style="font-size:12px;color:var(--text-secondary);margin-bottom:6px">• <strong>Zinc</strong> (15–30mg) — picolinate or bisglycinate for absorption</p>';
+    if(gaps.indexOf('omega3')>=0)h+='<p style="font-size:12px;color:var(--text-secondary);margin-bottom:6px">• <strong>Omega-3 EPA+DHA</strong>: oily fish is the main food source. If you eat no fish, an algae-oil supplement provides EPA and DHA; plant ALA (walnuts, chia, flax) is not a substitute. Above 1g a day, supplements raise the risk of an irregular heartbeat (atrial fibrillation).</p>';
+    if(gaps.indexOf('zinc')>=0)h+='<p style="font-size:12px;color:var(--text-secondary);margin-bottom:6px">• <strong>Zinc</strong>: food first (meat, shellfish, seeds, lentils). If you supplement, keep the total from all sources within the upper limit: 25mg a day in Europe, 40mg in the US</p>';
     if(gaps.indexOf('selenium')>=0)h+='<p style="font-size:12px;color:var(--text-secondary);margin-bottom:6px">• <strong>Selenium</strong> — 1–2 Brazil nuts daily covers your requirement</p>';
     if(gaps.indexOf('vitC')>=0)h+='<p style="font-size:12px;color:var(--text-secondary);margin-bottom:6px">• <strong>Vitamin C</strong> — add peppers, kiwi, or citrus before supplementing</p>';
     if(gaps.indexOf('vitE')>=0)h+='<p style="font-size:12px;color:var(--text-secondary);margin-bottom:6px">• <strong>Vitamin E</strong> — a handful of almonds provides ~50% daily needs</p>';
-    if(gaps.indexOf('protein')>=0)h+='<p style="font-size:12px;color:var(--text-secondary);margin-bottom:6px">• <strong>Collagen peptides</strong> (5–10g) — moderate evidence for skin hydration</p>';
+    if(gaps.indexOf('protein')>=0)h+='<p style="font-size:12px;color:var(--text-secondary);margin-bottom:6px">• <strong>Protein</strong>: eggs, fish, yoghurt, beans, lentils or tofu. Collagen powder counts as protein, but its own evidence for skin is limited</p>';
     h+='<p style="font-size:11px;color:var(--text-muted);margin-top:10px;font-style:italic">Prioritise food first. Supplements are complementary.</p></div>';
   }
   h+='<div style="text-align:center;margin-top:16px"><button onclick="window._nsReset()" style="padding:10px 28px;background:transparent;border:1.5px solid var(--border-light);border-radius:100px;font-size:13px;font-weight:600;cursor:pointer;color:var(--text-secondary);font-family:var(--font-body)">Start Over</button></div>';

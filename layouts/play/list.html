@@ -1,0 +1,61 @@
+{{ define "main" }}
+{{- /* /play/ hub: two games plus honest "coming soon" teasers. Counts come from the same data the games use. */ -}}
+{{- $D := partialCached "play/mix-data.html" . "mix" -}}
+{{- $C := partialCached "play/hilo-data.html" . "hilo" -}}
+{{- $nMix := add (add (len $D.g) (len $D.a)) (len $D.r) -}}
+<div class="hero-v3 bf-hero tool-hero pl-hero">
+  <div class="container--narrow">
+    <span class="fam-tab"><span class="fam-tab__ico">{{ partial "icon.html" "check" }}</span>Play</span>
+    <h1 class="display display--lg">Quick puzzles, <span class="bf-hl" style="--c:var(--pl-pink)">real evidence</span></h1>
+    <p class="body body--lg" style="margin-top:var(--sp-3)">Two-minute games built only from our fact-checked pages. A new daily round each day, no sign-up, no timers, and every answer links to the evidence.</p>
+  </div>
+</div>
+<div class="section--sm">
+  <div class="container--narrow">
+    <ul class="pl-hub">
+      <li class="pl-hub__card" style="--c:var(--pl-green)">
+        <a href="/play/mix-or-not/">
+          <span class="pl-hub__ico" aria-hidden="true"><i class="pl-dot pl-dot--green">✓</i><i class="pl-dot pl-dot--amber">!</i><i class="pl-dot pl-dot--red">✕</i></span>
+          <span class="pl-hub__t">Mix or Not?</span>
+          <span class="pl-hub__d">Sort 10 ingredient pairs into green, amber or red. {{ $nMix }} pairs from our Can I mix…? data.</span>
+          <span class="pl-hub__go">Play today's 10 <span aria-hidden="true">→</span></span>
+        </a>
+      </li>
+      <li class="pl-hub__card" style="--c:var(--pl-yellow)">
+        <a href="/play/higher-or-lower/">
+          <span class="pl-hub__ico" aria-hidden="true"><i class="pl-bar" style="--h:90%;--b:var(--m-strong)"></i><i class="pl-bar" style="--h:60%;--b:var(--m-moderate)"></i><i class="pl-bar" style="--h:35%;--b:var(--m-limited)"></i></span>
+          <span class="pl-hub__t">Higher or Lower: Evidence</span>
+          <span class="pl-hub__d">Which claim has stronger evidence? {{ len $C }} graded claims from our ingredient and supplement pages.</span>
+          <span class="pl-hub__go">Start a run <span aria-hidden="true">→</span></span>
+        </a>
+      </li>
+      <li class="pl-hub__card pl-hub__card--soon" style="--c:var(--pl-purple)">
+        <div>
+          <span class="pl-hub__badge">Coming soon</span>
+          <span class="pl-hub__t">Hype Check</span>
+          <span class="pl-hub__d">A game based on our <a href="/blog/">hype-check articles</a> about trending ingredients. Not ready yet.</span>
+        </div>
+      </li>
+      <li class="pl-hub__card pl-hub__card--soon" style="--c:var(--pl-teal)">
+        <div>
+          <span class="pl-hub__badge">Coming soon</span>
+          <span class="pl-hub__t">Regraded!</span>
+          <span class="pl-hub__d">A game about grades we changed after re-checking the research (see our <a href="/corrections/">corrections log</a>). Not ready yet.</span>
+        </div>
+      </li>
+    </ul>
+
+    <div class="detail-section" id="how-it-works">
+      <h2 class="detail-section__title">How Play works</h2>
+      <div class="detail-section__body">
+        <ul>
+          <li><b>Built from our pages.</b> Every answer comes from data already on the site and fact-checked, and links back to it. Read <a href="/methodology/">how we check the evidence</a>.</li>
+          <li><b>No accounts, no leaderboards, no tracking.</b> Scores are kept only in your browser, and each game has a "Clear my scores" button.</li>
+          <li><b>No pressure.</b> No timers, and missing a day costs nothing. Today's round is the same for everyone and changes once a day.</li>
+        </ul>
+      </div>
+    </div>
+    {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  </div>
+</div>
+{{ end }}

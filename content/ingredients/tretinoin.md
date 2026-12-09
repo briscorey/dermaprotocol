@@ -40,9 +40,9 @@ combines_poorly:
   - "Benzoyl peroxide at the same time (may degrade tretinoin — use AM/PM split)"
   - "Vitamin C at low pH in the same step (potential irritation stacking — use vitamin C in AM)"
   - "Other prescription retinoids (never combine)"
-timeline: "Acne: initial purging weeks 2–6, significant improvement by 8–12 weeks, optimal results at 3–6 months. Anti-ageing: texture improvements at 8–12 weeks, wrinkle reduction at 6–12 months, continued improvement up to 2 years of use. Tretinoin is a long-term commitment: benefits are cumulative and reversible if stopped."
+timeline: "Acne: initial purging weeks 2–6, significant improvement by 8–12 weeks, optimal results at 3–6 months. Anti-ageing: texture improvements at 8–12 weeks, wrinkle reduction at 6–12 months, and benefits can keep building with continued use. Tretinoin is a long-term commitment: benefits are cumulative and reversible if stopped."
 disclaimer: "Tretinoin is a prescription medication. This information is educational. Consult a dermatologist for a prescription, appropriate concentration, and personalised guidance. Do not use in pregnancy."
-reviewed: 2026-12-08
+reviewed: 2026-12-09
 evidence:
   - outcome: "Photoageing (fine wrinkles, roughness, mottled pigment)"
     grade: strong

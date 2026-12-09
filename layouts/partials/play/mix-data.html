@@ -1,0 +1,24 @@
+{{- /* Mix or Not? data, built from data/mix_pairs.json at build time (nothing hand-copied).
+  Only pairs with a definite light (green, amber, red) are playable; "unclear" pairs are left out.
+  The reason is the same "lead" source /can-i-mix/ shows: the /mix/ page if there is one, otherwise the first
+  non-general source in the order Interaction Matrix, Stack Checker, ingredient page.
+  Each light's list is sorted by md5 of the pair key, so the daily round (see dayRound in play-mix.js and
+  partials/play/mix-noscript.html) is stable between builds. Returns dict g/a/r -> slice of dict a, b (names), v (light), w (reason), u (link). */ -}}
+{{- $d := site.Data.mix_pairs -}}
+{{- $out := dict -}}
+{{- range $v := slice "green" "amber" "red" -}}
+  {{- $rows := slice -}}
+  {{- range $pk, $p := $d.pairs -}}{{- if eq $p.v $v -}}
+    {{- $ab := split $pk "|" -}}{{- $a := index $ab 0 -}}{{- $b := index $ab 1 -}}
+    {{- $lead := false -}}
+    {{- range $p.s }}{{ if and (not $lead) (eq .src "mix") }}{{ $lead = . }}{{ end }}{{ end -}}
+    {{- range $src := slice "matrix" "stack" "profile" }}{{ range $p.s }}{{ if and (not $lead) (eq .src $src) (not .generic) }}{{ $lead = . }}{{ end }}{{ end }}{{ end -}}
+    {{- if not $lead }}{{ $lead = index $p.s 0 }}{{ end -}}
+    {{- $why := $lead.text -}}{{- if eq $lead.src "profile" }}{{ $why = printf "%s: %s" $lead.label $lead.text }}{{ end -}}
+    {{- $url := printf "/can-i-mix/?a=%s&b=%s" $a $b -}}{{- if eq $lead.src "mix" }}{{ $url = $lead.url }}{{ end -}}
+    {{- $rows = $rows | append (dict "h" (md5 $pk) "a" (index $d.items $a).n "b" (index $d.items $b).n "v" $v "w" $why "u" $url) -}}
+  {{- end }}{{ end -}}
+  {{- $list := slice }}{{ range sort $rows "h" }}{{ $list = $list | append (dict "a" .a "b" .b "v" .v "w" .w "u" .u) }}{{ end -}}
+  {{- $out = merge $out (dict (substr $v 0 1) $list) -}}
+{{- end -}}
+{{- return $out -}}

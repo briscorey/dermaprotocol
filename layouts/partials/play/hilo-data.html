@@ -1,0 +1,16 @@
+{{- /* Higher or Lower: Evidence data. Every `evidence:` entry (outcome, grade, note) from the ingredient and supplement
+  pages' front matter, read at build time. Sorted by md5 of "title|outcome" so the daily run is stable between builds.
+  Returns a slice of dict i (item), o (outcome), g (grade), n (note), u (page url). */ -}}
+{{- $rows := slice -}}
+{{- range union (where site.RegularPages "Section" "ingredients") (where site.RegularPages "Section" "supplements") -}}
+  {{- $p := . -}}
+  {{- range .Params.evidence -}}
+    {{- /* Risk outcomes (e.g. "Harm from high doses") are left out: their grade measures a danger, not a benefit, so comparing them with benefit claims would mislead. */ -}}
+    {{- if and (in (slice "strong" "moderate" "limited" "emerging" "against") .grade) (not (hasPrefix (lower .outcome) "harm")) -}}
+    {{- $o := .outcome | plainify | htmlUnescape -}}
+    {{- $rows = $rows | append (dict "h" (md5 (printf "%s|%s" $p.Title $o)) "i" $p.Title "o" $o "g" .grade "n" ((.note | default "") | markdownify | plainify | htmlUnescape) "u" $p.RelPermalink) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $out := slice }}{{ range sort $rows "h" }}{{ $out = $out | append (dict "i" .i "o" .o "g" .g "n" .n "u" .u) }}{{ end -}}
+{{- return $out -}}

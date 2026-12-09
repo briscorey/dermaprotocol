@@ -151,3 +151,14 @@ The best-for picks pull each grade live from the ingredient page (`layouts/parti
 
 ## Verification
 `/tmp/hugo --quiet -d /tmp/out-acmp` builds clean. `tools/seo_check.py /tmp/out-acmp` reports 0 errors. The one description outside 120–160 characters was there before this audit and is not on one of my pages. Every inline `#ref-N` on my pages is within its page's reference list.
+
+## Decisions made 2026-12-09
+
+1. **Collagen grade:** already resolved (limited) before this pass. Two stale "moderate" labels were found and fixed in `static/js/protocol-generator.js`, `static/js/timeline-tracker.js`, `static/js/routine-builder.js` and `static/js/nutrition-scorer.js`.
+2. **Retinol photoageing:** kept moderate; Bellemère 2009 added (see ingredients.md decision 5).
+3. **Azelaic acid rosacea outcome:** outcome name kept as "Rosacea (bumps and pustules)" so best-for `o:` keys stay stable; a note on the grade now says the trials used prescription 15% gel and 20% cream and that 10% products have not been tested the same way.
+4. **Rosacea protocol:** already resolved (short answer and brimonidine wording checked; no change).
+5. **`vanzuuren2011`:** already resolved (no page cites it).
+6. **Adapalene photoageing:** now cites `kang2003adapalene` (PMID 12833014, verified: 90 people, 9 months, vehicle-controlled) and `bagatin2018`. Grade kept limited: wrinkles were a retrospective photo assessment in Kang 2003, and Bagatin 2018 is a non-inferiority trial of the 0.3% prescription gel.
+7. **Inline citations on best-for pages:** stylistic; left for the owner.
+8. **Knock-on grade changes:** salicylic acid (limited) and sunscreen photoageing (moderate) changed badges on glycolic-vs-salicylic, salicylic-vs-BPO and mineral-vs-chemical-sunscreen, and prose on the blackheads, oily-skin and fine-lines pages.

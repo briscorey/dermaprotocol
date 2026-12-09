@@ -165,3 +165,16 @@ Not changed after checking: my-routine.js, routine-builder.js, skin-diary.js, co
 - Farrar MD et al. 2015, Am J Clin Nutr, doi:10.3945/ajcn.115.107995 (PMID 26178731).
 - Solomons NW et al. 1979, Am J Clin Nutr, doi:10.1093/ajcn/32.12.2495 (PMID 506973).
 - Sandström B, Cederblad A 1987, Int J Vitam Nutr Res (PMID 3583599).
+
+## Decisions made 2026-12-09
+
+1. **Omega-3 in the nutrition scorer: fixed.** Plant ALA no longer counts as EPA+DHA. The scorer now has two bars: "Omega-3 EPA+DHA (oily fish)", target 250 mg a day (EFSA adequate intake), and "Omega-3 ALA (plants)", target 1,100 mg (EFSA 0.5% of energy on 2,000 kcal). Walnuts, chia, flax, avocado and olive oil now feed ALA only. The gap advice for EPA+DHA now says plant ALA is not a substitute and mentions algae oil and the atrial fibrillation risk above 1 g a day. The page says "12 nutrients". Also removed a stale "collagen: moderate evidence" tip and a 15–30 mg zinc suggestion that could exceed the EU upper level.
+2. **Nutrition targets (US adult-male RDAs, silicon, polyphenol score):** product decision (sex choice or UK/EU values); left for the owner.
+3. **Fragrance allergens (Regulation 2023/1545):** not done. The annex list could not be retrieved from EUR-Lex in this environment, and adding 50+ names without the primary text would risk errors. The page already discloses the gap. Data task for the owner.
+4. **Generator drift:** maintenance; not rerun. `tools/gen_pore_anatomy.py` was edited in step with its partial.
+5. **Combined teacher-notes PDF:** done. `python3 tools/build_teach_pdfs.py --hugo /tmp/hugo` rebuilt all lesson PDFs, including both combined files.
+6. **Corrections-log suggestions:** already added on 2026-12-08.
+7. **weinstein1965, hoath2003:** need full-text reading; left for the owner.
+8. **Reference labels:** `griffiths1993` relabelled Comparative Study (PubMed has no RCT tag and the abstract does not mention randomisation). `bozzo2011`: no change needed; its PMID link works.
+9. **Meal-guide portions:** a full USDA recheck is a data task; left for the owner.
+10. **Label checker grades:** `data/inci.yaml` grades are synced with the pages (salicylic acid moderate → limited; tranexamic acid limited → moderate, which the 8 December TXA regrade had missed).

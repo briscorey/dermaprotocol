@@ -51,7 +51,7 @@ function gen(){
   if(c==='rosacea'||(hi&&beg))am.push({s:"Calming serum",p:"Centella asiatica / madecassoside",n:"Calming and very well tolerated.",e:"Limited"});
   am.push({s:"Moisturiser",p:a.skin_type==='oily'?"Lightweight gel moisturiser":"Ceramide-rich moisturiser",n:"Look for ceramides, cholesterol, fatty acids",e:null});
   var spf=a.sun==='high'?'SPF 50+':'SPF 30+';
-  am.push({s:"Sunscreen",p:(c==='rosacea'||hi?'Mineral sunscreen ':'Broad-spectrum sunscreen ')+spf,n:"Non-negotiable. Highest-impact single step.",e:"Strong"});
+  am.push({s:"Sunscreen",p:(c==='rosacea'||hi?'Mineral sunscreen ':'Broad-spectrum sunscreen ')+spf,n:"Non-negotiable. Highest-impact single step.",e:"Moderate"});
   // PM
   var pm=[{s:"Cleanser",p:"Gentle cleanser",n:a.sun==='high'?"Double cleanse to remove sunscreen":"Single cleanse is sufficient",e:null}];
   if(c==='acne'){am.splice(1,0,{s:"Benzoyl peroxide 2.5–5% wash",p:"Short-contact wash",n:"Leave on 1–2 minutes then rinse. Bleaches fabric. Strongly recommended in acne guidelines.",e:"Strong"});pm.push(hi?{s:"Azelaic acid 15–20%",p:"Azelaic acid",n:"Gentler option for sensitive skin. Also suitable in pregnancy (check with your doctor).",e:"Moderate"}:{s:"Adapalene 0.1% (from week 3)",p:"Topical retinoid",n:"Pea-sized amount on dry skin, every other night at first. Not for use in pregnancy.",e:"Strong"});}
@@ -72,13 +72,13 @@ function gen(){
   if(a.sun!=='high')su.push({name:"Vitamin D3",dose:"1,000–2,000 IU daily",timing:"With largest meal",why:"Worth it if you get little sun, have darker skin or it's winter. Real-life sunscreen use hasn't been shown to cause deficiency.",ev:"Limited",pri:"Medium"});
   if(a.diet!=='varied'||cs.indexOf('acne')>=0||cs.indexOf('rosacea')>=0||a.skin_type==='dry')su.push({name:"Omega-3 (EPA+DHA)",dose:"1–2g combined",timing:"With a fat-containing meal",why:c==='acne'?"Small trials suggest it may reduce acne lesions. Check first if you take blood thinners.":"Optional; skin evidence is limited. Check first if you take blood thinners.",ev:"Limited",pri:"Low"});
   if(cs.indexOf('acne')>=0)su.push({name:"Zinc (picolinate)",dose:"30mg elemental daily",timing:"With food. Not with iron/calcium.",why:"Modest benefit for inflamed spots (less than antibiotics). Take doxycycline or other tetracyclines at least 2 hours before zinc.",ev:"Limited",pri:"Low"});
-  if(cs.indexOf('ageing')>=0&&(a.age==='35-44'||a.age==='45-54'||a.age==='55+'))su.push({name:"Collagen peptides",dose:"5–10g daily",timing:"Any time",why:"Moderate RCT evidence for hydration and elasticity at 8–12 weeks.",ev:"Moderate",pri:"Medium"});
+  if(cs.indexOf('ageing')>=0&&(a.age==='35-44'||a.age==='45-54'||a.age==='55+'))su.push({name:"Collagen peptides",dose:"5–10g daily",timing:"Any time",why:"Limited evidence: pooled trials found small gains in hydration and elasticity, but not in independently funded or high-quality trials.",ev:"Limited",pri:"Medium"});
   if(a.sun==='high'||(cs.indexOf('ageing')>=0&&(a.age==='45-54'||a.age==='55+')))su.push({name:"Nicotinamide (B3)",dose:"500mg twice daily",timing:"Morning and evening",why:"Cut new skin cancers by 23% in people who had already had several. Discuss with your doctor if you've had skin cancer; not tested in others.",ev:"Moderate",pri:"Low"});
   if(ls.indexOf('stress')>=0||ls.indexOf('sleep_poor')>=0)su.push({name:"Magnesium glycinate",dose:"200–400mg",timing:"Before bed",why:ls.indexOf('sleep_poor')>=0?"May help sleep a little (low-quality trials). No direct skin evidence. Avoid with kidney disease.":"No direct skin evidence. Avoid with kidney disease.",ev:"Emerging",pri:"Low"});
   if(ls.indexOf('smoker')>=0||a.diet==='high_processed')su.push({name:"Vitamin C",dose:"200–500mg daily",timing:"Any time",why:ls.indexOf('smoker')>=0?"Smokers need 35mg/day more. Essential for collagen.":"Low produce = likely suboptimal vitamin C. More fruit and veg is the better fix.",ev:"Strong",pri:"Medium"});
   if(a.diet==='plant'){
     if(!su.find(function(x){return x.name.indexOf('Zinc')>=0}))su.push({name:"Zinc (picolinate)",dose:"15–25mg daily",timing:"With food",why:"Plant-based diets have lower zinc bioavailability due to phytates.",ev:"Limited",pri:"Low"});
-    if(!su.find(function(x){return x.name.indexOf('Omega')>=0}))su.push({name:"Algae-derived Omega-3",dose:"500mg–1g EPA+DHA",timing:"With a meal",why:"The body turns only a small share of plant ALA (as in flaxseed) into EPA, and very little into DHA. Algae oil provides them ready-made.",ev:"Moderate",pri:"High"});
+    if(!su.find(function(x){return x.name.indexOf('Omega')>=0}))su.push({name:"Algae-derived Omega-3",dose:"500mg–1g EPA+DHA",timing:"With a meal",why:"The body turns only a small share of plant ALA (as in flaxseed) into EPA, and very little into DHA. Algae oil provides them ready-made. Evidence for skin benefits is limited.",ev:"Limited",pri:"High"});
   }
 
   // Nutrition

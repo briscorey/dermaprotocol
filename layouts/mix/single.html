@@ -24,6 +24,7 @@
     </div>
     {{ partial "next-step.html" . }}
     <p class="cim-mixlink"><a href="/can-i-mix/?a={{ $p.a }}&amp;b={{ $p.b }}">Check any two products in the mix traffic light &rarr;</a></p>
+    {{ partial "play/test-yourself.html" "mix" }}
 
     {{ partial "explainer.html" (dict "name" "mix-clock" "page" . "focus" .File.ContentBaseName) }}
     {{ partial "page-explainers.html" . }}
@@ -45,7 +46,7 @@
     {{ with $p.watch_out }}
     <div class="detail-section">
       <h2 class="detail-section__title">Watch out for</h2>
-      <div class="alert alert--caution">{{ range . }}<p class="alert__row">{{ partial "doodle.html" (dict "n" "warning" "size" 18) }} {{ . }}</p>{{ end }}</div>
+      <div class="alert alert--caution">{{ range . }}<p class="alert__row">{{ partial "doodle.html" (dict "n" "warning" "size" 18) }} {{ . | markdownify }}</p>{{ end }}</div>
     </div>
     {{ end }}
 

@@ -1,12 +1,12 @@
 ---
 date: '2026-12-04'
-reviewed: '2026-12-08'
+reviewed: '2026-12-09'
 weight: 5
 title: Best Ingredients for Fine Lines and Wrinkles
 seo_title: "Best Ingredients for Fine Lines, Ranked by Evidence"
 description: Tretinoin, retinol, retinal, sunscreen, vitamin C, niacinamide and peptides ranked by the strength of the evidence for fine lines and wrinkles, with how to start each.
 seo_description: "Tretinoin, retinol, retinal, sunscreen, vitamin C, niacinamide and peptides ranked by evidence for fine lines and wrinkles, with how to start each one."
-short_answer: 'Two things have strong evidence: daily sunscreen (it prevents new lines) and prescription tretinoin (it improves existing ones). Over the counter, retinol, niacinamide, vitamin C and glycolic acid have moderate evidence. Peptides and hyaluronic acid help less than their marketing suggests.'
+short_answer: 'Prescription tretinoin has strong evidence for improving existing lines. Daily sunscreen is the main way to prevent new ones (moderate evidence, from one large 4.5-year trial). Over the counter, retinol, niacinamide, vitamin C and glycolic acid have moderate evidence. Peptides and hyaluronic acid help less than their marketing suggests.'
 concern: fine lines
 emoji_color: var(--dn-lilac)
 picks:
@@ -45,7 +45,7 @@ picks:
   how: Plumps fine lines by hydrating; the effect fades when you stop.
 faq:
 - q: What is the most effective ingredient for wrinkles?
-  a: Prescription tretinoin has the strongest evidence for improving existing fine lines, and daily sunscreen for preventing new ones. Retinol is the best-studied option without a prescription.
+  a: Prescription tretinoin has the strongest evidence for improving existing fine lines. For preventing new ones, daily sunscreen has the best evidence there is, though it rests on one large trial. Retinol is the best-studied option without a prescription.
 - q: Is retinal better than retinol?
   a: Possibly. Retinal is one conversion step closer to the active form, and in one small 8-week trial it improved wrinkle depth slightly more than retinol at the same strength. That is the only head-to-head trial; retinal has not been shown to be gentler than retinol, though it is gentler than tretinoin.
 - q: Do peptides reduce wrinkles?

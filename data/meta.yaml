@@ -117,7 +117,7 @@ collagen-peptides:
 magnesium:
   preg: caution
   family: supplement
-  facts: {dose: "No more than 350 mg a day from supplements", take: "With food", watch: "Kidney disease; some antibiotics", pregnancy: "Ask first"}
+  facts: {dose: "Supplements: up to 250 mg a day (EU; US 350 mg)", take: "With food", watch: "Kidney disease; some antibiotics", pregnancy: "Ask first"}
 nicotinamide:
   preg: caution
   family: supplement
@@ -153,7 +153,7 @@ vitamin-d:
 zinc:
   preg: caution
   family: supplement
-  facts: {dose: "30 mg a day for acne (as studied)", take: "With food", watch: "Copper loss; antibiotics; 40 mg upper limit", pregnancy: "Don't double up"}
+  facts: {dose: "30 mg a day for acne (as studied)", take: "With food", watch: "Copper loss; antibiotics; upper limit 25 mg (EU), 40 mg (US)", pregnancy: "Don't double up"}
 biotin:
   preg: caution
   family: supplement

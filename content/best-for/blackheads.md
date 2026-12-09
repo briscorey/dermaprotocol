@@ -1,11 +1,11 @@
 ---
 date: '2026-12-04'
-reviewed: '2026-12-08'
+reviewed: '2026-12-09'
 weight: 1
 title: Best Ingredients for Blackheads
 seo_title: Best Ingredients for Blackheads, Ranked by Evidence
 description: Which ingredients actually clear blackheads? Adapalene, salicylic acid, azelaic acid and more, ranked by the strength of the research, with how to use each one.
-short_answer: Adapalene 0.1% has the strongest evidence for blackheads among treatments sold without a prescription (in the US and some other countries; in the UK it needs a prescription), because it stops pores clogging in the first place. Salicylic acid 0.5–2% is the best-supported exfoliant for loosening existing plugs. Use one, not five, and give it 12 weeks.
+short_answer: Adapalene 0.1% has the strongest evidence for blackheads among treatments sold without a prescription (in the US and some other countries; in the UK it needs a prescription), because it stops pores clogging in the first place. Salicylic acid 0.5–2% is the usual exfoliant for loosening existing plugs, though its evidence is limited. Use one, not five, and give it 12 weeks.
 concern: blackheads
 emoji_color: var(--hl-strong)
 picks:
@@ -32,7 +32,7 @@ picks:
   how: 4–5% serum. May reduce shine a little; won't clear blackheads alone.
 faq:
 - q: What is the best ingredient for blackheads?
-  a: Adapalene, a retinoid gel, has the strongest evidence. The 0.1% gel is sold over the counter in the US and some other countries but needs a prescription in the UK. It normalises how skin cells shed inside the pore so plugs don't form. Salicylic acid is the best-supported exfoliant.
+  a: Adapalene, a retinoid gel, has the strongest evidence. The 0.1% gel is sold over the counter in the US and some other countries but needs a prescription in the UK. It normalises how skin cells shed inside the pore so plugs don't form. Salicylic acid is the usual exfoliant for blackheads, though its evidence is limited.
 - q: Is salicylic acid or adapalene better for blackheads?
   a: Adapalene has stronger evidence and prevents new blackheads; salicylic acid loosens existing ones and is gentler for some people. They can be used in the same routine at different times of day.
 - q: How long does it take to get rid of blackheads?
