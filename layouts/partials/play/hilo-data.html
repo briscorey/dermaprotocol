@@ -5,7 +5,8 @@
 {{- range union (where site.RegularPages "Section" "ingredients") (where site.RegularPages "Section" "supplements") -}}
   {{- $p := . -}}
   {{- range .Params.evidence -}}
-    {{- if in (slice "strong" "moderate" "limited" "emerging" "against") .grade -}}
+    {{- /* Risk outcomes (e.g. "Harm from high doses") are left out: their grade measures a danger, not a benefit, so comparing them with benefit claims would mislead. */ -}}
+    {{- if and (in (slice "strong" "moderate" "limited" "emerging" "against") .grade) (not (hasPrefix (lower .outcome) "harm")) -}}
     {{- $o := .outcome | plainify | htmlUnescape -}}
     {{- $rows = $rows | append (dict "h" (md5 (printf "%s|%s" $p.Title $o)) "i" $p.Title "o" $o "g" .grade "n" ((.note | default "") | markdownify | plainify | htmlUnescape) "u" $p.RelPermalink) -}}
     {{- end -}}
