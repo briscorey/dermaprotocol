@@ -1,6 +1,6 @@
 ---
 date: 2026-12-05
-reviewed: 2026-12-05
+reviewed: 2026-12-09
 title: "Salicylic Acid vs Benzoyl Peroxide"
 seo_title: "Salicylic Acid vs Benzoyl Peroxide: Which Suits Your Acne?"
 description: "The two classic over-the-counter acne ingredients. Benzoyl peroxide is stronger for red, inflamed spots; salicylic acid suits blackheads and clogged pores. Here is how to choose."
@@ -34,7 +34,7 @@ references: [reynolds2024, liu2020cochrane, yang2020bpo, mavranezouli2022, shali
 </thead>
 <tbody>
 <tr><td>Best for</td><td>Blackheads, whiteheads, oily congested skin</td><td>Red, inflamed spots and pustules</td></tr>
-<tr><td>Evidence</td><td><span class="badge badge--evidence-moderate">Moderate</span> for blackheads and whiteheads; <span class="badge badge--evidence-limited">Limited</span> for inflamed acne<sup class="cite"><a href="#ref-2">2</a></sup></td><td><span class="badge badge--evidence-strong">Strong</span> for inflamed acne<sup class="cite"><a href="#ref-1">1</a>,<a href="#ref-4">4</a></sup></td></tr>
+<tr><td>Evidence</td><td><span class="badge badge--evidence-limited">Limited</span> for blackheads and whiteheads and for inflamed acne<sup class="cite"><a href="#ref-2">2</a></sup></td><td><span class="badge badge--evidence-strong">Strong</span> for inflamed acne<sup class="cite"><a href="#ref-1">1</a>,<a href="#ref-4">4</a></sup></td></tr>
 <tr><td>How it works</td><td>Dissolves the oil-and-skin-cell mix that clogs pores</td><td>Kills <em>C. acnes</em> bacteria; mild unclogging effect</td></tr>
 <tr><td>Strength</td><td>0.5–2% cleanser, toner or leave-on</td><td>2.5–5% wash or gel (higher strengths irritate more)</td></tr>
 <tr><td>Irritation</td><td>Low to medium: some dryness and peeling</td><td>Medium: dryness, peeling, redness are common<sup class="cite"><a href="#ref-3">3</a></sup></td></tr>

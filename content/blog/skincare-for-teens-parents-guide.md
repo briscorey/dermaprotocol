@@ -5,10 +5,10 @@ description: "Your 11-year-old wants a 10-step routine from TikTok. What dermato
 seo_description: "What children and teenagers really need for their skin, which products to avoid, and how to treat teen acne properly. A parent's guide to tween skincare."
 short_answer: "Most children need nothing beyond soap-free washing and sunscreen. From the early teens, three steps are enough: a gentle cleanser, a light moisturiser and SPF 30+. Treat acne with benzoyl peroxide or adapalene. Anti-ageing products, retinol, strong acids and fragranced 'glow' serums aren't for young skin."
 date: 2026-12-04
-reviewed: 2026-12-08
+reviewed: 2026-12-09
 tags: ["teens", "parents", "acne", "routines"]
 read_time: 6
-references: [poelhekken2026, reynolds2024, hughes2013]
+references: [poelhekken2026, reynolds2024, hughes2013, fdabenzene2025]
 faq:
   - q: "At what age should kids start a skincare routine?"
     a: "Children only need gentle washing and sunscreen. Dermatologists surveyed in 2026 suggested about 15 and a half as a typical age to start a basic routine, earlier if acne starts. Three steps are enough: cleanser, moisturiser, sunscreen."
@@ -55,7 +55,7 @@ The dermatologists in the survey suggested **about 15 and a half** as a typical 
 
 Acne affects most teenagers, and it's worth treating properly, because it can scar and affect confidence. Guidelines from the American Academy of Dermatology strongly recommend:<sup class="cite"><a href="#ref-2">2</a></sup>
 
-- **[Benzoyl peroxide](/ingredients/benzoyl-peroxide/)** 2.5–5%, as a wash or gel. It bleaches towels and pillowcases, so use white ones.
+- **[Benzoyl peroxide](/ingredients/benzoyl-peroxide/)** 2.5–5%, as a wash or gel. It bleaches towels and pillowcases, so use white ones. Keep it somewhere cool and throw it out once it is past its expiry date: the US FDA found very low or undetectable benzene in most products it tested in 2025, and a few were recalled.
 - **[Adapalene](/ingredients/adapalene/) 0.1%**, a retinoid made for acne, at night. Start every other night to limit dryness.
 - The two together work better than either alone.
 

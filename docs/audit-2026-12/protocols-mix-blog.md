@@ -133,3 +133,16 @@ All verified in PubMed or at the official source: `myung2025collagen` (PMID 4032
 7. **`watch_out` items are HTML-escaped by `layouts/mix/single.html`**, so they can't carry citations; I moved one citation into `why`. A layout change (`safeHTML`/`markdownify`) would allow sourcing cautions.
 8. **Brand-voice lines removed** ("This is where DermaProtocol differs from every other skincare site") in men's and how-to guides, because they introduced unsupported supplement claims. Reinstate a toned-down version if wanted.
 9. **EU alpha-arbutin limits** in Regulation 2024/996 may affect strength advice on vitamin-c-and-alpha-arbutin and the pigmentation/sensitive-skin pages (sensitive-skin suggests 1–2%). Not verified in detail here.
+
+## Decisions made 2026-12-09
+
+1. **Collagen grade:** already resolved (limited).
+2. **Benzene in BPO:** the ingredient page note already existed. Added storage advice and a link to it on the acne protocol and in the teens guide, both citing `fdabenzene2025`.
+3. **"1963 chemistry study":** already removed from niacinamide-vs-vitamin-c; no mention left on the site.
+4. **"Tretinoin FDA-approved for acne since 1971":** verified against Drugs@FDA (NDA 016921, Retin-A, original approval 20 October 1971). No change.
+5. **Breastfeeding stance on topical retinoids:** not decided. The stack checker and protocol generator say "don't use"; the tretinoin page follows LactMed (low risk). Settling one sitewide wording is a clinical judgement best made with the medical reviewer. For the owner.
+6. **Mix `evidence_note` boilerplate:** editorial; left for the owner.
+7. **`watch_out` escaping:** decided to allow sourcing: `layouts/mix/single.html` now runs `watch_out` items through `markdownify` (no current item contains markdown characters, so output is unchanged).
+8. **Brand-voice lines:** business/voice decision; left for the owner.
+9. **EU alpha-arbutin limits:** checked; every strength on the site is 1–2% in face products, within the 2% EU limit. No change.
+10. **Mix pages changed by other decisions:** `vitamin-c-and-sunscreen`, `retinol-and-sunscreen` (sunscreen now moderate), `retinol-and-ceramides` (ceramide acne-irritation now limited), `zinc-and-iron` (upper-limit convention). `data/mix_pairs.json` rebuilt.

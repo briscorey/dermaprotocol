@@ -26,7 +26,7 @@ Every ingredient and recommendation on DermaProtocol carries an evidence grade. 
     <span class="evidence-bar__label">Strong evidence</span>
   </div>
 </div>
-At least two adequately sized randomised controlled trials (RCTs) in humans, or a systematic review or meta-analysis of RCTs, showing consistent effects that are large enough to notice in real life (not just statistically significant). Clinical guidelines from bodies such as the American Academy of Dermatology usually agree. Examples: tretinoin for photoageing; topical retinoids and benzoyl peroxide for acne; daily sunscreen for preventing photoageing.
+At least two adequately sized randomised controlled trials (RCTs) in humans, or a systematic review or meta-analysis of RCTs, showing consistent effects that are large enough to notice in real life (not just statistically significant). Clinical guidelines from bodies such as the American Academy of Dermatology usually agree. Examples: tretinoin for photoageing; topical retinoids and benzoyl peroxide for acne; azelaic acid (15–20%) for the bumps and pustules of rosacea.
 </div>
 
 <div class="alert alert--info" style="margin-bottom:var(--sp-4)">
@@ -36,7 +36,7 @@ At least two adequately sized randomised controlled trials (RCTs) in humans, or 
     <span class="evidence-bar__label">Moderate evidence</span>
   </div>
 </div>
-Some RCTs with generally positive results, but with clear limitations: small samples (often under 100 people), short durations (under 6 months), heavy reliance on manufacturer-funded trials, or results that don't always agree. Useful evidence, but with caveats. Example: oral collagen peptides for skin hydration and elasticity.
+Some RCTs with generally positive results, but with clear limitations: small samples (often under 100 people), short durations (under 6 months), heavy reliance on manufacturer-funded trials, or results that don't always agree. Useful evidence, but with caveats. One large, well-run trial with no second trial to confirm it also counts as moderate. Examples: daily sunscreen for preventing photoageing (one 4.5-year trial of 903 adults); topical niacinamide for dark spots (small trials run by a manufacturer).
 </div>
 
 <div class="alert" style="margin-bottom:var(--sp-4);border-left:3px solid var(--text-muted);padding:var(--sp-4) var(--sp-5)">
@@ -106,6 +106,8 @@ Our primary sources include:
 - **Cochrane Library**: Systematic reviews considered the highest standard of evidence-based healthcare evidence
 - **Google Scholar**: Used only as a search tool to find studies the databases above may miss (for example cosmetic-science journals). We always cite the published paper itself, never a Scholar listing
 - **Regulatory databases**: FDA, EMA, and TGA databases for safety and approved claims data
+
+**Upper intake limits.** The US (NIH Office of Dietary Supplements, based on the Institute of Medicine) and Europe (EFSA) sometimes set different tolerable upper intake levels for the same nutrient. Where they differ, we give the lower, more cautious figure first and name both, for example zinc: 25 mg a day in Europe, 40 mg in the US.
 
 Every page lists its key sources as numbered references. Where a whole outcome rests on one or two small or manufacturer-funded studies, we say so next to the grade.
 

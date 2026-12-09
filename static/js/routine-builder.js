@@ -47,7 +47,7 @@
         { name: 'Retinol 0.25-0.5%', detail: 'Start low, increase gradually' },
         { name: 'Rich moisturiser', detail: 'Ceramides and peptides' }
       ],
-      upgrades: ['Niacinamide for texture support', 'Peptide serum', 'Oral collagen peptides (evidence is moderate)'],
+      upgrades: ['Niacinamide for texture support', 'Peptide serum', 'Oral collagen peptides (evidence is limited)'],
       cautions: ['Retinol causes dryness and peeling initially', 'Always use sunscreen when using retinoids', 'Avoid retinol during pregnancy'],
       mistakes: ['Starting retinol at too high a concentration', 'Skipping sunscreen', 'Expecting dramatic wrinkle reversal from OTC products'],
       timeline: 'Texture improvements at 8-12 weeks. Anti-ageing benefits build over 3-6+ months.'
@@ -97,7 +97,7 @@
         { name: 'Niacinamide or retinol', detail: 'Choose one to start; alternate later' },
         { name: 'Moisturiser', detail: 'Hydrating, barrier-supportive' }
       ],
-      upgrades: ['Add a weekly exfoliant (AHA or BHA) after establishing baseline', 'Oral omega-3 for systemic skin support', 'Collagen peptides (moderate evidence)'],
+      upgrades: ['Add a weekly exfoliant (AHA or BHA) after establishing baseline', 'Oral omega-3 for systemic skin support', 'Collagen peptides (limited evidence)'],
       cautions: ['Keep it simple — you do not need 10 products', 'Consistency matters more than complexity', 'Sunscreen is the highest-impact single step'],
       mistakes: ['Over-complicating the routine', 'Chasing trends instead of sticking with basics', 'Skipping sunscreen because you are indoors'],
       timeline: 'Healthier-looking skin in 4-8 weeks with a consistent simple routine.'

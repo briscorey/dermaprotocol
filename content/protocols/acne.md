@@ -5,8 +5,8 @@ seo_title: "Acne Skincare Protocol: Complete Routine, Supplements & Diet"
 description: "A guideline-based routine for mild to moderate acne built on benzoyl peroxide and adapalene, plus what the evidence says about supplements and diet."
 short_answer: "Morning: benzoyl peroxide 2.5\u20135% wash, light moisturiser, SPF 30+. Evening: gentle cleanser, adapalene 0.1% (from week 3, every other night at first), moisturiser. Give it 12 weeks; see a doctor for painful, scarring or worsening acne."
 goal: "Fewer breakouts"
-reviewed: 2026-12-08
-references: [reynolds2024, mavranezouli2022, meixiong2022, shields2023, dreno2022, ly2023, rau2024]
+reviewed: 2026-12-09
+references: [reynolds2024, mavranezouli2022, meixiong2022, shields2023, dreno2022, ly2023, rau2024, fdabenzene2025]
 safety:
   pregnancy: "Do not use adapalene or other retinoids in pregnancy or while trying to conceive. Azelaic acid and benzoyl peroxide are generally considered more suitable, but check with your doctor or midwife first."
   medications: "If you take a tetracycline antibiotic (doxycycline, minocycline, lymecycline), take zinc, iron, calcium, magnesium and antacids at least 2 hours apart. Never take vitamin A supplements with isotretinoin."
@@ -30,7 +30,7 @@ safety:
 <div class="routine-block routine-block--am">
 <div class="routine-block__header">&#9728;&#65039; AM Routine</div>
 <div class="routine-block__body">
-<div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Benzoyl peroxide 2.5–5% wash</div><div class="routine-step__detail">Leave on the skin for 1–2 minutes, then rinse. Bleaches towels and pillowcases. <a href="/ingredients/benzoyl-peroxide/">Full profile →</a></div></div></div>
+<div class="routine-step"><div class="routine-step__order">1</div><div><div class="routine-step__name">Benzoyl peroxide 2.5–5% wash</div><div class="routine-step__detail">Leave on the skin for 1–2 minutes, then rinse. Bleaches towels and pillowcases. Store it somewhere cool and replace it once it is past its expiry date: FDA testing in 2025 found benzene at very low or undetectable levels in most products, with a few recalls (<a href="/ingredients/benzoyl-peroxide/#safety">details</a>). <a href="/ingredients/benzoyl-peroxide/">Full profile →</a></div></div></div>
 <div class="routine-step"><div class="routine-step__order">2</div><div><div class="routine-step__name">Lightweight moisturiser</div><div class="routine-step__detail">Fragrance-free. Labels like "non-comedogenic" aren't regulated, so judge by how your skin responds.</div></div></div>
 <div class="routine-step"><div class="routine-step__order">3</div><div><div class="routine-step__name">Sunscreen SPF 30+</div><div class="routine-step__detail">Retinoids and acids make skin more sun-sensitive, and sun makes dark marks from spots last longer.</div></div></div>
 </div>

@@ -22,9 +22,9 @@ skin_benefits:
 dosing: |
   **RDA (from all sources):** 400–420mg a day for adult men and 310–320mg for adult women.
 
-  **Upper limit for supplements:** The US upper limit for magnesium from supplements and medicines is 350mg a day for adults (food is not counted). The European (EFSA) upper level for supplemental magnesium is lower, at 250mg a day. Higher doses mainly cause diarrhoea and stomach cramps.
+  **Upper limit for supplements:** 250mg a day in Europe (EFSA) and 350mg a day in the US, for magnesium from supplements and medicines (food is not counted). We give the lower, more cautious figure first. Higher doses mainly cause diarrhoea and stomach cramps.
 
-  **Doses in sleep trials:** 320–500mg a day in older adults. Doses above 350mg should only be taken on medical advice.
+  **Doses in sleep trials:** 320–500mg a day in older adults. Doses above the upper limit (250mg in Europe, 350mg in the US) should only be taken on medical advice.
 
   **Timing:** Any time of day; with food if it upsets your stomach. Splitting the dose can help if you get loose stools.
 
@@ -43,11 +43,11 @@ topical_interaction: |
   **Magnesium baths/soaks:** Epsom salt (magnesium sulfate) baths are popular but evidence for meaningful transdermal magnesium absorption is weak. The relaxation benefits may help sleep quality, which in turn benefits skin, but direct skin absorption claims are largely unsubstantiated.
 
   **Sleep and skin:** In one study, women who slept poorly had more signs of skin ageing and slower barrier recovery. Good sleep habits matter for skin, but magnesium's effect on sleep is small and uncertain.
-caution_profile: "Well tolerated within the upper limit (350mg a day from supplements). Higher intake causes diarrhoea, nausea and cramps. People with kidney disease should not supplement magnesium without medical supervision, as the body cannot clear the excess and it can build up to dangerous levels. Magnesium binds tetracycline and quinolone antibiotics: take the antibiotic at least 2 hours before or 4–6 hours after magnesium."
+caution_profile: "Well tolerated within the upper limit for supplements (250mg a day in Europe, 350mg in the US). Higher intake causes diarrhoea, nausea and cramps. People with kidney disease should not supplement magnesium without medical supervision, as the body cannot clear the excess and it can build up to dangerous levels. Magnesium binds tetracycline and quinolone antibiotics: take the antibiotic at least 2 hours before or 4–6 hours after magnesium."
 who_benefits: "People with low dietary magnesium intake or a diagnosed deficiency, and people on medicines that lower magnesium (such as long-term proton pump inhibitors or some diuretics), on medical advice. Older adults with insomnia may get a small benefit for falling asleep. There is no evidence that it helps skin directly."
 common_mistakes:
   - "Choosing magnesium oxide for status without knowing it is absorbed less well"
-  - "Going above the 350mg a day upper limit from supplements"
+  - "Going above the upper limit for supplements (250mg a day in Europe, 350mg in the US)"
   - "Expecting direct, visible skin improvements from magnesium alone"
   - "Mega-dosing and experiencing unnecessary GI distress"
 key_studies: |
@@ -59,7 +59,7 @@ key_studies: |
 
   **Oyetakin-White et al. (2015):** Study of 60 women finding poor sleepers had more signs of skin ageing and slower barrier recovery. This links sleep and skin, but does not test magnesium. (*Clinical and Experimental Dermatology*)
 timeline: "Sleep trials ran for 7–8 weeks. No skin-specific timeline exists because skin outcomes have not been tested."
-reviewed: 2026-12-08
+reviewed: 2026-12-09
 evidence:
   - outcome: "Improving skin (any outcome)"
     grade: emerging

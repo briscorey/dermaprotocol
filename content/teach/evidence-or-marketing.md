@@ -77,7 +77,7 @@ practical:
     rows: ["A", "B", "C", "D", "E", "F", "G", "H"]
     key: "Last step: choose one weak claim and rewrite it honestly on the back of this sheet."
   expected: |
-    **Strongest:** G (systematic review of randomised trials) and D (a long randomised trial). **Middle:** A is a small, short, uncontrolled before-and-after study: limited at best, and “up to” hides the average. **Weakest:** B is opinion from people given free products; C is a lab result that says nothing about skin; E is one paid expert's opinion (a conflict of interest); H is an anecdote in a sponsored post; F has no evidence at all, and “chemical-free” is impossible because everything is made of chemicals. Good rewrites: *“In a small 4-week test without a comparison group, some women's wrinkles looked shallower.”*
+    **Strongest:** G (systematic review of randomised trials), then D (one long randomised trial: good quality, but on DermaProtocol's scale a single trial counts as moderate, because strong needs at least two trials or a review of them). **Middle:** A is a small, short, uncontrolled before-and-after study: limited at best, and “up to” hides the average. **Weakest:** B is opinion from people given free products; C is a lab result that says nothing about skin; E is one paid expert's opinion (a conflict of interest); H is an anecdote in a sponsored post; F has no evidence at all, and “chemical-free” is impossible because everything is made of chemicals. Good rewrites: *“In a small 4-week test without a comparison group, some women's wrinkles looked shallower.”*
 differentiation:
   support:
     - "Use five cards only (A, C, D, F, H) and a three-level pyramid: weak, medium, strong."
@@ -110,7 +110,7 @@ links:
   - {u: "/methodology/", t: "How DermaProtocol grades evidence", d: "The same pyramid, used to grade every page"}
   - {u: "/evidence-scorecard/", t: "Evidence Scorecard", d: "Every ingredient claim on the site, graded"}
   - {u: "/blog/exosomes-skincare-hype-check/", t: "Hype check: exosomes", d: "A real example of a big claim with little evidence"}
-  - {u: "/ingredients/sunscreen/", t: "Sunscreen: the evidence", d: "What strong evidence looks like"}
+  - {u: "/ingredients/sunscreen/", t: "Sunscreen: the evidence", d: "What a good trial looks like"}
 references: [murad2016, hughes2013, green2011]
 ---
 
@@ -127,7 +127,7 @@ references: [murad2016, hughes2013, green2011]
 - **Objective measures** (photos scored by people who don't know the groups, instruments) rather than only "how does your skin feel?".
 - **Independence**: who paid, and who measured?
 
-**A real example of strong evidence (card D).** In a randomised trial in Australia, adults assigned to daily sunscreen use showed no detectable increase in skin ageing over four and a half years, unlike those who used sunscreen at their own discretion.{{< tref "hughes2013" >}} Long-term follow-up of the same trial found fewer melanomas in the daily-sunscreen group.{{< tref "green2011" >}} It is a good model: random allocation, a comparison group, hundreds of people and years of follow-up.
+**A real example of a good trial (card D).** In a randomised trial in Australia, adults assigned to daily sunscreen use showed no detectable increase in skin ageing over four and a half years, unlike those who used sunscreen at their own discretion.{{< tref "hughes2013" >}} Long-term follow-up of the same trial found fewer melanomas in the daily-sunscreen group.{{< tref "green2011" >}} It is a good model: random allocation, a comparison group, hundreds of people and years of follow-up. Because it is still one trial, DermaProtocol grades sunscreen for preventing photoageing as moderate; strong needs at least two good trials or a systematic review of them, like card G.
 
 **Marketing phrases decoded**
 

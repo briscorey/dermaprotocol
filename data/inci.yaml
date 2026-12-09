@@ -117,7 +117,7 @@
   i: 2
   preg: caution
   x: bha
-  g: moderate
+  g: limited
 - name: Betaine salicylate
   c: Exfoliating acid (BHA-like)
   r: active
@@ -165,7 +165,7 @@
   r: active
   p: /ingredients/tranexamic-acid/
   preg: caution
-  g: limited
+  g: moderate
 - name: Alpha-arbutin
   c: Brightener
   r: active

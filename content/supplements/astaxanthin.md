@@ -56,11 +56,11 @@ key_studies: |
 
   **Camera et al. (2009):** Laboratory study in human skin cells (fibroblasts) showing astaxanthin reduced UVA-induced oxidative damage. Supports a possible mechanism but is not evidence of a benefit in people. (*Experimental Dermatology*)
 timeline: "Measurable skin changes in studies appeared at 6–12 weeks. Given the limited evidence, treat this as a long-term complementary strategy rather than expecting rapid visible changes."
-reviewed: 2026-12-08
+reviewed: 2026-12-09
 evidence:
   - outcome: "Skin moisture and elasticity"
     grade: moderate
-    note: "A 2021 meta-analysis of nine small randomised trials, many funded by manufacturers."
+    note: "A 2021 meta-analysis of nine small randomised trials, many funded by manufacturers, found better moisture and elasticity, though results varied between trials."
     refs: [zhou2021, tominaga2012]
   - outcome: "Wrinkles"
     grade: limited

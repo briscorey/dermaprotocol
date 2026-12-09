@@ -201,3 +201,15 @@ Tanew 2012 is correctly described as "Open study … No placebo group" and grade
 
 - `hugo --quiet -d /tmp/out-asup`: builds clean.
 - `tools/seo_check.py /tmp/out-asup`: 0 errors (warning counts unchanged from main).
+
+## Decisions made 2026-12-09
+
+1. **Upper limits: one sitewide convention.** Where US (NIH ODS/IOM) and EU (EFSA) tolerable upper intake levels differ, pages give the lower, more protective figure first and name both. Values re-checked: EFSA overview (version 11, August 2025): zinc 25 mg, selenium 255 µg, supplemental magnesium 250 mg, vitamin A 3,000 µg RE, vitamin D 100 µg, no UL for vitamin C, biotin or EPA/DHA; ODS zinc 40 mg (food and supplements). Applied to: zinc, selenium and magnesium pages, `data/meta.yaml` (60-second cards), best-supplements-for-acne and skincare-for-men blogs, `mix/zinc-and-iron`, stack checker, interaction matrix, timeline tracker and nutrition scorer. The 30 mg acne dose is now flagged as above the EU level. Nicotinamide already gave the lower (US 35 mg) figure first. Vitamin A and D are the same in both systems. The convention is stated on the methodology page.
+2. **Stack-checker message types:** already resolved (the four rules are now `tip`).
+3. **Oral hyaluronic acid hydration: kept moderate.** Amin 2025 (PMID 40911749, verified) pooled 7 RCTs with significant hydration gains; the trials are small and several are maker-run (Kawada 2015's authors are from Kewpie). The methodology lists manufacturer reliance as a moderate-level limitation. Collagen was downgraded because a meta-analysis showed the effect vanished in independent trials; no such analysis exists for HA. The note now says this.
+4. **Astaxanthin moisture/elasticity: kept moderate.** Zhou 2021 (PMID 34578794, verified): 9 RCTs, moisture SMD 0.53 (0.05–1.01, I² 52%), elasticity SMD 0.77 (0.19–1.35, I² 75%). Positive pooled RCTs with clear limitations = moderate. Note now mentions the variation between trials.
+5. **Nicotinamide (high-risk immunocompetent): kept moderate.** One adequately sized phase 3 RCT (ONTRAC, 386 people) plus a large cohort. Tosti 2023 (PMID 38201930, verified) was null, but it pooled immunocompetent and transplant patients; transplant recipients are graded separately as "against". One large RCT is moderate, the same standard applied to sunscreen for SCC.
+6. **Biotin FDA figures:** verified against the FDA communication as republished by Drugs.com (5 November 2019 update: "up to 650 times the recommended daily intake", "many supplements containing 20mg of biotin, and some containing up to 100mg per pill"). No change. The `fda2019biotin` URL (regulations.gov PDF) could not be opened from here; the owner should click it once.
+7. **ODS omega-3 sheet:** not needed for the scorer fix, which uses EFSA values (EPA+DHA adequate intake 250 mg a day; ALA 0.5% of energy). The supplement page keeps its qualitative ALA wording.
+8. **Glutathione Philippines FDA warning:** source added as `inquirer2019glutathione` (news report of the 5 July 2019 advisory; the FDA Philippines page has no title or date to cite).
+9. **Duplicate reference keys:** checked; `data/references.yaml` has 228 unique keys.

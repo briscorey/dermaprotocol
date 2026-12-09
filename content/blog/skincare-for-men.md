@@ -4,7 +4,7 @@ description: "More men than ever use skincare, and most are overwhelmed by marke
 seo_description: "The minimum effective skincare routine for men: gentle cleanser, moisturiser and SPF 30+ every morning, plus one targeted active once those are a habit."
 short_answer: "The minimum routine is three steps: a gentle cleanser, a moisturiser and SPF 30+ every morning. Add one targeted active, such as a retinoid, only once those are a habit."
 date: 2026-03-16
-reviewed: '2026-12-08'
+reviewed: '2026-12-09'
 tags: ["routine", "guide", "men"]
 read_time: 9
 references: [hughes2013, kafi2007, neale2019, flament2013, myung2025, penttila1975]
@@ -66,7 +66,7 @@ None of these is needed for healthy skin, and their skin evidence is weaker than
 
 **[Collagen peptides (5–10g daily)](/supplements/collagen-peptides/)**: Some trials found improved skin hydration and elasticity after 8–12 weeks, but a 2025 meta-analysis found no clear benefit in independently funded or high-quality trials.<sup class="cite"><a href="#ref-5">5</a></sup> If you take it, make sure you are getting adequate [vitamin C](/supplements/vitamin-c-oral/) (dietary or supplemental) as it is required for collagen synthesis.
 
-**[Zinc (30mg elemental)](/supplements/zinc/)**: If you are acne-prone, zinc is the best-studied acne supplement, though it works less well than standard treatments. Take with food, not at the same time as iron or calcium, and 2–3 hours after any tetracycline antibiotic such as doxycycline.<sup class="cite"><a href="#ref-6">6</a></sup> Don't take more than 40mg a day long term.
+**[Zinc (30mg elemental)](/supplements/zinc/)**: If you are acne-prone, zinc is the best-studied acne supplement, though it works less well than standard treatments. Take with food, not at the same time as iron or calcium, and 2–3 hours after any tetracycline antibiotic such as doxycycline.<sup class="cite"><a href="#ref-6">6</a></sup> For long-term use, stay within the upper limit from all sources: 25mg a day in Europe, 40mg in the US.
 
 See how your full stack (topicals + supplements) works together with the [Stack Checker](/stack-checker/).
 

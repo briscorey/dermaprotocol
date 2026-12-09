@@ -38,15 +38,15 @@ combines_poorly:
   - "Nothing — ceramides have no negative interactions with any skincare ingredient"
 timeline: "Barrier function improvement can be measured within 24–48 hours. Subjective improvement in comfort and hydration typically noticed within 3–7 days of consistent use. Barrier repair from damage takes 2–6 weeks depending on severity."
 disclaimer: "Ceramides are cosmetic ingredients, not medications. For severe eczema, dermatitis, or barrier disorders, consult a dermatologist for comprehensive management."
-reviewed: 2026-12-08
+reviewed: 2026-12-09
 evidence:
   - outcome: "Relieving dryness and reducing water loss (in a moisturiser)"
     grade: strong
     note: "Strong for moisturisers in general (a Cochrane review of 77 trials in eczema); ceramides are one common ingredient, not proven to be the key one."
     refs: [vanzuuren2017, rajkumar2023, draelos2018]
   - outcome: "Reducing irritation from acne treatments"
-    grade: moderate
-    note: "Mainly one 12-week randomised trial of a ceramide cleanser and lotion alongside adapalene/benzoyl peroxide, run with the skincare maker; the comparison was a basic face wash."
+    grade: limited
+    note: "One 12-week randomised trial of a ceramide cleanser and lotion alongside adapalene/benzoyl peroxide, run with the skincare maker; the comparison was a basic face wash. A single small industry trial is not enough for a higher grade."
     refs: [draelos2023]
   - outcome: "Ceramide moisturisers working better than other good moisturisers"
     grade: limited

@@ -120,3 +120,8 @@ No retracted papers, retraction notices, expressions of concern or superseded Co
 | `lim2016` | PMID 27560161 | OK |
 | `lin2003` | PMID 12789176 | OK |
 | `lin2005` | PMID 16185284 | OK |
+
+## Decisions made 2026-12-09
+
+1. **`griffiths1993`:** type changed to `Comparative Study`, matching PubMed (PMID 8336752); the abstract describes tretinoin vs vehicle in 29 patients without stating randomisation.
+2. **`fda2019biotin`:** the figures on the biotin page were verified against the FDA text as republished by Drugs.com. The regulations.gov URL still needs a one-time browser check by the owner.

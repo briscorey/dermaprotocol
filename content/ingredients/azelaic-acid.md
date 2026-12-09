@@ -29,10 +29,11 @@ combines_poorly:
   - "Rarely conflicts with other actives, making it a versatile addition"
 timeline: "Acne improvement may begin within 4-6 weeks. Pigmentation changes are slower, typically 8-16+ weeks. Consistency matters more than concentration."
 disclaimer: "For persistent acne or melasma, professional guidance is recommended. OTC formulations (10%) may be less effective than prescription strength (15-20%)."
-reviewed: 2026-12-08
+reviewed: 2026-12-09
 evidence:
   - outcome: "Rosacea (bumps and pustules)"
     grade: strong
+    note: "For the prescription strengths tested in the trials (15% gel, 20% cream). The 10% products sold without a prescription have not been tested in the same way."
     refs: [liu2006, vanzuuren2015rosacea, thiboutot2020, schaller2020]
   - outcome: "Acne"
     grade: moderate

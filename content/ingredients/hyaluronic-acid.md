@@ -3,7 +3,7 @@ date: 2026-03-18
 title: "Hyaluronic Acid"
 seo_title: "Hyaluronic Acid for Skin: Benefits, How It Works & Tips"
 description: "A powerful humectant that draws water into the skin. Universally tolerated, but the source of hydration matters."
-seo_description: "Hyaluronic acid is a humectant that draws water into skin for hydration and plumpness. Very well tolerated, but it needs a moisturiser to seal it in."
+seo_description: "Hyaluronic acid is a humectant that draws water into skin for hydration and plumpness. Very well tolerated; follow it with a moisturiser to hold the water in."
 category: "Humectant"
 summary: "Hyaluronic acid (HA) is a glycosaminoglycan naturally present in skin that can bind many times its own weight in water. Topical HA draws moisture into the epidermis, improving hydration, plumpness, and fine line appearance, but it needs to be sealed in with an occlusive or moisturiser."
 evidence_strength: "moderate"
@@ -16,7 +16,7 @@ what_it_does: |
   - **Low molecular weight (20–300 kDa):** May penetrate a little further into the outer layers (one trial suggested this could explain its results; penetration was not measured). Some evidence for mild pro-inflammatory effects at very low MW (<50 kDa); clinical significance in cosmetic products is debated.
   - **Multi-weight formulations:** Combine surface and deeper hydration. Often the best practical choice.
 
-  Critical caveat: HA draws water from wherever it is available. In humid environments, this is from the air. In very dry environments, HA can draw water from deeper skin layers, potentially increasing transepidermal water loss. **Sealing HA with a moisturiser or occlusive is essential** to prevent this.
+  A common caveat: in very dry air, a humectant can only draw water up from deeper skin, and it has been suggested that this could leave skin drier. That is a theory; we found no direct human evidence that hyaluronic acid serums dry the skin. Following them with a moisturiser is still sensible, because the moisturiser helps hold the water in.
 best_use_cases:
   - "Dehydrated skin (skin that lacks water, not oil)"
   - "Fine lines caused by dehydration (temporary improvement)"
@@ -24,9 +24,9 @@ best_use_cases:
   - "Supporting tolerance to drying active ingredients"
   - "All skin types including oily and acne-prone"
 who_benefits: "Most people benefit from HA, particularly those with dehydrated skin, those using drying actives (retinoids, benzoyl peroxide), and those in air-conditioned or heated indoor environments. Oily skin benefits too, since HA provides water without adding oil."
-caution_profile: "Extremely well tolerated. Allergic reactions are very rare. The main 'risk' is using HA without a sealing moisturiser in dry environments, which can actually increase water loss. Some people with very sensitive skin report mild irritation from low-molecular-weight HA, though this is uncommon."
+caution_profile: "Extremely well tolerated. Allergic reactions are very rare. It is often said that using HA without a moisturiser in very dry air can increase water loss, but this has not been shown in people; a moisturiser on top is a sensible habit anyway. Some people with very sensitive skin report mild irritation from low-molecular-weight HA, though this is uncommon."
 common_mistakes:
-  - "Applying HA to dry skin in a dry environment without sealing it: it can draw water OUT of skin"
+  - "Using an HA serum on its own in very dry conditions: follow it with a moisturiser to help hold the water in"
   - "Using HA as a standalone moisturiser: it is a humectant, not a moisturiser. It needs an occlusive/emollient layer on top"
   - "Expecting HA to 'plump wrinkles' permanently: the effect is temporary and hydration-dependent"
   - "Assuming all HA serums are equal: molecular weight and formulation matter"
@@ -41,7 +41,7 @@ combines_poorly:
   - "Nothing — HA has no known negative interactions. The only concern is application method (apply to damp skin, seal with moisturiser)"
 timeline: "Immediate hydration improvement (within hours). Cumulative hydration benefit over 2–4 weeks of consistent use. Fine line improvement from hydration is visible quickly but temporary. It depends on continued use."
 disclaimer: "Hyaluronic acid is a cosmetic hydrating ingredient. It does not treat skin conditions. Results are temporary and hydration-dependent."
-reviewed: 2026-12-03
+reviewed: 2026-12-09
 evidence:
   - outcome: "Skin hydration"
     grade: moderate

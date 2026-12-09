@@ -212,13 +212,13 @@
    "url": "/ingredients/retinol/"
   },
   "salicylic-acid": {
-   "ev": "moderate",
+   "ev": "limited",
    "fam": "exfoliant",
    "k": "topical",
    "n": "Salicylic acid (BHA)",
    "preg": "caution",
    "pregText": "Low strengths, small areas",
-   "sum": "Salicylic acid is the beta hydroxy acid (BHA) used in skincare and a common over-the-counter treatment for blackheads, conditionally recommended in acne guidelines. It is lipophilic (oil-soluble), so it can penetrate into pores to dissolve sebum plugs and dead cell buildup. It has moderate evidence for comedonal acne (blackheads, whiteheads) and limited evidence for inflammatory acne.",
+   "sum": "Salicylic acid is the beta hydroxy acid (BHA) used in skincare and a common over-the-counter treatment for blackheads, conditionally recommended in acne guidelines. It is lipophilic (oil-soluble), so it can penetrate into pores to dissolve sebum plugs and dead cell buildup. Its evidence is limited: it is widely used and guideline-recommended for blackheads and whiteheads, but the trials behind it are small and low certainty, and its evidence for inflamed acne is weaker still.",
    "url": "/ingredients/salicylic-acid/"
   },
   "selenium": {
@@ -232,7 +232,7 @@
    "url": "/supplements/selenium/"
   },
   "sunscreen": {
-   "ev": "strong",
+   "ev": "moderate",
    "fam": "sun",
    "k": "topical",
    "n": "Sunscreen",
@@ -2583,7 +2583,7 @@
      "light": "green",
      "ref": "static/js/stack-checker.js rules[28]",
      "src": "stack",
-     "text": "Zinc + magnesium: only very high zinc doses (around 140 mg a day) have been shown to reduce magnesium absorption. At normal doses no separation is needed; keep zinc within 40 mg a day from all sources.",
+     "text": "Zinc + magnesium: only very high zinc doses (around 140 mg a day) have been shown to reduce magnesium absorption. At normal doses no separation is needed; keep zinc within the upper limit from all sources (25 mg a day in Europe, 40 mg in the US).",
      "url": "/stack-checker/?add=zinc,magnesium"
     }
    ],
@@ -3221,7 +3221,7 @@
      "light": "green",
      "ref": "static/js/interaction-matrix.js IX[\"zinc_oral|selenium\"]",
      "src": "matrix",
-     "text": "No direct interaction between zinc and selenium. The thing to watch is copper: high zinc over months can lower copper, so stay at or below 40 mg zinc a day unless a doctor advises more.",
+     "text": "No direct interaction between zinc and selenium. The thing to watch is copper: high zinc over months can lower copper, so stay within the zinc upper limit (25 mg a day in Europe, 40 mg in the US) unless a doctor advises more.",
      "url": "/interaction-matrix/?add=zinc,selenium"
     }
    ],

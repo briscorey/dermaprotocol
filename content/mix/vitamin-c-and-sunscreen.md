@@ -19,7 +19,7 @@ how_to:
 - '[AM] Vitamin C serum on clean, dry skin.'
 - '[AM] Moisturiser if you need it.'
 - '[AM] SPF 30+ as the last step.'
-why: Sunscreen has strong evidence for preventing photoageing.<sup class="cite"><a href="#ref-1">1</a></sup> Vitamin C has moderate evidence for photoageing and limited evidence for extra UV protection;<sup class="cite"><a href="#ref-2">2</a></sup> it is not a replacement for sunscreen.
+why: Sunscreen has moderate evidence for preventing photoageing, from one large, long randomised trial.<sup class="cite"><a href="#ref-1">1</a></sup> Vitamin C has moderate evidence for photoageing and limited evidence for extra UV protection;<sup class="cite"><a href="#ref-2">2</a></sup> it is not a replacement for sunscreen.
 watch_out:
 - Vitamin C serums oxidise and turn orange-brown over time; replace them when they darken.
 evidence_note: No trial has tested this exact pair. The advice is based on how each ingredient works and on irritation seen with each one alone.

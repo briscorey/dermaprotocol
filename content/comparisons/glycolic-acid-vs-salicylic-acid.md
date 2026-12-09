@@ -1,6 +1,6 @@
 ---
 date: 2026-03-18
-reviewed: 2026-12-08
+reviewed: 2026-12-09
 title: "Glycolic Acid vs Salicylic Acid (AHA vs BHA)"
 seo_title: "Glycolic Acid vs Salicylic Acid: AHA vs BHA Explained"
 description: "The two most popular chemical exfoliants. One works on the surface, the other works inside pores. Which do you need?"
@@ -29,7 +29,7 @@ references: [tang2018, reynolds2024, liu2020cochrane, arif2015, fdabha]
 </thead>
 <tbody>
 <tr><td>Best for</td><td>Texture, fine lines, pigmentation, dullness</td><td>Blackheads, oily skin, pore congestion, acne</td></tr>
-<tr><td>Evidence</td><td><span class="badge badge--evidence-moderate">Moderate</span> for texture<sup class="cite"><a href="#ref-1">1</a></sup>; <span class="badge badge--evidence-limited">Limited</span> for acne and dark spots<sup class="cite"><a href="#ref-3">3</a></sup></td><td><span class="badge badge--evidence-moderate">Moderate</span> for blackheads<sup class="cite"><a href="#ref-2">2</a></sup>; <span class="badge badge--evidence-limited">Limited</span> for inflamed acne<sup class="cite"><a href="#ref-3">3</a></sup></td></tr>
+<tr><td>Evidence</td><td><span class="badge badge--evidence-moderate">Moderate</span> for texture<sup class="cite"><a href="#ref-1">1</a></sup>; <span class="badge badge--evidence-limited">Limited</span> for acne and dark spots<sup class="cite"><a href="#ref-3">3</a></sup></td><td><span class="badge badge--evidence-limited">Limited</span> for blackheads<sup class="cite"><a href="#ref-2">2</a>,<a href="#ref-3">3</a></sup> and for inflamed acne<sup class="cite"><a href="#ref-3">3</a></sup></td></tr>
 <tr><td>How it works</td><td>Dissolves bonds between dead surface cells (water-soluble)</td><td>Penetrates into pores and dissolves sebum plugs (oil-soluble)</td></tr>
 <tr><td>Irritation risk</td><td>Moderate; rises with strength and lower pH</td><td>Low to moderate at 0.5–2%</td></tr>
 <tr><td>Sun sensitivity</td><td>Yes: shown to increase sensitivity to UV. Use daily sunscreen.<sup class="cite"><a href="#ref-5">5</a></sup></td><td>May increase it too; the FDA advises sun protection with salicylic acid products as well<sup class="cite"><a href="#ref-5">5</a></sup></td></tr>

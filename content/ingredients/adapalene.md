@@ -36,9 +36,9 @@ combines_poorly:
   - "Other retinoids (never combine two retinoids)"
   - "AHA/BHA in the same step during the adjustment period"
   - "Drying cleansers or toners"
-timeline: "Initial retinoid adjustment (dryness, peeling) in weeks 1–4. Acne improvement typically begins at 4–8 weeks. Full assessment at 12 weeks. Some worsening in weeks 2–6 is common. This ‘purging’ means blocked pores that were already forming come to the surface, in the areas where you usually break out, and it settles by around week 8. New spots in areas you never break out, a spreading rash, or burning that does not ease are signs of irritation instead."
+timeline: "Initial retinoid adjustment (dryness, peeling) in weeks 1–4. Acne improvement typically begins at 4–8 weeks. Full assessment at 12 weeks. Some people notice a few more spots in the first weeks. This ‘purging’ means blocked pores that were already forming come to the surface, in the areas where you usually break out, and it usually settles within a few weeks. New spots in areas you never break out, a spreading rash, or burning that does not ease are signs of irritation instead."
 disclaimer: "Adapalene 0.1% is sold without a prescription in some countries (including the US); in others, including the UK and Australia, it may need a prescription or pharmacist advice. Adapalene 0.3% requires a prescription. Consult a dermatologist if acne does not improve after 12 weeks of consistent use."
-reviewed: 2026-12-08
+reviewed: 2026-12-09
 evidence:
   - outcome: "Acne (blackheads, whiteheads and inflamed spots)"
     grade: strong
@@ -52,9 +52,9 @@ evidence:
     refs: [cunliffe1998, millikan2001]
   - outcome: "Photoageing (fine lines, texture)"
     grade: limited
-    note: "A few small trials, mostly of the 0.3% prescription strength. Tretinoin has far more evidence here."
-    refs: [milosheska2022]
-references: [reynolds2024, millikan2001, dreno2022, mavranezouli2022, cunliffe1998, milosheska2022, rau2024]
+    note: "Two trials: in one (90 people, 9 months), 0.1% and 0.3% gel improved sun-damage spots, and wrinkles in a later review of photos; in the other, 0.3% gel did about as well as tretinoin 0.05% over 24 weeks. Both are small, and tretinoin has far more evidence here."
+    refs: [kang2003adapalene, bagatin2018, milosheska2022]
+references: [reynolds2024, millikan2001, dreno2022, mavranezouli2022, cunliffe1998, kang2003adapalene, bagatin2018, milosheska2022, rau2024]
 safety:
   pregnancy: "Not recommended. Topical retinoids are avoided in pregnancy as a precaution: oral retinoids cause birth defects, and although very little of a topical retinoid is absorbed, safety has not been proven. If you become pregnant while using it, stop and tell your doctor. Ask before using it while breastfeeding."
   conditions: "People with eczema, rosacea or very dry skin. Keep it away from the eyes, the corners of the nose and lips, and broken or sunburned skin."

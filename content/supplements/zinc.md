@@ -19,9 +19,9 @@ skin_benefits:
   - "Mild antibacterial activity against acne-causing bacteria"
   - "Possible sebum regulation through anti-androgen effects"
 dosing: |
-  **Dose used in acne studies:** about 30mg elemental zinc daily, typically for 8–12 weeks. Higher doses have been used in some trials, but only under medical supervision.
+  **Dose used in acne studies:** about 30mg elemental zinc daily, typically for 8–12 weeks. That is above the European upper level (25mg) but below the US one (40mg), so treat it as a time-limited course and ideally check with a pharmacist or doctor first. Higher doses have been used in some trials, but only under medical supervision.
 
-  **Upper limit:** The US tolerable upper intake level is 40mg/day for adults, from food and supplements combined, set to protect copper status. The European (EFSA) upper level is lower, at 25mg/day. Higher doses are sometimes used short-term under medical supervision but carry a higher risk of side effects, particularly copper depletion.
+  **Upper limit:** 25mg a day for adults in Europe (EFSA) and 40mg a day in the US, from food and supplements combined; both are set to protect copper status. We give the lower, more cautious figure first. Higher doses are sometimes used short-term under medical supervision but carry a higher risk of side effects, particularly copper depletion.
 
   **Timing:** Take with food to minimise nausea. Iron supplements of 25mg or more taken at the same time can reduce zinc absorption, and phytate-rich foods (wholegrains, beans) lower it too, so keep iron supplements to a different time of day.
 
@@ -42,7 +42,7 @@ topical_interaction: |
   **Oral zinc and topical benzoyl peroxide:** Both have antibacterial properties against *C. acnes*. Using both may provide additive bacterial reduction. No interaction concerns.
 
   **Oral zinc and oral antibiotics for acne:** Zinc is sometimes suggested as a way to avoid antibiotics and antibiotic resistance, but in head-to-head trials it generally worked less well than tetracycline-class antibiotics (see "Zinc compared with oral antibiotics" under Key Research). Don't swap one for the other without talking to your doctor, and if you take both, keep the doses apart (see Safety).
-caution_profile: "Nausea is the most common side effect, especially on an empty stomach or with zinc sulfate. Long-term intake above 40mg/day can deplete copper (symptoms include fatigue, anaemia, neurological changes). Do not exceed 40mg elemental zinc daily from all sources without medical supervision. Zinc can interact with certain antibiotics (tetracyclines, quinolones): take the antibiotic at least 2 hours before or 4–6 hours after zinc."
+caution_profile: "Nausea is the most common side effect, especially on an empty stomach or with zinc sulfate. Long-term high intake can deplete copper (symptoms include fatigue, anaemia, neurological changes). For long-term use, stay within the upper limit from all sources: 25mg a day in Europe, 40mg in the US. Zinc can interact with certain antibiotics (tetracyclines, quinolones): take the antibiotic at least 2 hours before or 4–6 hours after zinc."
 who_benefits: "People with inflammatory acne (especially if dietary zinc intake is low), those with slow wound healing, and anyone with confirmed or suspected zinc deficiency. Vegetarians and vegans are at higher risk of low zinc status due to phytate-rich diets reducing absorption."
 common_mistakes:
   - "Not checking elemental zinc content on the label"
@@ -67,7 +67,7 @@ key_studies: |
 
   **Penttilä et al. (1975):** Zinc taken at the same time cut tetracycline absorption by about a third; doxycycline absorption was not significantly changed in this small study. Medicine leaflets still advise spacing minerals from tetracycline-class antibiotics. (*European Journal of Clinical Pharmacology*)
 timeline: "Initial effects on inflammation may begin at 4–6 weeks. Acne studies typically show meaningful improvement at 8–12 weeks. Wound healing support is more immediate if deficiency is corrected."
-reviewed: 2026-12-08
+reviewed: 2026-12-09
 evidence:
   - outcome: "Inflamed acne"
     grade: limited
@@ -77,7 +77,7 @@ references: [yee2020, dreno2001, brandt2013, reynolds2024, penttila1975, michael
 safety:
   pregnancy: "Pregnancy multivitamins usually contain zinc; don't take extra unless advised."
   medications: "Zinc can reduce absorption of tetracycline antibiotics (shown most clearly for tetracycline itself; often prescribed for acne) and quinolones. Take them at least 2 hours before or 4–6 hours after zinc. Zinc can also reduce absorption of penicillamine: take them at least 1 hour apart. Thiazide diuretics increase zinc loss in urine."
-  conditions: "Long-term use above 40mg a day can cause copper deficiency (anaemia, numbness, tingling)."
+  conditions: "Long-term use above the upper limit (25mg a day in Europe, 40mg in the US) can cause copper deficiency (anaemia, numbness, tingling)."
 faq:
   - q: "Does zinc help acne?"
     a: "A little. Oral zinc (about 30 mg of elemental zinc a day) has limited evidence for reducing inflamed spots, but in the largest head-to-head trial treatment success was 31% with zinc versus 63% with the antibiotic minocycline. Topical treatments come first."
@@ -86,7 +86,7 @@ faq:
   - q: "Is zinc good for skin?"
     a: "Yes, zinc is essential for wound healing, immune function and skin cell turnover, and deficiency causes slow healing and dermatitis. Supplements mainly help if your intake is low; vegetarians and vegans are at higher risk of low zinc."
   - q: "How much zinc should I take for acne?"
-    a: "Acne studies mostly used about 30 mg of elemental zinc a day for 8–12 weeks. Don't exceed 40 mg a day from all sources without medical supervision, because long-term excess can deplete copper, and check the label for elemental zinc."
+    a: "Acne studies mostly used about 30 mg of elemental zinc a day for 8–12 weeks. That is above the European upper level of 25 mg a day (the US limit is 40 mg), so keep it to a time-limited course and check with a pharmacist or doctor, because long-term excess can deplete copper, and check the label for elemental zinc."
   - q: "What is the best form of zinc for skin?"
     a: "Zinc gluconate and citrate are well absorbed and widely available, and gluconate was used in the largest acne trial. Picolinate and bisglycinate are often marketed as better absorbed, but there is no good evidence they work better for skin. Zinc sulfate causes more stomach upset; take any form with food and check the label for elemental zinc."
   - q: "Can I take zinc with doxycycline?"

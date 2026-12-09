@@ -22,7 +22,7 @@ dosing: |
 
   **Supplementation range:** If intake is genuinely low, 50–100mcg a day is usually enough. The 200mcg a day used in cancer trials, added to food, can take total intake close to the European upper limit, and it increased squamous cell carcinoma in one trial.
 
-  **Upper tolerable limit:** 400mcg daily in the US and 255mcg daily in Europe (EFSA, 2023), from food and supplements combined. Regularly going above it raises the risk of selenosis: hair loss, brittle nails, stomach upset, fatigue and nervous system problems.
+  **Upper tolerable limit:** 255mcg a day in Europe (EFSA, 2023) and 400mcg a day in the US, from food and supplements combined. We give the lower, more cautious figure first. Regularly going above it raises the risk of selenosis: hair loss, brittle nails, stomach upset, fatigue and nervous system problems.
 
   **Brazil nuts:** One Brazil nut contains roughly 68–91mcg selenium on average, but the amount varies widely with the soil the tree grew in. One nut can cover a day's needs; eating several every day can push intake towards the upper limit.
 
@@ -37,7 +37,7 @@ topical_interaction: |
   **The trial evidence:** In the Nutritional Prevention of Cancer trial, 200mcg selenium a day did not prevent skin cancer in people who had already had it, and increased squamous cell carcinoma. The much larger SELECT trial found that 200mcg a day did not prevent prostate or other cancers in healthy men. Supplementing beyond adequate status does not protect the skin.
 
   **With sunscreen:** Selenium does not replace sun protection, and supplements have not been shown to protect against UV damage in people.
-caution_profile: "Selenium has a narrow safety margin. Stay below the upper limit from all sources (400mcg a day in the US; 255mcg a day in Europe). Early signs of excess include garlic-smelling breath and a metallic taste; later signs include hair loss, brittle nails, skin rash, nausea, diarrhoea and fatigue. In skin cancer patients, 200mcg a day increased squamous cell carcinoma. Check with your doctor before supplementing if you take medicines or have a thyroid condition."
+caution_profile: "Selenium has a narrow safety margin. Stay below the upper limit from all sources (255mcg a day in Europe; 400mcg in the US). Early signs of excess include garlic-smelling breath and a metallic taste; later signs include hair loss, brittle nails, skin rash, nausea, diarrhoea and fatigue. In skin cancer patients, 200mcg a day increased squamous cell carcinoma. Check with your doctor before supplementing if you take medicines or have a thyroid condition."
 who_benefits: "People with confirmed low selenium status, and possibly people in low-selenium regions (parts of China and some European countries), especially vegans, on medical advice. Most people eating a varied diet do not need a selenium supplement, and it is not a way to protect skin from the sun."
 common_mistakes:
   - "Supplementing without checking dietary intake: most people get enough from food"
@@ -56,7 +56,7 @@ key_studies: |
 
   **Rayman (2012):** Review of selenium and health, describing a U-shaped relationship: both too little and too much can be harmful. (*The Lancet*)
 timeline: "If you are genuinely deficient, blood levels rise over weeks once intake is corrected. If your status is adequate, no skin benefit should be expected from supplementation at any point."
-reviewed: 2026-12-08
+reviewed: 2026-12-09
 evidence:
   - outcome: "Correcting deficiency"
     grade: limited

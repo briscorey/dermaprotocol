@@ -3,7 +3,7 @@ title: "The Best Supplements for Acne: What the Evidence Actually Says"
 description: "Zinc, omega-3, nicotinamide, vitamin D, probiotics: which supplements actually help acne? We review the RCTs and separate signal from hype."
 short_answer: "No supplement is recommended in acne guidelines. Zinc has the most evidence but works less well than standard treatments; omega-3, probiotics and vitamin D (if you are low) have small, early studies. Treat acne with proven topicals first."
 date: 2026-03-18
-reviewed: 2026-12-08
+reviewed: 2026-12-09
 references: [reynolds2024, shields2023, yee2020, dreno2001, penttila1975, jung2014, khayef2012, chen2015, wang2021vitd, lim2016, neale2019, ross2011, boby2024, li2017, rothman1995, fda2019biotin, myung2025]
 tags: ["acne", "supplements", "evidence review"]
 read_time: 10
@@ -28,7 +28,7 @@ Check with a doctor or pharmacist if you're pregnant or breastfeeding, under 18,
 
 Zinc is the most studied supplement for acne. A 2020 meta-analysis found that people with acne tend to have lower blood zinc levels, and that zinc treatment reduced inflamed spots.<sup class="cite"><a href="#ref-3">3</a></sup> But in a head-to-head trial of 332 people, 30mg of zinc worked less well than the antibiotic minocycline: 31% treatment success versus 63%.<sup class="cite"><a href="#ref-4">4</a></sup>
 
-**Practical notes:** Studies typically used about 30mg of elemental zinc a day with food. Long-term use above 40mg a day can cause copper deficiency. If you take a tetracycline antibiotic, take it 2–3 hours before zinc, as the medicine leaflets advise. In a small volunteer study, zinc taken at the same time cut tetracycline absorption by about 30%, though doxycycline was not significantly affected.<sup class="cite"><a href="#ref-5">5</a></sup> See the [zinc profile](/supplements/zinc/).
+**Practical notes:** Studies typically used about 30mg of elemental zinc a day with food, for 8–12 weeks. That is above the European upper level (25mg a day; the US limit is 40mg), so keep it to a time-limited course; long-term high intake can cause copper deficiency. If you take a tetracycline antibiotic, take it 2–3 hours before zinc, as the medicine leaflets advise. In a small volunteer study, zinc taken at the same time cut tetracycline absorption by about 30%, though doxycycline was not significantly affected.<sup class="cite"><a href="#ref-5">5</a></sup> See the [zinc profile](/supplements/zinc/).
 
 ## Omega-3 fatty acids: small trials, mixed results
 

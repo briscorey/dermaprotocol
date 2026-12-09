@@ -31,17 +31,17 @@ combines_poorly:
   - "Vitamin C at low pH in the same step (use AM/PM split instead)"
 timeline: "Initial retinisation (dryness, peeling) may occur in weeks 1-4. Texture improvements often visible by 8-12 weeks. Anti-ageing benefits build over 3-6+ months of consistent use."
 disclaimer: "Retinol can cause significant irritation if misused. Start low and slow. Consult a dermatologist, especially if you have sensitive skin or are considering prescription retinoids."
-reviewed: 2026-12-08
+reviewed: 2026-12-09
 evidence:
   - outcome: "Fine wrinkles and rough texture"
     grade: moderate
-    note: "Good-quality trials exist (for example 36 older adults, 0.4% on the arms for 24 weeks), but they are fewer and smaller than for prescription tretinoin."
-    refs: [kafi2007, milosheska2022, mambwe2025]
+    note: "Two small placebo-controlled trials: 36 older adults using 0.4% on the arms for 24 weeks, and 48 adults using a 0.1% face product for 9 months (run by the maker). Reviews note that well-designed trials of cosmetic retinoids are still few, and there are far fewer than for prescription tretinoin."
+    refs: [kafi2007, bellemere2009, milosheska2022, mambwe2025]
   - outcome: "Acne"
     grade: limited
     note: "Very few trials. Acne guidelines recommend prescription retinoids (tretinoin, adapalene, tazarotene, trifarotene), not retinol."
     refs: [reynolds2024]
-references: [kafi2007, milosheska2022, mambwe2025, reynolds2024, eu2024996, rau2024]
+references: [kafi2007, bellemere2009, milosheska2022, mambwe2025, reynolds2024, eu2024996, rau2024]
 safety:
   pregnancy: "Not recommended. Topical retinoids are avoided in pregnancy as a precaution: oral retinoids cause birth defects, and although very little of a topical retinoid is absorbed, safety has not been proven. If you become pregnant while using it, stop and tell your doctor. Ask before using it while breastfeeding."
   conditions: "Rosacea, eczema or very sensitive skin. Avoid the eye area at first, and broken or sunburned skin."

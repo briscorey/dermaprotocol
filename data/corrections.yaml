@@ -1,4 +1,58 @@
 # Public corrections log, newest first. Add an entry whenever a fact, figure or grade changes.
+- date: '2026-12-09'
+  page: /ingredients/salicylic-acid/
+  what: 'Blackheads and whiteheads regraded moderate → limited. The guideline recommendation is conditional and a Cochrane review rated the trials low or very low certainty, which fits our "limited" grade. Comparison badges, the blackheads and oily-skin pages and the label checker now match.'
+- date: '2026-12-09'
+  page: /ingredients/benzoyl-peroxide/
+  what: 'Reducing antibiotic resistance regraded strong → moderate. The advice to pair antibiotics with benzoyl peroxide is a guideline good-practice point; the trials are small and measure resistant bacteria, not treatment failure. Added a 2002 randomised trial (79 people).'
+- date: '2026-12-09'
+  page: /ingredients/sunscreen/
+  what: 'Preventing photoageing regraded strong → moderate: it rests on one large randomised trial (Nambour, 903 adults), and our "strong" grade needs at least two. Added a small biopsy trial. Contact allergy wording corrected: oxybenzone is the filter most often reported.'
+- date: '2026-12-09'
+  page: /methodology/
+  what: 'Sunscreen is no longer the example of "strong" (it is now moderate) and collagen is no longer the example of "moderate" (it is now limited). Added how we show upper intake limits when US and EU values differ.'
+- date: '2026-12-09'
+  page: /ingredients/ceramides/
+  what: 'Reducing irritation from acne treatments regraded moderate → limited: it rests on one small, industry-run trial compared with a basic face wash.'
+- date: '2026-12-09'
+  page: /ingredients/retinol/
+  what: 'Fine wrinkles and texture stays moderate. Added a second placebo-controlled trial (48 adults, 9 months, maker-run) and said plainly that well-designed trials are still few.'
+- date: '2026-12-09'
+  page: /ingredients/adapalene/
+  what: 'Photoageing stays limited, now citing the two trials it rests on (2003 and 2018). Removed a fixed "settles by week 8" for purging, which had no source.'
+- date: '2026-12-09'
+  page: /ingredients/azelaic-acid/
+  what: 'Rosacea stays strong, with a note that the trials used prescription 15% gel and 20% cream; 10% products have not been tested the same way.'
+- date: '2026-12-09'
+  page: /ingredients/tretinoin/
+  what: 'Removed "continued improvement up to 2 years", which had no source; benefits can keep building with continued use.'
+- date: '2026-12-09'
+  page: /ingredients/hyaluronic-acid/
+  what: 'The claim that hyaluronic acid draws water out of skin in dry air is now described as a theory; we found no human study showing it.'
+- date: '2026-12-09'
+  page: /supplements/zinc/
+  what: 'Upper limits now follow one sitewide rule: where US and EU limits differ we give the lower first and name both (zinc 25 mg EU, 40 mg US; selenium 255 mcg EU, 400 mcg US; supplemental magnesium 250 mg EU, 350 mg US). Zinc, selenium, magnesium, blog, mix and tool pages updated; the 30 mg acne dose is flagged as above the EU level.'
+- date: '2026-12-09'
+  page: /nutrition-scorer/
+  what: 'Plant omega-3 (ALA from walnuts, chia, flax) no longer counts as EPA+DHA. EPA+DHA is now scored against the EU adequate intake of 250 mg a day and ALA separately against about 1.1 g. Removed a stale "moderate evidence" label for collagen.'
+- date: '2026-12-09'
+  page: /protocol-generator/
+  what: 'Grades brought into line with the profile pages: sunscreen strong → moderate, collagen peptides moderate → limited, algae omega-3 moderate → limited. The timeline tracker and routine builder had the same stale collagen and sunscreen grades, now fixed.'
+- date: '2026-12-09'
+  page: /supplements/hyaluronic-acid-oral/
+  what: 'Skin hydration stays moderate: a 2025 meta-analysis of 7 small trials found a benefit, and no analysis yet shows it disappears in independent trials (as it did for collagen). The note now says so.'
+- date: '2026-12-09'
+  page: /supplements/astaxanthin/
+  what: 'Skin moisture and elasticity stays moderate (a 2021 meta-analysis of nine small trials); the note now says results varied between trials.'
+- date: '2026-12-09'
+  page: /protocols/acne/
+  what: 'Added storage advice for benzoyl peroxide and a link to the FDA benzene testing results; the same note was added to the parents'' guide to teen skincare.'
+- date: '2026-12-09'
+  page: /supplements/glutathione/
+  what: 'Added a source for the Philippines FDA warning against glutathione injections for skin lightening.'
+- date: '2026-12-09'
+  page: /teach/evidence-or-marketing/
+  what: 'The lesson no longer calls the sunscreen trial "strong evidence": it is a good single trial, which our scale grades moderate. Teacher-note PDFs rebuilt.'
 - date: '2026-12-08'
   page: /blog/retinol-beginners-guide/
   what: 'Replaced "the evidence is unambiguous" with "moderate evidence", to match the grade on the retinol page (good trials, but fewer and smaller than for tretinoin).'

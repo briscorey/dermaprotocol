@@ -49,7 +49,7 @@ var IX={
 "vitd|magnesium":{type:"synergy",title:"Activation support",desc:"The enzymes that activate vitamin D need magnesium, so a magnesium deficiency may blunt its effect. With an adequate diet there's no need to add magnesium for this."},
 "zinc_oral|omega3":{type:"neutral",title:"Anti-inflammatory stack",desc:"No conflict. Both have limited evidence for acne, possibly through effects on inflammation."},
 "zinc_oral|magnesium":{type:"neutral",title:"No need to separate",desc:"Only very high zinc doses (around 140 mg a day) have been shown to reduce magnesium absorption. At usual supplement doses they can be taken together."},
-"zinc_oral|selenium":{type:"neutral",title:"No direct interaction",desc:"No direct interaction between zinc and selenium. The thing to watch is copper: high zinc over months can lower copper, so stay at or below 40 mg zinc a day unless a doctor advises more."},
+"zinc_oral|selenium":{type:"neutral",title:"No direct interaction",desc:"No direct interaction between zinc and selenium. The thing to watch is copper: high zinc over months can lower copper, so stay within the zinc upper limit (25 mg a day in Europe, 40 mg in the US) unless a doctor advises more."},
 "collagen|omega3":{type:"neutral",title:"Structural support",desc:"No conflict. Collagen peptides have modest evidence for elasticity and hydration; omega-3's skin evidence is limited."},
 "probiotics|omega3":{type:"neutral",title:"Gut-skin axis",desc:"No conflict. Both are studied for the gut-skin link, but evidence for skin benefits is limited."},
 "astaxanthin|vitc_oral":{type:"neutral",title:"Antioxidant network",desc:"No conflict. One is fat-soluble and one water-soluble antioxidant; skin benefits of either by mouth are modest or unproven."},
