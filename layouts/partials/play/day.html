@@ -1,0 +1,5 @@
+{{- /* Day number for the daily puzzles: whole days since 2026-12-01 UTC (same rule as play-mix.js / play-hilo.js).
+  At build time this is the build day, so the no-JavaScript lists show the build day's puzzle. */ -}}
+{{- $d := int (div (now.UTC.Sub (time.AsTime "2026-12-01T00:00:00Z")).Hours 24) -}}
+{{- if lt $d 0 }}{{ $d = 0 }}{{ end -}}
+{{- return $d -}}

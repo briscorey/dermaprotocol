@@ -24,6 +24,7 @@
     </div>
     {{ partial "next-step.html" . }}
     <p class="cim-mixlink"><a href="/can-i-mix/?a={{ $p.a }}&amp;b={{ $p.b }}">Check any two products in the mix traffic light &rarr;</a></p>
+    {{ partial "play/test-yourself.html" "mix" }}
 
     {{ partial "explainer.html" (dict "name" "mix-clock" "page" . "focus" .File.ContentBaseName) }}
     {{ partial "page-explainers.html" . }}
