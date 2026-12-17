@@ -12,14 +12,7 @@ first: tools and guides, best-for, comparisons, protocols, supplements, ingredie
 teach, then everything else. Legal and contact pages go last.
 
 ## Queue
-- /pregnancy-safe-skincare/
-- /protocols/perioral-dermatitis/
-- /protocols/seborrheic-dermatitis/
-- /blog/sunscreen-vitamin-d-paradox/
-- /blog/skincare-for-teens-parents-guide/
 - /supplements/hyaluronic-acid-oral/
-- /supplements/glutathione/
-- /supplements/polypodium-leucotomos/
 - /evidence-scorecard/
 - /cost-per-active/
 - /how-skin-works/
@@ -81,6 +74,14 @@ teach, then everything else. Legal and contact pages go last.
 ## Log
 Newest first. Format: date · URL · result (requested / already on Google / quota exceeded).
 
+- 2026-12-17 · /supplements/polypodium-leucotomos/ · already on Google
+- 2026-12-17 · /supplements/glutathione/ · already on Google
+- 2026-12-17 · /supplements/hyaluronic-acid-oral/ · quota exceeded (retry)
+- 2026-12-17 · /blog/skincare-for-teens-parents-guide/ · already on Google
+- 2026-12-17 · /blog/sunscreen-vitamin-d-paradox/ · requested
+- 2026-12-17 · /protocols/seborrheic-dermatitis/ · requested
+- 2026-12-17 · /protocols/perioral-dermatitis/ · requested
+- 2026-12-17 · /pregnancy-safe-skincare/ · requested
 - 2026-12-15 · /pregnancy-safe-skincare/ · quota exceeded (retry)
 - 2026-12-15 · /protocols/eczema/ · requested
 - 2026-12-15 · /comparisons/retinol-vs-bakuchiol/ · already on Google
